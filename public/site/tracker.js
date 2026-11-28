@@ -813,7 +813,7 @@
     '.punlock{justify-self:center;position:relative;overflow:hidden}.punlock.holding{background:var(--ember);color:#fff;border-color:var(--ember);transition:background 3s}@media(max-width:600px){#ccPomo .pfab{right:auto;left:16px}}.dpap select{font:inherit;font-size:13px;padding:2px 6px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}</style>';
   function fab() { if (!document.getElementById("coachcss")) document.head.insertAdjacentHTML("beforeend", CCSS); load(); if (!D) { fetch(BASE + "data/tracker.json").then(function (r) { return r.json(); }).then(function (j) { D = j; ensureCoach(); pomoInit(); bellInit(); }).catch(function () {}); return; } ensureCoach(); if (!document.getElementById("ccPomo")) pomoInit(); bellInit(); }
   var BELLT = null;
-  function bellInit() { if (!document.getElementById("oppcss")) document.head.insertAdjacentHTML("beforeend", OCSS); ensureBell(); ensureOpps(function () { ensureNews(function () { ensureConf(function () {}); ensureSS(bellUpdate); }); }); if (!BELLT) BELLT = setInterval(function () { try { bellUpdate(); } catch (e) {} }, 60000); }
+  function bellInit() { if (!document.getElementById("oppcss")) document.head.insertAdjacentHTML("beforeend", OCSS); ensureBell(); ensureOpps(function () { ensureNews(function () { ensureConf(function () {}); ensureEM(function () {}); ensureSS(bellUpdate); }); }); if (!BELLT) BELLT = setInterval(function () { try { bellUpdate(); } catch (e) {} }, 60000); }
   function ensureLit(cb) { if (LIT) return cb(); fetch(BASE + "data/literature.json").then(function (r) { return r.json(); }).then(function (j) { LIT = j; cb(); }).catch(function () { LIT = { rows: [] }; cb(); }); }
 
   /* ---------- Pomodoro time locker with break-time laughs ---------- */
@@ -1146,6 +1146,7 @@
       else if (f === "Due soon") A.push({ key: "stepsoon:" + x.n + ":" + x.due, level: "soon", ico: "⏰", title: "Due soon: research Step " + x.n, body: x.task + " · due " + fd(x.due), date: k, link: "#tracker-steps" }); });
     try { var cs = consistency(); if (cs.red >= 2) A.push({ key: "red:" + k, level: "urgent", ico: "💪", title: cs.red + " red days in a row: your comeback plan is ready", body: "Open Today, start a 10-minute restart, and aim for 60%.", date: k, link: "#today" }); } catch (e) {}
     try { confAlerts(A, k); } catch (e) {}
+    try { emAlerts(A, k); } catch (e) {}
     if (SSD && SSD.suggestion && SSD.suggestion.date) { var sk0 = dk(today()), sgd = SSD.suggestion.date; if (daysTo(sgd) >= -1) A.push({ key: "ssug:" + sgd, level: "info", ico: "🐟", title: "SafeSmoke suggestion: " + SSD.suggestion.title, body: SSD.suggestion.action, date: sgd, link: "#tracker-safesmoke" }); var nev = (SSD.evidence || []).filter(function (e) { return S.ssSeen && e.added > S.ssSeen; }); if (nev.length) A.push({ key: "ssev:" + SSD.updated, level: "new", ico: "📰", title: nev.length + " new SafeSmoke evidence item" + (nev.length === 1 ? "" : "s"), body: nev.map(function (e) { return e.title; }).join("; "), date: SSD.updated, link: "#tracker-safesmoke" }); if (!S.ssSeen && SSD.updated) { S.ssSeen = SSD.updated; sj(KEY, S); } }
     if (NEWS && NEWS.updated && NEWS.updated !== S.newsSeen) A.push({ key: "news:" + NEWS.updated, level: "info", ico: "🌍", title: "Today's world briefing is ready", body: NEWS.headline || "World, Africa, climate and good news.", date: NEWS.updated, link: "#tracker-world" });
     try { var hr = new Date().getHours(), sc = agScore(today()); if (hr >= 18 && sc.pct < 60) A.push({ key: "pct:" + k + ":" + sc.done, level: "urgent", ico: "🔴", title: "Today is at " + sc.pct + "%: " + sc.need + " more task" + (sc.need === 1 ? "" : "s") + " to reach 60%", body: "Open your agenda, pick the quickest tasks left and tick them as you finish.", date: k, link: "#today" }); } catch (e) {}
@@ -1184,6 +1185,62 @@
     var all = root.querySelector("[data-aall]"); if (all) all.onclick = function () { alerts().forEach(function (a) { S.alertRead[a.key] = 1; }); save("All marked read"); alertsPage(); bellUpdate(); };
     var pm = root.querySelector("[data-aperm]"); if (pm) pm.onclick = function () { try { Notification.requestPermission().then(function () { alertsPage(); }); } catch (e) {} };
   }
+
+  /* ---------- Erasmus Mundus (all programmes) ---------- */
+  var EM = null, EMF = { q: "", f: "top", sub: "", n: 40 };
+  function ensureEM(cb) {
+    if (EM) { if (cb) cb(); return; }
+    fetch(BASE + "data/erasmus.json?t=" + Math.floor(Date.now() / 3e5), { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) { EM = j; if (cb) cb(); }).catch(function () { EM = { programmes: [] }; if (cb) cb(); });
+  }
+  function emS(p) { S.em = S.em || {}; return S.em[p.acr] || {}; }
+  function emList() {
+    var q = EMF.q.toLowerCase(), P = (EM.programmes || []).filter(function (p) {
+      if (EMF.f === "top" && !p.top) return false; if (EMF.f === "fit" && !p.top && p.fit !== "related") return false; if (EMF.f === "mine" && !emS(p).s) return false;
+      if (EMF.sub && p.subject !== EMF.sub) return false;
+      if (q && (p.acr + " " + p.title + " " + p.route + " " + (p.unis || []).join(" ") + " " + p.subject).toLowerCase().indexOf(q) < 0) return false; return true; });
+    P.sort(function (a, b) { var da = emS(a).dl || a.deadline || "9999", db = emS(b).dl || b.deadline || "9999"; return (b.top - a.top) || (da < db ? -1 : da > db ? 1 : (a.acr.toLowerCase() < b.acr.toLowerCase() ? -1 : 1)); });
+    var shown = P.slice(0, EMF.n);
+    var h = '<p class="small" style="margin:6px 0">' + P.length + " programme" + (P.length === 1 ? "" : "s") + "</p>" + shown.map(function (p) { var my = emS(p), dl = my.dl || p.deadline, n = dl ? daysTo(dl) : null;
+      return '<div class="emrow' + (p.top ? " top" : "") + (my.s === "Not for me" ? " off" : "") + '"><div class="emh"><b>' + esc(p.acr) + "</b> " + (p.top ? '<span class="pill fund">⭐ Fits your work</span> ' : p.fit === "related" ? '<span class="pill">🌱 Related</span> ' : "") + (p.renewed ? '<span class="pill">Renewed 2026</span>' : "") + '</div><div class="otitle">' + esc(p.title) + "</div>" +
+        (p.why ? '<div class="small">💡 ' + esc(p.why) + "</div>" : "") +
+        '<div class="small"><b>Where:</b> ' + esc(p.route) + "</div>" +
+        (p.unis && p.unis.length ? '<div class="small"><b>Universities:</b> ' + esc(p.unis.join("; ")) + "</div>" : p.unisNote ? '<div class="small"><b>Universities:</b> ' + esc(p.unisNote) + "</div>" : '<div class="small"><b>Universities:</b> listed on the programme site</div>') +
+        '<div class="small"><b>Deadline:</b> ' + (dl ? fd(dl) + (n >= 0 ? " (in " + n + " days)" : " (passed)") + (my.dl ? " · your date" : "") : "not confirmed yet") + (p.dnote ? " · " + esc(p.dnote) : "") + "</div>" +
+        '<div class="row" style="margin-top:4px">' + (p.web ? '<a class="btn small pri" href="' + esc(p.web) + '" target="_blank" rel="noopener">Programme site ↗</a>' : "") + (p.project ? '<a class="btn small" href="' + esc(p.project) + '" target="_blank" rel="noopener">EU project page ↗</a>' : "") +
+        '<label class="small">My status <select data-ems="' + esc(p.acr) + '"><option value="">Not tracking</option>' + ["Interested", "Applying", "Submitted", "Offer", "Not for me"].map(function (x) { return "<option" + (x === my.s ? " selected" : "") + ">" + x + "</option>"; }).join("") + '</select></label><label class="small">My deadline <input type="date" data-emd="' + esc(p.acr) + '" value="' + esc(my.dl || "") + '"></label></div></div>'; }).join("") +
+      (P.length > shown.length ? '<button class="btn" data-emmore style="margin-top:8px">Show ' + Math.min(40, P.length - shown.length) + " more</button>" : "");
+    return h;
+  }
+  function emSection() {
+    if (!EM || !(EM.programmes || []).length) return "";
+    var subs = []; EM.programmes.forEach(function (p) { if (subs.indexOf(p.subject) < 0) subs.push(p.subject); }); subs.sort();
+    var tr = EM.programmes.filter(function (p) { return emS(p).s && emS(p).s !== "Not for me"; }).length;
+    return '<div class="card emsec" style="margin-top:12px"><h2>🇪🇺 Every Erasmus Mundus master\'s (' + EM.programmes.length + ")</h2><p class=\"small\">" + esc(EM.note) + '</p><p class="small"><b>For you:</b> Erasmus Mundus is open to all nationalities, including South Sudanese citizens, and has no US-style visa ban. Scholarships are very competitive and most programmes do not publish a minimum grade, so your Carbon Clarity work, SafeSmoke and a strong motivation letter matter a lot. Apply to 3 programmes at most (the EU rule).</p>' +
+      '<div class="row" style="margin:8px 0"><label class="small">Show <select id="emf"><option value="top"' + (EMF.f === "top" ? " selected" : "") + ">⭐ Fits your work (" + EM.programmes.filter(function (p) { return p.top; }).length + ')</option><option value="fit"' + (EMF.f === "fit" ? " selected" : "") + '>⭐ + 🌱 Related</option><option value="all"' + (EMF.f === "all" ? " selected" : "") + ">All " + EM.programmes.length + '</option><option value="mine"' + (EMF.f === "mine" ? " selected" : "") + ">Ones I'm tracking (" + tr + ')</option></select></label><label class="small">Subject <select id="emsub"><option value="">All subjects</option>' + subs.map(function (x) { return '<option' + (EMF.sub === x ? " selected" : "") + ">" + esc(x) + "</option>"; }).join("") + '</select></label><input id="emq" class="gin" type="search" placeholder="Search: energy, climate, Portugal, Ghent…" value="' + esc(EMF.q) + '" style="flex:1;min-width:180px"></div>' +
+      '<div id="emrows">' + emList() + '</div><p class="hint" style="margin-top:10px">Set a status to track a programme: you will get deadline alerts in 🔔 Notifications (100, 30, 14, 7 and 1 days before). ' + esc(EM.source || "") + ' <a href="' + esc(EM.catalogue || "#") + '" target="_blank" rel="noopener">Official EU catalogue ↗</a></p></div>';
+  }
+  function emWire(root) {
+    var box = root.querySelector("#emrows"); if (!box) return;
+    function re() { box.innerHTML = emList(); wireRows(); }
+    function setE(a, f, v) { S.em = S.em || {}; S.em[a] = S.em[a] || {}; if (v) S.em[a][f] = v; else delete S.em[a][f]; if (!S.em[a].s && !S.em[a].dl) delete S.em[a]; }
+    function wireRows() {
+      Array.prototype.forEach.call(box.querySelectorAll("[data-ems]"), function (el) { el.onchange = function () { setE(el.dataset.ems, "s", el.value); save(el.value ? "Tracking " + el.dataset.ems : "Stopped tracking"); bellUpdate(); }; });
+      Array.prototype.forEach.call(box.querySelectorAll("[data-emd]"), function (el) { el.onchange = function () { setE(el.dataset.emd, "dl", el.value); if (el.value && !(S.em[el.dataset.emd] || {}).s) setE(el.dataset.emd, "s", "Interested"); save("Deadline saved: you'll get reminders"); re(); bellUpdate(); }; });
+      var m = box.querySelector("[data-emmore]"); if (m) m.onclick = function () { EMF.n += 40; re(); };
+    }
+    wireRows();
+    var f = root.querySelector("#emf"), sb = root.querySelector("#emsub"), q = root.querySelector("#emq"), t;
+    if (f) f.onchange = function () { EMF.f = this.value; EMF.n = 40; oppsPage(); };
+    if (sb) sb.onchange = function () { EMF.sub = this.value; EMF.n = 40; re(); };
+    if (q) q.oninput = function () { clearTimeout(t); var v = this.value; t = setTimeout(function () { EMF.q = v; EMF.n = 40; if (v && EMF.f === "top") { EMF.f = "all"; var fe = root.querySelector("#emf"); if (fe) fe.value = "all"; } re(); }, 250); };
+  }
+  function emAlerts(A, k) {
+    if (!EM) return; S.em = S.em || {};
+    (EM.programmes || []).forEach(function (p) { var my = S.em[p.acr]; if (!my || !my.s || ["Not for me", "Submitted", "Offer"].indexOf(my.s) >= 0) return; var dl = my.dl || p.deadline; if (!dl) return; var n = daysTo(dl);
+      if (n < 0 && n >= -30) A.push({ key: "emmiss:" + p.acr + ":" + dl, level: "missed", ico: "⚠️", title: "Missed Erasmus Mundus deadline: " + p.acr, body: p.title + " closed on " + fd(dl) + ".", date: dl, link: "#tracker-opps" });
+      else if (n >= 0) { var stg = n <= 1 ? 1 : n <= 7 ? 7 : n <= 14 ? 14 : n <= 30 ? 30 : n <= 100 ? 100 : 0; if (stg) A.push({ key: "emdl:" + p.acr + ":" + dl + ":" + stg, level: n <= 14 ? "urgent" : "soon", ico: "🇪🇺", title: (n === 0 ? "Today" : n === 1 ? "Tomorrow" : "In " + n + " days") + ": Erasmus Mundus " + p.acr + " deadline", body: p.title + " · " + fd(dl), date: k, link: "#tracker-opps" }); } });
+  }
   function oppsPage() {
     var I = OPP.items.slice(), cs = []; I.forEach(function (o) { if (cs.indexOf(o.country) < 0) cs.push(o.country); });
     if (OPP.updated) { S.oppSeen = OPP.updated > (S.oppSeen || "") ? OPP.updated : S.oppSeen; sj(KEY, S); }
@@ -1203,6 +1260,7 @@
         '<div class="row"><a class="btn small pri" href="' + esc(o.link) + '" target="_blank" rel="noopener">Official page ↗</a><label class="small">Status <select data-ost="' + o.id + '">' + OSTAT2.map(function (x) { return "<option" + (x === st ? " selected" : "") + ">" + x + "</option>"; }).join("") + '</select></label><label class="small">My deadline <input type="date" data-odl="' + o.id + '" value="' + esc(my.dl || "") + '"></label>' +
         '<button class="btn small" data-coach="' + esc("Help me apply to this: " + o.provider + ", " + o.title + " (" + o.city + "). Entry: " + o.grade + " " + o.req + " Starts: " + o.start + ". My CGPA is 2.3/4.0 from Ghana and I have work experience (Carbon Clarity founder and researcher, marketing and sales for Yamale). Give me a step-by-step application checklist, what to say about my grade, and a 4-week timeline. Remind me to confirm details on the official page.") + '">✨ Plan my application</button></div>' +
         '<label class="small" style="display:grid;gap:4px;margin-top:6px">Notes<textarea class="gin" data-onote="' + o.id + '" rows="2" placeholder="Contacts, documents, what you asked…">' + esc(my.n || "") + "</textarea></label></div>"; }).join("") + "</div>";
+    h += emSection();
     if (OPP.funders && OPP.funders.length) { var FL = { good: ["✅", "Good fit for you"], maybe: ["⚠️", "Possible: check the details"], no: ["❌", "Not open to you right now"] };
       h += '<div class="card" style="margin-top:12px"><h2>🏛 Who fully funds African students\' master\'s abroad</h2><p class="small">Checked against your 2.3 GPA and Ghanaian citizenship.</p>' + ["good", "maybe", "no"].map(function (f) { var L2 = OPP.funders.filter(function (x) { return x.fit === f; }); if (!L2.length) return ""; return '<p class="eyebrow" style="margin-top:12px">' + FL[f][0] + " " + FL[f][1] + '</p><div class="flist">' + L2.map(function (x) { return '<div class="fund ' + f + '"><a href="' + esc(x.link) + '" target="_blank" rel="noopener"><b>' + esc(x.name) + '</b> ↗</a><div class="small"><b>Where:</b> ' + esc(x.where) + " · <b>Covers:</b> " + esc(x.what) + '</div><div class="small"><b>Rule:</b> ' + esc(x.rule) + '</div><div class="small"><b>When:</b> ' + esc(x.when) + "</div></div>"; }).join("") + "</div>"; }).join("") + "</div>"; }
     if (OPP.excluded && OPP.excluded.length) h += '<details class="card" style="margin-top:12px"><summary><b>Checked and left out</b> <span class="small">(so you don\'t waste time)</span></summary><ul>' + OPP.excluded.map(function (x) { return "<li><b>" + esc(x.name) + ":</b> " + esc(x.why) + "</li>"; }).join("") + "</ul></details>";
@@ -1211,6 +1269,7 @@
       '<div class="row"><button class="btn small pri" data-coach="Rewrite my LinkedIn headline and About section (under 200 words) for someone who founded Carbon Clarity (clean fish-smoking ovens, sensors and carbon credits with women processors in James Town), researches Ghana\'s carbon market, does marketing and sales for Yamale, and is applying for master\'s programmes in Canada, Germany and London. Give 3 headline options.">✨ Improve my LinkedIn profile</button></div></div>';
     page("tracker-opps", h, "Graduate opportunities", "Master's routes in London, Canada and Germany that work with a 2.3 GPA, plus fellowships, grants and LinkedIn searches. New ones are added every day and announced in 🔔 Notifications.");
     var root = document.getElementById("view");
+    emWire(root);
     $("ofc").onchange = function () { OF.c = this.value; oppsPage(); }; $("ofs").onchange = function () { OF.st = this.value; oppsPage(); };
     function setO(id, f, v) { S.opp = S.opp || {}; S.opp[id] = S.opp[id] || {}; S.opp[id][f] = v; }
     Array.prototype.forEach.call(root.querySelectorAll("[data-ost]"), function (el) { el.onchange = function () { setO(el.dataset.ost, "s", el.value); save(el.value === "Submitted" ? "Application submitted! 🎉" : "Saved"); oppsPage(); bellUpdate(); }; });
@@ -1229,7 +1288,7 @@
   var OCSS = '<style id="oppcss">#ccBell{position:fixed;right:258px;bottom:16px;z-index:60;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);box-shadow:0 6px 20px rgba(0,0,0,.15);text-decoration:none;font-size:20px}#ccBell.hot{border-color:var(--ember)}#ccBell .bn{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:99px;background:var(--ember);color:#fff;font:700 12px/20px inherit;font-family:inherit;text-align:center}' +
     '@media(max-width:600px){#ccBell{right:auto;left:130px}}.alist{display:grid;gap:8px}.al{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:12px 14px;border:1px solid var(--line);border-left:5px solid var(--line);border-radius:12px;background:var(--card)}.al.missed{border-left-color:var(--bad)}.al.urgent{border-left-color:var(--ember)}.al.new{border-left-color:var(--accent)}.al.soon{border-left-color:#D9A441}.al.rd{opacity:.65}.aico{font-size:22px}' +
     '.olist{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}.ocard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card);display:grid;gap:4px;align-content:start}.ocard.off{opacity:.55}.ocard h3{margin:2px 0 0;font-size:17px}.ocard p{margin:2px 0}.otitle{font-weight:600}.ofit{background:var(--soft);border-radius:10px;padding:8px 10px;font-size:14.5px}.ocard select,.ocard input[type=date]{font:inherit;font-size:13px;padding:3px 6px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}' +
-    '.flist{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin-top:6px}.fund{padding:10px 12px;border:1px solid var(--line);border-left:5px solid var(--ok);border-radius:10px}.fund.maybe{border-left-color:#D9A441}.fund.no{border-left-color:var(--bad);opacity:.75}@media(max-width:600px){.flist{grid-template-columns:1fr}}.pill.fund{background:var(--ok-soft);color:var(--ok)}.lin{display:inline-block;background:#0A66C2;color:#fff;font-weight:800;font-size:11px;line-height:1;padding:3px 4px;border-radius:3px;vertical-align:1px}.lbtns{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.lisec{margin-top:16px}.agmini{display:block;text-decoration:none;color:var(--ink);border-left:8px solid var(--ok)}.agmini.bad{border-left-color:var(--bad);background:var(--bad-soft)}.agmini.ok{background:var(--ok-soft)}.abanner{display:block;text-decoration:none;color:var(--ink);border-left:6px solid var(--ember)}@media(max-width:600px){.olist{grid-template-columns:1fr}}</style>';
+    '.flist{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin-top:6px}.fund{padding:10px 12px;border:1px solid var(--line);border-left:5px solid var(--ok);border-radius:10px}.fund.maybe{border-left-color:#D9A441}.fund.no{border-left-color:var(--bad);opacity:.75}@media(max-width:600px){.flist{grid-template-columns:1fr}}.pill.fund{background:var(--ok-soft);color:var(--ok)}.lin{display:inline-block;background:#0A66C2;color:#fff;font-weight:800;font-size:11px;line-height:1;padding:3px 4px;border-radius:3px;vertical-align:1px}.lbtns{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.lisec{margin-top:16px}.agmini{display:block;text-decoration:none;color:var(--ink);border-left:8px solid var(--ok)}.agmini.bad{border-left-color:var(--bad);background:var(--bad-soft)}.agmini.ok{background:var(--ok-soft)}.abanner{display:block;text-decoration:none;color:var(--ink);border-left:6px solid var(--ember)}@media(max-width:600px){.olist{grid-template-columns:1fr}}.emrow{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:8px;display:grid;gap:3px;background:var(--card)}.emrow.top{border-left:5px solid var(--ok)}.emrow.off{opacity:.55}.emrow select,.emrow input[type=date]{font:inherit;font-size:13px;padding:3px 6px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}.emsec select{font:inherit;font-size:13px}</style>';
 
   /* ---------- Daily agenda sheet: every task of the day, scored (green at 60%+, red below) ---------- */
   var SKIPAG = ["prayer", "lunch", "church"];
@@ -1803,7 +1862,7 @@
     load();
     if (!D) { render('<div class="card"><p>Loading your research tracker…</p></div>', "tracker"); fetch(BASE + "data/tracker.json").then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { D = j; show(id); }).catch(function () { render('<div class="card"><h1>Research tracker</h1><p>The tracker could not load. Check your connection and refresh the page.</p></div>', "tracker"); }); return; }
     S.visits = S.visits || {}; if (!S.first) S.first = dk(today()); S.visits[dk(today())] = 1; sj(KEY, S);
-    ensureLit(function () { ensureOpps(function () { ensureSS(function () { ensureConf(function () { (VIEWS[id] || dashboard)(); bellUpdate(); }); }); }); });
+    ensureLit(function () { ensureOpps(function () { ensureSS(function () { ensureConf(function () { ensureEM(function () { (VIEWS[id] || dashboard)(); bellUpdate(); }); }); }); }); });
   }
   function todayCard(el) {
     load();

@@ -438,19 +438,19 @@
    "region": "Europe-wide",
    "type": "Erasmus Mundus scholarship",
    "funded": "Fully funded",
-   "title": "Erasmus Mundus Joint Masters catalogue (about 200 fully funded master's)",
+   "title": "All Erasmus Mundus Joint Master's (241 programmes): see the full list below",
    "provider": "European Union (EACEA)",
    "city": "2 or more European countries",
    "grade": "Each programme sets its own rule. Many ask for strong grades (e.g., MESPOM 3.5, MundusMAPP 3.17), so look for programmes with no stated minimum that score work experience.",
    "req": "Bachelor's degree; English; programme-specific documents. Scholarship deadlines are mostly December to February for September starts.",
    "start": "September 2027",
    "deadline": null,
-   "deadlineNote": "Mostly December 2026 to February 2027. The daily search will add specific programmes that don't set a minimum grade.",
+   "deadlineNote": "Mostly December 2026 to February 2027. The full list below shows every programme, with the ones that fit your work first. Track a programme to get its deadline alerts.",
    "cost": "Fully funded if awarded",
    "funding": "Tuition, about €1,400 a month, travel",
-   "fit": "Very competitive with a 2.3, but some programmes weigh experience heavily. Your daily search will flag those.",
+   "fit": "Open to South Sudanese citizens. Very competitive with a 2.3, but most programmes don't publish a minimum grade and weigh experience and motivation. Pick up to 3 (the EU limit) from the ⭐ list below.",
    "link": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-   "checked": "2026-11-20",
+   "checked": "2026-11-28",
    "added": "2026-11-20",
    "status": "Open",
    "priority": 3
@@ -712,6 +712,14 @@
   }
  ],
  "alerts": [
+  {
+   "id": "a-2026-11-28-em-all",
+   "date": "2026-11-28",
+   "level": "new",
+   "title": "New: all 241 Erasmus Mundus master's are now on your Opportunities page",
+   "body": "18 marked ⭐ for your work (environmental economics, development, energy, climate, food, inclusion). Deadlines confirmed so far: GrEnFIn 7 Jan, EESIC 18 Jan, CCD-STeDe 15 Feb 2027. Track a programme to get its alerts.",
+   "link": "#tracker-opps"
+  },
   {
    "id": "a-2026-11-28-southpole",
    "date": "2026-11-28",
