@@ -1,15 +1,37 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "suggestion": {
-    "date": "2026-11-28",
-    "part": "Inclusion",
-    "title": "Add a 'MoMo readiness check' to sign-up, with a route for women who have no wallet in their own name",
-    "why": "The 60% share only reaches women who hold a mobile-money account in their own name, and a 2026 Ghana study of a fuel-payment app found 95% of its mostly female sample owned a phone and 90% had used mobile money. That is high, but it means about 1 in 10 may be left out, likely the poorest, renters, commission smokers and newcomers. The same study found users preferred personal savings incentives over group features, which supports a personal carbon wallet with an optional savings lock.",
-    "action": "In part 5 (light-touch sign-up) and part 4, add a short box: (1) at sign-up, three yes/no questions: own phone? MoMo account in your own name? Ghana Card or other ID?; (2) for any 'no', a Carbon Mother helps open a wallet within two weeks, and her share is held in a named sub-account in the passbook until then, never paid to a husband or kiln owner; (3) an opt-in 'savings lock' so a woman can set part of each payout aside for fuel or kiln repairs; (4) report in the pilot results the % of women paid to their own wallet by week 4 and week 17, split by owner, renter, commission smoker and newcomer. Cite the CHAP GasPay brief for the 95%/90% figures and the savings preference.",
-    "source": "CHAP project policy brief, Gill-Wiehl, Jack, Jack and Asante (January 2026)",
-    "url": "https://bigd.bracu.ac.bd/wp-content/uploads/2026/02/GasPay-Policy-Brief-WEE-DiFine_V2.pdf"
+    "date": "2026-11-29",
+    "part": "Carbon method",
+    "title": "Swap the AMS-II.G citation for a 'VM0050 v2 readiness' box with a low-fNRB revenue case",
+    "why": "AMS-II.G was ruled out of the CCP label in March 2025, and Sylvera estimates only about 4.5% of recent cookstove credits sit under CCP-approved methods, so citing it weakens credibility with funders. Verra's VM0050 v2 draft explicitly covers micro, small and medium-sized enterprises and adds requirements for stove usage monitors, kitchen performance and controlled cooking tests, a Hawthorne-effect correction, and the MoFuSS fNRB tool — most of which SafeSmoke's sensors and baseline already produce. Sylvera also warns that conservative fNRB values can cut volumes by 40–60%, and Ghana's Swiss deal already used about 30%.",
+    "action": "In the carbon method section: (1) delete AMS-II.G as the basis and add a 5-row table 'VM0050 v2 requirement → what SafeSmoke already measures → gap', covering MSME scope, stove use monitoring (connected scale + temperature logs), KPT/CCT (baseline weeks on Chorkor vs new kiln), Hawthorne effect (keep logging after week 12 when visits drop), and fNRB (MoFuSS); (2) add one line that the pilot will be designed so it can later move to VM0050 v2 or the Article 6.4 cooking method; (3) add a two-line revenue sensitivity: show expected carbon income per woman at your current fNRB assumption and again at 30%, and state the 60% women's share is calculated on the low case.",
+    "source": "Verra, Consultation: Major Revision to Cookstoves Methodology VM0050 (9 July 2026); Sylvera (28 April 2026)",
+    "url": "https://verra.org/consultation-major-revision-to-cookstoves-methodology-vm0050/"
   },
   "evidence": [
+    {
+      "id": "sylvera-cookstoves-2026-04",
+      "date": "2026-04-28",
+      "added": "2026-11-29",
+      "part": "Carbon method",
+      "title": "Sylvera: only about 4.5% of recent cookstove credits sit under CCP-approved methods, and none are CORSIA-eligible yet",
+      "summary": "Sylvera's market analysis finds about 12 million vintage 2021+ cookstove credits, roughly 4.5% of the pool, come from methodologies the Integrity Council has approved. Cookstoves have no credits under ICAO-approved methodologies, so they are not yet CORSIA-eligible. It estimates that conservative fNRB values could cut credit volumes by 40–60%, and up to 70–80% in some cases.",
+      "use": "Use in the carbon method section to justify dropping AMS-II.G and to show funders a conservative revenue case (fNRB sensitivity) rather than a best case.",
+      "source": "Sylvera, Kerwin and Rattenbury (28 April 2026)",
+      "url": "https://www.sylvera.com/blog/cookstoves-2026-controversy-quality-market-impact-corsia"
+    },
+    {
+      "id": "joy-ketusouth-erosion-2025-12",
+      "date": "2025-12-08",
+      "added": "2026-11-29",
+      "part": "Displacement",
+      "title": "Ketu South: over 300 people displaced by the sea in 2025, and the new Blekusu defence plans fish processing facilities",
+      "summary": "JoyNews reports that erosion along Ghana's south-east coast (Salakope, Agavedzi, Blekusu, Keta, Fuveme and others) displaced over 300 people in 2025 alone, destroyed 51 households and washed away 800 metres of land, with more than 10,000 structures at risk along the coast. The Blekusu Phase II sea defence is to include a fish market, cold storage and processing facilities, and a chief fisherman's business that employed 72 people, many of them women, was affected.",
+      "use": "Cite in the Displacement context and the host-and-newcomer fund: name these Ketu South communities as likely sites, and propose placing SafeSmoke kilns in the planned Blekusu processing facilities so displaced women keep their smoking activity rights.",
+      "source": "MyJoyOnline / JoyNews (8 December 2025)",
+      "url": "https://www.myjoyonline.com/ketu-souths-sinking-communities-look-to-new-sea-defence-to-halt-forced-migration/"
+    },
     {
       "id": "unhcr-repfund-ar-2025",
       "date": "2026-03",
