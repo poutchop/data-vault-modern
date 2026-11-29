@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28",
-  "headline": "The world logs a record run of days above 2C of warming, Taiwan votes under Chinese pressure, oil heads into Sunday's OPEC+ meeting near $95, and Ghana makes its first early buyback of restructured domestic bonds.",
+  "updated": "2026-11-29",
+  "headline": "OPEC+ meets as Iran reports more tanker mine strikes in Hormuz, Taiwan's opposition holds Taipei and backs nuclear power, post-COP31 scrutiny of Article 6 grows, and Mahama strengthens Ghana's ties with Barbados.",
   "sections": [
     {
       "id": "world",
@@ -8,38 +8,30 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Taiwan votes in local elections as Chinese warplanes circle",
-          "summary": "Taiwanese voters chose mayors, councillors and other officials in all 22 cities and counties on Saturday, with Taipei's race between the KMT's Chiang Wan-an and the DPP's Puma Shen in the spotlight. Taiwan accused Beijing of interference after about 33 Chinese warplane sorties; Beijing rejects the accusation and says reunification cannot be stopped.",
-          "source": "Al Jazeera; AP",
-          "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders",
+          "title": "Taiwan's opposition keeps Taipei as voters back a nuclear referendum",
+          "summary": "KMT mayor Chiang Wan-an won re-election in Taipei after the DPP's Puma Shen conceded, while the DPP held Taichung and Kaohsiung and won Hsinchu County for the first time since 1997. A national referendum on nuclear power passed its vote threshold, with about 7.1 million yes votes to 4.4 million no.",
+          "source": "Focus Taiwan (CNA) / Al Jazeera",
+          "url": "https://focustaiwan.tw/politics/202611285002",
           "date": "2026-11-28",
-          "videoQuery": "Taiwan local elections 2026 Taipei"
+          "why": "Taiwan's nuclear vote is a live example of how energy security is reshaping climate politics.",
+          "videoQuery": "Taiwan local elections 2026 results"
         },
         {
-          "title": "Hamas leader's son survives Israeli strike in Gaza City",
-          "summary": "An overnight strike hit a flat in Gaza City's Rimal area; the 29-year-old son of Hamas political chief Khalil al-Hayya survived and several relatives were hurt. Hamas called it an assassination attempt, while Israel's military said it was looking into the incident. Gaza's civil defence said seven people were killed across the territory that day.",
-          "source": "AFP via Arab News; Al Jazeera",
-          "url": "https://www.arabnews.com/middle-east/son-of-hamas-chief-survives-israeli-strike-hamas-says-3014272",
-          "date": "2026-11-27",
-          "videoQuery": "Gaza strike Hamas al-Hayya son"
-        },
-        {
-          "title": "Italy says the drone that killed two Italians in Kuwait was Iranian-made",
-          "summary": "Italy's foreign minister said Kuwaiti investigators found the drone was made in Iran, while noting Iran's regional allies also use such drones. Iran denies launching it, called the attack suspicious and offered to join a joint inquiry.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran",
+          "title": "Iran says more tankers hit mines near the Strait of Hormuz",
+          "summary": "Iran's Revolutionary Guards navy said two oil tankers struck mines and caught fire near the strait, claiming they were using unauthorised routes. Tehran has said normal shipping will not resume until its demands, including an end to the US naval blockade of its ports, are met.",
+          "source": "Times of Israel / ANI; background from Reuters",
+          "url": "https://www.timesofisrael.com/liveblog-november-28-2026/",
           "date": "2026-11-28",
-          "why": "Gulf insecurity keeps oil, freight and fuel costs high for importers like Ghana.",
-          "videoQuery": "Italy Kuwait drone Iran Tajani"
+          "why": "Hormuz disruption keeps oil and gas prices high, which feeds into fuel and food costs in Ghana.",
+          "videoQuery": "Strait of Hormuz tankers mines Iran"
         },
         {
-          "title": "Hackers breach US Air Force's Cloud One platform",
-          "summary": "Reuters reported that unidentified hackers broke into the Air Force's main cloud platform, which hosts personnel, logistics and some military command systems. It is not yet known whether data was stolen; the Air Force declined to comment on specific networks.",
-          "source": "Reuters via Defense News",
-          "url": "https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
-          "date": "2026-11-27",
-          "why": "A reminder that cloud and sensor data systems, including MRV platforms, need strong security.",
-          "videoQuery": "US Air Force Cloud One hack"
+          "title": "MSF says two more staff killed in Gaza",
+          "summary": "Médecins Sans Frontières said an Israeli strike near one of its clinics killed two of its workers, bringing its colleagues killed in Gaza to 17. The Israeli military said the two men were linked to Hamas; MSF described them as its watchmen.",
+          "source": "Times of Israel / BBC",
+          "url": "https://www.timesofisrael.com/liveblog-november-28-2026/",
+          "date": "2026-11-28",
+          "videoQuery": "MSF staff killed Gaza strike"
         }
       ]
     },
@@ -49,31 +41,38 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "World logs first-ever run of days above 2C of warming",
-          "summary": "Copernicus data show global daily temperatures stayed more than 2C above pre-industrial levels for several days in a row in late November, a first, with a new daily record on 23 November. Scientists blame long-term warming plus a strong El Niño and stress this is not yet a breach of the Paris limit, which refers to long-term averages.",
-          "source": "National Herald; The Guardian; Xinhua",
-          "url": "https://www.nationalheraldindia.com/environment/world-records-6-consecutive-days-above-2c-warming-for-first-time",
-          "date": "2026-11-26",
-          "why": "Hotter years raise heat stress for fish processors working near ovens and fires.",
-          "videoQuery": "Copernicus 2C record days November 2026"
-        },
-        {
-          "title": "EU and UK seal deal to link carbon markets from 2028",
-          "summary": "The EU and UK agreed that allowances from either emissions trading system will count in both from 1 January 2028, subject to ratification, and the UK will extend its system to aviation and shipping. Both say the link could pave the way to exempting each other from their carbon border taxes; chemicals firm Ineos opposes it, saying UK carbon costs would rise.",
-          "source": "Rigzone; ESG Today",
-          "url": "https://www.rigzone.com/news/eu_uk_agree_to_link_emissions_trading_systems-24-nov-2026-185154-article/",
-          "date": "2026-11-24",
-          "why": "Bigger, linked compliance markets shape future demand and prices for carbon credits.",
-          "videoQuery": "EU UK emissions trading link 2028"
-        },
-        {
-          "title": "EU sets timetable for buying CBAM certificates",
-          "summary": "The European Commission said sales of carbon border certificates open on 1 February 2027, and importers must buy and surrender certificates for 2026 imports by 30 September 2027. One certificate covers one tonne of CO2-equivalent.",
-          "source": "Eurometal",
-          "url": "https://eurometal.net/european-commission-outlines-cbam-certificate-purchase-and-surrender-timetable/",
+          "title": "After COP31: Article 6 rules survive, but scrutiny grows",
+          "summary": "COP31 in Antalya ended on 22 November as the longest COP ever, with at least 32 countries rejecting a cover text that did not mention fossil fuels. On carbon markets, the Article 6 rulebook stayed intact, but reviews of national 6.2 reports flagged 543 inconsistencies (115 significant) and a wider review of the rules is set for 2028.",
+          "source": "Carbon Brief / Carbon Market Watch",
+          "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
           "date": "2026-11-27",
-          "why": "African exporters of steel, aluminium and fertiliser to Europe will start paying for embedded carbon.",
-          "videoQuery": "EU CBAM certificates explained"
+          "why": "Ghana trades under Article 6.2, so tougher checks on reporting quality will affect how its deals are judged.",
+          "videoQuery": "COP31 Antalya outcome carbon markets"
+        },
+        {
+          "title": "World's rivers and lakes had their biggest drop in decades",
+          "summary": "A study in Science found that in 2023-24, the two hottest years on record, global river flows ran about 5.7% below normal and lake and reservoir storage fell 9.5%. Researchers combined data from 150 river basins with satellite records of over 1.2 million lakes; South America was hit hardest.",
+          "source": "Carbon Brief / Science",
+          "url": "https://www.carbonbrief.org/debriefed-27-november-2026-cop31-fails-2c-for-six-days-trumps-false-claims",
+          "date": "2026-11-27",
+          "videoQuery": "global river lake water levels decline study"
+        },
+        {
+          "title": "Renewables pass 40% of China's power as coal and gas output slips",
+          "summary": "Thermal power generation in China fell for four months in a row and is slightly down for the year so far, while renewables supplied more than 40% of electricity in the first nine months. The IEA projects China's energy-related CO2 could fall by 1.9 billion tonnes by 2035.",
+          "source": "Carbon Brief China Briefing",
+          "url": "https://www.carbonbrief.org/china-briefing-26-november-2026-chinas-cop31-disappointment-apec-oil-deal-china-energy-outlook",
+          "date": "2026-11-26",
+          "why": "Cheap Chinese solar and batteries are what make productive-use solar in Ghana affordable.",
+          "videoQuery": "China renewable energy record 2026"
+        },
+        {
+          "title": "Study: Ethiopian households could save $110-150 a year by switching to clean cooking",
+          "summary": "A SEforALL cost-benefit study found firewood-buying households in Ethiopia could recover the cost of electric, solar or pellet stoves within about a year. Switching could also prevent around 11,000-12,000 of the country's roughly 63,000 yearly deaths linked to household smoke.",
+          "source": "Capital (Ethiopia)",
+          "url": "https://capitalethiopia.com/2026/11/22/clean-cooking-shift-could-save-lives-and-cut-household-costs-study-finds/",
+          "date": "2026-11-22",
+          "why": "This is the kind of savings-and-health evidence Carbon Clarity can produce for fish smokers in James Town."
         }
       ]
     },
@@ -83,37 +82,28 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Ghana pays GH¢12.9bn to buy back part of its restructured bonds early",
-          "summary": "The government paid bondholders in cash ahead of the February 2027 maturity, retiring 44.1% of that bond under its first Domestic Debt Exchange Programme buyback. The Finance Minister announced it while closing the 2027 Budget debate in Parliament.",
-          "source": "Government of Ghana via APO; GNA",
-          "url": "https://www.africa-newsroom.com/press/ghana-government-successfully-completes-first-round-of-domestic-debt-exchange-programme-ddep-bond-buyback-pays-bondholders-in-full-and-in-cash?lang=en",
-          "date": "2026-11-27",
-          "why": "Signals improving public finances, which affects interest rates and access to local finance.",
-          "videoQuery": "Ghana DDEP bond buyback Ato Forson"
+          "title": "Mahama addresses Barbados Parliament and announces a new mission",
+          "summary": "President Mahama became the second Ghanaian leader to address Barbados' Parliament, pledging support for the Caribbean reparations agenda as Barbados marks 60 years of independence. He said Ghana will open a diplomatic mission in Barbados in 2027, and Cape Coast and Speightstown were formally twinned.",
+          "source": "GBC / Graphic Online / GhanaWeb",
+          "url": "https://www.gbcghanaonline.com/world/mahama-becomes-second-ghanaian-president-to-address-barbados-parliament/2026/",
+          "date": "2026-11-29",
+          "videoQuery": "Mahama Barbados Parliament address"
         },
         {
-          "title": "DR Congo Ebola outbreak passes 12,000 cases",
-          "summary": "Official data show 12,021 confirmed cases and 5,904 deaths across eight provinces since the outbreak was declared in May. The Bundibugyo strain has no approved vaccine, and fighting in the east has forced some responders, including WHO staff, to evacuate.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/26/dr-congo-ebola-cases-surpass-12000-as-fighting-disrupts-response-in-east",
-          "date": "2026-11-26",
-          "videoQuery": "DR Congo Ebola outbreak 2026"
+          "title": "Half of Ghanaian households spend over 75% of their budget on food",
+          "summary": "A Ghana Statistical Service phone survey for July-September found 50.5% of households, about 4.7 million, spend more than three-quarters of their expenditure on food. Households relying on small and medium farming were more than twice as likely to have insufficient food as the national average.",
+          "source": "GNA via GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Half-of-Ghanaian-households-spend-over-75-percent-of-expenditure-on-food-GSS-2063485",
+          "date": "2026-11-28",
+          "why": "Food costs drive what fish processors can charge and how much fuel savings matter to them."
         },
         {
-          "title": "Guinea-Bissau's military rulers postpone elections to 2028",
-          "summary": "The transitional president issued a decree delaying the presidential and legislative votes planned for 6 December 2026 by two years, citing a lack of technical and financial means. ECOWAS had called for a quick return to civilian rule.",
-          "source": "Al Jazeera; Africanews",
-          "url": "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years",
-          "date": "2026-11-26",
-          "videoQuery": "Guinea-Bissau elections postponed 2028"
-        },
-        {
-          "title": "Fire destroys female hostel rooms at Navrongo college",
-          "summary": "A Friday fire gutted six rooms of a female hostel at St. John Bosco's College of Education, destroying students' belongings; no one was hurt. The fire service put it out and the college arranged temporary housing while the cause is investigated.",
-          "source": "GBC; Citi Newsroom; MyJoyOnline",
-          "url": "https://www.citinewsroom.com/2026/11/fire-guts-female-hostel-at-st-john-boscos-college-of-education/",
-          "date": "2026-11-27",
-          "videoQuery": "St John Bosco College Navrongo fire"
+          "title": "Banking apps and digital payments disrupted across Ghana",
+          "summary": "Customers reported failed transfers and outages across several banking apps and payment channels on Saturday, and some banks confirmed disruptions to their digital services.",
+          "source": "Graphic Online / Citi Newsroom",
+          "url": "https://www.graphic.com.gh/news/general-news/service-disruptions-reported-across-seceal-banking-apps-digital-payment-channels-in-ghana.html",
+          "date": "2026-11-28",
+          "why": "A reminder to have a backup payment route if you pay processors or receive Yamale sales digitally."
         }
       ]
     },
@@ -123,29 +113,29 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Oil heads into Sunday's OPEC+ meeting near $95",
-          "summary": "Brent settled at $95.44 on Friday, up about 3% on the week, after tanker attacks near Hormuz, a Houthi strike on a Saudi refinery and Ukrainian drone hits on Russian refineries. Sources told Reuters OPEC+ is expected to keep early-2027 output targets unchanged at its 29 November meeting.",
-          "source": "Reuters via AOL; IBTimes",
-          "url": "https://www.aol.com/articles/brent-trades-near-months-high-015047000.html",
+          "title": "OPEC+ meets today, expected to hold early-2027 output steady",
+          "summary": "Sources told reporters OPEC+ had agreed in principle to keep first-quarter 2027 production targets unchanged at Sunday's meetings, while Iraq and Kazakhstan push back on capacity estimates that will set future quotas. Rystad Energy expects a global oil surplus of about 5 million barrels a day in 2027.",
+          "source": "JBizNews / Business Recorder",
+          "url": "https://jbiznews.com/opec-set-to-keep-q1-2027-output-targets-unchanged-at-sunday-meeting-sources-say/",
           "date": "2026-11-27",
-          "why": "Oil prices feed directly into fuel, transport and LPG costs in Ghana.",
-          "videoQuery": "OPEC+ meeting oil prices Brent"
+          "why": "Oil prices shape Ghana's fuel costs and the cedi.",
+          "videoQuery": "OPEC+ meeting November 2026"
         },
         {
-          "title": "Wall Street rallies in short Black Friday session",
-          "summary": "The S&P 500 rose 1.6% and the Nasdaq 2.3% as chip and AI stocks rebounded, with a chip index up nearly 5%. US online Black Friday spending was on course for a record above $13bn, according to Adobe.",
-          "source": "Yahoo Finance; Motley Fool; Reuters",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
-          "date": "2026-11-27",
-          "videoQuery": "stock market Black Friday 2026"
+          "title": "OpenAI countersues Apple",
+          "summary": "OpenAI filed a countersuit in federal court in San Jose accusing Apple of taking trade secrets, pressuring suppliers not to work with OpenAI and restricting its access to engineers. It responds to a lawsuit Apple filed against OpenAI in July.",
+          "source": "TechCrunch / BBC / FT",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "date": "2026-11-28",
+          "videoQuery": "OpenAI countersuit Apple"
         },
         {
-          "title": "Nvidia halts AI server shipments to four Southeast Asian countries",
-          "summary": "Nvidia told partners to stop shipping servers with its chips to Malaysia, Singapore, Thailand and Indonesia after new US licence rules aimed at stopping chips reaching China. It is unclear if the pause is temporary; Nvidia did not comment.",
-          "source": "Reuters via Spokesman-Review; The National",
-          "url": "https://www.spokesman.com/stories/2026/nov/25/nvidia-halts-server-shipments-to-four-southeast-as/",
-          "date": "2026-11-26",
-          "videoQuery": "Nvidia halts shipments Southeast Asia"
+          "title": "Binance restores withdrawals after a record $6.3bn hack",
+          "summary": "The crypto exchange said its recovery work is finished and withdrawals are fully back, a month after hackers took a record $6.3bn. In the UK, the financial regulator plans to require decentralised-finance platforms to get authorisation.",
+          "source": "Reuters / Citi Newsroom",
+          "url": "https://www.citinewsroom.com/2026/11/binance-lifts-withdrawal-suspension-after-6-3-billion-crypto-heist/",
+          "date": "2026-11-27",
+          "videoQuery": "Binance withdrawals restored hack"
         }
       ]
     },
@@ -155,103 +145,101 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Measles deaths hit a historic low, but vaccine gaps grow",
-          "summary": "WHO estimates about 72,000 measles deaths in 2025, 91% fewer than in 2000, and says vaccination has saved over 60 million lives since then. Coverage has stalled at 84% for the first dose, and the US, Mexico and Bolivia lost their measles-elimination status this month.",
-          "source": "WHO; UN News",
-          "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
-          "date": "2026-11-27",
-          "videoQuery": "WHO measles deaths historic low"
+          "title": "Less oxygen tripled lifespan in mice with a mitochondrial disease",
+          "summary": "Gladstone Institutes researchers found that a faulty protein lets oxygen build up to harmful levels in some mitochondrial disorders; mice breathing lower-oxygen air lived about three times longer. The team linked 75 genes to diseases that might respond and is developing a drug to mimic the effect.",
+          "source": "ScienceDaily (Gladstone Institutes, Nature Metabolism)",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261125045304.htm",
+          "date": "2026-11-27"
         },
         {
-          "title": "Gavi set to restore malaria vaccine funding with $214m grant",
-          "summary": "A grant of up to $214m via GiveWell would let Gavi return to subsidising malaria vaccines for 85% of eligible children, if its board approves in December. The vaccine is now routine in 25 African countries.",
-          "source": "Gavi; Reuters via TimesLIVE",
-          "url": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme",
-          "date": "2026-11-27",
-          "why": "Ghana was among the first countries to roll out malaria vaccines.",
-          "videoQuery": "malaria vaccine Africa Gavi"
+          "title": "Omega-3 plus low-dose aspirin matched antibiotics for severe gum disease",
+          "summary": "In a 12-month Brazilian-led trial of 109 patients, about 58% of those given omega-3 with low-dose aspirin alongside standard cleaning reached the treatment goal, the same as the antibiotic group and far above 23% on placebo. The authors caution the trial was small.",
+          "source": "ScienceDaily (FAPESP, Journal of Periodontology)",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126033031.htm",
+          "date": "2026-11-26",
+          "why": "Cutting needless antibiotic use helps slow drug resistance, a big health threat in Africa."
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Eritrea eliminates trachoma",
-      "summary": "WHO confirmed Eritrea has ended trachoma, the top infectious cause of blindness, as a public health problem, making it the 34th country worldwide to do so. Globally, the number of people needing trachoma treatment has fallen by about 94% since 2002.",
-      "source": "WHO",
-      "url": "https://www.who.int/news/item/16-11-2026-eritrea-eliminates-trachoma-a-major-public-health-milestone",
-      "date": "2026-11-16"
+      "title": "Black Queens come from behind to beat Ecuador",
+      "summary": "Ghana won 2-1 in Rabat in their first 2027 Women's World Cup play-off match, with Josephine Bonsu scoring a 90th-minute penalty. They face Uzbekistan on 1 December.",
+      "source": "GhanaWeb",
+      "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Black-Queens-fight-back-to-beat-Ecuador-in-World-Cup-play-off-opener-2063494",
+      "date": "2026-11-28",
+      "videoQuery": "Black Queens Ecuador highlights"
     },
     {
-      "title": "Biochar plant opens in Ghana's Ashanti Region",
-      "summary": "Nordic Carbon says it has started turning sawmill waste, usually burned in open pits, into biochar at Drobonso, aiming for 10,000 tonnes a year and about 25,000 carbon removal credits. The company plans to supply the biochar to local farmers.",
-      "source": "Carbon Herald",
-      "url": "https://carbonherald.com/nordic-carbon-launches-biochar-production-in-ghana/",
-      "date": "2026-11-25",
-      "why": "A local example of residue-to-carbon-credit business, close to Carbon Clarity's field."
+      "title": "Cape Coast and Speightstown become twin towns",
+      "summary": "Ghana and Barbados sealed the twinning with a statue of the freedom fighter King Cuffee, and Mahama proposed student exchanges between the two towns.",
+      "source": "GBC / Graphic Online",
+      "url": "https://www.graphic.com.gh/news/general-news/mahama-and-barbados-pm-unveil-king-cuffee-statue-seal-cape-coast-speightstown-twinning.html",
+      "date": "2026-11-28"
     },
     {
-      "title": "Vaccine manufacturing boost for Senegal",
-      "summary": "Gavi announced its first African Vaccine Manufacturing Accelerator payment of up to $30m to Institut Pasteur de Dakar for yellow fever vaccine work.",
-      "source": "Gavi",
-      "url": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme",
-      "date": "2026-11-27"
+      "title": "Clean cooking pays for itself in about a year in Ethiopia",
+      "summary": "A new study shows households buying firewood could earn back the cost of a clean stove within roughly a year and avoid thousands of smoke-related deaths.",
+      "source": "Capital (Ethiopia)",
+      "url": "https://capitalethiopia.com/2026/11/22/clean-cooking-shift-could-save-lives-and-cut-household-costs-study-finds/",
+      "date": "2026-11-22"
     },
     {
-      "title": "'Forever chemicals' falling in English rivers",
-      "summary": "An Environment Agency report found PFOS and PFOA levels in English waterways dropped by about 30% between 2016 and 2025 after use was restricted, and PFOS in fish nearly halved.",
-      "source": "Positive News",
-      "url": "https://www.positive.news/society/good-news-stories-from-week-47-of-2026/",
-      "date": "2026-11-20"
+      "title": "Renewables now supply over 40% of China's power",
+      "summary": "Fossil generation in China has fallen for four straight months as wind and solar keep growing.",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/china-briefing-26-november-2026-chinas-cop31-disappointment-apec-oil-deal-china-energy-outlook",
+      "date": "2026-11-26"
     },
     {
-      "title": "Wild oysters breed in Scotland's Dornoch Firth again",
-      "summary": "Native oysters are breeding in the estuary for the first time in over a century after a restoration project released more than 140,000 since 2017.",
-      "source": "Positive News",
-      "url": "https://www.positive.news/society/good-news-stories-from-week-47-of-2026/",
-      "date": "2026-11-20"
+      "title": "A cheaper, gentler option for severe gum disease",
+      "summary": "A trial found omega-3 and low-dose aspirin worked as well as antibiotics, which could help reduce antibiotic use.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126033031.htm",
+      "date": "2026-11-26"
     }
   ],
   "watch": [
     "OPEC+ decision on Sunday 29 November and the oil price reaction",
-    "Taiwan election results and Beijing's response",
-    "El Niño strengthening and more record heat",
-    "EU debate over allowing international carbon credits in its ETS review",
-    "Ebola spread in eastern DR Congo"
+    "Shipping and insurance in the Strait of Hormuz",
+    "Article 6 reporting quality and the 2028 review of carbon market rules",
+    "How Taiwan's government responds to the nuclear referendum",
+    "Black Queens vs Uzbekistan on 1 December"
   ],
   "quiz": [
     {
-      "q": "From what date are the EU and UK carbon markets set to be linked?",
+      "q": "How many inconsistencies did reviews of countries' Article 6.2 reports find, according to Carbon Brief's COP31 summary?",
       "options": [
-        "1 January 2027",
-        "1 January 2028",
-        "1 February 2027",
-        "1 January 2030"
+        "54",
+        "115",
+        "543",
+        "1,200"
       ],
-      "a": "1 January 2028",
-      "why": "Allowances from either system will count in both from 1 January 2028, subject to ratification."
+      "a": "543",
+      "why": "Reviews of 16 national reports found 543 inconsistencies, 115 of them significant."
     },
     {
-      "q": "What share of the February 2027 restructured bond did Ghana retire in its first DDEP buyback?",
+      "q": "What share of Ghanaian households spend more than 75% of their expenditure on food, per the GSS survey?",
       "options": [
-        "12.9%",
-        "25%",
-        "44.1%",
-        "85%"
+        "About 20%",
+        "About 35%",
+        "About 50%",
+        "About 75%"
       ],
-      "a": "44.1%",
-      "why": "Ghana paid about GH¢12.9bn in cash to retire 44.1% of that bond early."
+      "a": "About 50%",
+      "why": "The Q3 2026 survey found 50.5% of households, about 4.7 million."
     },
     {
-      "q": "By how much have global measles deaths fallen since 2000, according to WHO?",
+      "q": "Where will Ghana open a new diplomatic mission in 2027, President Mahama announced?",
       "options": [
-        "50%",
-        "72%",
-        "84%",
-        "91%"
+        "Jamaica",
+        "Barbados",
+        "Trinidad and Tobago",
+        "Singapore"
       ],
-      "a": "91%",
-      "why": "WHO estimates about 72,000 deaths in 2025, 91% fewer than in 2000."
+      "a": "Barbados",
+      "why": "He announced it during his state visit, as reciprocity for Barbados' mission in Ghana."
     }
   ],
   "future": [
