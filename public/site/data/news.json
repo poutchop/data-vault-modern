@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "headline": "OPEC+ meets as Iran reports more tanker mine strikes in Hormuz, Taiwan's opposition holds Taipei and backs nuclear power, post-COP31 scrutiny of Article 6 grows, and Mahama strengthens Ghana's ties with Barbados.",
+  "updated": "2026-11-30",
+  "headline": "Iran reports more tanker mine strikes in Hormuz, OPEC+ holds output and delays 2027 quotas, DR Congo's Ebola toll passes 6,000, and Ghana budgets $800m for solar.",
   "sections": [
     {
       "id": "world",
@@ -8,30 +8,29 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Taiwan's opposition keeps Taipei as voters back a nuclear referendum",
-          "summary": "KMT mayor Chiang Wan-an won re-election in Taipei after the DPP's Puma Shen conceded, while the DPP held Taichung and Kaohsiung and won Hsinchu County for the first time since 1997. A national referendum on nuclear power passed its vote threshold, with about 7.1 million yes votes to 4.4 million no.",
-          "source": "Focus Taiwan (CNA) / Al Jazeera",
-          "url": "https://focustaiwan.tw/politics/202611285002",
-          "date": "2026-11-28",
-          "why": "Taiwan's nuclear vote is a live example of how energy security is reshaping climate politics.",
-          "videoQuery": "Taiwan local elections 2026 results"
-        },
-        {
-          "title": "Iran says more tankers hit mines near the Strait of Hormuz",
-          "summary": "Iran's Revolutionary Guards navy said two oil tankers struck mines and caught fire near the strait, claiming they were using unauthorised routes. Tehran has said normal shipping will not resume until its demands, including an end to the US naval blockade of its ports, are met.",
-          "source": "Times of Israel / ANI; background from Reuters",
-          "url": "https://www.timesofisrael.com/liveblog-november-28-2026/",
-          "date": "2026-11-28",
-          "why": "Hormuz disruption keeps oil and gas prices high, which feeds into fuel and food costs in Ghana.",
+          "title": "Iran reports more tankers hit mines in the Strait of Hormuz; US disputes closure claims",
+          "summary": "Iran's Revolutionary Guards navy said two more oil tankers struck mines in the strait on Sunday, one north of Oman's Khasab port. The US military says shipping is still moving under US protection, that its blockade of Iranian ports continues, and that it struck an Iranian drone boat trying to lay mines.",
+          "source": "ABC News / Middle East Eye",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
+          "date": "2026-11-29",
+          "why": "Hormuz risk feeds straight into fuel prices in Ghana and the cost of transport for fish traders.",
           "videoQuery": "Strait of Hormuz tankers mines Iran"
         },
         {
-          "title": "MSF says two more staff killed in Gaza",
-          "summary": "Médecins Sans Frontières said an Israeli strike near one of its clinics killed two of its workers, bringing its colleagues killed in Gaza to 17. The Israeli military said the two men were linked to Hamas; MSF described them as its watchmen.",
-          "source": "Times of Israel / BBC",
-          "url": "https://www.timesofisrael.com/liveblog-november-28-2026/",
-          "date": "2026-11-28",
-          "videoQuery": "MSF staff killed Gaza strike"
+          "title": "DR Congo's Ebola outbreak passes 6,000 deaths",
+          "summary": "Government data put the toll at 6,025 deaths and more than 12,250 confirmed infections across eight provinces, mostly in Ituri and North Kivu. It is the country's deadliest Ebola outbreak on record, and there is still no approved vaccine for the Bundibugyo strain driving it.",
+          "source": "Al Jazeera / Reuters",
+          "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+          "date": "2026-11-29",
+          "videoQuery": "DR Congo Ebola outbreak deaths"
+        },
+        {
+          "title": "Houthis and Saudi-led coalition trade strikes; Pakistan to send troops to Saudi Arabia",
+          "summary": "Houthi forces fired missiles toward Saudi Arabia, and the Saudi-led coalition struck Houthi targets in Yemen. Pakistan said it will send troops to help bolster Saudi defences after the attacks.",
+          "source": "ABC News (AP) / CNBC",
+          "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541",
+          "date": "2026-11-29",
+          "videoQuery": "Houthi Saudi strikes Pakistan troops"
         }
       ]
     },
@@ -41,38 +40,29 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "After COP31: Article 6 rules survive, but scrutiny grows",
-          "summary": "COP31 in Antalya ended on 22 November as the longest COP ever, with at least 32 countries rejecting a cover text that did not mention fossil fuels. On carbon markets, the Article 6 rulebook stayed intact, but reviews of national 6.2 reports flagged 543 inconsistencies (115 significant) and a wider review of the rules is set for 2028.",
-          "source": "Carbon Brief / Carbon Market Watch",
-          "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
+          "title": "Article 6 pipeline reaches 2.36 billion tonnes as Ghana signs the Antalya Statement",
+          "summary": "A new market report counts 2.36 billion tonnes of potential Article 6 credits to 2030, but governments have contracted only about 53 million tonnes so far. Ghana, Colombia and Peru joined the Antalya Statement on growing carbon markets at COP31, and Norway agreed to buy up to 12 Mt of reductions from Indonesia over ten years.",
+          "source": "Green Earth",
+          "url": "https://green.earth/news/70.9-billion-carbon-credit-pipeline-frames-cop31-close",
           "date": "2026-11-27",
-          "why": "Ghana trades under Article 6.2, so tougher checks on reporting quality will affect how its deals are judged.",
-          "videoQuery": "COP31 Antalya outcome carbon markets"
+          "why": "Supply far outstrips signed demand: buyers will pick credits with the strongest data, which favours metered projects like yours.",
+          "videoQuery": "Article 6 carbon market COP31"
         },
         {
-          "title": "World's rivers and lakes had their biggest drop in decades",
-          "summary": "A study in Science found that in 2023-24, the two hottest years on record, global river flows ran about 5.7% below normal and lake and reservoir storage fell 9.5%. Researchers combined data from 150 river basins with satellite records of over 1.2 million lakes; South America was hit hardest.",
-          "source": "Carbon Brief / Science",
+          "title": "Watchdog warns the 2028 Article 6 review could weaken carbon-market rules",
+          "summary": "Carbon Market Watch says the Article 6 rulebook came through COP31 intact despite heavy lobbying, but it expects pressure to loosen rules at COP32 and in the 2028 review. It described early Article 6.2 bilateral trades as poorly policed.",
+          "source": "Carbon Market Watch",
+          "url": "https://carbonmarketwatch.org/2026/11/22/cmw-cop31-reaction-climate-focus-of-article-6-survives-fossil-fueled-market-lobby-for-now/",
+          "date": "2026-11-22",
+          "why": "Ghana is an early 6.2 seller, so any rule changes in 2028 affect its deals directly."
+        },
+        {
+          "title": "Global temperatures stayed above 2C for six days; EU and UK agree to link carbon markets",
+          "summary": "Carbon Brief's weekly round-up notes global average temperatures were more than 2C above pre-industrial levels for six days in a row. It also reports that the EU and UK agreed to link their emissions trading systems, and that the EU is drafting ideas to overhaul UN climate summits after COP31 ended without a cover deal.",
+          "source": "Carbon Brief",
           "url": "https://www.carbonbrief.org/debriefed-27-november-2026-cop31-fails-2c-for-six-days-trumps-false-claims",
           "date": "2026-11-27",
-          "videoQuery": "global river lake water levels decline study"
-        },
-        {
-          "title": "Renewables pass 40% of China's power as coal and gas output slips",
-          "summary": "Thermal power generation in China fell for four months in a row and is slightly down for the year so far, while renewables supplied more than 40% of electricity in the first nine months. The IEA projects China's energy-related CO2 could fall by 1.9 billion tonnes by 2035.",
-          "source": "Carbon Brief China Briefing",
-          "url": "https://www.carbonbrief.org/china-briefing-26-november-2026-chinas-cop31-disappointment-apec-oil-deal-china-energy-outlook",
-          "date": "2026-11-26",
-          "why": "Cheap Chinese solar and batteries are what make productive-use solar in Ghana affordable.",
-          "videoQuery": "China renewable energy record 2026"
-        },
-        {
-          "title": "Study: Ethiopian households could save $110-150 a year by switching to clean cooking",
-          "summary": "A SEforALL cost-benefit study found firewood-buying households in Ethiopia could recover the cost of electric, solar or pellet stoves within about a year. Switching could also prevent around 11,000-12,000 of the country's roughly 63,000 yearly deaths linked to household smoke.",
-          "source": "Capital (Ethiopia)",
-          "url": "https://capitalethiopia.com/2026/11/22/clean-cooking-shift-could-save-lives-and-cut-household-costs-study-finds/",
-          "date": "2026-11-22",
-          "why": "This is the kind of savings-and-health evidence Carbon Clarity can produce for fish smokers in James Town."
+          "videoQuery": "UK EU carbon market link deal"
         }
       ]
     },
@@ -82,28 +72,35 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Mahama addresses Barbados Parliament and announces a new mission",
-          "summary": "President Mahama became the second Ghanaian leader to address Barbados' Parliament, pledging support for the Caribbean reparations agenda as Barbados marks 60 years of independence. He said Ghana will open a diplomatic mission in Barbados in 2027, and Cape Coast and Speightstown were formally twinned.",
-          "source": "GBC / Graphic Online / GhanaWeb",
-          "url": "https://www.gbcghanaonline.com/world/mahama-becomes-second-ghanaian-president-to-address-barbados-parliament/2026/",
+          "title": "Ghana budgets $800m for 500 MW of solar with battery storage",
+          "summary": "Energy Minister John Jinapor said the 2027 Budget sets aside US$800m to deploy about 500 MW of solar plus storage. He also pointed to a planned 1,450 MW state gas plant and new upstream agreements with the Jubilee partners and ENI.",
+          "source": "Ghana News Agency",
+          "url": "https://gna.org.gh/2026/11/govt-to-invest-us800m-in-solar-power-jinapor/",
           "date": "2026-11-29",
-          "videoQuery": "Mahama Barbados Parliament address"
+          "why": "A big public solar push can open doors for solar dryers, cold storage and sensor power at processing sites.",
+          "videoQuery": "Ghana 800 million solar budget Jinapor"
         },
         {
-          "title": "Half of Ghanaian households spend over 75% of their budget on food",
-          "summary": "A Ghana Statistical Service phone survey for July-September found 50.5% of households, about 4.7 million, spend more than three-quarters of their expenditure on food. Households relying on small and medium farming were more than twice as likely to have insufficient food as the national average.",
-          "source": "GNA via GhanaWeb",
-          "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Half-of-Ghanaian-households-spend-over-75-percent-of-expenditure-on-food-GSS-2063485",
-          "date": "2026-11-28",
-          "why": "Food costs drive what fish processors can charge and how much fuel savings matter to them."
+          "title": "ECG schedules daytime power cuts in parts of Accra and Eastern Region this week",
+          "summary": "The Electricity Company of Ghana plans outages from 30 November to 4 December, 9am to 5pm, in parts of Accra East and the Eastern Region. It says the work covers maintenance, upgrades and repairs to recent network faults.",
+          "source": "Pulse Ghana",
+          "url": "https://www.pulse.com.gh/story/ecg-dumsor-accra-eastern-region-schedule-nov-30-dec-4-2026112912444720242",
+          "date": "2026-11-29",
+          "why": "Check whether your sensors and phones in James Town need backup power this week."
         },
         {
-          "title": "Banking apps and digital payments disrupted across Ghana",
-          "summary": "Customers reported failed transfers and outages across several banking apps and payment channels on Saturday, and some banks confirmed disruptions to their digital services.",
-          "source": "Graphic Online / Citi Newsroom",
-          "url": "https://www.graphic.com.gh/news/general-news/service-disruptions-reported-across-seceal-banking-apps-digital-payment-channels-in-ghana.html",
-          "date": "2026-11-28",
-          "why": "A reminder to have a backup payment route if you pay processors or receive Yamale sales digitally."
+          "title": "Mahama moves GNPC chief and names new board",
+          "summary": "President Mahama reassigned GNPC CEO Kwame Ntow Amoah to the energy ministry as a technical adviser and named deputy CEO Hamis Ussif as acting head. A new board chaired by Solomon Quaynor was appointed after the old one was dissolved in September.",
+          "source": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/president-mahama-reassigns-gnpc-ceo-appoints-hamis-ussif-acting-head-reconstitutes-board.html",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "Calm returns to Twifo Praso after deadly clash with police",
+          "summary": "Shops reopened and police are patrolling after a clash that began when officers raided suspected drug sites near the Pra River. Police say shots fired during the confrontation hit two civilians, one fatally, and three officers were hurt; investigations continue.",
+          "source": "GhanaWeb / GNA",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Calm-returns-to-Twifo-Praso-after-deadly-clash-2063607",
+          "date": "2026-11-30"
         }
       ]
     },
@@ -113,29 +110,27 @@
       "icon": "📈",
       "items": [
         {
-          "title": "OPEC+ meets today, expected to hold early-2027 output steady",
-          "summary": "Sources told reporters OPEC+ had agreed in principle to keep first-quarter 2027 production targets unchanged at Sunday's meetings, while Iraq and Kazakhstan push back on capacity estimates that will set future quotas. Rystad Energy expects a global oil surplus of about 5 million barrels a day in 2027.",
-          "source": "JBizNews / Business Recorder",
-          "url": "https://jbiznews.com/opec-set-to-keep-q1-2027-output-targets-unchanged-at-sunday-meeting-sources-say/",
-          "date": "2026-11-27",
-          "why": "Oil prices shape Ghana's fuel costs and the cedi.",
-          "videoQuery": "OPEC+ meeting November 2026"
+          "title": "OPEC+ keeps output steady and delays 2027 quotas to June",
+          "summary": "OPEC+ ended Sunday's online meeting without setting 2027 quotas after Iraq disputed a 4.9m barrels-a-day estimate of its capacity and Kazakhstan also challenged its figure. Current targets stay in place through the first quarter of 2027, and ministers meet again on 6 June.",
+          "source": "Nation Thailand / Bloomberg",
+          "url": "https://www.nationthailand.com/news/world/40074080",
+          "date": "2026-11-30",
+          "why": "Oil prices drive Ghana's fuel costs and the cedi; a delayed decision means more uncertainty into 2027.",
+          "videoQuery": "OPEC+ meeting 2027 quotas June"
         },
         {
-          "title": "OpenAI countersues Apple",
-          "summary": "OpenAI filed a countersuit in federal court in San Jose accusing Apple of taking trade secrets, pressuring suppliers not to work with OpenAI and restricting its access to engineers. It responds to a lawsuit Apple filed against OpenAI in July.",
-          "source": "TechCrunch / BBC / FT",
-          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-          "date": "2026-11-28",
-          "videoQuery": "OpenAI countersuit Apple"
+          "title": "South Korea's output, spending and investment all fell in October",
+          "summary": "Official data showed industrial output, consumption and investment all declined in October, with retail sales dropping the most in about six years.",
+          "source": "SBS News",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869915",
+          "date": "2026-11-30"
         },
         {
-          "title": "Binance restores withdrawals after a record $6.3bn hack",
-          "summary": "The crypto exchange said its recovery work is finished and withdrawals are fully back, a month after hackers took a record $6.3bn. In the UK, the financial regulator plans to require decentralised-finance platforms to get authorisation.",
-          "source": "Reuters / Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/11/binance-lifts-withdrawal-suspension-after-6-3-billion-crypto-heist/",
-          "date": "2026-11-27",
-          "videoQuery": "Binance withdrawals restored hack"
+          "title": "Ghana plans a pharmaceutical hub at Kwenyako",
+          "summary": "President Mahama said a pharmaceutical and biomanufacturing hub in the Eastern Region could create about 20,000 jobs. The aim is for Ghana to make 70–80% of its essential medicines locally by 2030.",
+          "source": "MyJoyOnline",
+          "url": "https://www.myjoyonline.com/pharmaceutical-hub-in-kwenyako-targets-20000-jobs-ghana-eyes-80-essential-medicine-production-locally-mahama/",
+          "date": "2026-11-23"
         }
       ]
     },
@@ -145,101 +140,108 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Less oxygen tripled lifespan in mice with a mitochondrial disease",
-          "summary": "Gladstone Institutes researchers found that a faulty protein lets oxygen build up to harmful levels in some mitochondrial disorders; mice breathing lower-oxygen air lived about three times longer. The team linked 75 genes to diseases that might respond and is developing a drug to mimic the effect.",
-          "source": "ScienceDaily (Gladstone Institutes, Nature Metabolism)",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261125045304.htm",
+          "title": "Uganda starts Africa's first mRNA Ebola vaccine trial",
+          "summary": "The Uganda Virus Research Institute began testing a Moderna mRNA vaccine against the Bundibugyo Ebola strain, aiming to enrol 224 volunteers aged one and over, with CEPI helping to fund it. A separate Oxford-designed vaccine is due to start testing in DR Congo.",
+          "source": "Al Jazeera / AFP",
+          "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+          "date": "2026-11-28",
+          "videoQuery": "Uganda mRNA Ebola vaccine trial"
+        },
+        {
+          "title": "Single psilocybin dose eased depression quickly in a small trial",
+          "summary": "In a Karolinska Institutet trial of 35 adults, one 25 mg dose of psilocybin cut depression scores far more than placebo after a week, and 53% were in remission at six weeks versus 6%. By one year the placebo group had caught up, and the team notes blinding problems and two cases of severe anxiety.",
+          "source": "ScienceDaily (Karolinska Institutet, JAMA Network Open)",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
           "date": "2026-11-27"
         },
         {
-          "title": "Omega-3 plus low-dose aspirin matched antibiotics for severe gum disease",
-          "summary": "In a 12-month Brazilian-led trial of 109 patients, about 58% of those given omega-3 with low-dose aspirin alongside standard cleaning reached the treatment goal, the same as the antibiotic group and far above 23% on placebo. The authors caution the trial was small.",
-          "source": "ScienceDaily (FAPESP, Journal of Periodontology)",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261126033031.htm",
-          "date": "2026-11-26",
-          "why": "Cutting needless antibiotic use helps slow drug resistance, a big health threat in Africa."
+          "title": "Review: new daily cholesterol pill cuts LDL by up to 65%",
+          "summary": "A Binghamton University review of enlicitide, an FDA-approved oral PCSK9 inhibitor, reports LDL cuts of about 57–65% in people already on statins. Whether it reduces heart attacks and strokes is not yet proven.",
+          "source": "ScienceDaily (Binghamton University)",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
+          "date": "2026-11-28"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Black Queens come from behind to beat Ecuador",
-      "summary": "Ghana won 2-1 in Rabat in their first 2027 Women's World Cup play-off match, with Josephine Bonsu scoring a 90th-minute penalty. They face Uzbekistan on 1 December.",
-      "source": "GhanaWeb",
-      "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Black-Queens-fight-back-to-beat-Ecuador-in-World-Cup-play-off-opener-2063494",
-      "date": "2026-11-28",
-      "videoQuery": "Black Queens Ecuador highlights"
+      "title": "Leatherback turtles find new nesting beaches in Ecuador",
+      "summary": "Researchers recorded an unprecedented number of eastern Pacific leatherback nests on Ecuador's coast in 2025–26, far from their usual Mexico and Costa Rica beaches, with hatching rates similar to traditional sites.",
+      "source": "ScienceDaily (Simon Fraser University)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+      "date": "2026-11-27",
+      "videoQuery": "leatherback turtles Ecuador nesting"
     },
     {
-      "title": "Cape Coast and Speightstown become twin towns",
-      "summary": "Ghana and Barbados sealed the twinning with a statue of the freedom fighter King Cuffee, and Mahama proposed student exchanges between the two towns.",
-      "source": "GBC / Graphic Online",
-      "url": "https://www.graphic.com.gh/news/general-news/mahama-and-barbados-pm-unveil-king-cuffee-statue-seal-cape-coast-speightstown-twinning.html",
+      "title": "Uganda hosts Africa's first mRNA vaccine trial",
+      "summary": "Ugandan scientists are running Africa's first mRNA Ebola vaccine trial, a sign of growing research capacity on the continent.",
+      "source": "Al Jazeera / AFP",
+      "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
       "date": "2026-11-28"
     },
     {
-      "title": "Clean cooking pays for itself in about a year in Ethiopia",
-      "summary": "A new study shows households buying firewood could earn back the cost of a clean stove within roughly a year and avoid thousands of smoke-related deaths.",
-      "source": "Capital (Ethiopia)",
-      "url": "https://capitalethiopia.com/2026/11/22/clean-cooking-shift-could-save-lives-and-cut-household-costs-study-finds/",
-      "date": "2026-11-22"
+      "title": "Over 10,000 shoppers at Accra's 2026 AgriFair",
+      "summary": "The three-day AgriFair drew more than 10,000 visitors and many stalls sold out, a boost for Ghanaian farmers and food businesses.",
+      "source": "Citi Newsroom",
+      "url": "https://www.citinewsroom.com/2026/11/over-10000-shoppers-sold-out-stalls-mark-successful-end-of-2026-agrifair/",
+      "date": "2026-11-29"
     },
     {
-      "title": "Renewables now supply over 40% of China's power",
-      "summary": "Fossil generation in China has fallen for four straight months as wind and solar keep growing.",
-      "source": "Carbon Brief",
-      "url": "https://www.carbonbrief.org/china-briefing-26-november-2026-chinas-cop31-disappointment-apec-oil-deal-china-energy-outlook",
-      "date": "2026-11-26"
+      "title": "Experimental cancer drug cleared tumours in mice",
+      "summary": "A targeted TGF-beta blocker made aggressive pancreatic tumours disappear in 75% of treated mice and helped resistant tumours respond to immunotherapy; human trials are planned for 2027.",
+      "source": "ScienceDaily (Cancer Cell)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063318.htm",
+      "date": "2026-11-28"
     },
     {
-      "title": "A cheaper, gentler option for severe gum disease",
-      "summary": "A trial found omega-3 and low-dose aspirin worked as well as antibiotics, which could help reduce antibiotic use.",
-      "source": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126033031.htm",
-      "date": "2026-11-26"
+      "title": "Ghana to open a mission in Barbados next year",
+      "summary": "President Mahama said Ghana will open a diplomatic mission in Barbados in 2027, deepening ties with the Caribbean and its diaspora.",
+      "source": "Ghana News Agency",
+      "url": "https://gna.org.gh/2026/11/ghana-to-open-mission-in-barbados-next-year-mahama/",
+      "date": "2026-11-29"
     }
   ],
   "watch": [
-    "OPEC+ decision on Sunday 29 November and the oil price reaction",
-    "Shipping and insurance in the Strait of Hormuz",
-    "Article 6 reporting quality and the 2028 review of carbon market rules",
-    "How Taiwan's government responds to the nuclear referendum",
-    "Black Queens vs Uzbekistan on 1 December"
+    "Shipping and insurance costs through the Strait of Hormuz",
+    "Iraq and Kazakhstan capacity talks ahead of OPEC+'s 6 June meeting",
+    "Ebola spread in DR Congo and vaccine trials in Uganda and Congo",
+    "How Ghana's $800m solar plan is tendered in 2027",
+    "Article 6 demand: will governments sign more purchase deals?"
   ],
   "quiz": [
     {
-      "q": "How many inconsistencies did reviews of countries' Article 6.2 reports find, according to Carbon Brief's COP31 summary?",
+      "q": "When will OPEC+ ministers next meet to settle 2027 quotas?",
       "options": [
-        "54",
-        "115",
-        "543",
-        "1,200"
+        "1 January 2027",
+        "31 March 2027",
+        "6 June 2027",
+        "30 November 2027"
       ],
-      "a": "543",
-      "why": "Reviews of 16 national reports found 543 inconsistencies, 115 of them significant."
+      "a": "6 June 2027",
+      "why": "OPEC+ kept current targets through Q1 2027 and deferred 2027 quotas to its 6 June meeting."
     },
     {
-      "q": "What share of Ghanaian households spend more than 75% of their expenditure on food, per the GSS survey?",
+      "q": "How much solar capacity does Ghana's 2027 Budget aim to deploy with US$800m?",
       "options": [
-        "About 20%",
-        "About 35%",
-        "About 50%",
-        "About 75%"
+        "50 MW",
+        "500 MW",
+        "1,450 MW",
+        "2,000 MW"
       ],
-      "a": "About 50%",
-      "why": "The Q3 2026 survey found 50.5% of households, about 4.7 million."
+      "a": "500 MW",
+      "why": "Energy Minister Jinapor said the money is for about 500 MW of solar with battery storage."
     },
     {
-      "q": "Where will Ghana open a new diplomatic mission in 2027, President Mahama announced?",
+      "q": "Roughly how many tonnes of Article 6 credits have governments actually contracted so far?",
       "options": [
-        "Jamaica",
-        "Barbados",
-        "Trinidad and Tobago",
-        "Singapore"
+        "5 million",
+        "53 million",
+        "530 million",
+        "2.36 billion"
       ],
-      "a": "Barbados",
-      "why": "He announced it during his state visit, as reciprocity for Barbados' mission in Ghana."
+      "a": "53 million",
+      "why": "Supply to 2030 is about 2.36 billion tonnes, but only about 53 million are contracted."
     }
   ],
   "future": [
