@@ -1,22 +1,44 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "suggestion": {
-    "date": "2026-11-29",
-    "part": "Carbon method",
-    "title": "Swap the AMS-II.G citation for a 'VM0050 v2 readiness' box with a low-fNRB revenue case",
-    "why": "AMS-II.G was ruled out of the CCP label in March 2025, and Sylvera estimates only about 4.5% of recent cookstove credits sit under CCP-approved methods, so citing it weakens credibility with funders. Verra's VM0050 v2 draft explicitly covers micro, small and medium-sized enterprises and adds requirements for stove usage monitors, kitchen performance and controlled cooking tests, a Hawthorne-effect correction, and the MoFuSS fNRB tool — most of which SafeSmoke's sensors and baseline already produce. Sylvera also warns that conservative fNRB values can cut volumes by 40–60%, and Ghana's Swiss deal already used about 30%.",
-    "action": "In the carbon method section: (1) delete AMS-II.G as the basis and add a 5-row table 'VM0050 v2 requirement → what SafeSmoke already measures → gap', covering MSME scope, stove use monitoring (connected scale + temperature logs), KPT/CCT (baseline weeks on Chorkor vs new kiln), Hawthorne effect (keep logging after week 12 when visits drop), and fNRB (MoFuSS); (2) add one line that the pilot will be designed so it can later move to VM0050 v2 or the Article 6.4 cooking method; (3) add a two-line revenue sensitivity: show expected carbon income per woman at your current fNRB assumption and again at 30%, and state the 60% women's share is calculated on the low case.",
-    "source": "Verra, Consultation: Major Revision to Cookstoves Methodology VM0050 (9 July 2026); Sylvera (28 April 2026)",
-    "url": "https://verra.org/consultation-major-revision-to-cookstoves-methodology-vm0050/"
+    "date": "2026-11-30",
+    "part": "Carbon literacy",
+    "title": "Add a 'Buyers' Taste Day' to the literacy plan: let market buyers judge the new kiln's fish blind",
+    "why": "Chorkor women told JoyNews (May 2026) that earlier gas alternatives failed because the fish lost the reddish colour and taste buyers expect, and unsold fish stays on the tray; they say they will switch if an alternative works like firewood. Adoption research on the Ahotor oven also finds social influence can make or break uptake. So the strongest literacy tool is not a lecture on carbon but proof, in front of buyers and peers, that the fish still sells.",
+    "action": "In part 3 (carbon literacy) add a one-page 'Buyers' Taste Day' for pilot week 6: (1) smoke the same fish batch on a Chorkor and on the SafeSmoke kiln; (2) 10 regular buyers and 10 non-pilot smokers score unlabelled samples for colour, taste, smell and the price they would pay (1\u20135 picture scale, no reading needed); (3) post the results on the 'wood bundles saved' board next to the wood used for each batch, and record a Ga/Fante/Ewe voice note of the result; (4) add quiz question 11: 'Does less wood mean less colour?'; (5) if the new kiln scores lower, log it as a design fix (firebox/air setting), not a failure. Add one line in part 1 that flexible fuel keeps wood smoke for flavour while cutting the amount.",
+    "source": "JoyNews / myjoyonline with CDKN and University of Ghana CCCSS (5 May 2026); Salifu, Aheto & Vondolia, Food and Humanity (2024), via Future Earth",
+    "url": "https://www.myjoyonline.com/climate-evidence-chorkor-fishmongers-trapped-between-livelihood-and-harmful-smoke-exposure/"
   },
   "evidence": [
+    {
+      "id": "joy-chorkor-smoke-2026-05",
+      "date": "2026-05-05",
+      "added": "2026-11-30",
+      "part": "Health and food safety",
+      "title": "Chorkor fishmongers: gas was rejected because it cannot give smoked fish its colour and taste",
+      "summary": "JoyNews report with CDKN and the University of Ghana's climate centre. Chorkor women describe daily eye burning and tearing from smoke; a Korle Bu paediatrician likens a day at the kiln to two packs of cigarettes and flags risks to children and low birth weight. LPG offered earlier was not used because it does not dry the fish or give the reddish colour and taste buyers expect, and unsold fish stays on the tray. Women say they will switch if an alternative works like firewood.",
+      "use": "Carbon literacy: cite this to justify a buyer taste test and a colour/taste picture card, and in the kiln section to explain why flexible fuel (still wood, less of it) beats a gas-only switch.",
+      "source": "JoyNews / myjoyonline (Emmanuel Dzivenu), with CDKN and University of Ghana CCCSS, 5 May 2026",
+      "url": "https://www.myjoyonline.com/climate-evidence-chorkor-fishmongers-trapped-between-livelihood-and-harmful-smoke-exposure/"
+    },
+    {
+      "id": "gs-methods-update-2026-05",
+      "date": "2026-05-05",
+      "added": "2026-11-30",
+      "part": "Carbon method",
+      "title": "Gold Standard revises four clean-cooking methods for Paris alignment; applies to 2026 vintages onward",
+      "summary": "Gold Standard updated RECH v5.0 (formerly TPDDTEC), the metered MECD v2.0, the micro-scale SMEC v4.0 and the biogas AWMS v2.0, with D-SMART as an optional digital monitoring tool. RECH now handles stove stacking and behaviour effects, embodied emissions and downward adjustment factors. The revised rules apply to all credits from 2026 vintages, after an April consultation on 10 methods and tools.",
+      "use": "Carbon method section: list RECH v5.0 (+ D-SMART) beside VM0050 v2 and Article 6.4 as the candidate routes, noting the stacking rule fits your 'log the old Chorkor too' plan; AWMS v2.0 is a hook for a future fish-waste biogas add-on.",
+      "source": "Gold Standard media release, Geneva, 5 May 2026",
+      "url": "https://goldstandard.org/news/gold-standard-updates-four-clean-cooking-and-thermal-energy-methodologies-enabling-transition-to-paris-agreement-aligned-carbon-marketss"
+    },
     {
       "id": "sylvera-cookstoves-2026-04",
       "date": "2026-04-28",
       "added": "2026-11-29",
       "part": "Carbon method",
       "title": "Sylvera: only about 4.5% of recent cookstove credits sit under CCP-approved methods, and none are CORSIA-eligible yet",
-      "summary": "Sylvera's market analysis finds about 12 million vintage 2021+ cookstove credits, roughly 4.5% of the pool, come from methodologies the Integrity Council has approved. Cookstoves have no credits under ICAO-approved methodologies, so they are not yet CORSIA-eligible. It estimates that conservative fNRB values could cut credit volumes by 40–60%, and up to 70–80% in some cases.",
+      "summary": "Sylvera's market analysis finds about 12 million vintage 2021+ cookstove credits, roughly 4.5% of the pool, come from methodologies the Integrity Council has approved. Cookstoves have no credits under ICAO-approved methodologies, so they are not yet CORSIA-eligible. It estimates that conservative fNRB values could cut credit volumes by 40\u201360%, and up to 70\u201380% in some cases.",
       "use": "Use in the carbon method section to justify dropping AMS-II.G and to show funders a conservative revenue case (fNRB sensitivity) rather than a best case.",
       "source": "Sylvera, Kerwin and Rattenbury (28 April 2026)",
       "url": "https://www.sylvera.com/blog/cookstoves-2026-controversy-quality-market-impact-corsia"
@@ -60,7 +82,7 @@
       "added": "2026-11-27",
       "part": "Kiln",
       "title": "Sierra Leone and Guinea: improved fish-smoking ovens cut mangrove wood use 94% and give over half of a blue carbon project's reductions",
-      "summary": "An Edinburgh Business School MSc study, written by an author now working for the project developer West Africa Blue, traced real impacts of cookstoves, fish-smoking ovens and solar salt in mangrove areas of Sierra Leone and Guinea (field data May–June 2025). A traditional banda burned about 7,084 kg of mangrove wood per household per year against 420 kg for the improved oven, a stated 94% cut. Sierra Leone's ovens account for 8.4 MtCO2e over 30 years, over half of the total. Cookstoves underperformed because households kept using three-stone fires alongside them (adjusted usage 44.5% across 67 communities).",
+      "summary": "An Edinburgh Business School MSc study, written by an author now working for the project developer West Africa Blue, traced real impacts of cookstoves, fish-smoking ovens and solar salt in mangrove areas of Sierra Leone and Guinea (field data May\u2013June 2025). A traditional banda burned about 7,084 kg of mangrove wood per household per year against 420 kg for the improved oven, a stated 94% cut. Sierra Leone's ovens account for 8.4 MtCO2e over 30 years, over half of the total. Cookstoves underperformed because households kept using three-stone fires alongside them (adjusted usage 44.5% across 67 communities).",
       "use": "Cite in part 1 and the Keta mangrove section as regional proof that fish-smoking ovens, not household stoves, drive the biggest wood savings, and use the 44.5% stacking finding to justify measuring whether women keep firing the old Chorkor.",
       "source": "University of Edinburgh Business School (B-CCaS), Max Meyer, thought-leadership article (10 June 2026)",
       "url": "https://bccas.business-school.ed.ac.uk/research/thought-leadership/blue-carbon-mangrove-conservation-carbon-markets-west-africa"
@@ -84,7 +106,7 @@
       "title": "Climate Focus: benefit-sharing guidance for household energy carbon projects",
       "summary": "Guidance funded by FMO for cookstove and household-energy carbon projects. Its minimum standard is that stove users get a guaranteed level of benefits (for example a subsidised stove or an interest-free loan) whatever the project earns. It notes that cash payments to users are rare and the exception, partly because of long lead times and high transaction costs, and asks projects to be open about how revenue is shared and to run a clear, accessible, culturally appropriate grievance mechanism. An Ethiopian case sells credits at a Fairtrade minimum price, with a premium funding local training.",
       "use": "Cite it in part 4 to show that SafeSmoke's 60% cash-to-mobile-money share goes beyond the sector norm, and to justify a guaranteed minimum benefit (floor) that does not depend on credit sales.",
-      "source": "Climate Focus (Pradines, Conway, Kovács, Galt), Feb 2025",
+      "source": "Climate Focus (Pradines, Conway, Kov\u00e1cs, Galt), Feb 2025",
       "url": "https://climatefocus.com/wp-content/uploads/2025/02/2025benefit-sharingguidanceforhouseholdenergycarbonprojectsoutput2.pdf"
     },
     {
@@ -93,9 +115,9 @@
       "added": "2026-11-25",
       "part": "Kiln",
       "title": "Benin: QualiSani indirect-heat kiln brings PAH exposure from smoked fish to safe levels",
-      "summary": "A Benin–Belgium team measured 15 PAHs in 46 samples of grilled pork, smoked fish and smoked-dried fish, and modelled exposure for 300 pork and 186 fish consumers with 10,000-run Monte Carlo simulations. The abstract reports PAH levels reduced by about 99% for smoked fish with the QualiSani kiln compared with traditional smoking. Margins of exposure were well above the EFSA 'low concern' level of 10,000, except for about 2% of high-end consumers. Full text is embargoed until January 2027.",
+      "summary": "A Benin\u2013Belgium team measured 15 PAHs in 46 samples of grilled pork, smoked fish and smoked-dried fish, and modelled exposure for 300 pork and 186 fish consumers with 10,000-run Monte Carlo simulations. The abstract reports PAH levels reduced by about 99% for smoked fish with the QualiSani kiln compared with traditional smoking. Margins of exposure were well above the EFSA 'low concern' level of 10,000, except for about 2% of high-end consumers. Full text is embargoed until January 2027.",
       "use": "In part 1, cite QualiSani as a West African indirect-heat design with peer-reviewed PAH results, and use its consumer-risk method (margin of exposure) as the model for SafeSmoke's food-safety claim.",
-      "source": "Iko Afé et al., Regulatory Toxicology and Pharmacology 172, 106233 (2026)",
+      "source": "Iko Af\u00e9 et al., Regulatory Toxicology and Pharmacology 172, 106233 (2026)",
       "url": "https://orbi.uliege.be/handle/2268/348408"
     },
     {
@@ -104,8 +126,8 @@
       "added": "2026-11-25",
       "part": "Health and food safety",
       "title": "KNUST: fish smoked with older Keta mangrove wood breaks the EU PAH4 limit",
-      "summary": "KNUST researchers smoked Atlantic chub mackerel with red mangrove wood aged 8, 11 and 14 years, bought at Salo market in Keta, and tested PAHs at the Ghana Standards Authority. PAH4 rose with wood age: 3.63, 6.06 and 12.5 µg/kg, so only the 14-year wood exceeded the EU limit of 12.0 µg/kg. Benzo[a]pyrene stayed below 1.00 µg/kg. Cadmium exceeded EU limits in all samples. The study is small (six fish per group, one traditional oven), and the paper has some unit and limit inconsistencies, so treat it as a signal, not proof. The authors recommend restricting older wood and adopting indirect, low-emission smoking.",
-      "use": "In part 1 (flexible fuel) and part 2 (scale log), record wood type and rough age for each batch, and cite this study when you explain why SafeSmoke tests PAH4 against the EU 12.0 µg/kg limit.",
+      "summary": "KNUST researchers smoked Atlantic chub mackerel with red mangrove wood aged 8, 11 and 14 years, bought at Salo market in Keta, and tested PAHs at the Ghana Standards Authority. PAH4 rose with wood age: 3.63, 6.06 and 12.5 \u00b5g/kg, so only the 14-year wood exceeded the EU limit of 12.0 \u00b5g/kg. Benzo[a]pyrene stayed below 1.00 \u00b5g/kg. Cadmium exceeded EU limits in all samples. The study is small (six fish per group, one traditional oven), and the paper has some unit and limit inconsistencies, so treat it as a signal, not proof. The authors recommend restricting older wood and adopting indirect, low-emission smoking.",
+      "use": "In part 1 (flexible fuel) and part 2 (scale log), record wood type and rough age for each batch, and cite this study when you explain why SafeSmoke tests PAH4 against the EU 12.0 \u00b5g/kg limit.",
       "source": "Boadu et al., Scientific African 31, e03217 (2026)",
       "url": "https://doi.org/10.1016/j.sciaf.2026.e03217"
     },
@@ -247,7 +269,7 @@
       "added": "2026-11-20",
       "part": "Ghana market",
       "title": "Ghana's carbon market: 91 projects, 11 authorised",
-      "summary": "UNDP reports 91 projects in Ghana's pipeline, 11 authorised for international transfer covering 12.7 million tonnes CO₂e, and 11,733 ITMOs delivered to Switzerland in 2025. New carbon market regulations are under legal review.",
+      "summary": "UNDP reports 91 projects in Ghana's pipeline, 11 authorised for international transfer covering 12.7 million tonnes CO\u2082e, and 11,733 ITMOs delivered to Switzerland in 2025. New carbon market regulations are under legal review.",
       "use": "Problem statement: update the market numbers and cite this source next to the Carbon Market Office report.",
       "source": "UNDP Ghana",
       "url": "https://www.undp.org/ghana/publications/making-carbon-market-work-all-ghanas-2025-2026-progress"
@@ -302,7 +324,7 @@
       "added": "2026-11-20",
       "part": "Innovation",
       "title": "Senegal: 700 women fish processors use biogas from fish waste",
-      "summary": "In Guet Ndar, Saint-Louis, a women's group runs 6 biodigesters feeding 10 cooking platforms, plus composting, reporting about 252 t CO₂ and 12 t methane avoided a year and fertiliser sales.",
+      "summary": "In Guet Ndar, Saint-Louis, a women's group runs 6 biodigesters feeding 10 cooking platforms, plus composting, reporting about 252 t CO\u2082 and 12 t methane avoided a year and fertiliser sales.",
       "use": "An idea for a later phase: turn fish waste into fuel or fertiliser at the landing site.",
       "source": "Women and Gender Constituency",
       "url": "https://womengenderclimate.org/fr/?p=1082"
