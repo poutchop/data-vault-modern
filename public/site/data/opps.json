@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "profile": "CGPA 2.3/4.0. On the University of Ghana scale 2.0–2.49 is a third-class degree; most UK master's ask for a 2:2 (second class lower, about 2.5+). So the best routes are: pre-master's or extended master's courses (UK), programmes that state no minimum grade or no NC (Germany), and graduate certificates or foundation routes (Canada). Your work experience (Carbon Clarity, research, Yamale marketing) strengthens every application. Fully funded scholarships are the hardest with a 2.3, because many set a 2:1 or 3.0+ minimum. The best fully funded routes are leadership fellowships (no grade needed), government awards that weigh experience, and Erasmus Mundus programmes with no stated minimum. Nationality: South Sudanese (South Sudan passport), living in Ghana. Check every opportunity accepts South Sudanese citizens and residents of Ghana, and that the host country issues visas to South Sudanese passport holders.",
  "items": [
   {
@@ -608,12 +608,12 @@
    "req": "For 'African students and recent graduates' of any post-secondary institution in Africa, any discipline. 'Recent graduate' is not defined, so email jimleechfellowship@queensu.ca to confirm you qualify before investing much time. At least 10 hours a week; English. Existing ventures or new ideas both welcome.",
    "start": "January 2027 (Explore Jan–Feb, Ignite Mar–Apr, Launch and Fellowship May–Aug, graduation August)",
    "deadline": "2026-12-01",
-   "deadlineNote": "The official page says 'Apply By December 1, 2026' (it also shows a 'notify me when applications launch' form, so confirm the form is accepting entries). Results late December.",
+   "deadlineNote": "The official page says 'Apply By December 1, 2026' (it also shows a 'notify me when applications launch' form, so confirm the form is accepting entries). Results late December. Today (1 Dec 2026) is the last day; this item will be marked Closed tomorrow.",
    "cost": "Free",
    "funding": "Up to 60 Fellows get a stipend (the page says $500 CAD in one place and USD 350 in another) and can pitch for prizes of up to $15,000 CAD and access seed funding.",
    "fit": "Fully virtual (no visa needed), free, 8 months. Open to students and recent graduates of any post-secondary institution in Africa, so your Ghana degree should count; check the FAQ to confirm. Carbon Clarity is a real venture with a clear story (clean ovens, women processors, carbon credits), and a Canadian university and Mastercard Foundation link helps later Canada and MCF scholarship applications. Main risk: you may not count as a 'recent graduate'.",
    "link": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
-   "checked": "2026-11-27",
+   "checked": "2026-12-01",
    "added": "2026-11-24",
    "status": "Open",
    "priority": 2
@@ -732,9 +732,51 @@
    "added": "2026-11-30",
    "status": "Open",
    "priority": 2
+  },
+  {
+   "id": "mext-2028",
+   "country": "Japan",
+   "region": "Japan (via Japanese embassy)",
+   "type": "Government scholarship",
+   "funded": "Fully funded",
+   "title": "MEXT Japanese Government Scholarship – Research Students (master's route), 2028 intake",
+   "provider": "Japanese Ministry of Education (MEXT), via Japanese embassies",
+   "city": "Japan (university of choice)",
+   "grade": "No GPA rule on the official MEXT embassy-recommendation page; read the Application Guidelines PDF for the 2028 call when it is published.",
+   "req": "Official page: application forms 'should be submitted to the Japanese embassy or consulate general in your country', and the schedule differs 'according to the country of your nationality'. Embassy written exams and interview. As a South Sudanese citizen, ask the Japanese Embassy covering South Sudan (Juba) whether you can apply, and whether the embassy in Accra accepts Ghana residents.",
+   "start": "April or September/October 2028",
+   "deadline": null,
+   "deadlineNote": "The 2027 round ran April–May 2026 and is closed. The official page says recruitment for an intake is 'made between April and May of the previous year', so the 2028 round is expected around April–May 2027 (expected, not published).",
+   "remindOn": "2027-04-01",
+   "cost": "Covered by the scholarship",
+   "funding": "Fully funded government scholarship (tuition, monthly allowance and air ticket per MEXT guidelines; confirm in the 2028 guidelines).",
+   "fit": "No grade threshold found on the official page, and selection is by embassy exams and interview, so a 2.3 CGPA is not automatically a bar. Japan has strong research on clean cooking, energy and carbon markets (JCM). Key question is nationality: the application goes through the embassy for your country of nationality, so check the Juba/Accra embassy rules early.",
+   "link": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+   "checked": "2026-12-01",
+   "added": "2026-12-01",
+   "status": "Upcoming",
+   "priority": 2
   }
  ],
  "alerts": [
+  {
+   "id": "a-2026-12-01-mext",
+   "date": "2026-12-01",
+   "level": "new",
+   "title": "New: MEXT Japanese Government Scholarship (master's route), next round expected April–May 2027",
+   "body": "Fully funded study in Japan through the Japanese embassy. No GPA rule on the official page; selection is by embassy exams and interview. Ask the embassy covering South Sudan (or Accra) now whether you can apply. Also added to the funders list, with France Excellence Eiffel marked 'no' (excellence-based nomination, tuition not covered).",
+   "link": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+   "opp": "mext-2028"
+  },
+  {
+   "id": "a-2026-12-01-deadlines",
+   "date": "2026-12-01",
+   "level": "urgent",
+   "title": "Today: Jim Leech Fellowship closes; ACC Young Leaders and Obama Leaders Africa close Friday 4 Dec",
+   "body": "Jim Leech Mastercard Foundation Fellowship (virtual) closes today, 1 December. Africa Climate Collaborative Young Leaders' Committee and Obama Leaders Africa close 4 December. Green RISE West Africa (Acumen) closes 22 December. Coming in January: Schiller MSc (1 Jan), Erasmus Mundus GrEnFIn (7 Jan), KAAD, Hertie and AYCF (15 Jan).",
+   "link": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
+   "opp": "jim-leech"
+  },
   {
    "id": "a-2026-11-30-hertie",
    "date": "2026-11-30",
@@ -1070,24 +1112,6 @@
    "title": "24 opportunities found for you",
    "body": "13 study routes that accept your 2.3 GPA, plus fully funded scholarships, fellowships and grants.",
    "link": "#tracker-opps"
-  },
-  {
-   "id": "a-2026-11-20-thi",
-   "date": "2026-11-20",
-   "level": "urgent",
-   "title": "THI Sustainability Management: summer deadline 28 February",
-   "body": "No grade cut-off, low fees. Start your uni-assist file now.",
-   "link": "#tracker-opps",
-   "opp": "thi-smt"
-  },
-  {
-   "id": "a-2026-11-20-lm",
-   "date": "2026-11-20",
-   "level": "urgent",
-   "title": "London Met Pre-Master's starts January 2027",
-   "body": "No deadline is published, so apply as early as possible if you want January.",
-   "link": "#tracker-opps",
-   "opp": "lm-premasters"
   }
  ],
  "linkedin": {
@@ -1441,6 +1465,24 @@
    "rule": "Open to all nationalities; must be admitted to the MPP first; no grade rule stated on the scholarship page",
    "when": "Early Bird 1 Dec; non-EU/EEA priority deadline 15 Jan",
    "link": "https://www.hertie-school.org/en/study/funding/full-scholarships/climate-action-scholarship"
+  },
+  {
+   "name": "MEXT Japanese Government Scholarship (Japan)",
+   "fit": "maybe",
+   "where": "Japan",
+   "what": "Fully funded research-student scholarship (master's route) through Japanese embassies",
+   "rule": "Apply via the Japanese embassy/consulate for your country; no GPA rule on the official overview page; embassy exams and interview",
+   "when": "Embassy rounds usually April–May for the following year's intake (2028 round expected April–May 2027)",
+   "link": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html"
+  },
+  {
+   "name": "France Excellence Eiffel (French Government / Campus France)",
+   "fit": "no",
+   "where": "France",
+   "what": "Master's stipend (around €1,200/month per secondary sources; tuition not covered) for students nominated by a French university",
+   "rule": "Only French institutions can apply, 'based on the excellence of the international students'; selection is on academic excellence, so a 2.3 CGPA is very unlikely to be nominated, and tuition is not covered",
+   "when": "2027 call: institutions submit by 6 January 2027 (Campus France page also shows 8 January)",
+   "link": "https://www.campusfrance.org/en/actu/call-for-france-excellence-eiffel-applications-2027"
   }
  ]
 }
