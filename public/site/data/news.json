@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30",
-  "headline": "Iran reports more tanker mine strikes in Hormuz, OPEC+ holds output and delays 2027 quotas, DR Congo's Ebola toll passes 6,000, and Ghana budgets $800m for solar.",
+  "updated": "2026-12-01",
+  "headline": "Kim Jong Un makes his first state visit to China, Spain's right-wing bloc wins a majority, a French appeals court upholds Sarkozy's Libya conviction, and Ghana's new Heritage cedi notes go into circulation.",
   "sections": [
     {
       "id": "world",
@@ -8,29 +8,29 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Iran reports more tankers hit mines in the Strait of Hormuz; US disputes closure claims",
-          "summary": "Iran's Revolutionary Guards navy said two more oil tankers struck mines in the strait on Sunday, one north of Oman's Khasab port. The US military says shipping is still moving under US protection, that its blockade of Iranian ports continues, and that it struck an Iranian drone boat trying to lay mines.",
-          "source": "ABC News / Middle East Eye",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
-          "date": "2026-11-29",
-          "why": "Hormuz risk feeds straight into fuel prices in Ghana and the cost of transport for fish traders.",
-          "videoQuery": "Strait of Hormuz tankers mines Iran"
+          "title": "Kim Jong Un travels to Beijing for first state visit to China",
+          "summary": "North Korea's leader left Pyongyang by private train on Monday evening for a state visit at Xi Jinping's invitation, his seventh trip to China but the first formal state visit by a North Korean leader since 1982. Beijing tightened security around the North Korean embassy and main railway station; the visit runs to 3 December.",
+          "source": "Arab News (AP); Seoul Economic Daily",
+          "url": "https://www.arabnews.com/world/north-koreas-kim-heads-to-china-for-first-state-visit-3014690",
+          "date": "2026-12-01",
+          "why": "China accounts for almost all of North Korea's official trade, so closer ties shape sanctions and security in East Asia.",
+          "videoQuery": "Kim Jong Un state visit China Xi Jinping"
         },
         {
-          "title": "DR Congo's Ebola outbreak passes 6,000 deaths",
-          "summary": "Government data put the toll at 6,025 deaths and more than 12,250 confirmed infections across eight provinces, mostly in Ituri and North Kivu. It is the country's deadliest Ebola outbreak on record, and there is still no approved vaccine for the Bundibugyo strain driving it.",
-          "source": "Al Jazeera / Reuters",
-          "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+          "title": "Spain's conservatives and far right win a majority; Sánchez concedes",
+          "summary": "In Sunday's snap election the People's Party won about 134 seats and Vox 52, together above the 176 needed in the 350-seat parliament, while Pedro Sánchez's Socialists took 116. Sánchez conceded and stepped down as party leader; a PP–Vox deal would put the far right in national government for the first time since 1975.",
+          "source": "Al Jazeera; Afreeque",
+          "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
           "date": "2026-11-29",
-          "videoQuery": "DR Congo Ebola outbreak deaths"
+          "videoQuery": "Spain election results Feijoo Vox Sanchez"
         },
         {
-          "title": "Houthis and Saudi-led coalition trade strikes; Pakistan to send troops to Saudi Arabia",
-          "summary": "Houthi forces fired missiles toward Saudi Arabia, and the Saudi-led coalition struck Houthi targets in Yemen. Pakistan said it will send troops to help bolster Saudi defences after the attacks.",
-          "source": "ABC News (AP) / CNBC",
-          "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541",
-          "date": "2026-11-29",
-          "videoQuery": "Houthi Saudi strikes Pakistan troops"
+          "title": "French appeals court confirms Sarkozy's conspiracy conviction over Libyan funding",
+          "summary": "A Paris appeals court upheld former president Nicolas Sarkozy's conviction for criminal conspiracy linked to Libyan financing of his 2007 campaign, but did not order him to prison immediately. His lawyer said they will take the case to France's top court, which can take up to 18 months.",
+          "source": "Al Jazeera; The National",
+          "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case",
+          "date": "2026-11-30",
+          "videoQuery": "Sarkozy appeal verdict Libya financing"
         }
       ]
     },
@@ -40,29 +40,30 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "Article 6 pipeline reaches 2.36 billion tonnes as Ghana signs the Antalya Statement",
-          "summary": "A new market report counts 2.36 billion tonnes of potential Article 6 credits to 2030, but governments have contracted only about 53 million tonnes so far. Ghana, Colombia and Peru joined the Antalya Statement on growing carbon markets at COP31, and Norway agreed to buy up to 12 Mt of reductions from Indonesia over ten years.",
-          "source": "Green Earth",
-          "url": "https://green.earth/news/70.9-billion-carbon-credit-pipeline-frames-cop31-close",
-          "date": "2026-11-27",
-          "why": "Supply far outstrips signed demand: buyers will pick credits with the strongest data, which favours metered projects like yours.",
-          "videoQuery": "Article 6 carbon market COP31"
+          "title": "Norway agrees to buy up to 12 million tonnes of Article 6 credits from Indonesian solar",
+          "summary": "Indonesia's state utility PLN and the Global Green Growth Institute signed an Article 6.2 purchase agreement letting Norway buy up to 12 million tonnes of emission reductions from Indonesian solar projects through 2038. Analysts estimate the deal could be worth $240–480 million, depending on price.",
+          "source": "CarbonCredits.com; Top Africa News",
+          "url": "https://carboncredits.com/indonesia-norway-12-million-ton-carbon-deal-solar-power/",
+          "date": "2026-11-25",
+          "why": "A live template for how a sovereign buyer pays a host country under Article 6.2 — the same route Ghana is using.",
+          "videoQuery": "Norway Indonesia carbon credit deal COP31"
         },
         {
-          "title": "Watchdog warns the 2028 Article 6 review could weaken carbon-market rules",
-          "summary": "Carbon Market Watch says the Article 6 rulebook came through COP31 intact despite heavy lobbying, but it expects pressure to loosen rules at COP32 and in the 2028 review. It described early Article 6.2 bilateral trades as poorly policed.",
-          "source": "Carbon Market Watch",
-          "url": "https://carbonmarketwatch.org/2026/11/22/cmw-cop31-reaction-climate-focus-of-article-6-survives-fossil-fueled-market-lobby-for-now/",
-          "date": "2026-11-22",
-          "why": "Ghana is an early 6.2 seller, so any rule changes in 2028 affect its deals directly."
+          "title": "New platform aims to bring carbon finance to African farmers",
+          "summary": "The integrity body VCMI and the African Union Development Agency (AUDA-NEPAD) agreed at COP31 to launch a Platform for Agricultural Carbon in Africa. VCMI says demand for agricultural credits has roughly tripled since 2021 and estimates the sector could earn up to $3.8 billion a year by 2030 in a medium scenario.",
+          "source": "VCMI; Carbon Credit Markets",
+          "url": "https://vcmintegrity.org/new-platform-for-agricultural-carbon/",
+          "date": "2026-11-27",
+          "why": "Signals growing buyer interest in smallholder and community credits with strong integrity checks — close to Carbon Clarity's model.",
+          "videoQuery": "VCMI AUDA-NEPAD agricultural carbon Africa"
         },
         {
-          "title": "Global temperatures stayed above 2C for six days; EU and UK agree to link carbon markets",
-          "summary": "Carbon Brief's weekly round-up notes global average temperatures were more than 2C above pre-industrial levels for six days in a row. It also reports that the EU and UK agreed to link their emissions trading systems, and that the EU is drafting ideas to overhaul UN climate summits after COP31 ended without a cover deal.",
-          "source": "Carbon Brief",
-          "url": "https://www.carbonbrief.org/debriefed-27-november-2026-cop31-fails-2c-for-six-days-trumps-false-claims",
-          "date": "2026-11-27",
-          "videoQuery": "UK EU carbon market link deal"
+          "title": "Singapore signs Article 6 implementation agreement with Zambia",
+          "summary": "Singapore signed its 14th Article 6 implementation agreement, with Zambia, setting rules for trading carbon credits between the two; 5% of proceeds go to adaptation. Separately, the first version of the Article 6.2 international registry has launched, with onboarding staged from 2027.",
+          "source": "Quantum Commodity Intelligence; Carbon Credit Markets",
+          "url": "https://www.qcintel.com/carbon/article/cop31-singapore-signs-article-6-agreement-with-zambia-77812.html",
+          "date": "2026-11-18",
+          "why": "Singapore is one of Ghana's possible Article 6 partners; each new African deal shows what buyers expect."
         }
       ]
     },
@@ -72,35 +73,29 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Ghana budgets $800m for 500 MW of solar with battery storage",
-          "summary": "Energy Minister John Jinapor said the 2027 Budget sets aside US$800m to deploy about 500 MW of solar plus storage. He also pointed to a planned 1,450 MW state gas plant and new upstream agreements with the Jubilee partners and ENI.",
-          "source": "Ghana News Agency",
-          "url": "https://gna.org.gh/2026/11/govt-to-invest-us800m-in-solar-power-jinapor/",
-          "date": "2026-11-29",
-          "why": "A big public solar push can open doors for solar dryers, cold storage and sensor power at processing sites.",
-          "videoQuery": "Ghana 800 million solar budget Jinapor"
+          "title": "Ghana's new Heritage Series cedi notes enter circulation today",
+          "summary": "The Bank of Ghana's redesigned Heritage Series notes, in eight denominations from GH¢1 to GH¢200, start reaching the public through commercial banks on 1 December. The old notes stay legal tender, so nobody has to exchange them.",
+          "source": "Graphic Business; Ghana News Agency",
+          "url": "https://www.graphic.com.gh/business/business-news/new-banknotes-to-circulate-from-tuesday-december-1-bog.html",
+          "date": "2026-12-01",
+          "why": "Useful to know for daily cash dealings with the James Town processors and customers.",
+          "videoQuery": "Ghana new cedi notes Heritage Series"
         },
         {
-          "title": "ECG schedules daytime power cuts in parts of Accra and Eastern Region this week",
-          "summary": "The Electricity Company of Ghana plans outages from 30 November to 4 December, 9am to 5pm, in parts of Accra East and the Eastern Region. It says the work covers maintenance, upgrades and repairs to recent network faults.",
-          "source": "Pulse Ghana",
-          "url": "https://www.pulse.com.gh/story/ecg-dumsor-accra-eastern-region-schedule-nov-30-dec-4-2026112912444720242",
-          "date": "2026-11-29",
-          "why": "Check whether your sensors and phones in James Town need backup power this week."
+          "title": "Bank of Ghana orders banks and payment firms to tighten fraud detection",
+          "summary": "After a wave of automated cyberattacks, Governor Johnson Asiama told banks and payment service providers to use smart monitoring that blocks suspicious transactions. The central bank is also setting up a 24-hour cyber emergency response team.",
+          "source": "Citi Newsroom",
+          "url": "https://www.citinewsroom.com/2026/11/cyberattacks-bog-orders-banks-psps-to-strengthen-fraud-detection/",
+          "date": "2026-11-30",
+          "why": "Mobile-money payments to processors and customers may face extra checks; good security habits matter."
         },
         {
-          "title": "Mahama moves GNPC chief and names new board",
-          "summary": "President Mahama reassigned GNPC CEO Kwame Ntow Amoah to the energy ministry as a technical adviser and named deputy CEO Hamis Ussif as acting head. A new board chaired by Solomon Quaynor was appointed after the old one was dissolved in September.",
-          "source": "Graphic Online",
-          "url": "https://www.graphic.com.gh/news/general-news/president-mahama-reassigns-gnpc-ceo-appoints-hamis-ussif-acting-head-reconstitutes-board.html",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "Calm returns to Twifo Praso after deadly clash with police",
-          "summary": "Shops reopened and police are patrolling after a clash that began when officers raided suspected drug sites near the Pra River. Police say shots fired during the confrontation hit two civilians, one fatally, and three officers were hurt; investigations continue.",
-          "source": "GhanaWeb / GNA",
-          "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Calm-returns-to-Twifo-Praso-after-deadly-clash-2063607",
-          "date": "2026-11-30"
+          "title": "Mahama in Barbados: wants AfCFTA extended to the Caribbean",
+          "summary": "Addressing Barbados' parliament during a state visit, President Mahama said that as African Union chair next year he will push to extend the African Continental Free Trade Area to CARICOM countries. Ghana also plans to open a mission in Barbados next year.",
+          "source": "Ghanaian Times; Ghana News Agency",
+          "url": "https://ghanaiantimes.com.gh/au-chairmanship-ill-integrate-africa-caribbean-pres-mahama-hints/",
+          "date": "2026-11-30",
+          "why": "Ghana chairing the AU raises its profile in climate and trade talks during his master's applications."
         }
       ]
     },
@@ -110,27 +105,20 @@
       "icon": "📈",
       "items": [
         {
-          "title": "OPEC+ keeps output steady and delays 2027 quotas to June",
-          "summary": "OPEC+ ended Sunday's online meeting without setting 2027 quotas after Iraq disputed a 4.9m barrels-a-day estimate of its capacity and Kazakhstan also challenged its figure. Current targets stay in place through the first quarter of 2027, and ministers meet again on 6 June.",
-          "source": "Nation Thailand / Bloomberg",
-          "url": "https://www.nationthailand.com/news/world/40074080",
+          "title": "Fidelity Bank Ghana opens GH¢1.6 billion share offer",
+          "summary": "Fidelity Bank Ghana's IPO opened on 30 November and closes on 9 December, offering shares at GH¢10 each (minimum 500 shares) for about 20% of the bank. The bank reported GH¢917 million profit after tax for 2025.",
+          "source": "Ghana News Agency",
+          "url": "https://gna.org.gh/2026/12/fidelity-bank-urges-public-to-buy-shares-assures-of-dividendpayments/",
+          "date": "2026-12-01",
+          "why": "A rare new listing on the Ghana Stock Exchange — a sign of how local capital markets are developing."
+        },
+        {
+          "title": "Bitcoin ends November with its worst month since 2022",
+          "summary": "Bitcoin fell more than 23% in November and slipped below $60,000, its steepest monthly drop since June 2022. US spot Bitcoin funds saw record outflows of over $5 billion during the month.",
+          "source": "Motley Fool; StockAnalysis",
+          "url": "https://stockanalysis.com/news/bitcoin-worst-month-since-2022-november-2026/",
           "date": "2026-11-30",
-          "why": "Oil prices drive Ghana's fuel costs and the cedi; a delayed decision means more uncertainty into 2027.",
-          "videoQuery": "OPEC+ meeting 2027 quotas June"
-        },
-        {
-          "title": "South Korea's output, spending and investment all fell in October",
-          "summary": "Official data showed industrial output, consumption and investment all declined in October, with retail sales dropping the most in about six years.",
-          "source": "SBS News",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869915",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Ghana plans a pharmaceutical hub at Kwenyako",
-          "summary": "President Mahama said a pharmaceutical and biomanufacturing hub in the Eastern Region could create about 20,000 jobs. The aim is for Ghana to make 70–80% of its essential medicines locally by 2030.",
-          "source": "MyJoyOnline",
-          "url": "https://www.myjoyonline.com/pharmaceutical-hub-in-kwenyako-targets-20000-jobs-ghana-eyes-80-essential-medicine-production-locally-mahama/",
-          "date": "2026-11-23"
+          "videoQuery": "Bitcoin worst month since 2022"
         }
       ]
     },
@@ -140,108 +128,110 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Uganda starts Africa's first mRNA Ebola vaccine trial",
-          "summary": "The Uganda Virus Research Institute began testing a Moderna mRNA vaccine against the Bundibugyo Ebola strain, aiming to enrol 224 volunteers aged one and over, with CEPI helping to fund it. A separate Oxford-designed vaccine is due to start testing in DR Congo.",
-          "source": "Al Jazeera / AFP",
-          "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
-          "date": "2026-11-28",
-          "videoQuery": "Uganda mRNA Ebola vaccine trial"
+          "title": "World AIDS Day: 32 million on HIV treatment, but aid is falling",
+          "summary": "In her final World AIDS Day message as UNAIDS chief, Winnie Byanyima said 32.1 million people now receive HIV treatment. She warned that international HIV aid fell 18% in 2025, leaving a $4.3 billion yearly gap in developing countries.",
+          "source": "UNAIDS",
+          "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/november/2026-world-aids-day-message-from-executive-director-winnie-byanyima",
+          "date": "2026-11-27",
+          "videoQuery": "World AIDS Day 2026 UNAIDS"
         },
         {
-          "title": "Single psilocybin dose eased depression quickly in a small trial",
-          "summary": "In a Karolinska Institutet trial of 35 adults, one 25 mg dose of psilocybin cut depression scores far more than placebo after a week, and 53% were in remission at six weeks versus 6%. By one year the placebo group had caught up, and the team notes blinding problems and two cases of severe anxiety.",
-          "source": "ScienceDaily (Karolinska Institutet, JAMA Network Open)",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
-          "date": "2026-11-27"
+          "title": "Magnitude 7.4 quake off Alaska's Aleutians brings brief tsunami warning",
+          "summary": "A strong earthquake struck the western Aleutian Islands on the evening of 29 November (Alaska time). The tsunami warning was downgraded and lifted within about two hours, and no damaging waves were recorded.",
+          "source": "Nature World News; Newsweek",
+          "url": "https://www.natureworldnews.com/articles/74152/20261130/magnitude-74-earthquake-alaskas-western-aleutians-triggers-brief-tsunami-warning-before.htm",
+          "date": "2026-11-30",
+          "videoQuery": "Alaska 7.4 earthquake tsunami warning"
         },
         {
-          "title": "Review: new daily cholesterol pill cuts LDL by up to 65%",
-          "summary": "A Binghamton University review of enlicitide, an FDA-approved oral PCSK9 inhibitor, reports LDL cuts of about 57–65% in people already on statins. Whether it reduces heart attacks and strokes is not yet proven.",
-          "source": "ScienceDaily (Binghamton University)",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
-          "date": "2026-11-28"
+          "title": "Heavy screen time at ages 1 and 6 linked to weaker school results",
+          "summary": "A Singapore study of 502 children found more screen time at ages 1 and 6 was associated with lower academic performance at 9 and weaker working memory at 10. The authors stress it shows a link, not proof of cause.",
+          "source": "ScienceDaily (Zhejiang University)",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
+          "date": "2026-11-26"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Leatherback turtles find new nesting beaches in Ecuador",
-      "summary": "Researchers recorded an unprecedented number of eastern Pacific leatherback nests on Ecuador's coast in 2025–26, far from their usual Mexico and Costa Rica beaches, with hatching rates similar to traditional sites.",
-      "source": "ScienceDaily (Simon Fraser University)",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+      "title": "Measles deaths hit a historic low",
+      "summary": "WHO estimates about 72,000 measles deaths in 2025, down 91% since 2000, and says vaccination has saved more than 60 million lives this century. It warns that 29 million children still missed doses.",
+      "source": "WHO",
+      "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "African solar champions honoured in Lagos",
+      "summary": "The Africa Solar Industry Association gave 14 awards, including to Ignite Energy Access for 15 solar mini-grids in Zambia and to Sun King as African company of the year.",
+      "source": "Wisevoter (Green Building Africa)",
+      "url": "https://wisevoter.com/world/2026/11/27/africa-solar-awards-2026-lagos-winners",
       "date": "2026-11-27",
-      "videoQuery": "leatherback turtles Ecuador nesting"
+      "why": "Shows which off-grid and productive-use models are winning recognition."
     },
     {
-      "title": "Uganda hosts Africa's first mRNA vaccine trial",
-      "summary": "Ugandan scientists are running Africa's first mRNA Ebola vaccine trial, a sign of growing research capacity on the continent.",
-      "source": "Al Jazeera / AFP",
-      "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
-      "date": "2026-11-28"
+      "title": "$500 million of green projects lined up across 13 African countries",
+      "summary": "Africa's Green Economy Summit published deal books of 20 projects seeking over $500 million, from a 200 MW solar plant in Zimbabwe to reused-battery storage in Kenya.",
+      "source": "Farmers Review Africa via Now.Solar",
+      "url": "https://now.solar/2026/11/26/africas-green-economy-summit-unveils-over-us500-million-in-investment-opportunities-from-solar-power-to-sustainable-farming-farmers-review-africa/",
+      "date": "2026-11-26",
+      "why": "The summit (Cape Town, Feb 2027) is a possible venue to pitch Carbon Clarity."
     },
     {
-      "title": "Over 10,000 shoppers at Accra's 2026 AgriFair",
-      "summary": "The three-day AgriFair drew more than 10,000 visitors and many stalls sold out, a boost for Ghanaian farmers and food businesses.",
-      "source": "Citi Newsroom",
-      "url": "https://www.citinewsroom.com/2026/11/over-10000-shoppers-sold-out-stalls-mark-successful-end-of-2026-agrifair/",
-      "date": "2026-11-29"
+      "title": "New carbon finance route for African farmers",
+      "summary": "VCMI and AUDA-NEPAD will build a platform to help African farmers earn from high-integrity agricultural carbon credits.",
+      "source": "VCMI",
+      "url": "https://vcmintegrity.org/new-platform-for-agricultural-carbon/",
+      "date": "2026-11-27"
     },
     {
-      "title": "Experimental cancer drug cleared tumours in mice",
-      "summary": "A targeted TGF-beta blocker made aggressive pancreatic tumours disappear in 75% of treated mice and helped resistant tumours respond to immunotherapy; human trials are planned for 2027.",
-      "source": "ScienceDaily (Cancer Cell)",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063318.htm",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "Ghana to open a mission in Barbados next year",
-      "summary": "President Mahama said Ghana will open a diplomatic mission in Barbados in 2027, deepening ties with the Caribbean and its diaspora.",
-      "source": "Ghana News Agency",
-      "url": "https://gna.org.gh/2026/11/ghana-to-open-mission-in-barbados-next-year-mahama/",
-      "date": "2026-11-29"
+      "title": "Hard-to-recycle plastic turned into engine oil",
+      "summary": "Virginia Tech researchers converted one of the hardest plastics to recycle into a high-performance lubricant ingredient.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+      "date": "2026-11-27"
     }
   ],
   "watch": [
-    "Shipping and insurance costs through the Strait of Hormuz",
-    "Iraq and Kazakhstan capacity talks ahead of OPEC+'s 6 June meeting",
-    "Ebola spread in DR Congo and vaccine trials in Uganda and Congo",
-    "How Ghana's $800m solar plan is tendered in 2027",
-    "Article 6 demand: will governments sign more purchase deals?"
+    "Article 6.2 bilateral deals (Norway–Indonesia, Singapore–Zambia) are setting price and design benchmarks for host countries like Ghana.",
+    "Agricultural and community carbon credits are drawing new African-led platforms and integrity rules.",
+    "Ghana's capital market is waking up, with bank IPOs such as Fidelity's on the GSE.",
+    "Europe's political shift to the right after Spain's vote may affect EU climate and migration policy.",
+    "Falling international health aid is putting pressure on HIV and vaccination gains in Africa."
   ],
   "quiz": [
     {
-      "q": "When will OPEC+ ministers next meet to settle 2027 quotas?",
+      "q": "Up to how many tonnes of Article 6.2 emission reductions can Norway buy from Indonesian solar projects?",
       "options": [
-        "1 January 2027",
-        "31 March 2027",
-        "6 June 2027",
-        "30 November 2027"
-      ],
-      "a": "6 June 2027",
-      "why": "OPEC+ kept current targets through Q1 2027 and deferred 2027 quotas to its 6 June meeting."
-    },
-    {
-      "q": "How much solar capacity does Ghana's 2027 Budget aim to deploy with US$800m?",
-      "options": [
-        "50 MW",
-        "500 MW",
-        "1,450 MW",
-        "2,000 MW"
-      ],
-      "a": "500 MW",
-      "why": "Energy Minister Jinapor said the money is for about 500 MW of solar with battery storage."
-    },
-    {
-      "q": "Roughly how many tonnes of Article 6 credits have governments actually contracted so far?",
-      "options": [
+        "2 million",
         "5 million",
-        "53 million",
-        "530 million",
-        "2.36 billion"
+        "12 million",
+        "50 million"
       ],
-      "a": "53 million",
-      "why": "Supply to 2030 is about 2.36 billion tonnes, but only about 53 million are contracted."
+      "a": "12 million",
+      "why": "The PLN–GGGI agreement lets Norway buy up to 12 million tonnes through 2038."
+    },
+    {
+      "q": "What happens to Ghana's old cedi notes now that the Heritage Series is circulating?",
+      "options": [
+        "They must be exchanged by March",
+        "They remain legal tender",
+        "They are valid only at banks",
+        "They lose half their value"
+      ],
+      "a": "They remain legal tender",
+      "why": "The Bank of Ghana says the old and new notes circulate side by side."
+    },
+    {
+      "q": "According to WHO, by roughly how much have measles deaths fallen since 2000?",
+      "options": [
+        "25%",
+        "50%",
+        "75%",
+        "91%"
+      ],
+      "a": "91%",
+      "why": "WHO estimates about 72,000 deaths in 2025, a 91% drop since 2000."
     }
   ],
   "future": [
