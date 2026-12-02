@@ -1,15 +1,48 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "suggestion": {
-    "date": "2026-12-01",
-    "part": "Ghana market",
-    "title": "Add a 'Two routes to a buyer' table: Ghana Article 6 vs CCP-labelled voluntary credits",
-    "why": "Ghana has now moved 34,705 tonnes of cookstove reductions to Switzerland under Article 6.2, with a second transfer of 22,972 tonnes announced on 6 November 2026, yet critics such as Alliance Sud say that deal lacks transparency. Meanwhile Verra issued the first CCP-labelled clean cooking credits in February 2026 to a Nigerian project under VM0050. Funders will ask which route SafeSmoke's future credits take and how the women's 60% survives each one.",
-    "action": "In the 'Ghana context' section, add a 2-column table, 'Route A: Article 6.2 (CMO authorisation, Swiss-type buyer)' vs 'Route B: voluntary CCP via Verra VM0050'. Rows: who approves; method; what MRV it needs (your kg wood/kg fish scale data); likely buyer; fees or levies taken before the split (write 'to confirm with CMO' where unknown); and how the 60/15/15/10 split is protected. Below it, add one sentence: 'In the 17-week pilot we choose neither; we build MRV and open books that satisfy both.' Cite both sources.",
-    "source": "Carbon Pulse (6 Nov 2026); Verra (24 Feb 2026)",
-    "url": "https://carbon-pulse.com/568502/"
+    "date": "2026-12-02",
+    "part": "Sensors and data",
+    "title": "Make the CO sensor count health, not just alarm: add 'smoke minutes' and a week-0/week-17 eye and breath check",
+    "why": "Ghana's Fisheries Commission says over 30,000 fish processors work in smoke, and eye doctors now link years at open kilns to cataracts, pterygium and dry eye, yet there is no dedicated funding for women's ovens. A CO sensor that only beeps wastes the data funders most want: proof of a health co-benefit alongside wood saved. Gold Standard's D-SMART rules already accept digital stove-use data, so a logged exposure metric fits the same pipeline.",
+    "action": "In Part 2 (IoT sensors), add a row 'Smoke minutes per batch = minutes with CO above the alarm level, logged per woman', compared on the traditional Chorkor and the SafeSmoke kiln. In the pilot plan, add a 5-question symptom check (sore eyes, blurred vision, cough, headache, dizziness) at week 0 and week 17, plus one free eye screening day with a local optometrist (e.g. Ussher Hospital-type clinic, to confirm). Add one line to the results table: 'Health co-benefit: change in smoke minutes and symptoms'. Cite 3News (22 Oct 2026).",
+    "source": "3News (22 Oct 2026); Gold Standard D-SMART (2026)",
+    "url": "https://3news.com/news/blinded-by-the-smoke-the-price-ghanas-fish-smokers-are-paying"
   },
   "evidence": [
+    {
+      "id": "3news-eyes-2026-10",
+      "date": "2026-10-22",
+      "added": "2026-12-02",
+      "part": "Health and food safety",
+      "title": "Ghana fish smokers losing their sight: eye doctors link years of kiln smoke and heat to cataracts and pterygium",
+      "summary": "A 3News report profiles a 70-year-old James Town smoker now seeing with one eye after two decades over open kilns. Optometrists cite smoke, heat and fish-treatment chemicals as causes of dry eye, cataracts, pterygium and, at worst, glaucoma. The Fisheries Commission counts over 30,000 fish processors across 340 coastal communities, says the Ahotor oven costs about GHS 10,000, and admits there is no dedicated funding for women's ovens; the EPA lacks money for awareness at scale.",
+      "use": "Add eye health to the problem statement's health losses and to the picture cards (step away from smoke, UV sunglasses), and cite 'no dedicated funding' as the gap SafeSmoke's carbon income fills.",
+      "source": "3News (Wonder Ami Hagan), 22 Oct 2026",
+      "url": "https://3news.com/news/blinded-by-the-smoke-the-price-ghanas-fish-smokers-are-paying"
+    },
+    {
+      "id": "chn-a64-buffer-2026-10",
+      "date": "2026-10-12",
+      "added": "2026-12-02",
+      "part": "Carbon method",
+      "title": "UN Article 6.4 cookstove rules: wood-saving credits must pay into a reversal buffer pool",
+      "summary": "With its two cookstove methodologies, the Article 6.4 body refused to exempt cookstoves from the buffer pool that covers the risk that saved trees are later lost. Human-caused risk is set at a flat 20%, cut by up to two-thirds if the host country has a forest plan, long-term strategy and REDD+ framework; an unnamed UN source told Climate Home the minimum set-aside is about 9% in the lowest-risk areas. Fastmarkets (13 Oct) confirms the first reversal-risk tool for non-renewable biomass was adopted at SBM 23.",
+      "use": "In the revenue model, deduct a buffer share (state 9–20%, to confirm) from gross credits before the 60/15/15/10 split, and note Ghana's REDD+ status as a lever to lower it.",
+      "source": "Climate Home News, 12 Oct 2026; cross-checked with Fastmarkets, 13 Oct 2026",
+      "url": "https://www.climatechangenews.com/2026/10/12/un-carbon-market-forces-cookstove-projects-protect-forest-loss-credits/"
+    },
+    {
+      "id": "indep-fisheries-law-women-2025-12",
+      "date": "2025-12-20",
+      "added": "2026-12-02",
+      "part": "Inclusion",
+      "title": "Ghana's new fisheries law accused of overlooking women in post-harvest processing",
+      "summary": "Ghana's 2025 Fisheries and Aquaculture law doubles the inshore exclusion zone to 12 nautical miles, but CERATH says it gives too little attention to women, who are about 60% of fishery workers and mostly process fish. The fisheries minister said implementing regulations, due about a year after signing, would address women's concerns if advocates gave input. A USD 17.8m USAID fisheries programme ended early after aid cuts.",
+      "use": "Under inclusion strategies, propose that the women's committee submit SafeSmoke's signed rules as input to the fisheries regulations, turning the pilot into a policy voice for post-harvest women.",
+      "source": "The Independent (Nick Ferris), via AOL, 20 Dec 2025",
+      "url": "https://www.aol.co.uk/articles/ghana-accused-overlooking-women-landmark-133448058.html"
+    },
     {
       "id": "cp-ghana-itmo-2026-11",
       "date": "2026-11-06",
