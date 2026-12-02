@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01",
-  "headline": "Kim Jong Un makes his first state visit to China, Spain's right-wing bloc wins a majority, a French appeals court upholds Sarkozy's Libya conviction, and Ghana's new Heritage cedi notes go into circulation.",
+  "updated": "2026-12-02",
+  "headline": "Warren Buffett dies at 96, Kim Jong Un and Xi Jinping pledge to defend each other's security, Congo halts cobalt exports, and Africa's negotiators press for fair value under Article 6.",
   "sections": [
     {
       "id": "world",
@@ -8,29 +8,29 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Kim Jong Un travels to Beijing for first state visit to China",
-          "summary": "North Korea's leader left Pyongyang by private train on Monday evening for a state visit at Xi Jinping's invitation, his seventh trip to China but the first formal state visit by a North Korean leader since 1982. Beijing tightened security around the North Korean embassy and main railway station; the visit runs to 3 December.",
-          "source": "Arab News (AP); Seoul Economic Daily",
-          "url": "https://www.arabnews.com/world/north-koreas-kim-heads-to-china-for-first-state-visit-3014690",
+          "title": "Kim and Xi agree to jointly defend sovereignty and security",
+          "summary": "On the first North Korean state visit to China in 44 years, Kim Jong Un and Xi Jinping held about two hours of talks on 1 December and agreed to deepen cooperation and keep close strategic contact. Neither side's state media mentioned North Korea's nuclear weapons, which analysts called noteworthy.",
+          "source": "Korea Times (Yonhap); ABC News Australia",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/n-koreas-kim-xi-agree-on-jointly-defending-sovereignty-security-in-beijing-talks-kcna",
           "date": "2026-12-01",
-          "why": "China accounts for almost all of North Korea's official trade, so closer ties shape sanctions and security in East Asia.",
-          "videoQuery": "Kim Jong Un state visit China Xi Jinping"
+          "videoQuery": "Kim Jong Un Xi Jinping talks Beijing state visit"
         },
         {
-          "title": "Spain's conservatives and far right win a majority; Sánchez concedes",
-          "summary": "In Sunday's snap election the People's Party won about 134 seats and Vox 52, together above the 176 needed in the 350-seat parliament, while Pedro Sánchez's Socialists took 116. Sánchez conceded and stepped down as party leader; a PP–Vox deal would put the far right in national government for the first time since 1975.",
-          "source": "Al Jazeera; Afreeque",
-          "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
-          "date": "2026-11-29",
-          "videoQuery": "Spain election results Feijoo Vox Sanchez"
+          "title": "Trump says the US is not seeking a deal with Iran",
+          "summary": "Speaking alongside Azerbaijan's President Ilham Aliyev, Donald Trump said Washington wants a lasting end to the conflict with Iran rather than a short-term agreement, and that it is not pursuing regime change. Aliyev said he hoped for peace between Tehran and Washington.",
+          "source": "The Business Standard (Reuters); Xinhua",
+          "url": "https://www.tbsnews.net/worldbiz/usa/trump-says-us-not-looking-agreement-iran-1620546",
+          "date": "2026-12-01",
+          "why": "US–Iran tension around the Strait of Hormuz keeps oil prices volatile, which feeds into fuel and transport costs in Ghana.",
+          "videoQuery": "Trump Iran no agreement Aliyev"
         },
         {
-          "title": "French appeals court confirms Sarkozy's conspiracy conviction over Libyan funding",
-          "summary": "A Paris appeals court upheld former president Nicolas Sarkozy's conviction for criminal conspiracy linked to Libyan financing of his 2007 campaign, but did not order him to prison immediately. His lawyer said they will take the case to France's top court, which can take up to 18 months.",
-          "source": "Al Jazeera; The National",
-          "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case",
-          "date": "2026-11-30",
-          "videoQuery": "Sarkozy appeal verdict Libya financing"
+          "title": "Israel approves a 'pilot' international stabilisation force for Gaza",
+          "summary": "Israel agreed to a first trial deployment of the International Stabilization Force under the US-backed Board of Peace plan, and Albania, Kosovo and Morocco have signed up to take part. Israeli officials and the Board of Peace describe the force's mission differently, and violence in Gaza continues.",
+          "source": "Free Malaysia Today (AFP); Al Mayadeen",
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/01/gaza-peace-board-eyes-next-steps-after-israel-oks-pilot-force",
+          "date": "2026-12-01",
+          "videoQuery": "Gaza International Stabilization Force pilot deployment"
         }
       ]
     },
@@ -40,30 +40,22 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "Norway agrees to buy up to 12 million tonnes of Article 6 credits from Indonesian solar",
-          "summary": "Indonesia's state utility PLN and the Global Green Growth Institute signed an Article 6.2 purchase agreement letting Norway buy up to 12 million tonnes of emission reductions from Indonesian solar projects through 2038. Analysts estimate the deal could be worth $240–480 million, depending on price.",
-          "source": "CarbonCredits.com; Top Africa News",
-          "url": "https://carboncredits.com/indonesia-norway-12-million-ton-carbon-deal-solar-power/",
-          "date": "2026-11-25",
-          "why": "A live template for how a sovereign buyer pays a host country under Article 6.2 — the same route Ghana is using.",
-          "videoQuery": "Norway Indonesia carbon credit deal COP31"
+          "title": "Africa's negotiators demand fair value from Article 6 carbon markets",
+          "summary": "At an African Union carbon-markets training in Addis Ababa, Ghana's Nana Dr Antwi-Boasiako Amoah, chair of the African Group of Negotiators, presented the African Common Platform on Article 6 and warned countries not to sell their cheapest emission cuts too cheaply. He noted Africa emits under 4% of global greenhouse gases but needs about $277bn a year for its climate plans while receiving about $30bn.",
+          "source": "MyJoyOnline; Wisevoter (EnviroNews)",
+          "url": "https://www.myjoyonline.com/africa-demands-sovereign-control-and-fair-value-in-global-carbon-markets-ahead-of-cop32/",
+          "date": "2026-12-01",
+          "why": "A Ghanaian is setting Africa's Article 6 line. His platform shapes how host countries like Ghana price and authorise credits: core material for your research.",
+          "videoQuery": "African Group of Negotiators Article 6 carbon markets Africa"
         },
         {
-          "title": "New platform aims to bring carbon finance to African farmers",
-          "summary": "The integrity body VCMI and the African Union Development Agency (AUDA-NEPAD) agreed at COP31 to launch a Platform for Agricultural Carbon in Africa. VCMI says demand for agricultural credits has roughly tripled since 2021 and estimates the sector could earn up to $3.8 billion a year by 2030 in a medium scenario.",
-          "source": "VCMI; Carbon Credit Markets",
-          "url": "https://vcmintegrity.org/new-platform-for-agricultural-carbon/",
-          "date": "2026-11-27",
-          "why": "Signals growing buyer interest in smallholder and community credits with strong integrity checks — close to Carbon Clarity's model.",
-          "videoQuery": "VCMI AUDA-NEPAD agricultural carbon Africa"
-        },
-        {
-          "title": "Singapore signs Article 6 implementation agreement with Zambia",
-          "summary": "Singapore signed its 14th Article 6 implementation agreement, with Zambia, setting rules for trading carbon credits between the two; 5% of proceeds go to adaptation. Separately, the first version of the Article 6.2 international registry has launched, with onboarding staged from 2027.",
-          "source": "Quantum Commodity Intelligence; Carbon Credit Markets",
-          "url": "https://www.qcintel.com/carbon/article/cop31-singapore-signs-article-6-agreement-with-zambia-77812.html",
-          "date": "2026-11-18",
-          "why": "Singapore is one of Ghana's possible Article 6 partners; each new African deal shows what buyers expect."
+          "title": "Study: climate change made the coming El Niño 6.5 times more likely",
+          "summary": "A study in Environmental Research Letters finds warming made the 2026–27 El Niño 6.5 times more likely and about 0.61C stronger, with forecasts pointing to a record-strength event. Some outside scientists say the authors state their conclusions too confidently.",
+          "source": "Carbon Brief",
+          "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+          "date": "2026-12-01",
+          "why": "Strong El Niño years can shift rainfall and ocean temperatures, which matters for West African harvests and fish catches.",
+          "videoQuery": "El Nino 2026 climate change strong"
         }
       ]
     },
@@ -73,29 +65,30 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Ghana's new Heritage Series cedi notes enter circulation today",
-          "summary": "The Bank of Ghana's redesigned Heritage Series notes, in eight denominations from GH¢1 to GH¢200, start reaching the public through commercial banks on 1 December. The old notes stay legal tender, so nobody has to exchange them.",
-          "source": "Graphic Business; Ghana News Agency",
-          "url": "https://www.graphic.com.gh/business/business-news/new-banknotes-to-circulate-from-tuesday-december-1-bog.html",
+          "title": "Congo suspends all cobalt exports",
+          "summary": "The Democratic Republic of Congo, which supplies roughly three-quarters of the world's cobalt, halted exports from 30 November until further notice. Its minerals regulator cited a steady fall in prices, weaker demand and high stockpiles this year.",
+          "source": "AP via ABC News; Jamaica Gleaner",
+          "url": "https://abcnews.com/Business/wireStory/worlds-biggest-producer-congo-suspends-export-cobalt-critical-138526418",
+          "date": "2026-11-30",
+          "why": "Shows African producers using supply controls to push prices: a lesson Ghana's cocoa, gold and carbon credits debates keep returning to.",
+          "videoQuery": "Congo suspends cobalt exports"
+        },
+        {
+          "title": "Afreximbank signs $1.45bn for Angola's first big fertiliser plant",
+          "summary": "Afreximbank and partner lenders signed $1.45bn of financing with AMUFERT for a urea plant in Soyo, Angola, designed to make 1.4 million tonnes a year from 2027. The $2.6bn project is expected to create about 4,700 jobs.",
+          "source": "Ecofin Agency; BusinessDay Nigeria",
+          "url": "https://www.ecofinagency.com/news/0112-61354-angola-afreximbank-secures-1-4-billion-for-fertiliser-plant",
+          "date": "2026-11-30",
+          "videoQuery": "Afreximbank Angola fertiliser plant AMUFERT"
+        },
+        {
+          "title": "Sinking coastal cities could put 7 million Africans at flood risk by 2050",
+          "summary": "A Science Advances study of 20 African coastal megacities finds land sinking plus sea-level rise could expose more than 7 million people to flooding by mid-century, with Lagos and Alexandria most at risk. The model assumes no new sea defences.",
+          "source": "Carbon Brief",
+          "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
           "date": "2026-12-01",
-          "why": "Useful to know for daily cash dealings with the James Town processors and customers.",
-          "videoQuery": "Ghana new cedi notes Heritage Series"
-        },
-        {
-          "title": "Bank of Ghana orders banks and payment firms to tighten fraud detection",
-          "summary": "After a wave of automated cyberattacks, Governor Johnson Asiama told banks and payment service providers to use smart monitoring that blocks suspicious transactions. The central bank is also setting up a 24-hour cyber emergency response team.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/11/cyberattacks-bog-orders-banks-psps-to-strengthen-fraud-detection/",
-          "date": "2026-11-30",
-          "why": "Mobile-money payments to processors and customers may face extra checks; good security habits matter."
-        },
-        {
-          "title": "Mahama in Barbados: wants AfCFTA extended to the Caribbean",
-          "summary": "Addressing Barbados' parliament during a state visit, President Mahama said that as African Union chair next year he will push to extend the African Continental Free Trade Area to CARICOM countries. Ghana also plans to open a mission in Barbados next year.",
-          "source": "Ghanaian Times; Ghana News Agency",
-          "url": "https://ghanaiantimes.com.gh/au-chairmanship-ill-integrate-africa-caribbean-pres-mahama-hints/",
-          "date": "2026-11-30",
-          "why": "Ghana chairing the AU raises its profile in climate and trade talks during his master's applications."
+          "why": "Coastal communities like James Town face the same mix of erosion, subsidence and rising seas.",
+          "videoQuery": "African coastal cities sinking flooding Lagos"
         }
       ]
     },
@@ -105,20 +98,30 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Fidelity Bank Ghana opens GH¢1.6 billion share offer",
-          "summary": "Fidelity Bank Ghana's IPO opened on 30 November and closes on 9 December, offering shares at GH¢10 each (minimum 500 shares) for about 20% of the bank. The bank reported GH¢917 million profit after tax for 2025.",
-          "source": "Ghana News Agency",
-          "url": "https://gna.org.gh/2026/12/fidelity-bank-urges-public-to-buy-shares-assures-of-dividendpayments/",
+          "title": "Warren Buffett dies at 96",
+          "summary": "Berkshire Hathaway announced on 1 December that Warren Buffett, its chairman emeritus, had died aged 96. He ran Berkshire from 1965 until handing the CEO role to Greg Abel and co-founded the Giving Pledge, which asks billionaires to give away most of their wealth.",
+          "source": "CBS News; Berkshire Hathaway (Business Wire)",
+          "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/",
           "date": "2026-12-01",
-          "why": "A rare new listing on the Ghana Stock Exchange — a sign of how local capital markets are developing."
+          "why": "His shareholder letters are a free masterclass in patient investing and plain-English business writing.",
+          "videoQuery": "Warren Buffett dies Berkshire Hathaway"
         },
         {
-          "title": "Bitcoin ends November with its worst month since 2022",
-          "summary": "Bitcoin fell more than 23% in November and slipped below $60,000, its steepest monthly drop since June 2022. US spot Bitcoin funds saw record outflows of over $5 billion during the month.",
-          "source": "Motley Fool; StockAnalysis",
-          "url": "https://stockanalysis.com/news/bitcoin-worst-month-since-2022-november-2026/",
-          "date": "2026-11-30",
-          "videoQuery": "Bitcoin worst month since 2022"
+          "title": "Euro-area inflation eases to 3.7%",
+          "summary": "Eurostat's flash estimate shows annual inflation in the euro area fell to 3.7% in November, helped by easing energy prices, though rates still differ widely between member countries.",
+          "source": "Eurostat; Trading and Investment News",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+          "date": "2026-12-01",
+          "why": "Europe is a major buyer of carbon credits and Ghanaian exports, so its economy and interest rates affect demand.",
+          "videoQuery": "eurozone inflation November 2026"
+        },
+        {
+          "title": "Brent crude near $95 after a steep November fall",
+          "summary": "Brent crude traded at about $94.89 a barrel on the morning of 1 December, roughly 19% lower than a month earlier but still around 49% higher than a year ago.",
+          "source": "Fortune",
+          "url": "https://fortune.com/article/price-of-oil-12-01-2026/",
+          "date": "2026-12-01",
+          "videoQuery": "oil prices Brent crude December 2026"
         }
       ]
     },
@@ -128,110 +131,108 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "World AIDS Day: 32 million on HIV treatment, but aid is falling",
-          "summary": "In her final World AIDS Day message as UNAIDS chief, Winnie Byanyima said 32.1 million people now receive HIV treatment. She warned that international HIV aid fell 18% in 2025, leaving a $4.3 billion yearly gap in developing countries.",
-          "source": "UNAIDS",
-          "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/november/2026-world-aids-day-message-from-executive-director-winnie-byanyima",
-          "date": "2026-11-27",
-          "videoQuery": "World AIDS Day 2026 UNAIDS"
+          "title": "Ebola (Bundibugyo) outbreak passes 11,600 confirmed cases",
+          "summary": "WHO reports 11,613 confirmed cases and 5,678 deaths in Congo as of 17 November, mostly in Ituri and North Kivu, with 9 cases in Kenya and one imported case in Nigeria. WHO has declared a public health emergency of international concern and advises against travel or trade bans.",
+          "source": "World Health Organization",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+          "date": "2026-11-20",
+          "why": "An imported case in Nigeria makes West African surveillance important.",
+          "videoQuery": "Ebola Bundibugyo Congo outbreak WHO"
         },
         {
-          "title": "Magnitude 7.4 quake off Alaska's Aleutians brings brief tsunami warning",
-          "summary": "A strong earthquake struck the western Aleutian Islands on the evening of 29 November (Alaska time). The tsunami warning was downgraded and lifted within about two hours, and no damaging waves were recorded.",
-          "source": "Nature World News; Newsweek",
-          "url": "https://www.natureworldnews.com/articles/74152/20261130/magnitude-74-earthquake-alaskas-western-aleutians-triggers-brief-tsunami-warning-before.htm",
+          "title": "Princeton team builds a learning computer from living brain cells",
+          "summary": "Engineers grew tens of thousands of neurons through a 3D mesh of tiny electrodes; over six months the system learned to tell apart different patterns of electrical pulses. The work, in Nature Electronics, aims at computers that use far less energy than today's AI chips.",
+          "source": "ScienceDaily (Princeton University)",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
           "date": "2026-11-30",
-          "videoQuery": "Alaska 7.4 earthquake tsunami warning"
+          "videoQuery": "Princeton living neurons computer"
         },
         {
-          "title": "Heavy screen time at ages 1 and 6 linked to weaker school results",
-          "summary": "A Singapore study of 502 children found more screen time at ages 1 and 6 was associated with lower academic performance at 9 and weaker working memory at 10. The authors stress it shows a link, not proof of cause.",
-          "source": "ScienceDaily (Zhejiang University)",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-          "date": "2026-11-26"
+          "title": "Experimental pill lowers stubborn blood pressure in kidney patients",
+          "summary": "In a 26-week trial of 192 adults with chronic kidney disease, baxdrostat cut systolic blood pressure by 8.1 mm Hg more than a placebo, but raised potassium to unsafe levels far more often. The drug is not yet approved and larger trials are under way.",
+          "source": "ScienceDaily (American Heart Association)",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+          "date": "2026-11-30",
+          "videoQuery": "baxdrostat blood pressure trial"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Measles deaths hit a historic low",
-      "summary": "WHO estimates about 72,000 measles deaths in 2025, down 91% since 2000, and says vaccination has saved more than 60 million lives this century. It warns that 29 million children still missed doses.",
-      "source": "WHO",
-      "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
-      "date": "2026-11-27"
+      "title": "Tanzania quadruples clean-cooking use in five years",
+      "summary": "Tanzania's deputy energy minister said the share of people cooking with clean energy rose from 6.9% in 2021 to 28.6%, with a target above 35% by the end of 2026 and 80% by 2034.",
+      "source": "The Respondent (Tanzania)",
+      "url": "https://www.therespondents.co.tz/2026/11/tanzania-targets-35pc-clean-cooking.html",
+      "date": "2026-11-28",
+      "why": "Proof that national clean-cooking targets can move fast: useful for your Ghana pitch.",
+      "videoQuery": "Tanzania clean cooking strategy"
     },
     {
-      "title": "African solar champions honoured in Lagos",
-      "summary": "The Africa Solar Industry Association gave 14 awards, including to Ignite Energy Access for 15 solar mini-grids in Zambia and to Sun King as African company of the year.",
-      "source": "Wisevoter (Green Building Africa)",
-      "url": "https://wisevoter.com/world/2026/11/27/africa-solar-awards-2026-lagos-winners",
-      "date": "2026-11-27",
-      "why": "Shows which off-grid and productive-use models are winning recognition."
+      "title": "South Africa regains an investment-grade rating on its local debt",
+      "summary": "S&P raised South Africa's local-currency rating to BBB-, investment grade for the first time since 2017, and lifted its foreign-currency rating to BB+, citing fiscal discipline.",
+      "source": "TimesLIVE",
+      "url": "https://www.timeslive.co.za/news/south-africa/2026-11-30-sp-upgrade-puts-sa-back-on-path-to-investment-grade/",
+      "date": "2026-11-30",
+      "videoQuery": "S&P upgrade South Africa rating"
     },
     {
-      "title": "$500 million of green projects lined up across 13 African countries",
-      "summary": "Africa's Green Economy Summit published deal books of 20 projects seeking over $500 million, from a 200 MW solar plant in Zimbabwe to reused-battery storage in Kenya.",
-      "source": "Farmers Review Africa via Now.Solar",
-      "url": "https://now.solar/2026/11/26/africas-green-economy-summit-unveils-over-us500-million-in-investment-opportunities-from-solar-power-to-sustainable-farming-farmers-review-africa/",
-      "date": "2026-11-26",
-      "why": "The summit (Cape Town, Feb 2027) is a possible venue to pitch Carbon Clarity."
+      "title": "Mixing fish species boosts aquaculture growth",
+      "summary": "A meta-analysis of 1,557 observations in Nature Communications found that farming several species together gave about 7% greater body weight than single-species farming.",
+      "source": "Nature Communications (via SustainabilityOnline)",
+      "url": "https://www.nature.com/articles/s41467-026-79953-0",
+      "date": "2026-12-01",
+      "why": "Relevant to the fish value chain your processors depend on."
     },
     {
-      "title": "New carbon finance route for African farmers",
-      "summary": "VCMI and AUDA-NEPAD will build a platform to help African farmers earn from high-integrity agricultural carbon credits.",
-      "source": "VCMI",
-      "url": "https://vcmintegrity.org/new-platform-for-agricultural-carbon/",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "Hard-to-recycle plastic turned into engine oil",
-      "summary": "Virginia Tech researchers converted one of the hardest plastics to recycle into a high-performance lubricant ingredient.",
-      "source": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-      "date": "2026-11-27"
+      "title": "Mexico's largest solar-and-battery cluster reaches financial close",
+      "summary": "Copenhagen Infrastructure Partners closed about $990m of debt for La Alegría Solar: 864 MW of panels plus 1,501 MWh of battery storage, due online in 2028.",
+      "source": "PR Newswire (via SustainabilityOnline)",
+      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-reaches-financial-close-on-la-alegria-solar-mexicos-largest-solar-and-battery-cluster-302952388.html",
+      "date": "2026-12-01",
+      "videoQuery": "La Alegria solar battery Mexico"
     }
   ],
   "watch": [
-    "Article 6.2 bilateral deals (Norway–Indonesia, Singapore–Zambia) are setting price and design benchmarks for host countries like Ghana.",
-    "Agricultural and community carbon credits are drawing new African-led platforms and integrity rules.",
-    "Ghana's capital market is waking up, with bank IPOs such as Fidelity's on the GSE.",
-    "Europe's political shift to the right after Spain's vote may affect EU climate and migration policy.",
-    "Falling international health aid is putting pressure on HIV and vaccination gains in Africa."
+    "Africa's Common Platform on Article 6 and the road to COP32 on African soil: expect pressure for higher credit prices and tighter host-country control.",
+    "Commodity producers using export controls (Congo's cobalt halt) to manage prices.",
+    "A possibly record-strength 2026–27 El Niño and its effects on West African rain and fisheries.",
+    "The Bundibugyo Ebola emergency in Central and East Africa and any spread to West Africa.",
+    "US–Iran tensions and the Strait of Hormuz as a driver of oil prices."
   ],
   "quiz": [
     {
-      "q": "Up to how many tonnes of Article 6.2 emission reductions can Norway buy from Indonesian solar projects?",
+      "q": "According to a new study, how much more likely did climate change make the 2026–27 El Niño?",
       "options": [
-        "2 million",
-        "5 million",
-        "12 million",
-        "50 million"
+        "2 times",
+        "4 times",
+        "6.5 times",
+        "10 times"
       ],
-      "a": "12 million",
-      "why": "The PLN–GGGI agreement lets Norway buy up to 12 million tonnes through 2038."
+      "a": "6.5 times",
+      "why": "The Environmental Research Letters study found 6.5 times more likely and about 0.61C stronger."
     },
     {
-      "q": "What happens to Ghana's old cedi notes now that the Heritage Series is circulating?",
+      "q": "Which country suspended all cobalt exports on 30 November?",
       "options": [
-        "They must be exchanged by March",
-        "They remain legal tender",
-        "They are valid only at banks",
-        "They lose half their value"
+        "Zambia",
+        "Democratic Republic of Congo",
+        "South Africa",
+        "Indonesia"
       ],
-      "a": "They remain legal tender",
-      "why": "The Bank of Ghana says the old and new notes circulate side by side."
+      "a": "Democratic Republic of Congo",
+      "why": "DR Congo supplies about three-quarters of the world's cobalt and cited falling prices."
     },
     {
-      "q": "According to WHO, by roughly how much have measles deaths fallen since 2000?",
+      "q": "What share of global greenhouse gas emissions did the AGN chair say Africa produces?",
       "options": [
-        "25%",
-        "50%",
-        "75%",
-        "91%"
+        "Under 4%",
+        "About 10%",
+        "About 15%",
+        "About 25%"
       ],
-      "a": "91%",
-      "why": "WHO estimates about 72,000 deaths in 2025, a 91% drop since 2000."
+      "a": "Under 4%",
+      "why": "Nana Dr Antwi-Boasiako Amoah contrasted Africa's small emissions with its large climate-finance needs."
     }
   ],
   "future": [
