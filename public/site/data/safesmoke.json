@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "suggestion": {
-    "date": "2026-12-02",
-    "part": "Sensors and data",
-    "title": "Make the CO sensor count health, not just alarm: add 'smoke minutes' and a week-0/week-17 eye and breath check",
-    "why": "Ghana's Fisheries Commission says over 30,000 fish processors work in smoke, and eye doctors now link years at open kilns to cataracts, pterygium and dry eye, yet there is no dedicated funding for women's ovens. A CO sensor that only beeps wastes the data funders most want: proof of a health co-benefit alongside wood saved. Gold Standard's D-SMART rules already accept digital stove-use data, so a logged exposure metric fits the same pipeline.",
-    "action": "In Part 2 (IoT sensors), add a row 'Smoke minutes per batch = minutes with CO above the alarm level, logged per woman', compared on the traditional Chorkor and the SafeSmoke kiln. In the pilot plan, add a 5-question symptom check (sore eyes, blurred vision, cough, headache, dizziness) at week 0 and week 17, plus one free eye screening day with a local optometrist (e.g. Ussher Hospital-type clinic, to confirm). Add one line to the results table: 'Health co-benefit: change in smoke minutes and symptoms'. Cite 3News (22 Oct 2026).",
-    "source": "3News (22 Oct 2026); Gold Standard D-SMART (2026)",
-    "url": "https://3news.com/news/blinded-by-the-smoke-the-price-ghanas-fish-smokers-are-paying"
+    "date": "2026-12-03",
+    "part": "Displacement",
+    "title": "Add a 'When the sea comes' protocol: what happens to a woman's kiln, wallet and seat if a tidal surge displaces her mid-pilot",
+    "why": "On 16 April 2026 tidal waves washed away Fuveme-area villages in Anloga District, leaving hundreds sheltering in coconut groves unable to work, and women in fish processing were named as hardest hit. SafeSmoke already has the right parts (a kiln on wheels, a wallet that follows the woman, a host-newcomer fund) but no written rule for the day it happens, so judges must take portability on trust. A one-page protocol turns 'displacement-ready' from a claim into a tested design, and ties into the government's WACA coastal programme now in design.",
+    "action": "In Part 5 (Inclusion), add a box 'When the sea comes' with five rules: (1) within 7 days the kiln is wheeled to a safe site agreed in advance with a host chief (name a fallback site per pilot community); (2) the woman's passbook number and MoMo wallet do not change, and batches logged at the new site count the same; (3) her committee seat is held for her for the rest of the pilot; (4) the 10% community fund can release an emergency draw to displaced members, capped and recorded on the open-books board; (5) the baseline is re-checked with 3 measured batches at the new site before savings count. Add one line naming WACA Ghana as an alignment and co-funding target, and cite Ghanaian Times (21 Apr 2026).",
+    "source": "Ghanaian Times via AllAfrica (21 Apr 2026); News Ghana (Apr 2026)",
+    "url": "https://allafrica.com/stories/202604220753.html"
   },
   "evidence": [
+    {
+      "id": "ghtimes-fuveme-2026-04",
+      "date": "2026-04-21",
+      "added": "2026-12-03",
+      "part": "Displacement",
+      "title": "Fuveme tidal surge washes away Volta fishing villages; hundreds displaced, WACA sea defence still at design stage",
+      "summary": "On 16 April 2026 tidal waves destroyed homes, canoes and nets around Fuveme in Anloga District; Dzaflagbe, Atorkorkodzi and other settlements were reported completely washed away, and hundreds of displaced residents are sheltering in coconut groves at Atiteti, unable to earn. News Ghana adds that the President visited on 29 April and placed the area under the World Bank-backed WACA programme (described as US$150 million, still at design stage), and that women in fish processing and trade bear compounded hardship. No exact head count was published.",
+      "use": "Use as the live Ghana displacement case in the challenge's inclusion and benefit-distribution sections: a mobile kiln and a wallet tied to the woman, not the site, keep income flowing when the sea takes the smoking yard.",
+      "source": "Ghanaian Times via AllAfrica (Samuel Agbewode), 21 Apr 2026; News Ghana (Apr 2026)",
+      "url": "https://allafrica.com/stories/202604220753.html"
+    },
+    {
+      "id": "iea-cop31-cooking-2026-11",
+      "date": "2026-11-12",
+      "added": "2026-12-03",
+      "part": "Innovation",
+      "title": "IEA at COP31: USD 900m new clean-cooking pledges ahead of the Nairobi Summit (27–28 Jan 2027), with women-led enterprises on the agenda",
+      "summary": "At a COP31 leaders' roundtable in Antalya, the IEA, Türkiye and Tanzania said nearly 1 billion Africans still lack clean cooking, linked to around 850,000 premature deaths a year. Of the USD 2.2 billion pledged at Paris in 2024, more than a third has been deployed, and the second Summit in Nairobi has already secured USD 900 million in new commitments. Leaders discussed extending clean cooking to institutions and backing local and women-led enterprises; carbon credits were not discussed.",
+      "use": "Cite in the 'why now' and funding section, and pitch SafeSmoke as a women-led productive-use clean cooking case to Nairobi Summit funders before 27 Jan 2027.",
+      "source": "International Energy Agency, Nov 2026",
+      "url": "https://www.iea.org/news/leaders-at-cop31-seek-to-accelerate-clean-cooking-progress-in-africa-ahead-of-nairobi-summit"
+    },
     {
       "id": "3news-eyes-2026-10",
       "date": "2026-10-22",
