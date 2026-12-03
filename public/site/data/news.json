@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02",
-  "headline": "Warren Buffett dies at 96, Kim Jong Un and Xi Jinping pledge to defend each other's security, Congo halts cobalt exports, and Africa's negotiators press for fair value under Article 6.",
+  "updated": "2026-12-03",
+  "headline": "Mines and tanker fires in the Strait of Hormuz keep oil near $95, Nvidia's Jensen Huang admits some chips reached China, Russian strikes kill 14 in Kyiv and Kharkiv, and the EU moves its carbon market reform forward with a pilot for international credits from 2031.",
   "sections": [
     {
       "id": "world",
@@ -8,29 +8,29 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Kim and Xi agree to jointly defend sovereignty and security",
-          "summary": "On the first North Korean state visit to China in 44 years, Kim Jong Un and Xi Jinping held about two hours of talks on 1 December and agreed to deepen cooperation and keep close strategic contact. Neither side's state media mentioned North Korea's nuclear weapons, which analysts called noteworthy.",
-          "source": "Korea Times (Yonhap); ABC News Australia",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/n-koreas-kim-xi-agree-on-jointly-defending-sovereignty-security-in-beijing-talks-kcna",
-          "date": "2026-12-01",
-          "videoQuery": "Kim Jong Un Xi Jinping talks Beijing state visit"
+          "title": "Russian strikes kill 14 in Kyiv and Kharkiv",
+          "summary": "A missile hit a Kharkiv bus station, killing six, while strikes on Kyiv killed eight and injured dozens, Ukrainian officials said. Russia said it targeted Ukrainian logistics sites.",
+          "source": "AP (via NY1)",
+          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/02/a-russian-strike-on-kharkiv-bus-station-kills-6-and-wounds-12",
+          "date": "2026-12-02",
+          "videoQuery": "Kharkiv bus station strike December 2026"
         },
         {
-          "title": "Trump says the US is not seeking a deal with Iran",
-          "summary": "Speaking alongside Azerbaijan's President Ilham Aliyev, Donald Trump said Washington wants a lasting end to the conflict with Iran rather than a short-term agreement, and that it is not pursuing regime change. Aliyev said he hoped for peace between Tehran and Washington.",
-          "source": "The Business Standard (Reuters); Xinhua",
-          "url": "https://www.tbsnews.net/worldbiz/usa/trump-says-us-not-looking-agreement-iran-1620546",
-          "date": "2026-12-01",
-          "why": "US–Iran tension around the Strait of Hormuz keeps oil prices volatile, which feeds into fuel and transport costs in Ghana.",
-          "videoQuery": "Trump Iran no agreement Aliyev"
+          "title": "Tankers hit mines in the Strait of Hormuz",
+          "summary": "Iran's Revolutionary Guards navy said two tankers caught fire after striking sea mines, a day after three others were hit. Iran's armed forces chief warned Tehran would target regional oil terminals if its own energy sites were attacked.",
+          "source": "Reuters (via Business Recorder)",
+          "url": "https://www.brecorder.com/news/40451697/oil-extends-rally-as-mounting-attacks-on-gulf-shipping-raise-supply-concerns",
+          "date": "2026-12-02",
+          "why": "Gulf shipping risk feeds straight into Ghana's fuel prices and the cedi.",
+          "videoQuery": "Strait of Hormuz tankers mines"
         },
         {
-          "title": "Israel approves a 'pilot' international stabilisation force for Gaza",
-          "summary": "Israel agreed to a first trial deployment of the International Stabilization Force under the US-backed Board of Peace plan, and Albania, Kosovo and Morocco have signed up to take part. Israeli officials and the Board of Peace describe the force's mission differently, and violence in Gaza continues.",
-          "source": "Free Malaysia Today (AFP); Al Mayadeen",
-          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/01/gaza-peace-board-eyes-next-steps-after-israel-oks-pilot-force",
-          "date": "2026-12-01",
-          "videoQuery": "Gaza International Stabilization Force pilot deployment"
+          "title": "Former African leaders meet in Accra on Africa's future",
+          "summary": "Ghana hosts a dialogue of former African heads of state, including Obasanjo, Kenyatta and Sirleaf, under President Mahama on the theme of Africa in a changing world order. Outcomes may feed an informal advisory council for the AU, which Mahama is expected to chair in 2027.",
+          "source": "Ghana News Agency",
+          "url": "https://gna.org.gh/2026/12/ghana-to-host-former-african-leaders-for-high-level-dialogue-on-continents-future/",
+          "date": "2026-12-02",
+          "why": "Ghana's AU role in 2027 could raise its voice on climate finance and carbon markets."
         }
       ]
     },
@@ -40,22 +40,36 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "Africa's negotiators demand fair value from Article 6 carbon markets",
-          "summary": "At an African Union carbon-markets training in Addis Ababa, Ghana's Nana Dr Antwi-Boasiako Amoah, chair of the African Group of Negotiators, presented the African Common Platform on Article 6 and warned countries not to sell their cheapest emission cuts too cheaply. He noted Africa emits under 4% of global greenhouse gases but needs about $277bn a year for its climate plans while receiving about $30bn.",
-          "source": "MyJoyOnline; Wisevoter (EnviroNews)",
-          "url": "https://www.myjoyonline.com/africa-demands-sovereign-control-and-fair-value-in-global-carbon-markets-ahead-of-cop32/",
-          "date": "2026-12-01",
-          "why": "A Ghanaian is setting Africa's Article 6 line. His platform shapes how host countries like Ghana price and authorise credits: core material for your research.",
-          "videoQuery": "African Group of Negotiators Article 6 carbon markets Africa"
+          "title": "EU carbon market reform: MEPs agree, ministers float international credits from 2031",
+          "summary": "European Parliament negotiators reached a cross-party position on the ETS overhaul, with a committee vote on 7 December. Separately, the Irish Council presidency proposed a pilot phase from 2031 to prepare for buying international carbon credits, aiming for ministers' agreement on 11 December.",
+          "source": "EUobserver; Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/13995/5/eu-council-presidency-proposes-pilot-phase-to-include-international-carbon-credits-in-ets-from-2031",
+          "date": "2026-12-02",
+          "why": "If the EU buys international credits, high-quality African Article 6 credits could gain a big new buyer.",
+          "videoQuery": "EU emissions trading system reform 2026"
         },
         {
-          "title": "Study: climate change made the coming El Niño 6.5 times more likely",
-          "summary": "A study in Environmental Research Letters finds warming made the 2026–27 El Niño 6.5 times more likely and about 0.61C stronger, with forecasts pointing to a record-strength event. Some outside scientists say the authors state their conclusions too confidently.",
-          "source": "Carbon Brief",
-          "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
-          "date": "2026-12-01",
-          "why": "Strong El Niño years can shift rainfall and ocean temperatures, which matters for West African harvests and fish catches.",
-          "videoQuery": "El Nino 2026 climate change strong"
+          "title": "South Pole signs three Article 6 deals, including Malawi cookstoves",
+          "summary": "Malawi issued a letter of authorisation for up to 315,000 tonnes from a community cookstove project, described as eligible for the airline scheme CORSIA. South Pole also announced work with Switzerland on new credit activities and with Nepal on a large forest programme.",
+          "source": "Sustainability Online",
+          "url": "https://sustainabilityonline.net/news/south-pole-announces-three-article-6-carbon-market-agreements/",
+          "date": "2026-12-02",
+          "why": "A direct model for Carbon Clarity: a government authorisation turning cookstove credits into Article 6 units that airlines can buy."
+        },
+        {
+          "title": "EU court limits Brussels' power over free carbon allowances",
+          "summary": "The EU Court of Justice annulled a Commission decision that German chemical plants run by Ineos and Dow exceeded emissions benchmarks, saying only national authorities can make that call. The Commission said it would study the ruling.",
+          "source": "Euronews (via Yahoo)",
+          "url": "https://ca.news.yahoo.com/eu-court-limits-brussels-authority-150048442.html",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Tanzania pushes clean cooking towards 35% by end of 2026",
+          "summary": "Tanzania's clean cooking adoption stands at 28.6%, and officials in Geita region are stepping up efforts to reach the national 35% target, with 80% planned by 2034. The energy ministry stressed that household data is needed to target cookstove distribution.",
+          "source": "The Respondents (Tanzania)",
+          "url": "https://therespondents.co.tz/2026/12/geita-steps-up-clean-cooking-drive-as.html",
+          "date": "2026-12-02",
+          "why": "Shows governments want household-level data, exactly what sensor-based MRV provides."
         }
       ]
     },
@@ -65,30 +79,34 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Congo suspends all cobalt exports",
-          "summary": "The Democratic Republic of Congo, which supplies roughly three-quarters of the world's cobalt, halted exports from 30 November until further notice. Its minerals regulator cited a steady fall in prices, weaker demand and high stockpiles this year.",
-          "source": "AP via ABC News; Jamaica Gleaner",
-          "url": "https://abcnews.com/Business/wireStory/worlds-biggest-producer-congo-suspends-export-cobalt-critical-138526418",
-          "date": "2026-11-30",
-          "why": "Shows African producers using supply controls to push prices: a lesson Ghana's cocoa, gold and carbon credits debates keep returning to.",
-          "videoQuery": "Congo suspends cobalt exports"
+          "title": "Ghana's inflation eases to 5.4% in November",
+          "summary": "Inflation slowed slightly in November, though rent and transport costs stayed high.",
+          "source": "Citi Newsroom; Ghana News Agency",
+          "url": "https://www.citinewsroom.com/2026/12/ghanas-inflation-eases-to-5-4-in-november-as-rent-transport-costs-remain-high/",
+          "date": "2026-12-02",
+          "why": "Stable prices help plan oven costs and pricing for Yamale customers."
         },
         {
-          "title": "Afreximbank signs $1.45bn for Angola's first big fertiliser plant",
-          "summary": "Afreximbank and partner lenders signed $1.45bn of financing with AMUFERT for a urea plant in Soyo, Angola, designed to make 1.4 million tonnes a year from 2027. The $2.6bn project is expected to create about 4,700 jobs.",
-          "source": "Ecofin Agency; BusinessDay Nigeria",
-          "url": "https://www.ecofinagency.com/news/0112-61354-angola-afreximbank-secures-1-4-billion-for-fertiliser-plant",
+          "title": "Diesel up, petrol and LPG down from 1 December",
+          "summary": "The government ended its seven-month diesel price support, so diesel is projected to rise to about GH¢19.10 a litre, while petrol and LPG fall sharply. A weaker cedi partly offset falling world prices.",
+          "source": "Yen.com.gh",
+          "url": "https://yen.com.gh/business-economy/316608-ghana-fuel-prices-december-2026-diesel-rise-petrol-lpg-fall/",
           "date": "2026-11-30",
-          "videoQuery": "Afreximbank Angola fertiliser plant AMUFERT"
+          "why": "Cheaper LPG changes the cost comparison for clean fish smoking."
         },
         {
-          "title": "Sinking coastal cities could put 7 million Africans at flood risk by 2050",
-          "summary": "A Science Advances study of 20 African coastal megacities finds land sinking plus sea-level rise could expose more than 7 million people to flooding by mid-century, with Lagos and Alexandria most at risk. The model assumes no new sea defences.",
-          "source": "Carbon Brief",
-          "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
-          "date": "2026-12-01",
-          "why": "Coastal communities like James Town face the same mix of erosion, subsidence and rising seas.",
-          "videoQuery": "African coastal cities sinking flooding Lagos"
+          "title": "Ghana probes cyberattacks on its financial sector",
+          "summary": "The government ordered an investigation and a task force is due to report progress within seven days. Communications Minister Sam George said the sector remains robust.",
+          "source": "Ghana News Agency",
+          "url": "https://gna.org.gh/2026/12/task-force-to-report-on-progress-on-financial-sector-cyber-attacks-probe-in-seven-days/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Malawi's government seat to go solar with EV chargers",
+          "summary": "Malawi plans a 2 MW solar plant and 20 electric-vehicle chargers at Capital Hill, with support from China, due for commissioning in September 2027. Surplus power will go to the grid under net metering.",
+          "source": "Nyasa Times (via AllAfrica)",
+          "url": "https://allafrica.com/stories/202612010196.html",
+          "date": "2026-12-01"
         }
       ]
     },
@@ -98,30 +116,26 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Warren Buffett dies at 96",
-          "summary": "Berkshire Hathaway announced on 1 December that Warren Buffett, its chairman emeritus, had died aged 96. He ran Berkshire from 1965 until handing the CEO role to Greg Abel and co-founded the Giving Pledge, which asks billionaires to give away most of their wealth.",
-          "source": "CBS News; Berkshire Hathaway (Business Wire)",
-          "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/",
-          "date": "2026-12-01",
-          "why": "His shareholder letters are a free masterclass in patient investing and plain-English business writing.",
-          "videoQuery": "Warren Buffett dies Berkshire Hathaway"
+          "title": "Jensen Huang admits some Nvidia chips were diverted to China",
+          "summary": "In nearly 12 hours of closed-door questioning by US House committees, Nvidia's CEO acknowledged some chips reached China, contradicting his earlier statements. Lawmakers from both parties criticised his answers; he testifies publicly before the Senate on Thursday.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "date": "2026-12-02",
+          "videoQuery": "Jensen Huang congressional testimony China chips"
         },
         {
-          "title": "Euro-area inflation eases to 3.7%",
-          "summary": "Eurostat's flash estimate shows annual inflation in the euro area fell to 3.7% in November, helped by easing energy prices, though rates still differ widely between member countries.",
-          "source": "Eurostat; Trading and Investment News",
-          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
-          "date": "2026-12-01",
-          "why": "Europe is a major buyer of carbon credits and Ghanaian exports, so its economy and interest rates affect demand.",
-          "videoQuery": "eurozone inflation November 2026"
+          "title": "Oil rises for a third day near $95",
+          "summary": "Brent crude edged up to about $95.50 a barrel as Gulf shipping attacks raised supply worries, though higher US crude stocks capped gains. US strategic reserves are at their lowest since 1982.",
+          "source": "Reuters (via Global Banking & Finance Review)",
+          "url": "https://www.globalbankingandfinance.com/oil-rises-third-day-gulf-shipping-attacks-increase-supply/",
+          "date": "2026-12-03"
         },
         {
-          "title": "Brent crude near $95 after a steep November fall",
-          "summary": "Brent crude traded at about $94.89 a barrel on the morning of 1 December, roughly 19% lower than a month earlier but still around 49% higher than a year ago.",
-          "source": "Fortune",
-          "url": "https://fortune.com/article/price-of-oil-12-01-2026/",
-          "date": "2026-12-01",
-          "videoQuery": "oil prices Brent crude December 2026"
+          "title": "Chip stocks slip; Salesforce and MongoDB fall after results",
+          "summary": "Semiconductor shares fell about 2.5% on Wednesday after Marvell's outlook disappointed and Nvidia dropped. Salesforce fell about 10% after hours, while Snowflake and Africa's e-commerce firm Jumia jumped.",
+          "source": "Stocktitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -131,108 +145,116 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Ebola (Bundibugyo) outbreak passes 11,600 confirmed cases",
-          "summary": "WHO reports 11,613 confirmed cases and 5,678 deaths in Congo as of 17 November, mostly in Ituri and North Kivu, with 9 cases in Kenya and one imported case in Nigeria. WHO has declared a public health emergency of international concern and advises against travel or trade bans.",
-          "source": "World Health Organization",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
-          "date": "2026-11-20",
-          "why": "An imported case in Nigeria makes West African surveillance important.",
-          "videoQuery": "Ebola Bundibugyo Congo outbreak WHO"
+          "title": "Dengue infections have risen more than 12-fold",
+          "summary": "A study in The Lancet Infectious Diseases found dengue infections have grown more than twelvefold, and no major region is on track for 2030 goals.",
+          "source": "BrightSurf (IHME study)",
+          "url": "https://www.brightsurf.com/archive/2026/december/1",
+          "date": "2026-12-01",
+          "why": "Warmer, wetter cities like Accra face rising dengue risk."
         },
         {
-          "title": "Princeton team builds a learning computer from living brain cells",
-          "summary": "Engineers grew tens of thousands of neurons through a 3D mesh of tiny electrodes; over six months the system learned to tell apart different patterns of electrical pulses. The work, in Nature Electronics, aims at computers that use far less energy than today's AI chips.",
-          "source": "ScienceDaily (Princeton University)",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-          "date": "2026-11-30",
-          "videoQuery": "Princeton living neurons computer"
+          "title": "Huge study links ultra-processed foods to eight health risks",
+          "summary": "An analysis covering more than 8.8 million people linked diets high in ultra-processed foods to eight major health risks.",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm",
+          "date": "2026-11-30"
         },
         {
-          "title": "Experimental pill lowers stubborn blood pressure in kidney patients",
-          "summary": "In a 26-week trial of 192 adults with chronic kidney disease, baxdrostat cut systolic blood pressure by 8.1 mm Hg more than a placebo, but raised potassium to unsafe levels far more often. The drug is not yet approved and larger trials are under way.",
-          "source": "ScienceDaily (American Heart Association)",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
-          "date": "2026-11-30",
-          "videoQuery": "baxdrostat blood pressure trial"
+          "title": "'Super ice' as strong as concrete",
+          "summary": "Researchers mixed ice with plant-based crystals and a designed protein to make a material with compressive strength comparable to concrete, inspired by a Second World War idea.",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+          "date": "2026-12-01"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Tanzania quadruples clean-cooking use in five years",
-      "summary": "Tanzania's deputy energy minister said the share of people cooking with clean energy rose from 6.9% in 2021 to 28.6%, with a target above 35% by the end of 2026 and 80% by 2034.",
-      "source": "The Respondent (Tanzania)",
-      "url": "https://www.therespondents.co.tz/2026/11/tanzania-targets-35pc-clean-cooking.html",
-      "date": "2026-11-28",
-      "why": "Proof that national clean-cooking targets can move fast: useful for your Ghana pitch.",
-      "videoQuery": "Tanzania clean cooking strategy"
+      "title": "Solar power reaches 1,700 health clinics serving 140 million people",
+      "summary": "Gavi has put more than US$30 million into solar power for clinics in Nigeria, Ethiopia, Uganda, Zambia and Pakistan, keeping vaccines cold and lights on.",
+      "source": "HealthCare Middle East & Africa",
+      "url": "https://www.healthcaremea.com/2026/11/17/gavi-invests-us30m-to-solarise-1700-health-facilities-across-five-countries/",
+      "date": "2026-11-17",
+      "why": "Proof that solar for productive use attracts large-scale funding in Africa."
     },
     {
-      "title": "South Africa regains an investment-grade rating on its local debt",
-      "summary": "S&P raised South Africa's local-currency rating to BBB-, investment grade for the first time since 2017, and lifted its foreign-currency rating to BB+, citing fiscal discipline.",
-      "source": "TimesLIVE",
-      "url": "https://www.timeslive.co.za/news/south-africa/2026-11-30-sp-upgrade-puts-sa-back-on-path-to-investment-grade/",
-      "date": "2026-11-30",
-      "videoQuery": "S&P upgrade South Africa rating"
+      "title": "Twice-yearly HIV prevention jab arrives in Zambia",
+      "summary": "Generic lenacapavir, an injection given twice a year, reached Zambia, with a second shipment heading to Uganda.",
+      "source": "Positive News",
+      "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/",
+      "date": "2026-11-27"
     },
     {
-      "title": "Mixing fish species boosts aquaculture growth",
-      "summary": "A meta-analysis of 1,557 observations in Nature Communications found that farming several species together gave about 7% greater body weight than single-species farming.",
-      "source": "Nature Communications (via SustainabilityOnline)",
-      "url": "https://www.nature.com/articles/s41467-026-79953-0",
-      "date": "2026-12-01",
-      "why": "Relevant to the fish value chain your processors depend on."
+      "title": "Pill shows strong results against pancreatic cancer",
+      "summary": "In a trial of 61 patients, a daily pill with chemotherapy stopped tumour growth in 90% and shrank tumours in 60%.",
+      "source": "Positive News",
+      "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/",
+      "date": "2026-11-27"
     },
     {
-      "title": "Mexico's largest solar-and-battery cluster reaches financial close",
-      "summary": "Copenhagen Infrastructure Partners closed about $990m of debt for La Alegría Solar: 864 MW of panels plus 1,501 MWh of battery storage, due online in 2028.",
-      "source": "PR Newswire (via SustainabilityOnline)",
-      "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-reaches-financial-close-on-la-alegria-solar-mexicos-largest-solar-and-battery-cluster-302952388.html",
-      "date": "2026-12-01",
-      "videoQuery": "La Alegria solar battery Mexico"
+      "title": "Women in South Africa bring solar cookers to 100+ families",
+      "summary": "Earthlife Africa and local women's groups in Limpopo have delivered over 100 solar cookers, with women trained to assemble and maintain them.",
+      "source": "Green Building Africa",
+      "url": "https://www.greenbuildingafrica.co.za/earthlife-africa-crosses-100-solar-cookers-milestone-in-limpopo-putting-women-at-the-heart-of-community-energy-solutions/",
+      "date": "2026-09-19",
+      "why": "A women-led clean cooking model similar to James Town."
+    },
+    {
+      "title": "World's largest sea turtle finds new nesting beaches",
+      "summary": "Leatherback turtles are nesting in unprecedented numbers along Ecuador's cooler coast, a hopeful sign for an endangered species.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "London cycling hits target four years early",
+      "summary": "Daily bike journeys in London reached 1.6 million, up 58% on 2019.",
+      "source": "Positive News",
+      "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/",
+      "date": "2026-11-27"
     }
   ],
   "watch": [
-    "Africa's Common Platform on Article 6 and the road to COP32 on African soil: expect pressure for higher credit prices and tighter host-country control.",
-    "Commodity producers using export controls (Congo's cobalt halt) to manage prices.",
-    "A possibly record-strength 2026–27 El Niño and its effects on West African rain and fisheries.",
-    "The Bundibugyo Ebola emergency in Central and East Africa and any spread to West Africa.",
-    "US–Iran tensions and the Strait of Hormuz as a driver of oil prices."
+    "Whether the EU opens its carbon market to international credits (ministers aim to agree on 11 December)",
+    "Article 6 moving from signed deals to real credit sales in 2027, driven by airline (CORSIA) demand",
+    "Gulf shipping attacks and oil near $95: knock-on effects on fuel prices and inflation in Ghana",
+    "US scrutiny of AI chip exports to China after Nvidia's testimony",
+    "Clean cooking targets across Africa creating demand for household usage data"
   ],
   "quiz": [
     {
-      "q": "According to a new study, how much more likely did climate change make the 2026–27 El Niño?",
+      "q": "How many tonnes did Malawi authorise from a community cookstove project under its new Article 6 deal with South Pole?",
       "options": [
-        "2 times",
-        "4 times",
-        "6.5 times",
-        "10 times"
+        "31,500",
+        "315,000",
+        "3.15 million",
+        "1 million"
       ],
-      "a": "6.5 times",
-      "why": "The Environmental Research Letters study found 6.5 times more likely and about 0.61C stronger."
+      "a": "315,000",
+      "why": "Malawi's letter of authorisation covers up to 315,000 tonnes from the Chitetezo Mbaula cookstove project."
     },
     {
-      "q": "Which country suspended all cobalt exports on 30 November?",
+      "q": "What was Ghana's inflation rate for November 2026?",
       "options": [
-        "Zambia",
-        "Democratic Republic of Congo",
-        "South Africa",
-        "Indonesia"
+        "3.7%",
+        "5.4%",
+        "5.5%",
+        "8.1%"
       ],
-      "a": "Democratic Republic of Congo",
-      "why": "DR Congo supplies about three-quarters of the world's cobalt and cited falling prices."
+      "a": "5.4%",
+      "why": "Inflation eased to 5.4% in November, down from 5.5% in October."
     },
     {
-      "q": "What share of global greenhouse gas emissions did the AGN chair say Africa produces?",
+      "q": "From which year has the EU Council presidency proposed a pilot phase to prepare for international carbon credits in the EU ETS?",
       "options": [
-        "Under 4%",
-        "About 10%",
-        "About 15%",
-        "About 25%"
+        "2027",
+        "2030",
+        "2031",
+        "2036"
       ],
-      "a": "Under 4%",
-      "why": "Nana Dr Antwi-Boasiako Amoah contrasted Africa's small emissions with its large climate-finance needs."
+      "a": "2031",
+      "why": "The Irish presidency's compromise text proposes a pilot phase from 2031."
     }
   ],
   "future": [
