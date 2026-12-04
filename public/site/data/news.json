@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03",
-  "headline": "Mines and tanker fires in the Strait of Hormuz keep oil near $95, Nvidia's Jensen Huang admits some chips reached China, Russian strikes kill 14 in Kyiv and Kharkiv, and the EU moves its carbon market reform forward with a pilot for international credits from 2031.",
+  "updated": "2026-12-04",
+  "headline": "Ghana marks Farmers' Day with new prizes for fishers and farmers, Gadi Eisenkot edges closer to replacing Netanyahu, an NSA encryption warning sends bitcoin down about 11%, and Africa's negotiators urge countries not to sell carbon credits cheaply.",
   "sections": [
     {
       "id": "world",
@@ -8,29 +8,28 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Russian strikes kill 14 in Kyiv and Kharkiv",
-          "summary": "A missile hit a Kharkiv bus station, killing six, while strikes on Kyiv killed eight and injured dozens, Ukrainian officials said. Russia said it targeted Ukrainian logistics sites.",
-          "source": "AP (via NY1)",
-          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/02/a-russian-strike-on-kharkiv-bus-station-kills-6-and-wounds-12",
-          "date": "2026-12-02",
-          "videoQuery": "Kharkiv bus station strike December 2026"
+          "title": "Eisenkot gains ground in bid to replace Netanyahu",
+          "summary": "Six of Naftali Bennett's seven MPs broke with him to negotiate directly with Gadi Eisenkot, after Bennett refused to join a government relying on the Arab-led Joint List. Eisenkot's bloc still lacks a 61-seat majority, and his mandate runs out on Sunday unless he asks for a 14-day extension.",
+          "source": "Al Jazeera; AFP via Malay Mail",
+          "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks",
+          "date": "2026-12-03",
+          "videoQuery": "Eisenkot coalition Bennett Netanyahu"
         },
         {
-          "title": "Tankers hit mines in the Strait of Hormuz",
-          "summary": "Iran's Revolutionary Guards navy said two tankers caught fire after striking sea mines, a day after three others were hit. Iran's armed forces chief warned Tehran would target regional oil terminals if its own energy sites were attacked.",
-          "source": "Reuters (via Business Recorder)",
-          "url": "https://www.brecorder.com/news/40451697/oil-extends-rally-as-mounting-attacks-on-gulf-shipping-raise-supply-concerns",
-          "date": "2026-12-02",
-          "why": "Gulf shipping risk feeds straight into Ghana's fuel prices and the cedi.",
-          "videoQuery": "Strait of Hormuz tankers mines"
+          "title": "Nobel Peace Prize committee chair dropped",
+          "summary": "Norway's Labour Party declined to renominate committee chair Jørgen Watne Frydnes for a second term, proposing theologian Sturla Stålsett instead. Labour praised his work but gave no reason; Frydnes denies past mismanagement claims, and the committee had warned against politicising appointments.",
+          "source": "AP via ABC News; The National",
+          "url": "https://abcnews.com/International/wireStory/head-nobel-peace-prize-committee-term-rare-move-138628745",
+          "date": "2026-12-03",
+          "videoQuery": "Nobel committee chair Frydnes not reappointed"
         },
         {
-          "title": "Former African leaders meet in Accra on Africa's future",
-          "summary": "Ghana hosts a dialogue of former African heads of state, including Obasanjo, Kenyatta and Sirleaf, under President Mahama on the theme of Africa in a changing world order. Outcomes may feed an informal advisory council for the AU, which Mahama is expected to chair in 2027.",
-          "source": "Ghana News Agency",
-          "url": "https://gna.org.gh/2026/12/ghana-to-host-former-african-leaders-for-high-level-dialogue-on-continents-future/",
-          "date": "2026-12-02",
-          "why": "Ghana's AU role in 2027 could raise its voice on climate finance and carbon markets."
+          "title": "Russian strike damages UK ambassador's residence in Kyiv",
+          "summary": "Britain summoned Russia's top diplomat in London after drone fragments hit the UK ambassador's residence during a large overnight attack; no one there was hurt. Zelensky said five people died in Kyiv, while Russia said it targeted energy and transport sites.",
+          "source": "AP via ITV News",
+          "url": "https://www.itv.com/news/2026-12-01/uk-summons-russian-diplomat-after-british-diplomatic-residence-in-kyiv-damaged-by-drone-fragments",
+          "date": "2026-12-01",
+          "videoQuery": "UK summons Russian diplomat Kyiv residence"
         }
       ]
     },
@@ -40,36 +39,21 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "EU carbon market reform: MEPs agree, ministers float international credits from 2031",
-          "summary": "European Parliament negotiators reached a cross-party position on the ETS overhaul, with a committee vote on 7 December. Separately, the Irish Council presidency proposed a pilot phase from 2031 to prepare for buying international carbon credits, aiming for ministers' agreement on 11 December.",
-          "source": "EUobserver; Agence Europe",
-          "url": "https://agenceurope.eu/en/bulletin/article/13995/5/eu-council-presidency-proposes-pilot-phase-to-include-international-carbon-credits-in-ets-from-2031",
-          "date": "2026-12-02",
-          "why": "If the EU buys international credits, high-quality African Article 6 credits could gain a big new buyer.",
-          "videoQuery": "EU emissions trading system reform 2026"
+          "title": "Africa's negotiators: don't sell carbon credits cheaply",
+          "summary": "At an African Union carbon markets meeting in Addis Ababa, Ghana's Antwi-Boasiako Amoah, who chairs the African Group of Negotiators, set out a common Article 6 roadmap. He said Africa needs about $277 billion a year for its climate plans but receives about $30 billion, and that carbon revenue must not replace rich countries' finance duties.",
+          "source": "MyJoyOnline; Wisevoter (citing EnviroNews)",
+          "url": "https://www.myjoyonline.com/africa-demands-sovereign-control-and-fair-value-in-global-carbon-markets-ahead-of-cop32/",
+          "date": "2026-12-01",
+          "why": "A Ghanaian is shaping Africa's line on credit pricing and authorisation: directly relevant to your Article 6 research.",
+          "videoQuery": "African Group of Negotiators Article 6 carbon markets"
         },
         {
-          "title": "South Pole signs three Article 6 deals, including Malawi cookstoves",
-          "summary": "Malawi issued a letter of authorisation for up to 315,000 tonnes from a community cookstove project, described as eligible for the airline scheme CORSIA. South Pole also announced work with Switzerland on new credit activities and with Nepal on a large forest programme.",
-          "source": "Sustainability Online",
-          "url": "https://sustainabilityonline.net/news/south-pole-announces-three-article-6-carbon-market-agreements/",
+          "title": "COP31 ends with no cover decision; Brazil's forest fund falls short",
+          "summary": "The Antalya summit closed without an overarching agreement after more than 30 countries rejected the draft text. Brazil's tropical forest fund drew $88 million in new pledges, about $2.2 billion short of its target.",
+          "source": "Carbon Brief",
+          "url": "https://www.carbonbrief.org/cropped-2-december-2026-cop31-takeaways-brazils-deforestation-roadmap-us-deep-sea-mining-lease",
           "date": "2026-12-02",
-          "why": "A direct model for Carbon Clarity: a government authorisation turning cookstove credits into Article 6 units that airlines can buy."
-        },
-        {
-          "title": "EU court limits Brussels' power over free carbon allowances",
-          "summary": "The EU Court of Justice annulled a Commission decision that German chemical plants run by Ineos and Dow exceeded emissions benchmarks, saying only national authorities can make that call. The Commission said it would study the ruling.",
-          "source": "Euronews (via Yahoo)",
-          "url": "https://ca.news.yahoo.com/eu-court-limits-brussels-authority-150048442.html",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Tanzania pushes clean cooking towards 35% by end of 2026",
-          "summary": "Tanzania's clean cooking adoption stands at 28.6%, and officials in Geita region are stepping up efforts to reach the national 35% target, with 80% planned by 2034. The energy ministry stressed that household data is needed to target cookstove distribution.",
-          "source": "The Respondents (Tanzania)",
-          "url": "https://therespondents.co.tz/2026/12/geita-steps-up-clean-cooking-drive-as.html",
-          "date": "2026-12-02",
-          "why": "Shows governments want household-level data, exactly what sensor-based MRV provides."
+          "videoQuery": "COP31 Antalya outcome"
         }
       ]
     },
@@ -79,34 +63,30 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Ghana's inflation eases to 5.4% in November",
-          "summary": "Inflation slowed slightly in November, though rent and transport costs stayed high.",
-          "source": "Citi Newsroom; Ghana News Agency",
-          "url": "https://www.citinewsroom.com/2026/12/ghanas-inflation-eases-to-5-4-in-november-as-rent-transport-costs-remain-high/",
-          "date": "2026-12-02",
-          "why": "Stable prices help plan oven costs and pricing for Yamale customers."
+          "title": "Farmers' Day in Sunyani, with a National Best Fisher prize",
+          "summary": "Ghana's 42nd National Farmers' Day is being held today in Sunyani under the theme 'Our Farmers, Our Food, Our Future'. The National Best Farmer gets GH¢1.2 million, a tractor, inputs and, for the first time, a pick-up; 32 award categories include a National Best Fisher.",
+          "source": "Pulse Ghana; ModernGhana; 3News",
+          "url": "https://www.pulse.com.gh/story/ghana-declares-december-4-public-holiday-farmers-day-2026112710462677031",
+          "date": "2026-12-04",
+          "why": "Fisheries awards are a chance to spotlight James Town processors and clean smoking ovens.",
+          "videoQuery": "42nd National Farmers Day Sunyani"
         },
         {
-          "title": "Diesel up, petrol and LPG down from 1 December",
-          "summary": "The government ended its seven-month diesel price support, so diesel is projected to rise to about GH¢19.10 a litre, while petrol and LPG fall sharply. A weaker cedi partly offset falling world prices.",
-          "source": "Yen.com.gh",
-          "url": "https://yen.com.gh/business-economy/316608-ghana-fuel-prices-december-2026-diesel-rise-petrol-lpg-fall/",
-          "date": "2026-11-30",
-          "why": "Cheaper LPG changes the cost comparison for clean fish smoking."
+          "title": "Errors found on new Heritage cedi notes",
+          "summary": "The GH¢5 note misspells Dr Aggrey's name, and the family of Theodosia Okoh says the GH¢50 portrait shows her sister. Minority MP Amin Adam demanded dismissals and an inquiry; a Bank of Ghana official said the bank approved the prototype but did not inspect the printed notes before issuing them.",
+          "source": "MyJoyOnline",
+          "url": "https://www.myjoyonline.com/amin-adam-demands-heads-roll-over-heritage-cedi-errors-questions-bog-competence/",
+          "date": "2026-12-03",
+          "videoQuery": "Heritage cedi notes errors Bank of Ghana"
         },
         {
-          "title": "Ghana probes cyberattacks on its financial sector",
-          "summary": "The government ordered an investigation and a task force is due to report progress within seven days. Communications Minister Sam George said the sector remains robust.",
-          "source": "Ghana News Agency",
-          "url": "https://gna.org.gh/2026/12/task-force-to-report-on-progress-on-financial-sector-cyber-attacks-probe-in-seven-days/",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Malawi's government seat to go solar with EV chargers",
-          "summary": "Malawi plans a 2 MW solar plant and 20 electric-vehicle chargers at Capital Hill, with support from China, due for commissioning in September 2027. Surplus power will go to the grid under net metering.",
-          "source": "Nyasa Times (via AllAfrica)",
-          "url": "https://allafrica.com/stories/202612010196.html",
-          "date": "2026-12-01"
+          "title": "Minister tells Parliament banks are secure after cyberattacks",
+          "summary": "Communications Minister Sam George said the financial sector remains resilient and described the recent attacks as coordinated and AI-powered, without naming suspects. Speaker Bagbin ordered the minister, the Bank of Ghana governor and the new task force to brief MPs in private.",
+          "source": "MyJoyOnline; Graphic Online",
+          "url": "https://www.myjoyonline.com/cyberattacks-ghanas-financial-sector-remains-robust-despite-threats-sam-george/",
+          "date": "2026-12-03",
+          "why": "Mobile money limits from the Bank of Ghana may affect how you pay processors for now.",
+          "videoQuery": "Sam George Parliament cyberattacks banks Ghana"
         }
       ]
     },
@@ -116,26 +96,28 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Jensen Huang admits some Nvidia chips were diverted to China",
-          "summary": "In nearly 12 hours of closed-door questioning by US House committees, Nvidia's CEO acknowledged some chips reached China, contradicting his earlier statements. Lawmakers from both parties criticised his answers; he testifies publicly before the Senate on Thursday.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-          "date": "2026-12-02",
-          "videoQuery": "Jensen Huang congressional testimony China chips"
+          "title": "NSA encryption warning: cyber stocks jump, bitcoin slides",
+          "summary": "After the US National Security Agency told agencies and firms to upgrade encryption over fears AI could weaken it, bitcoin fell about 11% to roughly $52,000 while Palo Alto Networks and Cloudflare rose more than 13%. The Dow slipped 0.2% and the Nasdaq gained 0.3%.",
+          "source": "Yahoo Finance; StockTitan",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+          "date": "2026-12-03",
+          "videoQuery": "NSA encryption warning bitcoin cybersecurity stocks"
         },
         {
-          "title": "Oil rises for a third day near $95",
-          "summary": "Brent crude edged up to about $95.50 a barrel as Gulf shipping attacks raised supply worries, though higher US crude stocks capped gains. US strategic reserves are at their lowest since 1982.",
-          "source": "Reuters (via Global Banking & Finance Review)",
-          "url": "https://www.globalbankingandfinance.com/oil-rises-third-day-gulf-shipping-attacks-increase-supply/",
-          "date": "2026-12-03"
+          "title": "Nvidia probe widens to the Commerce Department",
+          "summary": "After Jensen Huang told the Senate Banking Committee that Nvidia chips were smuggled into China, Commerce Secretary Howard Lutnick agreed to a public hearing on 17 December. Huang denied leaking classified information.",
+          "source": "Yahoo Finance; Just Security (citing POLITICO)",
+          "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/",
+          "date": "2026-12-03",
+          "videoQuery": "Jensen Huang Senate Banking hearing"
         },
         {
-          "title": "Chip stocks slip; Salesforce and MongoDB fall after results",
-          "summary": "Semiconductor shares fell about 2.5% on Wednesday after Marvell's outlook disappointed and Nvidia dropped. Salesforce fell about 10% after hours, while Snowflake and Africa's e-commerce firm Jumia jumped.",
-          "source": "Stocktitan",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
-          "date": "2026-12-02"
+          "title": "US jobs report due as Fed meeting nears",
+          "summary": "Weekly US jobless claims fell to 181,000 and factory orders rose 1%, ahead of today's November jobs report. The Federal Reserve sets interest rates on 8–9 December.",
+          "source": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
+          "date": "2026-12-03",
+          "why": "US rate decisions move the dollar, which affects the cedi and import costs in Ghana."
         }
       ]
     },
@@ -145,116 +127,106 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Dengue infections have risen more than 12-fold",
-          "summary": "A study in The Lancet Infectious Diseases found dengue infections have grown more than twelvefold, and no major region is on track for 2030 goals.",
-          "source": "BrightSurf (IHME study)",
-          "url": "https://www.brightsurf.com/archive/2026/december/1",
-          "date": "2026-12-01",
-          "why": "Warmer, wetter cities like Accra face rising dengue risk."
+          "title": "Record El Niño expected to last into 2027",
+          "summary": "The World Meteorological Organization says this El Niño is the strongest since records began in the 1950s and should last until at least March 2027. Earlier forecasts flagged drought risk for parts of Africa.",
+          "source": "Just Security (citing WMO and BBC); Down To Earth",
+          "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/",
+          "date": "2026-12-03",
+          "why": "Weather shifts affect fish catches and fuelwood supply for coastal processors.",
+          "videoQuery": "WMO record El Nino 2027"
         },
         {
-          "title": "Huge study links ultra-processed foods to eight health risks",
-          "summary": "An analysis covering more than 8.8 million people linked diets high in ultra-processed foods to eight major health risks.",
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm",
-          "date": "2026-11-30"
+          "title": "Cryptographers form a group to prepare for an encryption break",
+          "summary": "Twenty-one cryptography experts launched the Cryptography Incident Review Group to plan responses if AI or other advances crack widely used encryption. Nothing has broken yet, and some members say many AI claims are exaggerated.",
+          "source": "BeInCrypto via Mitrade",
+          "url": "https://www.mitrade.com/insights/news/live-news/article-3-2284244-20261130",
+          "date": "2026-11-30",
+          "videoQuery": "Cryptography Incident Review Group AI encryption"
         },
         {
-          "title": "'Super ice' as strong as concrete",
-          "summary": "Researchers mixed ice with plant-based crystals and a designed protein to make a material with compressive strength comparable to concrete, inspired by a Second World War idea.",
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
-          "date": "2026-12-01"
+          "title": "Cost keeps many Americans from care, poll finds",
+          "summary": "New Gallup and West Health polling found 45% of people in Mississippi skipped needed treatment because of cost, against 24% in Massachusetts. A separate study found naloxone prescriptions after overdose ER visits rose from 1.5% in 2016 to 9.9% in 2024.",
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/",
+          "date": "2026-12-03"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Solar power reaches 1,700 health clinics serving 140 million people",
-      "summary": "Gavi has put more than US$30 million into solar power for clinics in Nigeria, Ethiopia, Uganda, Zambia and Pakistan, keeping vaccines cold and lights on.",
-      "source": "HealthCare Middle East & Africa",
-      "url": "https://www.healthcaremea.com/2026/11/17/gavi-invests-us30m-to-solarise-1700-health-facilities-across-five-countries/",
-      "date": "2026-11-17",
-      "why": "Proof that solar for productive use attracts large-scale funding in Africa."
+      "title": "UK-backed fund unlocks N27bn for solar across Nigeria",
+      "summary": "A blended-finance facility managed by InfraCredit has unlocked nearly N27 billion in naira loans for 10 solar developers, aiming to power more than 51,000 homes and businesses in 66 communities. Two projects already report over 3,000 jobs, far above the roughly 740 projected.",
+      "source": "Nairametrics; BusinessDay",
+      "url": "https://nairametrics.com/2026/12/03/uk-climate-finance-facility-mobilises-nearly-n27-billion-for-solar-projects-across-13-states-in-nigeria/",
+      "date": "2026-12-03",
+      "videoQuery": "InfraCredit climate finance blending facility Nigeria solar"
     },
     {
-      "title": "Twice-yearly HIV prevention jab arrives in Zambia",
-      "summary": "Generic lenacapavir, an injection given twice a year, reached Zambia, with a second shipment heading to Uganda.",
-      "source": "Positive News",
-      "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/",
-      "date": "2026-11-27"
+      "title": "$214m offered to widen malaria vaccination in Africa",
+      "summary": "GiveWell has offered Gavi up to $214 million to raise malaria vaccine coverage from 70% to 85% of eligible children in high-risk areas, pending Gavi board approval this month. The vaccines are now in routine use in 25 countries.",
+      "source": "Capital FM via AllAfrica; DevelopmentAid",
+      "url": "https://allafrica.com/stories/202612010080.html",
+      "date": "2026-12-01",
+      "videoQuery": "Gavi malaria vaccine rollout Africa"
     },
     {
-      "title": "Pill shows strong results against pancreatic cancer",
-      "summary": "In a trial of 61 patients, a daily pill with chemotherapy stopped tumour growth in 90% and shrank tumours in 60%.",
-      "source": "Positive News",
-      "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/",
-      "date": "2026-11-27"
+      "title": "Brazil's deforestation at lowest level since 1988",
+      "summary": "Brazil's space agency data show deforestation at its lowest level since 1988, and the country approved a roadmap to halt and reverse deforestation by 2030.",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/cropped-2-december-2026-cop31-takeaways-brazils-deforestation-roadmap-us-deep-sea-mining-lease",
+      "date": "2026-12-02",
+      "videoQuery": "Brazil deforestation lowest since 1988"
     },
     {
-      "title": "Women in South Africa bring solar cookers to 100+ families",
-      "summary": "Earthlife Africa and local women's groups in Limpopo have delivered over 100 solar cookers, with women trained to assemble and maintain them.",
-      "source": "Green Building Africa",
-      "url": "https://www.greenbuildingafrica.co.za/earthlife-africa-crosses-100-solar-cookers-milestone-in-limpopo-putting-women-at-the-heart-of-community-energy-solutions/",
-      "date": "2026-09-19",
-      "why": "A women-led clean cooking model similar to James Town."
-    },
-    {
-      "title": "World's largest sea turtle finds new nesting beaches",
-      "summary": "Leatherback turtles are nesting in unprecedented numbers along Ecuador's cooler coast, a hopeful sign for an endangered species.",
-      "source": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "London cycling hits target four years early",
-      "summary": "Daily bike journeys in London reached 1.6 million, up 58% on 2019.",
-      "source": "Positive News",
-      "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/",
-      "date": "2026-11-27"
+      "title": "Mallorca quits coal four years early",
+      "summary": "Spain approved closing the last two coal units on the island of Mallorca four years ahead of schedule, as solar and wind together supplied over 40% of Spain's power in 2025.",
+      "source": "Euronews; Majorca Daily Bulletin",
+      "url": "https://www.euronews.com/2026/11/06/tiny-spanish-island-quits-coal-for-good-amid-renewables-boom-but-country-struggling-to-ele",
+      "date": "2026-11-06",
+      "videoQuery": "Mallorca Es Murterar coal closure"
     }
   ],
   "watch": [
-    "Whether the EU opens its carbon market to international credits (ministers aim to agree on 11 December)",
-    "Article 6 moving from signed deals to real credit sales in 2027, driven by airline (CORSIA) demand",
-    "Gulf shipping attacks and oil near $95: knock-on effects on fuel prices and inflation in Ghana",
-    "US scrutiny of AI chip exports to China after Nvidia's testimony",
-    "Clean cooking targets across Africa creating demand for household usage data"
+    "Whether Eisenkot forms a government by Sunday or seeks a 14-day extension",
+    "EU ministers' 11 December decision on letting international carbon credits into the EU market",
+    "African push for fair prices and national control of Article 6 credits",
+    "AI and encryption: post-quantum upgrades, crypto price swings and cybersecurity spending",
+    "Ghana's cyber task force report and any changes to mobile money limits"
   ],
   "quiz": [
     {
-      "q": "How many tonnes did Malawi authorise from a community cookstove project under its new Article 6 deal with South Pole?",
+      "q": "Which city is hosting Ghana's 42nd National Farmers' Day?",
       "options": [
-        "31,500",
-        "315,000",
-        "3.15 million",
-        "1 million"
+        "Kumasi",
+        "Sunyani",
+        "Tamale",
+        "Ho"
       ],
-      "a": "315,000",
-      "why": "Malawi's letter of authorisation covers up to 315,000 tonnes from the Chitetezo Mbaula cookstove project."
+      "a": "Sunyani",
+      "why": "The celebration is at the University of Energy and Natural Resources in Sunyani, Bono Region."
     },
     {
-      "q": "What was Ghana's inflation rate for November 2026?",
+      "q": "Which US agency's encryption warning helped push bitcoin down about 11%?",
       "options": [
-        "3.7%",
-        "5.4%",
-        "5.5%",
-        "8.1%"
+        "The SEC",
+        "The Federal Reserve",
+        "The NSA",
+        "The FBI"
       ],
-      "a": "5.4%",
-      "why": "Inflation eased to 5.4% in November, down from 5.5% in October."
+      "a": "The NSA",
+      "why": "The National Security Agency urged upgrades over fears AI could weaken encryption."
     },
     {
-      "q": "From which year has the EU Council presidency proposed a pilot phase to prepare for international carbon credits in the EU ETS?",
+      "q": "According to the African Group of Negotiators chair, what share of global carbon credits issued in 2016–2021 came from Africa?",
       "options": [
-        "2027",
-        "2030",
-        "2031",
-        "2036"
+        "2%",
+        "11%",
+        "25%",
+        "40%"
       ],
-      "a": "2031",
-      "why": "The Irish presidency's compromise text proposes a pilot phase from 2031."
+      "a": "11%",
+      "why": "He cited 11% to argue Africa should get fair value for its credits."
     }
   ],
   "future": [
@@ -291,20 +263,12 @@
       "url": "https://rmi.org/resources/emergent-climate-tech-africa/"
     },
     {
-      "title": "Energy-led climate tech is where African investment goes",
-      "why": "Africa's climate-tech startups raised $6.35bn from 2016 to 2025, now the continent's biggest venture sector, with energy taking about 65% of the money.",
-      "fit": "Pitch Carbon Clarity as energy plus livelihoods: efficient heat, solar drying or cold storage for fish.",
-      "step": "Add one slide to your pitch: 'Why energy investors should care about fish smoking'.",
-      "source": "Briter Intelligence via Tech Economy",
-      "url": "https://techeconomy.ng/africa-climatetech-funding-hits-6-35bn-as-sector-overtakes-fintech-in-venture-investment"
-    },
-    {
       "title": "Article 6 advisory for Ghanaian projects",
-      "why": "Ghana is one of the first countries trading credits between governments under Article 6. Developers need people who understand authorisation, corresponding adjustments and the Carbon Market Office process.",
+      "why": "Ghana is among the first countries trading credits between governments under Article 6. The African Group of Negotiators, chaired by Ghana's Antwi-Boasiako Amoah, says Africa's carbon markets could earn up to $6 billion a year by 2030, and is urging countries not to sell their credits cheaply. Developers need people who understand authorisation, corresponding adjustments and pricing.",
       "fit": "Your Ghana carbon market research makes you one of those people: it can become consulting work or a job.",
       "step": "Turn your Step 3 agreement table into a two-page brief you can share on LinkedIn.",
-      "source": "Your research page",
-      "url": "https://carbon-clarity.vercel.app/research.html"
+      "source": "MyJoyOnline",
+      "url": "https://www.myjoyonline.com/africa-demands-sovereign-control-and-fair-value-in-global-carbon-markets-ahead-of-cop32/"
     },
     {
       "title": "Solar for productive use in Africa",
@@ -321,7 +285,15 @@
       "step": "Read how Ghana's REDD+ benefit-sharing plan works and note what data it needs.",
       "source": "Graphic Online",
       "url": "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-to-receive-68m-for-forest-carbon-credits-initial-43m-revenue-expected-in-jan.html"
+    },
+    {
+      "title": "Local-currency blended finance for distributed solar",
+      "why": "A UK-backed facility in Nigeria has unlocked nearly N27 billion in long-term naira loans for 10 solar developers since 2022, matching every naira with domestic money. Two projects already report over 3,000 jobs against about 740 projected.",
+      "fit": "Ghanaian lenders face the same currency risk. A similar cedi structure could fund ovens, solar dryers or cold rooms for processors.",
+      "step": "Look up whether InfraCredit-style guarantee or blending facilities operate in Ghana, and list who manages them.",
+      "source": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/03/uk-climate-finance-facility-mobilises-nearly-n27-billion-for-solar-projects-across-13-states-in-nigeria/"
     }
   ],
-  "futureUpdated": "2026-11-27"
+  "futureUpdated": "2026-12-04"
 }
