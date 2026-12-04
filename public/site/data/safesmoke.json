@@ -1,25 +1,36 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "suggestion": {
-    "date": "2026-12-03",
-    "part": "Displacement",
-    "title": "Add a 'When the sea comes' protocol: what happens to a woman's kiln, wallet and seat if a tidal surge displaces her mid-pilot",
-    "why": "On 16 April 2026 tidal waves washed away Fuveme-area villages in Anloga District, leaving hundreds sheltering in coconut groves unable to work, and women in fish processing were named as hardest hit. SafeSmoke already has the right parts (a kiln on wheels, a wallet that follows the woman, a host-newcomer fund) but no written rule for the day it happens, so judges must take portability on trust. A one-page protocol turns 'displacement-ready' from a claim into a tested design, and ties into the government's WACA coastal programme now in design.",
-    "action": "In Part 5 (Inclusion), add a box 'When the sea comes' with five rules: (1) within 7 days the kiln is wheeled to a safe site agreed in advance with a host chief (name a fallback site per pilot community); (2) the woman's passbook number and MoMo wallet do not change, and batches logged at the new site count the same; (3) her committee seat is held for her for the rest of the pilot; (4) the 10% community fund can release an emergency draw to displaced members, capped and recorded on the open-books board; (5) the baseline is re-checked with 3 measured batches at the new site before savings count. Add one line naming WACA Ghana as an alignment and co-funding target, and cite Ghanaian Times (21 Apr 2026).",
-    "source": "Ghanaian Times via AllAfrica (21 Apr 2026); News Ghana (Apr 2026)",
-    "url": "https://allafrica.com/stories/202604220753.html"
+    "date": "2026-12-04",
+    "part": "Benefit sharing",
+    "title": "Add a 'Fair share benchmark' table: SafeSmoke's 60% next to Ghana's 46%, Tanzania's 61% and Sierra Leone's 40%",
+    "why": "Judges will ask whether 60% to women is generous or just a nice number. Ghana's own new ART TREES forest credits reserve 46% of revenue for communities, farmers and traditional authorities (GNA, 24 Nov 2026), Tanzania's rules give 61% to resource owners in forest projects (Oct 2026), and a Sierra Leone mangrove deal gives communities 40% of gross revenue. None of these pays a named woman directly, and they mix gross and net, so a side-by-side table shows SafeSmoke is both in line with African practice and more targeted, as long as you state your base honestly.",
+    "action": "In Part 4 (Benefit sharing), add a 4-row table with columns: Scheme | Share to people | Of gross or net? | Who is paid. Rows: Ghana ART TREES REDD+ (46%, base not stated, communities/farmers/chiefs as groups); Tanzania forest rules (61%, base not stated, 'resource owners'); Sierra Leone Sittia mangroves (40%, gross, communities); SafeSmoke (60%, net, each woman's own MoMo by logged batches). Under it add one sentence defining 'net' (gross carbon income minus verification and registry fees only) and a promise to publish the gross-to-net figures each payout on the open-books board. Cite GNA and TanzaniaInvest in the references.",
+    "source": "Ghana News Agency (24 Nov 2026); TanzaniaInvest (18 Oct 2026); Carbon Market Watch (3 Dec 2025)",
+    "url": "https://gna.org.gh/2026/11/ghana-set-to-earn-us68-million-from-landmark-forest-carbon-credits-achievement/"
   },
   "evidence": [
     {
-      "id": "ghtimes-fuveme-2026-04",
-      "date": "2026-04-21",
-      "added": "2026-12-03",
-      "part": "Displacement",
-      "title": "Fuveme tidal surge washes away Volta fishing villages; hundreds displaced, WACA sea defence still at design stage",
-      "summary": "On 16 April 2026 tidal waves destroyed homes, canoes and nets around Fuveme in Anloga District; Dzaflagbe, Atorkorkodzi and other settlements were reported completely washed away, and hundreds of displaced residents are sheltering in coconut groves at Atiteti, unable to earn. News Ghana adds that the President visited on 29 April and placed the area under the World Bank-backed WACA programme (described as US$150 million, still at design stage), and that women in fish processing and trade bear compounded hardship. No exact head count was published.",
-      "use": "Use as the live Ghana displacement case in the challenge's inclusion and benefit-distribution sections: a mobile kiln and a wallet tied to the woman, not the site, keep income flowing when the sea takes the smoking yard.",
-      "source": "Ghanaian Times via AllAfrica (Samuel Agbewode), 21 Apr 2026; News Ghana (Apr 2026)",
-      "url": "https://allafrica.com/stories/202604220753.html"
+      "id": "gna-ghana-arttrees-2026-11",
+      "date": "2026-11-24",
+      "added": "2026-12-04",
+      "part": "Benefit sharing",
+      "title": "Ghana's first ART TREES forest credits: about US$68m expected, with 46% of revenue earmarked for communities, farmers and chiefs",
+      "summary": "ART issued Ghana 6.5 million jurisdictional REDD+ credits for 2017–2021 reductions, declared at COP31 on 10 Nov 2026; Ghana is the first in Africa to receive them. Four million tonnes are committed to LEAF Coalition and other buyers at US$10–13 per tonne (about US$43m), with 2.5 million left to sell. The Lands Minister said the approved benefit-sharing plan sends 46% of revenue to communities, farmers and traditional authorities and 39% to government bodies; the article does not explain the remaining 15%, and Ghana had not yet received the proceeds.",
+      "use": "Benefit distribution: put Ghana's own 46% community share next to SafeSmoke's 60% to women, and note that SafeSmoke names the individual payee (her MoMo) where the REDD+ plan pays groups and chiefs.",
+      "source": "Ghana News Agency (24 Nov 2026)",
+      "url": "https://gna.org.gh/2026/11/ghana-set-to-earn-us68-million-from-landmark-forest-carbon-credits-achievement/"
+    },
+    {
+      "id": "tanzaniainvest-61pct-2026-10",
+      "date": "2026-10-18",
+      "added": "2026-12-04",
+      "part": "Benefit sharing",
+      "title": "Tanzania sets a carbon revenue split for forest projects: 61% to resource owners, 31% to the developer, 8% to government",
+      "summary": "Tanzania's minister announced at the Africa Carbon Markets Forum in Kigali that forest carbon projects split revenue 61% to resource owners, 31% to the project proponent and 8% to government, under the 2022 carbon trading regulations (GN 636) as amended in 2023. The report presents it as a transparency and dispute-reduction measure. It does not say whether shares are of gross or net, and gives no split for non-forest or household-energy projects.",
+      "use": "Benefit distribution: cite it as an African legal benchmark showing a majority share to the people who hold the resource, and argue that for kilns the 'resource owner' is the woman who does the smoking (activity rights, not land rights).",
+      "source": "TanzaniaInvest (18 Oct 2026)",
+      "url": "https://www.tanzaniainvest.com/economy/carbon-trading-revenue-sharing"
     },
     {
       "id": "iea-cop31-cooking-2026-11",
@@ -31,6 +42,17 @@
       "use": "Cite in the 'why now' and funding section, and pitch SafeSmoke as a women-led productive-use clean cooking case to Nairobi Summit funders before 27 Jan 2027.",
       "source": "International Energy Agency, Nov 2026",
       "url": "https://www.iea.org/news/leaders-at-cop31-seek-to-accelerate-clean-cooking-progress-in-africa-ahead-of-nairobi-summit"
+    },
+    {
+      "id": "ghtimes-fuveme-2026-04",
+      "date": "2026-04-21",
+      "added": "2026-12-03",
+      "part": "Displacement",
+      "title": "Fuveme tidal surge washes away Volta fishing villages; hundreds displaced, WACA sea defence still at design stage",
+      "summary": "On 16 April 2026 tidal waves destroyed homes, canoes and nets around Fuveme in Anloga District; Dzaflagbe, Atorkorkodzi and other settlements were reported completely washed away, and hundreds of displaced residents are sheltering in coconut groves at Atiteti, unable to earn. News Ghana adds that the President visited on 29 April and placed the area under the World Bank-backed WACA programme (described as US$150 million, still at design stage), and that women in fish processing and trade bear compounded hardship. No exact head count was published.",
+      "use": "Use as the live Ghana displacement case in the challenge's inclusion and benefit-distribution sections: a mobile kiln and a wallet tied to the woman, not the site, keep income flowing when the sea takes the smoking yard.",
+      "source": "Ghanaian Times via AllAfrica (Samuel Agbewode), 21 Apr 2026; News Ghana (Apr 2026)",
+      "url": "https://allafrica.com/stories/202604220753.html"
     },
     {
       "id": "3news-eyes-2026-10",
