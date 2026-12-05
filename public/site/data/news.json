@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "headline": "Ghana marks Farmers' Day with new prizes for fishers and farmers, Gadi Eisenkot edges closer to replacing Netanyahu, an NSA encryption warning sends bitcoin down about 11%, and Africa's negotiators urge countries not to sell carbon credits cheaply.",
+  "updated": "2026-12-05",
+  "headline": "Gadi Eisenkot rejects Netanyahu's unity offer as his deadline nears, a US F-16 goes down near Hormuz, US payrolls unexpectedly shrink, and Mahama uses Farmers' Day to promise naval patrols for Ghana's fishers.",
   "sections": [
     {
       "id": "world",
@@ -8,28 +8,21 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Eisenkot gains ground in bid to replace Netanyahu",
-          "summary": "Six of Naftali Bennett's seven MPs broke with him to negotiate directly with Gadi Eisenkot, after Bennett refused to join a government relying on the Arab-led Joint List. Eisenkot's bloc still lacks a 61-seat majority, and his mandate runs out on Sunday unless he asks for a 14-day extension.",
-          "source": "Al Jazeera; AFP via Malay Mail",
-          "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks",
-          "date": "2026-12-03",
-          "videoQuery": "Eisenkot coalition Bennett Netanyahu"
+          "title": "Eisenkot turns down Netanyahu's unity offer",
+          "summary": "Netanyahu offered opposition leader Gadi Eisenkot the first turn as prime minister in a unity government, plus an inquiry into 7 October and a freeze on the judicial overhaul. Eisenkot rejected it and says he will put either a majority or a minority emergency government to a vote; his mandate ends at midnight Sunday unless President Herzog grants 14 more days.",
+          "source": "CGTN/Xinhua; Times of Israel",
+          "url": "https://news.cgtn.com/news/2026-12-05/Eisenkot-rejects-Netanyahu-s-last-minute-unity-offer-1SCod9uk3V6/p.html",
+          "date": "2026-12-05",
+          "videoQuery": "Eisenkot rejects Netanyahu unity government offer"
         },
         {
-          "title": "Nobel Peace Prize committee chair dropped",
-          "summary": "Norway's Labour Party declined to renominate committee chair Jørgen Watne Frydnes for a second term, proposing theologian Sturla Stålsett instead. Labour praised his work but gave no reason; Frydnes denies past mismanagement claims, and the committee had warned against politicising appointments.",
-          "source": "AP via ABC News; The National",
-          "url": "https://abcnews.com/International/wireStory/head-nobel-peace-prize-committee-term-rare-move-138628745",
-          "date": "2026-12-03",
-          "videoQuery": "Nobel committee chair Frydnes not reappointed"
-        },
-        {
-          "title": "Russian strike damages UK ambassador's residence in Kyiv",
-          "summary": "Britain summoned Russia's top diplomat in London after drone fragments hit the UK ambassador's residence during a large overnight attack; no one there was hurt. Zelensky said five people died in Kyiv, while Russia said it targeted energy and transport sites.",
-          "source": "AP via ITV News",
-          "url": "https://www.itv.com/news/2026-12-01/uk-summons-russian-diplomat-after-british-diplomatic-residence-in-kyiv-damaged-by-drone-fragments",
-          "date": "2026-12-01",
-          "videoQuery": "UK summons Russian diplomat Kyiv residence"
+          "title": "US F-16 goes down near the Strait of Hormuz",
+          "summary": "A US F-16 went down near the Strait of Hormuz on Friday and an unmanned US boat picked up the pilot. A US official told CBS a surface-to-air missile is believed to be the cause; President Trump said the pilot is fine and the cause is not yet clear.",
+          "source": "The National; NBC News",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/05/f-16-pilot-hormuz-iran-trump/",
+          "date": "2026-12-05",
+          "why": "Hormuz carries much of the world's oil; tension there moves fuel prices, including in Ghana.",
+          "videoQuery": "F-16 Strait of Hormuz pilot rescued drone boat"
         }
       ]
     },
@@ -39,21 +32,21 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "Africa's negotiators: don't sell carbon credits cheaply",
-          "summary": "At an African Union carbon markets meeting in Addis Ababa, Ghana's Antwi-Boasiako Amoah, who chairs the African Group of Negotiators, set out a common Article 6 roadmap. He said Africa needs about $277 billion a year for its climate plans but receives about $30 billion, and that carbon revenue must not replace rich countries' finance duties.",
-          "source": "MyJoyOnline; Wisevoter (citing EnviroNews)",
-          "url": "https://www.myjoyonline.com/africa-demands-sovereign-control-and-fair-value-in-global-carbon-markets-ahead-of-cop32/",
-          "date": "2026-12-01",
-          "why": "A Ghanaian is shaping Africa's line on credit pricing and authorisation: directly relevant to your Article 6 research.",
-          "videoQuery": "African Group of Negotiators Article 6 carbon markets"
+          "title": "BNEF: carbon credit prices may stay under $30 without intervention",
+          "summary": "BloombergNEF's new outlook says oversupply and weak corporate demand could keep average credit prices at about $29 a tonne in 2040. In its scenarios, a removals-only market could peak near $174 and a strong Article 6 market above $115.",
+          "source": "Carboncredits.com; ESG News",
+          "url": "https://carboncredits.com/bnef-carbon-credit-price-outlook-2040-market-intervention/",
+          "date": "2026-12-02",
+          "why": "Shows why authorised Article 6 credits and removals (like biochar) may earn far more than ordinary avoidance credits.",
+          "videoQuery": "BloombergNEF carbon credit price outlook 2040"
         },
         {
-          "title": "COP31 ends with no cover decision; Brazil's forest fund falls short",
-          "summary": "The Antalya summit closed without an overarching agreement after more than 30 countries rejected the draft text. Brazil's tropical forest fund drew $88 million in new pledges, about $2.2 billion short of its target.",
-          "source": "Carbon Brief",
-          "url": "https://www.carbonbrief.org/cropped-2-december-2026-cop31-takeaways-brazils-deforestation-roadmap-us-deep-sea-mining-lease",
-          "date": "2026-12-02",
-          "videoQuery": "COP31 Antalya outcome"
+          "title": "Europe's 2026 summer extremes cost about €112 billion",
+          "summary": "A study in Communications Earth & Environment estimates that this summer's heatwaves, droughts and floods cut economic output in affected European regions by roughly €112 billion. It also models a small upward push on euro-area food prices.",
+          "source": "Next Horizon, citing Communications Earth & Environment",
+          "url": "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-4-2026.html",
+          "date": "2026-12-03",
+          "videoQuery": "Europe summer 2026 heatwave drought economic cost study"
         }
       ]
     },
@@ -63,30 +56,38 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Farmers' Day in Sunyani, with a National Best Fisher prize",
-          "summary": "Ghana's 42nd National Farmers' Day is being held today in Sunyani under the theme 'Our Farmers, Our Food, Our Future'. The National Best Farmer gets GH¢1.2 million, a tractor, inputs and, for the first time, a pick-up; 32 award categories include a National Best Fisher.",
-          "source": "Pulse Ghana; ModernGhana; 3News",
-          "url": "https://www.pulse.com.gh/story/ghana-declares-december-4-public-holiday-farmers-day-2026112710462677031",
-          "date": "2026-12-04",
-          "why": "Fisheries awards are a chance to spotlight James Town processors and clean smoking ovens.",
-          "videoQuery": "42nd National Farmers Day Sunyani"
+          "title": "Farmers' Day: naval patrols for fishers and new school farms",
+          "summary": "At the 42nd National Farmers' Day in Sunyani, President Mahama said Ghana is buying two naval patrol vessels to fight sea piracy and the theft of fishermen's outboard motors. He also announced a National School Farm Initiative with prizes from tricycles to tractors, and the National Best Fisher won GH¢200,000.",
+          "source": "GBC; 3News",
+          "url": "https://www.gbcghanaonline.com/general/improved-tomato-seeds-school-farms-and-naval-patrols-take-center-stage-in-mahamas-farmers-day-address/2026/",
+          "date": "2026-12-05",
+          "why": "Safer seas and support for fisheries (he also cited smoking ovens) touch Carbon Clarity's James Town processors directly.",
+          "videoQuery": "Farmers Day 2026 Sunyani Mahama"
         },
         {
-          "title": "Errors found on new Heritage cedi notes",
-          "summary": "The GH¢5 note misspells Dr Aggrey's name, and the family of Theodosia Okoh says the GH¢50 portrait shows her sister. Minority MP Amin Adam demanded dismissals and an inquiry; a Bank of Ghana official said the bank approved the prototype but did not inspect the printed notes before issuing them.",
-          "source": "MyJoyOnline",
-          "url": "https://www.myjoyonline.com/amin-adam-demands-heads-roll-over-heritage-cedi-errors-questions-bog-competence/",
-          "date": "2026-12-03",
-          "videoQuery": "Heritage cedi notes errors Bank of Ghana"
+          "title": "Mahama: cashew exports delayed 90 days, not banned",
+          "summary": "Mahama said raw cashew exports will wait 90 days after the season opens in January so local processors can buy first. Ghana grows about 262,000 tonnes a year but local factories can process under 40,000 tonnes.",
+          "source": "GBC",
+          "url": "https://www.gbcghanaonline.com/general/president-mahama-clarifies-three-months-cashew-export-restriction/2026/",
+          "date": "2026-12-05",
+          "why": "A clear example of Ghana's push to add value locally, a theme for any agro-processing pitch.",
+          "videoQuery": "Mahama cashew export restriction 90 days"
         },
         {
-          "title": "Minister tells Parliament banks are secure after cyberattacks",
-          "summary": "Communications Minister Sam George said the financial sector remains resilient and described the recent attacks as coordinated and AI-powered, without naming suspects. Speaker Bagbin ordered the minister, the Bank of Ghana governor and the new task force to brief MPs in private.",
-          "source": "MyJoyOnline; Graphic Online",
-          "url": "https://www.myjoyonline.com/cyberattacks-ghanas-financial-sector-remains-robust-despite-threats-sam-george/",
+          "title": "Ethiopia moves to a presidential system",
+          "summary": "Ethiopia's lawmakers approved constitutional changes replacing the parliamentary system with an executive presidency, opening the way for Prime Minister Abiy Ahmed to become president for a six-year term. Supporters cite a national dialogue's recommendations; critics point to a June election marred by a crackdown and insecurity.",
+          "source": "AP via ABC News; KT Press",
+          "url": "https://abcnews.com/International/wireStory/ethiopian-lawmakers-approve-constitutional-prime-minister-become-president-138645330",
           "date": "2026-12-03",
-          "why": "Mobile money limits from the Bank of Ghana may affect how you pay processors for now.",
-          "videoQuery": "Sam George Parliament cyberattacks banks Ghana"
+          "videoQuery": "Ethiopia constitution Abiy president parliament vote"
+        },
+        {
+          "title": "DR Congo's Ebola outbreak passes 6,000 deaths",
+          "summary": "Official figures reviewed by AFP show 12,254 cases and 6,025 deaths in DR Congo's worst-ever Ebola outbreak, caused by the Bundibugyo strain, which has no approved vaccine. Two experimental vaccines are due to start trials in eastern DRC, according to WHO.",
+          "source": "AFP via Daily Trust/allAfrica; CDC",
+          "url": "https://allafrica.com/stories/202612020268.html",
+          "date": "2026-12-01",
+          "videoQuery": "DR Congo Ebola outbreak 6000 deaths Bundibugyo"
         }
       ]
     },
@@ -96,28 +97,21 @@
       "icon": "📈",
       "items": [
         {
-          "title": "NSA encryption warning: cyber stocks jump, bitcoin slides",
-          "summary": "After the US National Security Agency told agencies and firms to upgrade encryption over fears AI could weaken it, bitcoin fell about 11% to roughly $52,000 while Palo Alto Networks and Cloudflare rose more than 13%. The Dow slipped 0.2% and the Nasdaq gained 0.3%.",
-          "source": "Yahoo Finance; StockTitan",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
-          "date": "2026-12-03",
-          "videoQuery": "NSA encryption warning bitcoin cybersecurity stocks"
+          "title": "US payrolls fall by 6,000 in November",
+          "summary": "US employers shed 6,000 jobs in November, far below forecasts, and earlier months were revised down. Unemployment slipped to 4.0%, mostly because fewer people were looking for work; economists still expect the Fed to raise rates at next week's meeting.",
+          "source": "Deseret News; Indeed Hiring Lab",
+          "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/",
+          "date": "2026-12-04",
+          "why": "Higher US rates tend to strengthen the dollar and weigh on the cedi and on funding for emerging markets.",
+          "videoQuery": "November 2026 jobs report payrolls fall"
         },
         {
-          "title": "Nvidia probe widens to the Commerce Department",
-          "summary": "After Jensen Huang told the Senate Banking Committee that Nvidia chips were smuggled into China, Commerce Secretary Howard Lutnick agreed to a public hearing on 17 December. Huang denied leaking classified information.",
-          "source": "Yahoo Finance; Just Security (citing POLITICO)",
-          "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/",
-          "date": "2026-12-03",
-          "videoQuery": "Jensen Huang Senate Banking hearing"
-        },
-        {
-          "title": "US jobs report due as Fed meeting nears",
-          "summary": "Weekly US jobless claims fell to 181,000 and factory orders rose 1%, ahead of today's November jobs report. The Federal Reserve sets interest rates on 8–9 December.",
-          "source": "StockTitan",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
-          "date": "2026-12-03",
-          "why": "US rate decisions move the dollar, which affects the cedi and import costs in Ghana."
+          "title": "Warren Buffett dies at 96",
+          "summary": "Berkshire Hathaway announced that Warren Buffett died peacefully on 1 December. He turned a failing textile firm into one of the world's biggest companies; Greg Abel has run Berkshire since the start of 2026.",
+          "source": "Fox Business; Rappler",
+          "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96",
+          "date": "2026-12-01",
+          "videoQuery": "Warren Buffett dies at 96 life and legacy"
         }
       ]
     },
@@ -127,106 +121,114 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Record El Niño expected to last into 2027",
-          "summary": "The World Meteorological Organization says this El Niño is the strongest since records began in the 1950s and should last until at least March 2027. Earlier forecasts flagged drought risk for parts of Africa.",
-          "source": "Just Security (citing WMO and BBC); Down To Earth",
-          "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/",
+          "title": "Europa Clipper swings past Earth toward Jupiter",
+          "summary": "NASA's Europa Clipper flew about 3,200 km above Earth on 3 December for its final gravity boost and tested its instruments on the way. It is on course to reach Jupiter in 2030 to study the icy moon Europa.",
+          "source": "Next Horizon, citing NASA; Starlust",
+          "url": "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-4-2026.html",
           "date": "2026-12-03",
-          "why": "Weather shifts affect fish catches and fuelwood supply for coastal processors.",
-          "videoQuery": "WMO record El Nino 2027"
+          "videoQuery": "Europa Clipper Earth flyby December 2026"
         },
         {
-          "title": "Cryptographers form a group to prepare for an encryption break",
-          "summary": "Twenty-one cryptography experts launched the Cryptography Incident Review Group to plan responses if AI or other advances crack widely used encryption. Nothing has broken yet, and some members say many AI claims are exaggerated.",
-          "source": "BeInCrypto via Mitrade",
-          "url": "https://www.mitrade.com/insights/news/live-news/article-3-2284244-20261130",
-          "date": "2026-11-30",
-          "videoQuery": "Cryptography Incident Review Group AI encryption"
+          "title": "Chloroquine-resistance markers falling in Ghana's malaria parasites",
+          "summary": "Genetic testing of Ghanaian malaria samples from 2018–2023 found markers of chloroquine resistance much less often than earlier surveys did. Researchers stress this is not grounds to change treatment guidelines.",
+          "source": "Next Horizon, citing Antimicrobial Agents and Chemotherapy",
+          "url": "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-4-2026.html",
+          "date": "2026-12-04",
+          "why": "Good news for malaria control in Ghana, though treatment rules are unchanged.",
+          "videoQuery": "chloroquine resistance malaria Ghana decline"
         },
         {
-          "title": "Cost keeps many Americans from care, poll finds",
-          "summary": "New Gallup and West Health polling found 45% of people in Mississippi skipped needed treatment because of cost, against 24% in Massachusetts. A separate study found naloxone prescriptions after overdose ER visits rose from 1.5% in 2016 to 9.9% in 2024.",
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/",
-          "date": "2026-12-03"
+          "title": "AI spots every kidney cancer in a UK screening trial",
+          "summary": "A University of Cambridge AI tool found all 13 confirmed kidney cancers in a UK screening trial, according to a study in Nature Health. It is an early result from a small number of cases.",
+          "source": "BrightSurf, citing University of Cambridge / Nature Health",
+          "url": "https://www.brightsurf.com/archive/2026/december/4",
+          "date": "2026-12-04",
+          "videoQuery": "AI kidney cancer detection screening Cambridge"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "UK-backed fund unlocks N27bn for solar across Nigeria",
-      "summary": "A blended-finance facility managed by InfraCredit has unlocked nearly N27 billion in naira loans for 10 solar developers, aiming to power more than 51,000 homes and businesses in 66 communities. Two projects already report over 3,000 jobs, far above the roughly 740 projected.",
-      "source": "Nairametrics; BusinessDay",
-      "url": "https://nairametrics.com/2026/12/03/uk-climate-finance-facility-mobilises-nearly-n27-billion-for-solar-projects-across-13-states-in-nigeria/",
-      "date": "2026-12-03",
-      "videoQuery": "InfraCredit climate finance blending facility Nigeria solar"
-    },
-    {
-      "title": "$214m offered to widen malaria vaccination in Africa",
-      "summary": "GiveWell has offered Gavi up to $214 million to raise malaria vaccine coverage from 70% to 85% of eligible children in high-risk areas, pending Gavi board approval this month. The vaccines are now in routine use in 25 countries.",
-      "source": "Capital FM via AllAfrica; DevelopmentAid",
-      "url": "https://allafrica.com/stories/202612010080.html",
-      "date": "2026-12-01",
-      "videoQuery": "Gavi malaria vaccine rollout Africa"
-    },
-    {
-      "title": "Brazil's deforestation at lowest level since 1988",
-      "summary": "Brazil's space agency data show deforestation at its lowest level since 1988, and the country approved a roadmap to halt and reverse deforestation by 2030.",
-      "source": "Carbon Brief",
-      "url": "https://www.carbonbrief.org/cropped-2-december-2026-cop31-takeaways-brazils-deforestation-roadmap-us-deep-sea-mining-lease",
+      "title": "Ghana's amputee footballers are world champions",
+      "summary": "Ghana's Black Challenge won the Amputee Football World Cup in Mexico, beating Morocco 1-0 in the final, the country's first title in the event. President Mahama hosts the team at Jubilee House today.",
+      "source": "GBC; GhanaWeb",
+      "url": "https://www.gbcghanaonline.com/news/president-mahama-to-honour-world-cup-winning-black-challenge-team/2026/",
       "date": "2026-12-02",
-      "videoQuery": "Brazil deforestation lowest since 1988"
+      "videoQuery": "Ghana Black Challenge amputee World Cup final Morocco"
     },
     {
-      "title": "Mallorca quits coal four years early",
-      "summary": "Spain approved closing the last two coal units on the island of Mallorca four years ahead of schedule, as solar and wind together supplied over 40% of Spain's power in 2025.",
-      "source": "Euronews; Majorca Daily Bulletin",
-      "url": "https://www.euronews.com/2026/11/06/tiny-spanish-island-quits-coal-for-good-amid-renewables-boom-but-country-struggling-to-ele",
-      "date": "2026-11-06",
-      "videoQuery": "Mallorca Es Murterar coal closure"
+      "title": "Namibia eliminates trachoma",
+      "summary": "WHO confirmed Namibia has eliminated trachoma, a blinding eye infection, as a public health problem, making it the 35th country to do so.",
+      "source": "Positive News, citing WHO",
+      "url": "https://www.positive.news/society/good-news-stories-from-week-49-of-2026/",
+      "date": "2026-12-04",
+      "videoQuery": "Namibia eliminates trachoma WHO"
+    },
+    {
+      "title": "Measles deaths hit a record low",
+      "summary": "WHO reports measles deaths have fallen 91% since 2000, and vaccines have saved about 60 million lives over 25 years, though gaps in immunisation remain.",
+      "source": "WHO",
+      "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+      "date": "2026-11-27",
+      "videoQuery": "WHO measles deaths historic low 2026"
+    },
+    {
+      "title": "US overdose deaths at a 10-year low",
+      "summary": "Provisional CDC data show about 64,400 drug overdose deaths in the year to June, the fewest since 2016.",
+      "source": "CDC; Positive News",
+      "url": "https://www.cdc.gov/nchs/nvss/vsrr/drug-overdose-data.htm",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Electric cars outsell petrol cars in the EU",
+      "summary": "Over the 12 months to October, electric cars took 23% of new EU car sales against 22% for petrol, according to Ember's analysis, and led in 12 of 27 member states.",
+      "source": "Positive News, citing Ember",
+      "url": "https://www.positive.news/society/good-news-stories-from-week-49-of-2026/",
+      "date": "2026-12-04",
+      "videoQuery": "electric cars outsell petrol EU Ember"
     }
   ],
   "watch": [
-    "Whether Eisenkot forms a government by Sunday or seeks a 14-day extension",
-    "EU ministers' 11 December decision on letting international carbon credits into the EU market",
-    "African push for fair prices and national control of Article 6 credits",
-    "AI and encryption: post-quantum upgrades, crypto price swings and cybersecurity spending",
-    "Ghana's cyber task force report and any changes to mobile money limits"
+    "Whether Eisenkot presents a government by Sunday midnight or gets a 14-day extension",
+    "The US Federal Reserve's meeting next week after a weak jobs report",
+    "EU ministers' 11 December decision on letting international carbon credits into EU climate targets",
+    "Ghana's school farm launch and cashew export rules ahead of the January season",
+    "Experimental Ebola vaccine trials in eastern DR Congo"
   ],
   "quiz": [
     {
-      "q": "Which city is hosting Ghana's 42nd National Farmers' Day?",
+      "q": "How many naval patrol vessels did President Mahama say Ghana is acquiring to protect fishermen?",
       "options": [
-        "Kumasi",
-        "Sunyani",
-        "Tamale",
-        "Ho"
+        "One",
+        "Two",
+        "Four",
+        "Six"
       ],
-      "a": "Sunyani",
-      "why": "The celebration is at the University of Energy and Natural Resources in Sunyani, Bono Region."
+      "a": "Two",
+      "why": "He announced two vessels for the Ghana Navy to fight piracy and outboard-motor theft."
     },
     {
-      "q": "Which US agency's encryption warning helped push bitcoin down about 11%?",
+      "q": "In BloombergNEF's base case, about what will an average carbon credit cost in 2040?",
       "options": [
-        "The SEC",
-        "The Federal Reserve",
-        "The NSA",
-        "The FBI"
+        "$9",
+        "$29",
+        "$115",
+        "$174"
       ],
-      "a": "The NSA",
-      "why": "The National Security Agency urged upgrades over fears AI could weaken encryption."
+      "a": "$29",
+      "why": "BNEF's base case is about $29.38 a tonne; $115 and $174 are its Article 6 and removals-only scenarios."
     },
     {
-      "q": "According to the African Group of Negotiators chair, what share of global carbon credits issued in 2016–2021 came from Africa?",
+      "q": "Whom did Ghana's Black Challenge beat in the Amputee Football World Cup final?",
       "options": [
-        "2%",
-        "11%",
-        "25%",
-        "40%"
+        "Türkiye",
+        "Egypt",
+        "Morocco",
+        "United States"
       ],
-      "a": "11%",
-      "why": "He cited 11% to argue Africa should get fair value for its credits."
+      "a": "Morocco",
+      "why": "Ghana won the final 1-0 against Morocco in Mexico."
     }
   ],
   "future": [
