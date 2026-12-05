@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "suggestion": {
-    "date": "2026-12-04",
-    "part": "Benefit sharing",
-    "title": "Add a 'Fair share benchmark' table: SafeSmoke's 60% next to Ghana's 46%, Tanzania's 61% and Sierra Leone's 40%",
-    "why": "Judges will ask whether 60% to women is generous or just a nice number. Ghana's own new ART TREES forest credits reserve 46% of revenue for communities, farmers and traditional authorities (GNA, 24 Nov 2026), Tanzania's rules give 61% to resource owners in forest projects (Oct 2026), and a Sierra Leone mangrove deal gives communities 40% of gross revenue. None of these pays a named woman directly, and they mix gross and net, so a side-by-side table shows SafeSmoke is both in line with African practice and more targeted, as long as you state your base honestly.",
-    "action": "In Part 4 (Benefit sharing), add a 4-row table with columns: Scheme | Share to people | Of gross or net? | Who is paid. Rows: Ghana ART TREES REDD+ (46%, base not stated, communities/farmers/chiefs as groups); Tanzania forest rules (61%, base not stated, 'resource owners'); Sierra Leone Sittia mangroves (40%, gross, communities); SafeSmoke (60%, net, each woman's own MoMo by logged batches). Under it add one sentence defining 'net' (gross carbon income minus verification and registry fees only) and a promise to publish the gross-to-net figures each payout on the open-books board. Cite GNA and TanzaniaInvest in the references.",
-    "source": "Ghana News Agency (24 Nov 2026); TanzaniaInvest (18 Oct 2026); Carbon Market Watch (3 Dec 2025)",
-    "url": "https://gna.org.gh/2026/11/ghana-set-to-earn-us68-million-from-landmark-forest-carbon-credits-achievement/"
+    "date": "2026-12-05",
+    "part": "Innovation",
+    "title": "Add a 'From pilot to 1,000 kilns' finance ladder: grant, then offtake-backed debt with delivery insurance, with the women's 60% ring-fenced",
+    "why": "Judges will ask who pays for kilns after week 17, and the Ahotor evidence shows women cannot buy them outright. In July 2026 a Zambian project borrowed US$10.7m for 163,500 stoves, repaid from future Article 6 credits sold to Switzerland's KliK Foundation and protected by carbon delivery insurance; Ghana already has the same Swiss channel. That deal names no share for users, so SafeSmoke can show it uses the same proven finance tools while keeping the women first.",
+    "action": "In the scale-up section, add a 3-step box. Step 1 (weeks 1–17): grant-funded pilot, measured kg wood per kg fish, no credits. Step 2 (year 1): signed purchase agreement (Article 6 via Ghana's Carbon Market Office, or a CCP buyer) plus carbon delivery insurance, used to raise debt that buys kilns upfront. Step 3: debt repaid only from the 15% MRV/running and maintenance lines, never from the women's 60% or the 10% community fund — write this as a rule. Add one line on the risk: if credits fall short, the insurer, not the women, absorbs the gap. Cite Launch Base Africa (21 Jul 2026).",
+    "source": "Launch Base Africa (21 Jul 2026)",
+    "url": "https://launchbaseafrica.com/2026/07/21/africa-go-green-tests-a-new-debt-model-for-african-carbon-projects-with-biolite-financing/"
   },
   "evidence": [
+    {
+      "id": "lba-biolite-agg-2026-07",
+      "date": "2026-07-21",
+      "added": "2026-12-05",
+      "part": "Innovation",
+      "title": "Zambia: US$10.7m debt for 163,500 cookstoves, repaid from future Article 6 credit sales and insured against non-delivery",
+      "summary": "Africa Go Green, a KfW-backed debt fund run by Cygnum Capital, lent BioLite a US$10.7m senior facility to buy and distribute at least 163,500 improved cookstoves in Zambia. It is to be repaid from future carbon revenue: Switzerland's KliK Foundation signed a long-term purchase agreement (MOPA) for the ITMOs under the Zambia–Switzerland Article 6.2 deal, and Lloyd's-backed carbon delivery insurance covers the risk that credits are not generated or transferred as projected. The project sits under Verra VCS programme 4151. The article gives no share of revenue to users or women.",
+      "use": "Benefit distribution / financing: cite as the post-pilot finance ladder (offtake + delivery insurance + debt) that could pay for kilns upfront, and show SafeSmoke adds what this deal lacks: a named 60% share to each woman.",
+      "source": "Launch Base Africa (21 Jul 2026)",
+      "url": "https://launchbaseafrica.com/2026/07/21/africa-go-green-tests-a-new-debt-model-for-african-carbon-projects-with-biolite-financing/"
+    },
+    {
+      "id": "natsus-overcrediting-2024",
+      "date": "2024-01",
+      "added": "2026-12-05",
+      "part": "Sensors and data",
+      "title": "Nature Sustainability: cookstove credits over-issued about 9 times; AMS-II.G firewood projects worst, metered projects closest",
+      "summary": "Berkeley researchers re-estimated 51 cookstove offset projects in 25 countries and found them over-credited about 9.2 times on average (95% CI 7.0–11.5). AMS-II.G firewood projects scored 23.5 times, while the only metered method scored 1.5 times. Survey-based projects claimed 98% usage and 2% stacking, against literature values of 52% usage and 68% stacking; project fNRB values averaged 3 times independent estimates. The authors rank meters or fuel-purchase data as the best way to measure use and stacking, ahead of kitchen tests and surveys.",
+      "use": "Sensors part: one sentence plus the 23.5x vs 1.5x figure shows why SafeSmoke measures kg wood per kg fish with a scale instead of surveys, and why it must drop AMS-II.G.",
+      "source": "Gill-Wiehl, Kammen & Haya, Nature Sustainability (2024)",
+      "url": "https://doi.org/10.1038/s41893-023-01259-6"
+    },
     {
       "id": "gna-ghana-arttrees-2026-11",
       "date": "2026-11-24",
@@ -427,28 +449,6 @@
       "use": "An idea for a later phase: turn fish waste into fuel or fertiliser at the landing site.",
       "source": "Women and Gender Constituency",
       "url": "https://womengenderclimate.org/fr/?p=1082"
-    },
-    {
-      "id": "fnrb-swiss-2025",
-      "date": "2025-09-26",
-      "added": "2026-11-20",
-      "part": "Carbon method",
-      "title": "Ghana's first Article 6 cookstove deal cut its fNRB from about 80% to 30%",
-      "summary": "Reporting on the Swiss-financed rural cookstove project says Switzerland set the non-renewable biomass fraction at 30% after developers pushed for nearly 80%, cutting projected savings from 3.2 to 1.3 million tonnes. Partners declined to share stove numbers.",
-      "use": "Use 30% fNRB in your own estimate of credit income per woman, and promise open data: it's an integrity advantage.",
-      "source": "MyJoyOnline",
-      "url": "https://www.myjoyonline.com/the-swiss-financed-carbon-credit-project-in-ghana-partners-dont-want-to-talk-about"
-    },
-    {
-      "id": "icvcm-2025-03",
-      "date": "2025-03-07",
-      "added": "2026-11-20",
-      "part": "Carbon method",
-      "title": "AMS-II.G ruled out of the high-quality (CCP) label",
-      "summary": "The Integrity Council approved Gold Standard's metered method, TPDDTEC v4.0 and Verra VM0050 v1.0, but rejected AMS-II.G and Gold Standard's simplified cookstove method for weak measurement of fuel use and stove use. CCP-labelled fNRB values will typically be below 0.5, against a market average of 0.86.",
-      "use": "Part 2 and 'The opportunity': point to a CCP-eligible method and use a conservative fNRB in any credit estimate.",
-      "source": "ICVCM",
-      "url": "https://icvcm.org/integrity-council-approves-three-cookstove-methodologies/"
     }
   ]
 }
