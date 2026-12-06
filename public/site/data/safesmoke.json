@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "suggestion": {
-    "date": "2026-12-05",
-    "part": "Innovation",
-    "title": "Add a 'From pilot to 1,000 kilns' finance ladder: grant, then offtake-backed debt with delivery insurance, with the women's 60% ring-fenced",
-    "why": "Judges will ask who pays for kilns after week 17, and the Ahotor evidence shows women cannot buy them outright. In July 2026 a Zambian project borrowed US$10.7m for 163,500 stoves, repaid from future Article 6 credits sold to Switzerland's KliK Foundation and protected by carbon delivery insurance; Ghana already has the same Swiss channel. That deal names no share for users, so SafeSmoke can show it uses the same proven finance tools while keeping the women first.",
-    "action": "In the scale-up section, add a 3-step box. Step 1 (weeks 1–17): grant-funded pilot, measured kg wood per kg fish, no credits. Step 2 (year 1): signed purchase agreement (Article 6 via Ghana's Carbon Market Office, or a CCP buyer) plus carbon delivery insurance, used to raise debt that buys kilns upfront. Step 3: debt repaid only from the 15% MRV/running and maintenance lines, never from the women's 60% or the 10% community fund — write this as a rule. Add one line on the risk: if credits fall short, the insurer, not the women, absorbs the gap. Cite Launch Base Africa (21 Jul 2026).",
-    "source": "Launch Base Africa (21 Jul 2026)",
-    "url": "https://launchbaseafrica.com/2026/07/21/africa-go-green-tests-a-new-debt-model-for-african-carbon-projects-with-biolite-financing/"
+    "date": "2026-12-06",
+    "part": "Carbon literacy",
+    "title": "Add a 'Three questions before you sign' card: what share reaches me, into whose wallet, and when?",
+    "why": "Benefit sharing is becoming law, but the money often does not reach the cook: Kenya's rules make cookstove projects pay 25%, routed through the national authority to the Climate Change Fund rather than to users. UNHCR's new refugee-and-host cooking programme in Uganda and Rwanda promises benefit sharing but publishes no split. A card that teaches women to ask three simple questions turns SafeSmoke's literacy work into bargaining power they can use with any carbon project, not just this one.",
+    "action": "In the carbon literacy part, add a 7th tool to the list: a picture card (Ga/Fante/Ewe, read aloud as a WhatsApp voice note) with three questions and SafeSmoke's own answers beside them: (1) What share reaches me? 60% of net carbon income. (2) Into whose wallet? My own mobile money, by my logged batches. (3) When, and who checks? After each sale, with open books at the weekly board. Add a small comparison strip: 'Kenya law: 25% to a national fund' vs 'SafeSmoke: 60% to you'. Add one quiz item (Q11 or swap one): 'Name the three questions to ask before signing.' Cite Econews (9 Jan 2026) and New Vision (14 May 2026).",
+    "source": "Econews Kenya (9 Jan 2026); New Vision (14 May 2026)",
+    "url": "https://econews.co.ke/2026/01/09/kenya-enforces-40-benefit-sharing-rule-in-carbon-markets/"
   },
   "evidence": [
+    {
+      "id": "newvision-unhcr-bidibidi-2026-05",
+      "date": "2026-05-14",
+      "added": "2026-12-06",
+      "part": "Displacement",
+      "title": "UNHCR launches carbon-financed clean cooking and reforestation for refugees and hosts in Bidibidi, Kyangwali and Kigeme",
+      "summary": "UNHCR's carbon finance initiative, with $2.25 million (Uganda $1.5m, Rwanda $750,000), funds clean cooking led by BB Energy with Hamerkop and Fairventures, and reforestation by Farm Africa, Tree Aid and ICRAF. The pilot targets more than 50,000 families; the ten-year aim is clean cooking for over one million refugees and host community members. Verified voluntary credits are expected from 2027. The programme promises benefit-sharing mechanisms for both refugees and hosts but publishes no split, methodology or buyer.",
+      "use": "Displacement and inclusion sections: cite as proof that refugee-and-host carbon cooking is now live, then show SafeSmoke goes further by publishing its split (60/15/15/10) and its host-and-newcomer fund rule before any credit is sold.",
+      "source": "New Vision, Uganda (14 May 2026)",
+      "url": "https://www.newvision.co.ug/category/agriculture/one-million-refugees-to-benefit-from-sh85b-cl-NV_233593_052026"
+    },
+    {
+      "id": "econews-kenya-40-25-2026-01",
+      "date": "2026-01-09",
+      "added": "2026-12-06",
+      "part": "Benefit sharing",
+      "title": "Kenya enforces its carbon benefit-sharing law: 40% for land-based projects, 25% for non-land projects such as cookstoves",
+      "summary": "Kenya's Climate Change (Carbon Markets) Regulations 2024 require land-based projects on community land to give at least 40% of aggregate earnings to local communities through a Community Development Agreement, and non-land-based projects such as clean cookstoves to contribute 25%. Projects had a two-year window to comply, and those unable to show prior informed consent risk being flagged and having credits invalidated. A 2024 law-firm summary (ALN Kenya via Chambers) confirms the 40%/25% split and adds that for non-land projects the money goes via the national authority to Kenya's Climate Change Fund, not to stove users; neither source mentions women or grievance routes.",
+      "use": "Benefit-sharing section: show that Africa's toughest cookstove rule sends 25% to a national fund, while SafeSmoke sends 60% of net income straight to each woman's own mobile money, and name the gaps (gender, grievance) SafeSmoke fills.",
+      "source": "Econews Kenya (9 Jan 2026); cross-checked with ALN Kenya via Chambers (7 Jun 2024)",
+      "url": "https://econews.co.ke/2026/01/09/kenya-enforces-40-benefit-sharing-rule-in-carbon-markets/"
+    },
     {
       "id": "lba-biolite-agg-2026-07",
       "date": "2026-07-21",
@@ -427,28 +449,6 @@
       "use": "Part 4: cite this Ghana example for paying the 60% to her own wallet, and add a short survey on how women use the money.",
       "source": "CGAP",
       "url": "https://www.cgap.org/research/publication/financial-services-infrastructure-for-womens-empowerment-and-carbon-integrity"
-    },
-    {
-      "id": "gs-dmrv-2026-03",
-      "date": "2026-03-25",
-      "added": "2026-11-20",
-      "part": "Sensors and data",
-      "title": "First fully digital cookstove credits issued by Gold Standard",
-      "summary": "ATEC's eCook Bangladesh project had 1,667 tonnes approved under Gold Standard's digital MRV pilot. IoT SIMs on each stove sent signed, encrypted usage data, and 75% of credits were issued early on an interim track, before full verification.",
-      "use": "Part 2: design the SafeSmoke sensor kit so its data is signed and sent automatically. Early (interim) issuance could bring income to the women sooner.",
-      "source": "Gold Standard",
-      "url": "https://goldstandard.org/news/first-fully-digital-cookstove-carbon-credits-issued-publicly-traceable-on-hedera-guardian"
-    },
-    {
-      "id": "senegal-biogas",
-      "date": "2025-10-31",
-      "added": "2026-11-20",
-      "part": "Innovation",
-      "title": "Senegal: 700 women fish processors use biogas from fish waste",
-      "summary": "In Guet Ndar, Saint-Louis, a women's group runs 6 biodigesters feeding 10 cooking platforms, plus composting, reporting about 252 t CO₂ and 12 t methane avoided a year and fertiliser sales.",
-      "use": "An idea for a later phase: turn fish waste into fuel or fertiliser at the landing site.",
-      "source": "Women and Gender Constituency",
-      "url": "https://womengenderclimate.org/fr/?p=1082"
     }
   ]
 }
