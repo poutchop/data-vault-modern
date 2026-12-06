@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "headline": "Gadi Eisenkot rejects Netanyahu's unity offer as his deadline nears, a US F-16 goes down near Hormuz, US payrolls unexpectedly shrink, and Mahama uses Farmers' Day to promise naval patrols for Ghana's fishers.",
+  "updated": "2026-12-06",
+  "headline": "Eisenkot nears his Sunday deadline to form Israel's next government, Iran and the US give rival accounts of a downed F-16, the world logs its first month above 2°C of warming, and Ghana's amputee champions are honoured in Accra.",
   "sections": [
     {
       "id": "world",
@@ -8,21 +8,29 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Eisenkot turns down Netanyahu's unity offer",
-          "summary": "Netanyahu offered opposition leader Gadi Eisenkot the first turn as prime minister in a unity government, plus an inquiry into 7 October and a freeze on the judicial overhaul. Eisenkot rejected it and says he will put either a majority or a minority emergency government to a vote; his mandate ends at midnight Sunday unless President Herzog grants 14 more days.",
-          "source": "CGTN/Xinhua; Times of Israel",
-          "url": "https://news.cgtn.com/news/2026-12-05/Eisenkot-rejects-Netanyahu-s-last-minute-unity-offer-1SCod9uk3V6/p.html",
+          "title": "Eisenkot's deadline to form Israel's government arrives",
+          "summary": "Gadi Eisenkot must tell President Herzog by Sunday whether he can form a government, or ask for 14 more days. Israeli TV reports he may declare he can govern even without a final conscription deal with ultra-Orthodox parties; he called Netanyahu's last-minute unity offer an attempt to mislead the public.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/",
           "date": "2026-12-05",
-          "videoQuery": "Eisenkot rejects Netanyahu unity government offer"
+          "videoQuery": "Eisenkot deadline form Israel government Herzog"
         },
         {
-          "title": "US F-16 goes down near the Strait of Hormuz",
-          "summary": "A US F-16 went down near the Strait of Hormuz on Friday and an unmanned US boat picked up the pilot. A US official told CBS a surface-to-air missile is believed to be the cause; President Trump said the pilot is fine and the cause is not yet clear.",
-          "source": "The National; NBC News",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/05/f-16-pilot-hormuz-iran-trump/",
+          "title": "Conflicting accounts after US F-16 goes down near Hormuz",
+          "summary": "A US F-16 crashed into Iranian waters near the Strait of Hormuz and its pilot was rescued; US Central Command says the cause is under investigation. Iran's military now says another US jet shot it down, after an Iranian agency first claimed and then withdrew a report that Iran's air defences did it. Iran also says it seized an unmanned US vessel in the strait.",
+          "source": "Al Jazeera; Washington Post",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
           "date": "2026-12-05",
-          "why": "Hormuz carries much of the world's oil; tension there moves fuel prices, including in Ghana.",
-          "videoQuery": "F-16 Strait of Hormuz pilot rescued drone boat"
+          "why": "Tension in Hormuz moves oil prices, which feed into Ghana's fuel and transport costs.",
+          "videoQuery": "US F-16 down Strait of Hormuz pilot rescued"
+        },
+        {
+          "title": "Western allies press Russia to set a date for Ukraine talks",
+          "summary": "The UK, EU, NATO, five European security advisers and Ukraine's negotiators said they are ready for peace talks and urged Moscow to agree a date. US envoy Jared Kushner joined the call but did not repeat that demand, while Russia struck Kyiv for a fifth straight day.",
+          "source": "AFP via Malay Mail; Kyiv Post",
+          "url": "https://www.malaymail.com/news/world/2026/12/05/uk-eu-and-nato-urge-russia-to-begin-ukraine-peace-talks-without-delay/246006",
+          "date": "2026-12-05",
+          "videoQuery": "EU NATO urge Russia date Ukraine peace talks"
         }
       ]
     },
@@ -32,21 +40,30 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "BNEF: carbon credit prices may stay under $30 without intervention",
-          "summary": "BloombergNEF's new outlook says oversupply and weak corporate demand could keep average credit prices at about $29 a tonne in 2040. In its scenarios, a removals-only market could peak near $174 and a strong Article 6 market above $115.",
-          "source": "Carboncredits.com; ESG News",
-          "url": "https://carboncredits.com/bnef-carbon-credit-price-outlook-2040-market-intervention/",
+          "title": "November 2026: first month above 2°C of warming",
+          "summary": "Copernicus data show November averaged about 2.05°C above pre-industrial levels, the biggest monthly gap on record, driven by climate change and a strong El Niño. Scientists stress that the Paris limits refer to decades-long averages, so one month does not mean the 2°C goal is lost.",
+          "source": "AP; AFP via Dawn",
+          "url": "https://www.adn.com/nation-world/2026/12/02/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/",
           "date": "2026-12-02",
-          "why": "Shows why authorised Article 6 credits and removals (like biochar) may earn far more than ordinary avoidance credits.",
-          "videoQuery": "BloombergNEF carbon credit price outlook 2040"
+          "why": "Hotter, record-breaking months strengthen the case buyers make for real, measured emission cuts.",
+          "videoQuery": "November 2026 first month 2C warming Copernicus"
         },
         {
-          "title": "Europe's 2026 summer extremes cost about €112 billion",
-          "summary": "A study in Communications Earth & Environment estimates that this summer's heatwaves, droughts and floods cut economic output in affected European regions by roughly €112 billion. It also models a small upward push on euro-area food prices.",
-          "source": "Next Horizon, citing Communications Earth & Environment",
-          "url": "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-4-2026.html",
-          "date": "2026-12-03",
-          "videoQuery": "Europe summer 2026 heatwave drought economic cost study"
+          "title": "EU widens its carbon border tax to 417 more products",
+          "summary": "EU governments and Parliament agreed to extend the Carbon Border Adjustment Mechanism to 417 downstream goods, mostly made with iron, steel and aluminium. Member states aim to settle their position on reforming the EU carbon market on 11 December.",
+          "source": "Climate Diplomacy Brief (citing EU Council)",
+          "url": "https://climatediplobrief.substack.com/p/climate-diplomacy-brief-december",
+          "date": "2026-12-01",
+          "why": "EU carbon rules shape demand and prices for credits worldwide, including Article 6 deals.",
+          "videoQuery": "EU CBAM extension downstream products explained"
+        },
+        {
+          "title": "COP31 wraps up with thin results on forests and food",
+          "summary": "The Antalya summit ended without its planned overarching 'cover' decision after more than 30 countries rejected the draft. Brazil's Tropical Forest Forever Facility gained $88 million in new pledges but remains $2.2 billion short of its year-end goal.",
+          "source": "Carbon Brief",
+          "url": "https://www.carbonbrief.org/cropped-2-december-2026-cop31-takeaways-brazils-deforestation-roadmap-us-deep-sea-mining-lease",
+          "date": "2026-12-02",
+          "videoQuery": "COP31 Antalya outcome explained"
         }
       ]
     },
@@ -56,38 +73,29 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Farmers' Day: naval patrols for fishers and new school farms",
-          "summary": "At the 42nd National Farmers' Day in Sunyani, President Mahama said Ghana is buying two naval patrol vessels to fight sea piracy and the theft of fishermen's outboard motors. He also announced a National School Farm Initiative with prizes from tricycles to tractors, and the National Best Fisher won GH¢200,000.",
+          "title": "Mahama rewards Black Challenge and steers $13m into a Sports Fund",
+          "summary": "At Jubilee House, President Mahama gave the Amputee World Cup champions a GH¢2 million package and promised them training facilities at Borteyman. He also directed that $13 million expected for the Black Stars go into the new Ghana Sports Fund, which launches on 10 December.",
           "source": "GBC; 3News",
-          "url": "https://www.gbcghanaonline.com/general/improved-tomato-seeds-school-farms-and-naval-patrols-take-center-stage-in-mahamas-farmers-day-address/2026/",
+          "url": "https://www.gbcghanaonline.com/general-news/mahama-black-challenge/2026/",
           "date": "2026-12-05",
-          "why": "Safer seas and support for fisheries (he also cited smoking ovens) touch Carbon Clarity's James Town processors directly.",
-          "videoQuery": "Farmers Day 2026 Sunyani Mahama"
+          "videoQuery": "Mahama Black Challenge Jubilee House reward"
         },
         {
-          "title": "Mahama: cashew exports delayed 90 days, not banned",
-          "summary": "Mahama said raw cashew exports will wait 90 days after the season opens in January so local processors can buy first. Ghana grows about 262,000 tonnes a year but local factories can process under 40,000 tonnes.",
-          "source": "GBC",
-          "url": "https://www.gbcghanaonline.com/general/president-mahama-clarifies-three-months-cashew-export-restriction/2026/",
-          "date": "2026-12-05",
-          "why": "A clear example of Ghana's push to add value locally, a theme for any agro-processing pitch.",
-          "videoQuery": "Mahama cashew export restriction 90 days"
+          "title": "Gambia counts votes as Barrow seeks a third term",
+          "summary": "Gambians voted peacefully on Saturday in a seven-candidate presidential race. Early results from 4 of 53 constituencies put incumbent Adama Barrow ahead of the UDP's Ousainou Darboe and UNITE's Talib Bensouda; most results are still to come.",
+          "source": "The Gambia Journal",
+          "url": "https://gambiaj.com/news/politics/gambia-decides-2026/barrow-takes-early-lead-as-gambia-awaits-results-from-53-constituencies/",
+          "date": "2026-12-06",
+          "videoQuery": "Gambia presidential election 2026 results"
         },
         {
-          "title": "Ethiopia moves to a presidential system",
-          "summary": "Ethiopia's lawmakers approved constitutional changes replacing the parliamentary system with an executive presidency, opening the way for Prime Minister Abiy Ahmed to become president for a six-year term. Supporters cite a national dialogue's recommendations; critics point to a June election marred by a crackdown and insecurity.",
-          "source": "AP via ABC News; KT Press",
-          "url": "https://abcnews.com/International/wireStory/ethiopian-lawmakers-approve-constitutional-prime-minister-become-president-138645330",
-          "date": "2026-12-03",
-          "videoQuery": "Ethiopia constitution Abiy president parliament vote"
-        },
-        {
-          "title": "DR Congo's Ebola outbreak passes 6,000 deaths",
-          "summary": "Official figures reviewed by AFP show 12,254 cases and 6,025 deaths in DR Congo's worst-ever Ebola outbreak, caused by the Bundibugyo strain, which has no approved vaccine. Two experimental vaccines are due to start trials in eastern DRC, according to WHO.",
-          "source": "AFP via Daily Trust/allAfrica; CDC",
-          "url": "https://allafrica.com/stories/202612020268.html",
-          "date": "2026-12-01",
-          "videoQuery": "DR Congo Ebola outbreak 6000 deaths Bundibugyo"
+          "title": "Ghana pushes to process its own cocoa and cashew",
+          "summary": "Cocoa output recovered to 771,000 tonnes in 2025/26, and Cabinet wants at least half of beans processed at home from 2026/27. A think tank warns the sector is still fragile, citing swollen shoot disease and heavy COCOBOD debt, while cashew farmers want a new export restriction paused.",
+          "source": "Al Jazeera; GhanaWeb",
+          "url": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth",
+          "date": "2026-12-04",
+          "why": "Local processing is a pitch you can use for Yamale and for value-added fish processing too.",
+          "videoQuery": "Ghana cocoa processing 50 percent local"
         }
       ]
     },
@@ -97,21 +105,22 @@
       "icon": "📈",
       "items": [
         {
-          "title": "US payrolls fall by 6,000 in November",
-          "summary": "US employers shed 6,000 jobs in November, far below forecasts, and earlier months were revised down. Unemployment slipped to 4.0%, mostly because fewer people were looking for work; economists still expect the Fed to raise rates at next week's meeting.",
-          "source": "Deseret News; Indeed Hiring Lab",
-          "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/",
+          "title": "US loses 6,000 jobs in November, yet a Fed hike still looks likely",
+          "summary": "US employers unexpectedly cut jobs in November and wage growth was the slowest in almost six years. Markets still expect the Federal Reserve under Kevin Warsh to raise rates by a quarter point next week, though analysts say a January hike now looks less likely.",
+          "source": "AP; ABC News",
+          "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075",
           "date": "2026-12-04",
-          "why": "Higher US rates tend to strengthen the dollar and weigh on the cedi and on funding for emerging markets.",
-          "videoQuery": "November 2026 jobs report payrolls fall"
+          "why": "Higher US rates usually strengthen the dollar and put pressure on the cedi.",
+          "videoQuery": "November jobs report Fed rate hike"
         },
         {
-          "title": "Warren Buffett dies at 96",
-          "summary": "Berkshire Hathaway announced that Warren Buffett died peacefully on 1 December. He turned a failing textile firm into one of the world's biggest companies; Greg Abel has run Berkshire since the start of 2026.",
-          "source": "Fox Business; Rappler",
-          "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96",
-          "date": "2026-12-01",
-          "videoQuery": "Warren Buffett dies at 96 life and legacy"
+          "title": "Zambia lets clean-cooking credits into airline offset scheme",
+          "summary": "Zambia authorised the stove company BURN to sell credits from its clean cooking work into CORSIA, the aviation offsetting scheme, a first for the country. BURN has distributed nearly 67,000 stoves in Zambia under the new carbon market rules introduced this year.",
+          "source": "Carbon Herald",
+          "url": "https://carbonherald.com/burn-secures-zambias-first-corsia-authorization-for-clean-cooking-credits/",
+          "date": "2026-11-04",
+          "why": "A model for how Ghana-authorised cookstove credits can reach premium buyers.",
+          "videoQuery": "BURN cookstoves CORSIA carbon credits Africa"
         }
       ]
     },
@@ -121,114 +130,111 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Europa Clipper swings past Earth toward Jupiter",
-          "summary": "NASA's Europa Clipper flew about 3,200 km above Earth on 3 December for its final gravity boost and tested its instruments on the way. It is on course to reach Jupiter in 2030 to study the icy moon Europa.",
-          "source": "Next Horizon, citing NASA; Starlust",
-          "url": "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-4-2026.html",
-          "date": "2026-12-03",
-          "videoQuery": "Europa Clipper Earth flyby December 2026"
+          "title": "First vaccine built for Ebola Bundibugyo enters trials in Congo",
+          "summary": "The Oxford and Serum Institute of India vaccine began testing in Bunia, Ituri, alongside other candidates, in an outbreak that has killed more than 6,000 people. AP calls it the fastest-growing Ebola outbreak on record; there is still no licensed vaccine or treatment for this strain.",
+          "source": "AP via OPB; Healio",
+          "url": "https://www.opb.org/article/2026/12/01/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola/",
+          "date": "2026-12-01",
+          "videoQuery": "Bundibugyo Ebola vaccine trial Congo Oxford"
         },
         {
-          "title": "Chloroquine-resistance markers falling in Ghana's malaria parasites",
-          "summary": "Genetic testing of Ghanaian malaria samples from 2018–2023 found markers of chloroquine resistance much less often than earlier surveys did. Researchers stress this is not grounds to change treatment guidelines.",
-          "source": "Next Horizon, citing Antimicrobial Agents and Chemotherapy",
-          "url": "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-4-2026.html",
+          "title": "Africa's coastal megacities face growing flood exposure",
+          "summary": "A Science Advances study finds rising seas and sinking land could expose around 7 million people in Africa's coastal megacities to flooding by 2050.",
+          "source": "Carbon Brief",
+          "url": "https://www.carbonbrief.org/debriefed-4-december-2026-one-month-at-2c-spains-rightwing-lurch-just-look-up",
           "date": "2026-12-04",
-          "why": "Good news for malaria control in Ghana, though treatment rules are unchanged.",
-          "videoQuery": "chloroquine resistance malaria Ghana decline"
+          "why": "Accra and James Town sit right on this coastline.",
+          "videoQuery": "Africa coastal cities sea level rise flooding"
         },
         {
-          "title": "AI spots every kidney cancer in a UK screening trial",
-          "summary": "A University of Cambridge AI tool found all 13 confirmed kidney cancers in a UK screening trial, according to a study in Nature Health. It is an early result from a small number of cases.",
-          "source": "BrightSurf, citing University of Cambridge / Nature Health",
-          "url": "https://www.brightsurf.com/archive/2026/december/4",
-          "date": "2026-12-04",
-          "videoQuery": "AI kidney cancer detection screening Cambridge"
+          "title": "Radiation plus targeted drugs extends life in metastatic breast cancer",
+          "summary": "A Northwestern trial reported in Lancet Oncology found some patients with spreading breast cancer lived up to 36 months after combining radiation with targeted drugs, far longer than the historical average.",
+          "source": "BrightSurf (Northwestern University)",
+          "url": "https://www.brightsurf.com/news/LRDYK2R8/metastatic-breast-cancer-patients-survive-years-longer-after-experimental-treatment.html",
+          "date": "2026-12-04"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Ghana's amputee footballers are world champions",
-      "summary": "Ghana's Black Challenge won the Amputee Football World Cup in Mexico, beating Morocco 1-0 in the final, the country's first title in the event. President Mahama hosts the team at Jubilee House today.",
-      "source": "GBC; GhanaWeb",
-      "url": "https://www.gbcghanaonline.com/news/president-mahama-to-honour-world-cup-winning-black-challenge-team/2026/",
+      "title": "Ghana are amputee football world champions",
+      "summary": "The Black Challenge beat Morocco 1-0 in Mexico in the first all-African final to win Ghana's first Amputee World Cup, and were celebrated at the Presidency this weekend.",
+      "source": "Graphic Online",
+      "url": "https://www.graphic.com.gh/sports/sports-news/black-challenge-win-amputee-world-cup-after-historic-victory-over-morocco.html",
+      "date": "2026-11-23",
+      "videoQuery": "Black Challenge Ghana Morocco amputee world cup final"
+    },
+    {
+      "title": "Brazil's Amazon deforestation lowest since records began",
+      "summary": "Official data show forest loss from August 2025 to July 2026 was the lowest since monitoring started in 1988, and Brazil has adopted a plan to halt and reverse forest loss by 2030.",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/cropped-2-december-2026-cop31-takeaways-brazils-deforestation-roadmap-us-deep-sea-mining-lease",
       "date": "2026-12-02",
-      "videoQuery": "Ghana Black Challenge amputee World Cup final Morocco"
+      "videoQuery": "Brazil deforestation lowest on record 2026"
     },
     {
-      "title": "Namibia eliminates trachoma",
-      "summary": "WHO confirmed Namibia has eliminated trachoma, a blinding eye infection, as a public health problem, making it the 35th country to do so.",
-      "source": "Positive News, citing WHO",
-      "url": "https://www.positive.news/society/good-news-stories-from-week-49-of-2026/",
-      "date": "2026-12-04",
-      "videoQuery": "Namibia eliminates trachoma WHO"
+      "title": "Hope against a deadly Ebola strain",
+      "summary": "The first vaccine designed specifically for Bundibugyo Ebola is now being given to people in eastern Congo in a trial run by Congolese scientists with international partners.",
+      "source": "AP via OPB",
+      "url": "https://www.opb.org/article/2026/12/01/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola/",
+      "date": "2026-12-01"
     },
     {
-      "title": "Measles deaths hit a record low",
-      "summary": "WHO reports measles deaths have fallen 91% since 2000, and vaccines have saved about 60 million lives over 25 years, though gaps in immunisation remain.",
-      "source": "WHO",
-      "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
-      "date": "2026-11-27",
-      "videoQuery": "WHO measles deaths historic low 2026"
+      "title": "Ghana's cocoa harvest bounces back",
+      "summary": "Output climbed to 771,000 tonnes in 2025/26, up from 432,000 tonnes two seasons earlier.",
+      "source": "GhanaWeb; Al Jazeera",
+      "url": "https://www.ghanaweb.com/GhanaHomePage/business/APL-warns-Ghana-s-cocoa-sector-is-in-crisis-despite-production-recovery-2063842",
+      "date": "2026-12-01"
     },
     {
-      "title": "US overdose deaths at a 10-year low",
-      "summary": "Provisional CDC data show about 64,400 drug overdose deaths in the year to June, the fewest since 2016.",
-      "source": "CDC; Positive News",
-      "url": "https://www.cdc.gov/nchs/nvss/vsrr/drug-overdose-data.htm",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Electric cars outsell petrol cars in the EU",
-      "summary": "Over the 12 months to October, electric cars took 23% of new EU car sales against 22% for petrol, according to Ember's analysis, and led in 12 of 27 member states.",
-      "source": "Positive News, citing Ember",
-      "url": "https://www.positive.news/society/good-news-stories-from-week-49-of-2026/",
-      "date": "2026-12-04",
-      "videoQuery": "electric cars outsell petrol EU Ember"
+      "title": "Mexico launches its first national adaptation plan",
+      "summary": "The plan sets out 40 measures to protect exposed communities from drought and heavy rain.",
+      "source": "Climate Diplomacy Brief",
+      "url": "https://climatediplobrief.substack.com/p/climate-diplomacy-brief-december",
+      "date": "2026-12-01"
     }
   ],
   "watch": [
-    "Whether Eisenkot presents a government by Sunday midnight or gets a 14-day extension",
-    "The US Federal Reserve's meeting next week after a weak jobs report",
-    "EU ministers' 11 December decision on letting international carbon credits into EU climate targets",
-    "Ghana's school farm launch and cashew export rules ahead of the January season",
-    "Experimental Ebola vaccine trials in eastern DR Congo"
+    "Whether Eisenkot announces a government or gets a 14-day extension",
+    "The US Federal Reserve's rate decision next week after weak jobs data",
+    "EU ministers' 11 December position on carbon market (ETS) reform",
+    "Final Gambian election results from all 53 constituencies",
+    "Launch of the Ghana Sports Fund on 10 December and Ghana's cashew export rules"
   ],
   "quiz": [
     {
-      "q": "How many naval patrol vessels did President Mahama say Ghana is acquiring to protect fishermen?",
+      "q": "By roughly how much did November 2026 exceed pre-industrial global temperatures, according to Copernicus?",
       "options": [
-        "One",
-        "Two",
-        "Four",
-        "Six"
+        "1.5°C",
+        "1.78°C",
+        "2.05°C",
+        "2.5°C"
       ],
-      "a": "Two",
-      "why": "He announced two vessels for the Ghana Navy to fight piracy and outboard-motor theft."
+      "a": "2.05°C",
+      "why": "It was the first month ever recorded above 2°C; the previous record was 1.78°C in December 2023."
     },
     {
-      "q": "In BloombergNEF's base case, about what will an average carbon credit cost in 2040?",
+      "q": "Which team did Ghana's Black Challenge beat in the Amputee World Cup final?",
       "options": [
-        "$9",
-        "$29",
-        "$115",
-        "$174"
-      ],
-      "a": "$29",
-      "why": "BNEF's base case is about $29.38 a tonne; $115 and $174 are its Article 6 and removals-only scenarios."
-    },
-    {
-      "q": "Whom did Ghana's Black Challenge beat in the Amputee Football World Cup final?",
-      "options": [
-        "Türkiye",
-        "Egypt",
+        "Angola",
         "Morocco",
-        "United States"
+        "Egypt",
+        "Türkiye"
       ],
       "a": "Morocco",
-      "why": "Ghana won the final 1-0 against Morocco in Mexico."
+      "why": "Ghana won 1-0 in the first all-African final, in Mexico."
+    },
+    {
+      "q": "How many downstream products will the EU's carbon border tax (CBAM) be extended to?",
+      "options": [
+        "41",
+        "117",
+        "417",
+        "1,000"
+      ],
+      "a": "417",
+      "why": "The extension mainly covers goods made with iron, steel and aluminium."
     }
   ],
   "future": [
