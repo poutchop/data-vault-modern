@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06",
-  "headline": "Eisenkot nears his Sunday deadline to form Israel's next government, Iran and the US give rival accounts of a downed F-16, the world logs its first month above 2°C of warming, and Ghana's amputee champions are honoured in Accra.",
+  "updated": "2026-12-07",
+  "headline": "Barrow wins a third term in The Gambia, Eisenkot races Israel's coalition deadline, the Fed is expected to raise rates again on Wednesday, and the IEA says the Hormuz energy shock is speeding up the switch to electricity.",
   "sections": [
     {
       "id": "world",
@@ -8,29 +8,20 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Eisenkot's deadline to form Israel's government arrives",
-          "summary": "Gadi Eisenkot must tell President Herzog by Sunday whether he can form a government, or ask for 14 more days. Israeli TV reports he may declare he can govern even without a final conscription deal with ultra-Orthodox parties; he called Netanyahu's last-minute unity offer an attempt to mislead the public.",
+          "title": "Eisenkot moves to declare he can form Israel's government",
+          "summary": "With his mandate running out on Sunday, Gadi Eisenkot was expected to tell President Herzog he can form a government, possibly starting with a 47-seat core and continuing talks with the ultra-Orthodox UTJ party after the swearing-in. UTJ says key issues, including a military conscription bill, are still unresolved, while Naftali Bennett has ruled out backing a minority government that relies on the Arab-led Joint List.",
           "source": "Times of Israel",
-          "url": "https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/",
-          "date": "2026-12-05",
-          "videoQuery": "Eisenkot deadline form Israel government Herzog"
+          "url": "https://www.timesofisrael.com/liveblog-december-06-2026/",
+          "date": "2026-12-06",
+          "videoQuery": "Eisenkot form government Herzog deadline"
         },
         {
-          "title": "Conflicting accounts after US F-16 goes down near Hormuz",
-          "summary": "A US F-16 crashed into Iranian waters near the Strait of Hormuz and its pilot was rescued; US Central Command says the cause is under investigation. Iran's military now says another US jet shot it down, after an Iranian agency first claimed and then withdrew a report that Iran's air defences did it. Iran also says it seized an unmanned US vessel in the strait.",
-          "source": "Al Jazeera; Washington Post",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
-          "date": "2026-12-05",
-          "why": "Tension in Hormuz moves oil prices, which feed into Ghana's fuel and transport costs.",
-          "videoQuery": "US F-16 down Strait of Hormuz pilot rescued"
-        },
-        {
-          "title": "Western allies press Russia to set a date for Ukraine talks",
-          "summary": "The UK, EU, NATO, five European security advisers and Ukraine's negotiators said they are ready for peace talks and urged Moscow to agree a date. US envoy Jared Kushner joined the call but did not repeat that demand, while Russia struck Kyiv for a fifth straight day.",
-          "source": "AFP via Malay Mail; Kyiv Post",
-          "url": "https://www.malaymail.com/news/world/2026/12/05/uk-eu-and-nato-urge-russia-to-begin-ukraine-peace-talks-without-delay/246006",
-          "date": "2026-12-05",
-          "videoQuery": "EU NATO urge Russia date Ukraine peace talks"
+          "title": "Zelensky makes surprise UK visit before Crimea Platform summit",
+          "summary": "Ukraine's president arrived in Britain unannounced on 6 December, promising 'important joint decisions' with London but giving no details. The trip comes ahead of a Crimea Platform parliamentary summit in London on 7 December, and after the UK announced a £10 billion support package for Ukraine in 2027.",
+          "source": "Kyiv Independent",
+          "url": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london",
+          "date": "2026-12-06",
+          "videoQuery": "Zelensky UK visit Crimea Platform London"
         }
       ]
     },
@@ -40,30 +31,21 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "November 2026: first month above 2°C of warming",
-          "summary": "Copernicus data show November averaged about 2.05°C above pre-industrial levels, the biggest monthly gap on record, driven by climate change and a strong El Niño. Scientists stress that the Paris limits refer to decades-long averages, so one month does not mean the 2°C goal is lost.",
-          "source": "AP; AFP via Dawn",
-          "url": "https://www.adn.com/nation-world/2026/12/02/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/",
-          "date": "2026-12-02",
-          "why": "Hotter, record-breaking months strengthen the case buyers make for real, measured emission cuts.",
-          "videoQuery": "November 2026 first month 2C warming Copernicus"
-        },
-        {
-          "title": "EU widens its carbon border tax to 417 more products",
-          "summary": "EU governments and Parliament agreed to extend the Carbon Border Adjustment Mechanism to 417 downstream goods, mostly made with iron, steel and aluminium. Member states aim to settle their position on reforming the EU carbon market on 11 December.",
-          "source": "Climate Diplomacy Brief (citing EU Council)",
-          "url": "https://climatediplobrief.substack.com/p/climate-diplomacy-brief-december",
-          "date": "2026-12-01",
-          "why": "EU carbon rules shape demand and prices for credits worldwide, including Article 6 deals.",
-          "videoQuery": "EU CBAM extension downstream products explained"
-        },
-        {
-          "title": "COP31 wraps up with thin results on forests and food",
-          "summary": "The Antalya summit ended without its planned overarching 'cover' decision after more than 30 countries rejected the draft. Brazil's Tropical Forest Forever Facility gained $88 million in new pledges but remains $2.2 billion short of its year-end goal.",
+          "title": "IEA: the Hormuz crisis is speeding up electrification",
+          "summary": "The IEA's World Energy Outlook 2026 calls the Hormuz crisis the largest energy shock in history and says global energy CO2 emissions may have peaked in 2025, though the world is still heading for at least 2.4°C of warming by 2100. It also expects cooling demand to overtake heating in 2026 and renewables to become the biggest energy source in the early 2040s.",
           "source": "Carbon Brief",
-          "url": "https://www.carbonbrief.org/cropped-2-december-2026-cop31-takeaways-brazils-deforestation-roadmap-us-deep-sea-mining-lease",
-          "date": "2026-12-02",
-          "videoQuery": "COP31 Antalya outcome explained"
+          "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+          "date": "2026-12-04",
+          "why": "Expensive imported fuel strengthens the business case for efficient ovens and electric or solar heat in Ghana.",
+          "videoQuery": "IEA World Energy Outlook 2026 Birol"
+        },
+        {
+          "title": "About 80 countries back an electricity target COP31 didn't adopt",
+          "summary": "COP31 did not agree a goal of getting 35% of energy from electricity by 2035, but IEA chief Fatih Birol says around 80 countries have signed up voluntarily. If met, global electrification could reach about 33% by 2035, and the IEA says importers could save $400 billion a year.",
+          "source": "Carbon Brief",
+          "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+          "date": "2026-12-04",
+          "videoQuery": "35 by 35 electrification pledge COP31"
         }
       ]
     },
@@ -73,29 +55,29 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Mahama rewards Black Challenge and steers $13m into a Sports Fund",
-          "summary": "At Jubilee House, President Mahama gave the Amputee World Cup champions a GH¢2 million package and promised them training facilities at Borteyman. He also directed that $13 million expected for the Black Stars go into the new Ghana Sports Fund, which launches on 10 December.",
-          "source": "GBC; 3News",
-          "url": "https://www.gbcghanaonline.com/general-news/mahama-black-challenge/2026/",
-          "date": "2026-12-05",
-          "videoQuery": "Mahama Black Challenge Jubilee House reward"
-        },
-        {
-          "title": "Gambia counts votes as Barrow seeks a third term",
-          "summary": "Gambians voted peacefully on Saturday in a seven-candidate presidential race. Early results from 4 of 53 constituencies put incumbent Adama Barrow ahead of the UDP's Ousainou Darboe and UNITE's Talib Bensouda; most results are still to come.",
-          "source": "The Gambia Journal",
-          "url": "https://gambiaj.com/news/politics/gambia-decides-2026/barrow-takes-early-lead-as-gambia-awaits-results-from-53-constituencies/",
+          "title": "Barrow re-elected for a third term in The Gambia",
+          "summary": "The electoral commission announced on 6 December that President Adama Barrow won about 39% of the vote, ahead of the UDP's Ousainou Darboe on about 34%. Critics note he once promised to serve only two terms; Barrow says the opposition blocked term-limit reforms and that he still supports them.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
           "date": "2026-12-06",
-          "videoQuery": "Gambia presidential election 2026 results"
+          "videoQuery": "Gambia election Barrow third term results"
         },
         {
-          "title": "Ghana pushes to process its own cocoa and cashew",
-          "summary": "Cocoa output recovered to 771,000 tonnes in 2025/26, and Cabinet wants at least half of beans processed at home from 2026/27. A think tank warns the sector is still fragile, citing swollen shoot disease and heavy COCOBOD debt, while cashew farmers want a new export restriction paused.",
-          "source": "Al Jazeera; GhanaWeb",
-          "url": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth",
-          "date": "2026-12-04",
-          "why": "Local processing is a pitch you can use for Yamale and for value-added fish processing too.",
-          "videoQuery": "Ghana cocoa processing 50 percent local"
+          "title": "Mahama: Pwalugu dam work restarts in 2027 with $1 billion",
+          "summary": "Speaking at National Farmers Day in Fiapre, President Mahama said construction on the stalled Pwalugu multi-purpose dam will resume in 2027, with US$1 billion set aside in the 2027 budget. The project is meant to irrigate about 25,000 hectares and generate hydropower.",
+          "source": "Ghana News Agency",
+          "url": "https://gna.org.gh/2026/12/government-to-resume-construction-work-on-pwalugu-dam-project-in-2027/",
+          "date": "2026-12-05",
+          "why": "Big public spending on irrigation and power in the north shows where Ghana's climate and agriculture money is heading.",
+          "videoQuery": "Pwalugu dam Mahama Farmers Day 2026"
+        },
+        {
+          "title": "Libya frees four Ghanaian community leaders",
+          "summary": "Foreign Minister Samuel Okudzeto Ablakwa said Libya released four leaders of the Ghanaian community without conditions after Ghana appealed. He said 69 other Ghanaians are still held in Libyan detention centres.",
+          "source": "Citi Newsroom",
+          "url": "https://www.citinewsroom.com/2026/12/four-ghanaians-released-from-detention-in-libya-after-ghanas-appeal/",
+          "date": "2026-12-06",
+          "videoQuery": "Ablakwa Libya Ghanaians released"
         }
       ]
     },
@@ -105,22 +87,21 @@
       "icon": "📈",
       "items": [
         {
-          "title": "US loses 6,000 jobs in November, yet a Fed hike still looks likely",
-          "summary": "US employers unexpectedly cut jobs in November and wage growth was the slowest in almost six years. Markets still expect the Federal Reserve under Kevin Warsh to raise rates by a quarter point next week, though analysts say a January hike now looks less likely.",
-          "source": "AP; ABC News",
-          "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075",
-          "date": "2026-12-04",
-          "why": "Higher US rates usually strengthen the dollar and put pressure on the cedi.",
-          "videoQuery": "November jobs report Fed rate hike"
+          "title": "Fed expected to raise rates again on Wednesday",
+          "summary": "Futures markets price a near-certain quarter-point rise at the Federal Reserve's last meeting of 2026, with core inflation at 3.3% in October; US November inflation data follow on Thursday. Canada's central bank is also widely expected to raise rates the same day.",
+          "source": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40452392/wall-street-week-ahead-fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound",
+          "date": "2026-12-07",
+          "why": "Higher US rates tend to pull money away from African markets and pressure currencies like the cedi.",
+          "videoQuery": "Fed rate decision December 2026 Warsh"
         },
         {
-          "title": "Zambia lets clean-cooking credits into airline offset scheme",
-          "summary": "Zambia authorised the stove company BURN to sell credits from its clean cooking work into CORSIA, the aviation offsetting scheme, a first for the country. BURN has distributed nearly 67,000 stoves in Zambia under the new carbon market rules introduced this year.",
-          "source": "Carbon Herald",
-          "url": "https://carbonherald.com/burn-secures-zambias-first-corsia-authorization-for-clean-cooking-credits/",
-          "date": "2026-11-04",
-          "why": "A model for how Ghana-authorised cookstove credits can reach premium buyers.",
-          "videoQuery": "BURN cookstoves CORSIA carbon credits Africa"
+          "title": "OECD raises world growth forecast but warns buffers are thin",
+          "summary": "The OECD now expects the world economy to grow 3.2% in 2026 and 3.3% in 2027, up from its June forecasts. It warns that a wider Middle East conflict, a sharp repricing of AI companies and high public debt could knock growth down.",
+          "source": "OECD",
+          "url": "https://oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
+          "date": "2026-12-04",
+          "videoQuery": "OECD Economic Outlook December 2026"
         }
       ]
     },
@@ -130,111 +111,97 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "First vaccine built for Ebola Bundibugyo enters trials in Congo",
-          "summary": "The Oxford and Serum Institute of India vaccine began testing in Bunia, Ituri, alongside other candidates, in an outbreak that has killed more than 6,000 people. AP calls it the fastest-growing Ebola outbreak on record; there is still no licensed vaccine or treatment for this strain.",
-          "source": "AP via OPB; Healio",
-          "url": "https://www.opb.org/article/2026/12/01/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola/",
-          "date": "2026-12-01",
-          "videoQuery": "Bundibugyo Ebola vaccine trial Congo Oxford"
-        },
-        {
-          "title": "Africa's coastal megacities face growing flood exposure",
-          "summary": "A Science Advances study finds rising seas and sinking land could expose around 7 million people in Africa's coastal megacities to flooding by 2050.",
+          "title": "Climate change made this year's El Niño 6.5 times more likely",
+          "summary": "A study in Environmental Research Letters finds human-caused warming made the 2026–27 El Niño 6.5 times more likely and 0.61°C stronger; it is forecast to peak at a record level. One outside expert praised the method as sound, while another urged caution because models and observations disagree on long-term Pacific trends.",
           "source": "Carbon Brief",
-          "url": "https://www.carbonbrief.org/debriefed-4-december-2026-one-month-at-2c-spains-rightwing-lurch-just-look-up",
-          "date": "2026-12-04",
-          "why": "Accra and James Town sit right on this coastline.",
-          "videoQuery": "Africa coastal cities sea level rise flooding"
+          "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+          "date": "2026-12-01",
+          "why": "Strong El Niño years often bring drier, hotter weather to parts of West Africa, affecting harvests and fish catches.",
+          "videoQuery": "El Nino 2026 record climate change study"
         },
         {
-          "title": "Radiation plus targeted drugs extends life in metastatic breast cancer",
-          "summary": "A Northwestern trial reported in Lancet Oncology found some patients with spreading breast cancer lived up to 36 months after combining radiation with targeted drugs, far longer than the historical average.",
-          "source": "BrightSurf (Northwestern University)",
-          "url": "https://www.brightsurf.com/news/LRDYK2R8/metastatic-breast-cancer-patients-survive-years-longer-after-experimental-treatment.html",
-          "date": "2026-12-04"
+          "title": "Uganda starts Africa's first mRNA Ebola vaccine trial",
+          "summary": "Uganda's Virus Research Institute and Moderna began a first-stage trial of an mRNA vaccine against the Bundibugyo Ebola strain, enrolling 224 volunteers aged 1 to 65. The strain has no approved vaccine, and WHO says an outbreak in Congo has killed more than 5,700 people since May.",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial",
+          "date": "2026-11-27",
+          "videoQuery": "Uganda mRNA Ebola vaccine trial Bundibugyo"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Ghana are amputee football world champions",
-      "summary": "The Black Challenge beat Morocco 1-0 in Mexico in the first all-African final to win Ghana's first Amputee World Cup, and were celebrated at the Presidency this weekend.",
-      "source": "Graphic Online",
-      "url": "https://www.graphic.com.gh/sports/sports-news/black-challenge-win-amputee-world-cup-after-historic-victory-over-morocco.html",
-      "date": "2026-11-23",
-      "videoQuery": "Black Challenge Ghana Morocco amputee world cup final"
-    },
-    {
-      "title": "Brazil's Amazon deforestation lowest since records began",
-      "summary": "Official data show forest loss from August 2025 to July 2026 was the lowest since monitoring started in 1988, and Brazil has adopted a plan to halt and reverse forest loss by 2030.",
-      "source": "Carbon Brief",
-      "url": "https://www.carbonbrief.org/cropped-2-december-2026-cop31-takeaways-brazils-deforestation-roadmap-us-deep-sea-mining-lease",
+      "title": "Namibia eliminates trachoma",
+      "summary": "WHO has validated Namibia as having eliminated the blinding eye disease trachoma as a public health problem, making it the 12th country in Africa and the 35th worldwide to do so.",
+      "source": "WHO Africa",
+      "url": "https://afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
       "date": "2026-12-02",
-      "videoQuery": "Brazil deforestation lowest on record 2026"
+      "videoQuery": "Namibia eliminates trachoma WHO"
     },
     {
-      "title": "Hope against a deadly Ebola strain",
-      "summary": "The first vaccine designed specifically for Bundibugyo Ebola is now being given to people in eastern Congo in a trial run by Congolese scientists with international partners.",
-      "source": "AP via OPB",
-      "url": "https://www.opb.org/article/2026/12/01/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola/",
-      "date": "2026-12-01"
+      "title": "$40-a-year HIV prevention shot reaches Africa",
+      "summary": "The first generic doses of lenacapavir, a twice-yearly injection that almost fully prevents HIV infection, have arrived in Zambia at about $40 per person per year, with Uganda next. More than 180,000 people in ten African countries have already had at least one dose of the drug.",
+      "source": "Clinton Health Access Initiative",
+      "url": "https://www.clintonhealthaccess.org/news/generic-lenacapavir-set-to-expand-access-to-hiv-prevention-in-zambia/",
+      "date": "2026-11-30",
+      "videoQuery": "generic lenacapavir Zambia arrives"
     },
     {
-      "title": "Ghana's cocoa harvest bounces back",
-      "summary": "Output climbed to 771,000 tonnes in 2025/26, up from 432,000 tonnes two seasons earlier.",
-      "source": "GhanaWeb; Al Jazeera",
-      "url": "https://www.ghanaweb.com/GhanaHomePage/business/APL-warns-Ghana-s-cocoa-sector-is-in-crisis-despite-production-recovery-2063842",
-      "date": "2026-12-01"
+      "title": "Four Ghanaians home free after diplomacy",
+      "summary": "Libya released four leaders of the Ghanaian community after a direct appeal from Ghana's foreign minister, who is now pressing for the release of 69 more.",
+      "source": "Citi Newsroom",
+      "url": "https://www.citinewsroom.com/2026/12/four-ghanaians-released-from-detention-in-libya-after-ghanas-appeal/",
+      "date": "2026-12-06"
     },
     {
-      "title": "Mexico launches its first national adaptation plan",
-      "summary": "The plan sets out 40 measures to protect exposed communities from drought and heavy rain.",
-      "source": "Climate Diplomacy Brief",
-      "url": "https://climatediplobrief.substack.com/p/climate-diplomacy-brief-december",
-      "date": "2026-12-01"
+      "title": "World coal demand set to peak this year",
+      "summary": "The IEA expects global coal demand to peak in 2026 and renewables to overtake oil, coal, gas and nuclear as the world's largest energy source in the early 2040s.",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+      "date": "2026-12-04"
     }
   ],
   "watch": [
-    "Whether Eisenkot announces a government or gets a 14-day extension",
-    "The US Federal Reserve's rate decision next week after weak jobs data",
-    "EU ministers' 11 December position on carbon market (ETS) reform",
-    "Final Gambian election results from all 53 constituencies",
-    "Launch of the Ghana Sports Fund on 10 December and Ghana's cashew export rules"
+    "The US Federal Reserve decision on Wednesday and US inflation data on Thursday",
+    "Whether Eisenkot's government is approved or he seeks more time",
+    "What the UK and Ukraine announce around the Crimea Platform summit",
+    "The opposition's response to Barrow's win in The Gambia",
+    "How the record El Niño affects West African rainfall and harvests into 2027"
   ],
   "quiz": [
     {
-      "q": "By roughly how much did November 2026 exceed pre-industrial global temperatures, according to Copernicus?",
+      "q": "About what share of the vote did Adama Barrow win in The Gambia's presidential election?",
       "options": [
-        "1.5°C",
-        "1.78°C",
-        "2.05°C",
-        "2.5°C"
+        "29%",
+        "39%",
+        "49%",
+        "53%"
       ],
-      "a": "2.05°C",
-      "why": "It was the first month ever recorded above 2°C; the previous record was 1.78°C in December 2023."
+      "a": "39%",
+      "why": "Barrow took about 39% to Ousainou Darboe's roughly 34%, winning a third term."
     },
     {
-      "q": "Which team did Ghana's Black Challenge beat in the Amputee World Cup final?",
+      "q": "How much has Ghana set aside in the 2027 budget to finish the Pwalugu dam?",
       "options": [
-        "Angola",
-        "Morocco",
-        "Egypt",
-        "Türkiye"
+        "US$100 million",
+        "US$500 million",
+        "US$1 billion",
+        "US$2 billion"
       ],
-      "a": "Morocco",
-      "why": "Ghana won 1-0 in the first all-African final, in Mexico."
+      "a": "US$1 billion",
+      "why": "Mahama announced the figure at National Farmers Day; the dam should irrigate about 25,000 hectares."
     },
     {
-      "q": "How many downstream products will the EU's carbon border tax (CBAM) be extended to?",
+      "q": "According to a new study, how much more likely did climate change make the 2026–27 El Niño?",
       "options": [
-        "41",
-        "117",
-        "417",
-        "1,000"
+        "2 times",
+        "3.2 times",
+        "6.5 times",
+        "17.8 times"
       ],
-      "a": "417",
-      "why": "The extension mainly covers goods made with iron, steel and aluminium."
+      "a": "6.5 times",
+      "why": "The study also found the event 0.61°C stronger; 3.2 and 17.8 were the low and high ends across individual models."
     }
   ],
   "future": [
