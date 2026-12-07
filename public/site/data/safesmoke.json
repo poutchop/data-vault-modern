@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "suggestion": {
-    "date": "2026-12-06",
-    "part": "Carbon literacy",
-    "title": "Add a 'Three questions before you sign' card: what share reaches me, into whose wallet, and when?",
-    "why": "Benefit sharing is becoming law, but the money often does not reach the cook: Kenya's rules make cookstove projects pay 25%, routed through the national authority to the Climate Change Fund rather than to users. UNHCR's new refugee-and-host cooking programme in Uganda and Rwanda promises benefit sharing but publishes no split. A card that teaches women to ask three simple questions turns SafeSmoke's literacy work into bargaining power they can use with any carbon project, not just this one.",
-    "action": "In the carbon literacy part, add a 7th tool to the list: a picture card (Ga/Fante/Ewe, read aloud as a WhatsApp voice note) with three questions and SafeSmoke's own answers beside them: (1) What share reaches me? 60% of net carbon income. (2) Into whose wallet? My own mobile money, by my logged batches. (3) When, and who checks? After each sale, with open books at the weekly board. Add a small comparison strip: 'Kenya law: 25% to a national fund' vs 'SafeSmoke: 60% to you'. Add one quiz item (Q11 or swap one): 'Name the three questions to ask before signing.' Cite Econews (9 Jan 2026) and New Vision (14 May 2026).",
-    "source": "Econews Kenya (9 Jan 2026); New Vision (14 May 2026)",
-    "url": "https://econews.co.ke/2026/01/09/kenya-enforces-40-benefit-sharing-rule-in-carbon-markets/"
+    "date": "2026-12-07",
+    "part": "Inclusion",
+    "title": "Add a 'Standards-ready consultation calendar' to the 17 weeks: two rounds, one meeting, a month to reply, rules co-signed",
+    "why": "A new UNDP toolkit shows the main carbon standards ask for much the same things: Gold Standard wants at least two consultation rounds, one in-person meeting and a feedback window of at least a month; Verra wants the benefit-sharing plan signed jointly with rights holders before start, a public grievance mechanism and targeted opportunities for women; Article 6.4 adds a no-retaliation rule. SafeSmoke's pilot already promises signed rules, a women's committee and a grievance line, but not on a timeline that proves they meet these tests. Putting them on a dated calendar makes the inclusion strategy auditable and saves a re-run of consultation when credits are pursued.",
+    "action": "In the inclusion section, add a one-page table with weeks 1–17 as rows and columns 'What happens', 'Who must be there', 'Standard it satisfies'. Fill in: Week 1–2 Round 1 open meeting in Ga/Fante/Ewe (renters and commission smokers invited by name; at least half the seats for women) – GS 3.1.3; Weeks 2–6 a 30-day feedback window via WhatsApp voice notes and the grievance line – GS feedback round; Week 6 Round 2 meeting presenting the 60/15/15/10 split with changes made – GS 3.1.3; Week 7 benefit-sharing rules co-signed by the women's committee before any baseline counts – VCS; from Week 1 the grievance line with a written 'no one loses a kiln or payment for complaining' pledge – PACM no-retaliation. Cite UNDP Climate Promise Module 2 Part 1 (2026).",
+    "source": "UNDP Climate Promise, Module 2 Part 1: Stakeholder Engagement (2026)",
+    "url": "https://climatepromise.undp.org/sites/default/files/2026-11/undp-hicm-toolkit-module-2-part-1.pdf"
   },
   "evidence": [
+    {
+      "id": "undp-stakeholder-toolkit-2026-11",
+      "date": "2026-11",
+      "added": "2026-12-07",
+      "part": "Inclusion",
+      "title": "UNDP toolkit sets out what carbon standards demand on consultation, consent, grievances and benefit sharing",
+      "summary": "A new UNDP Climate Promise module (with UN-REDD) compares stakeholder rules across Article 6.4 (PACM), ICVCM, Verra VCS and Gold Standard. Gold Standard asks for at least two consultation rounds, one in-person meeting and a feedback period of at least one month. Verra wants the benefit-sharing plan signed jointly with rights holders before the project starts, plus a public grievance mechanism and targeted chances for women. PACM adds a no-retaliation rule for people who complain. It also notes Article 6.2 deals set no activity-level safeguards of their own.",
+      "use": "Inclusion strategy: map the 17-week pilot's committee meetings, consent and grievance line against these four rulebooks so the signed rules already pass any standard SafeSmoke later chooses.",
+      "source": "UNDP Climate Promise, Module 2 Part 1: Stakeholder Engagement (2026)",
+      "url": "https://climatepromise.undp.org/sites/default/files/2026-11/undp-hicm-toolkit-module-2-part-1.pdf"
+    },
+    {
+      "id": "burn-a64-letter-2026-09",
+      "date": "2026-09-28",
+      "added": "2026-12-07",
+      "part": "Carbon method",
+      "title": "Developer BURN asks the UN Article 6.4 body to rethink its draft clean-cooking rules on buffers, metering and defaults",
+      "summary": "In a letter to the Article 6.4 Supervisory Body, cookstove developer BURN asked it not to approve the draft clean-cooking methodologies as proposed. It estimates a 50% reversal buffer would cut credits per household from 0.39 to 0.23 tCO2e a year. It also objects to metering every device instead of sampling, a 25% Hawthorne-effect default, and collecting audio recordings and national IDs. It flags that stove-use monitoring becomes mandatory from 1 January 2029. It is an interested party, so read it as one side of the debate.",
+      "use": "Carbon method / Sensors: SafeSmoke already meters every kiln and logs batches, so cite this to show its IoT design is ready for strict A6.4 monitoring, and avoid collecting ID or audio beyond what consent covers.",
+      "source": "BURN letter to the A6.4 Supervisory Body (UNFCCC, 28 Sep 2026)",
+      "url": "https://unfccc.int/sites/default/files/resource/260928%20BURN%20Letter%20to%20A6.4%20SB023%20Clean%20Cooking.pdf"
+    },
     {
       "id": "newvision-unhcr-bidibidi-2026-05",
       "date": "2026-05-14",
@@ -427,28 +449,6 @@
       "use": "Opening of your pitch: the money exists, and trust (your measured data) is what unlocks it.",
       "source": "AP via Mongabay",
       "url": "https://news.mongabay.com/short-article/2026/09/carbon-credit-financing-emerges-as-africas-biggest-bet-for-expanding-clean-cooking/"
-    },
-    {
-      "id": "vm0050-v2",
-      "date": "2026-07-09",
-      "added": "2026-11-20",
-      "part": "Carbon method",
-      "title": "Verra's VM0050 draft v2 covers small and micro enterprises",
-      "summary": "The draft version 2.0 (9 July 2026) applies to households, community kitchens, institutions and small and medium-sized enterprises, including micro enterprises. Biomass stoves need at least 25% thermal efficiency, must pass a durability protocol, carry a permanent unique ID, and the project must give incentives to retire the old stove.",
-      "use": "This is the strongest route for fish smokers as micro enterprises. Add 'unique kiln ID', 'efficiency test' and 'retire or retrofit the old Chorkor' to the kiln and sensor parts.",
-      "source": "Verra",
-      "url": "https://verra.org/documents/vm0050-energy-efficiency-and-fuel-switch-measures-in-cooking-devices/"
-    },
-    {
-      "id": "cgap-2026-07",
-      "date": "2026-07-01",
-      "added": "2026-11-20",
-      "part": "Benefit sharing",
-      "title": "Paying carbon income straight to women's mobile money",
-      "summary": "A CGAP Focus Note (July 2026) describes Carboneers' biochar project in Ghana paying carbon revenue into women's own mobile money accounts, which creates time-stamped records of who was paid. It recommends treating payment records as part of MRV, while noting they show participation, not empowerment.",
-      "use": "Part 4: cite this Ghana example for paying the 60% to her own wallet, and add a short survey on how women use the money.",
-      "source": "CGAP",
-      "url": "https://www.cgap.org/research/publication/financial-services-infrastructure-for-womens-empowerment-and-carbon-integrity"
     }
   ]
 }
