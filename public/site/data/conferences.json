@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-07",
  "note": "Research conferences and calls for abstracts that fit SafeSmoke Carbon and Carbon Clarity: clean cooking and stoves, carbon markets and climate finance, fisheries and coastal communities, gender and just transitions. Checked on the official pages; dates can change, so confirm before submitting.",
  "items": [
   {
@@ -33,7 +33,7 @@
    "mode": "Hybrid: in person or virtual. Virtual presenters may present live or send a prerecorded video, so you can present online without a US visa",
    "kind": "Presentations invited",
    "deadline": "2026-12-07",
-   "deadlineNote": "Submissions due 7 December 2026; late submissions are not accepted. Notification by mid-January 2027. Fee-waiver (discounted/free registration) requests by 15 January 2027.",
+   "deadlineNote": "Submissions due 7 December 2026 (today); no extension and late submissions are not accepted. Notification by mid-January 2027. Discounted or free tickets can be requested by 15 January 2027 (registration only, not travel).",
    "fee": "Virtual US$30 (student US$10); in person US$260 early bird / US$295 after 15 Jan (student US$100)",
    "support": "Funding: No travel grants published. Details: discounted or free registration can be requested by 15 January 2027",
    "fit": "⚠️ US visas are currently suspended for South Sudanese passport holders (visa halt April 2025; full entry ban from 1 January 2026). Present VIRTUALLY only: ETHOS allows virtual presenters (live or prerecorded), and virtual registration is just US$30. The main meeting for stove testing and cookstove carbon, with 'Carbon 101' and 'Stoves 101' training on 4 February.",
@@ -42,7 +42,7 @@
    "status": "Open",
    "priority": 1,
    "added": "2026-11-25",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "remindOn": "2026-12-05"
   },
   {
@@ -64,7 +64,7 @@
    "status": "Open",
    "priority": 2,
    "added": "2026-11-25",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "eaere-2027",
@@ -76,16 +76,16 @@
    "mode": "In person",
    "kind": "Call for papers",
    "deadline": "2027-01-31",
-   "deadlineNote": "Papers, science-policy-business and thematic session proposals by 31 January 2027. Participation grant applications by 10 February 2027.",
+   "deadlineNote": "Papers, science-policy-business and thematic session proposals by 31 January 2027. Participation grant applications by 10 February 2027. Venue: Cantoblanco Campus, Universidad Autónoma de Madrid. Registration fees not yet published.",
    "fee": "Not stated on the page",
-   "support": "Funding: Partial. Details: participation grants of €1,000 for residents of low- and middle-income countries (€500 for European residents), for paper presenters; apply by 10 February 2027",
+   "support": "Funding: Partial. Details: participation grants (apply by 10 February 2027) for paper presenters, priority to PhD students and those within 2 years of PhD: €1,000 for residents of low- and middle-income economies. Grants cover the registration fee first and are conditional on visa approval.",
    "fit": "Top environmental economics meeting. Needs a full paper, so it suits your Ghana carbon market research once written up.",
    "angle": "Ghana's Article 6 carbon market: who benefits? (from your research report)",
    "link": "https://eaere-conferences.org/index.php?p=314",
    "status": "Open",
    "priority": 2,
    "added": "2026-11-25",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "ser-2027",
@@ -97,7 +97,7 @@
    "mode": "In person only",
    "kind": "Call for abstracts",
    "deadline": "2027-01-29",
-   "deadlineNote": "Abstracts (talks, lightning talks, posters) were due to open 3 December 2026 and are due 29 January 2027. Symposium proposals have closed. In person only: virtual presenters are not allowed. The event listing on SER's site says 31 Aug–4 Sep; confirm dates on ser2027.org.",
+   "deadlineNote": "Abstracts (talks, lightning talks, posters) and workshops due 29 January 2027; the abstract call was due to open 3 December 2026 but no submission link is visible yet. In person only: virtual presenters are not allowed. The official site gives both 30 Aug–3 Sep and 31 Aug–4 Sep 2027; confirm before booking. No travel support or fee waivers.",
    "fee": "Not yet published; early bird from 14 January 2027",
    "support": "Funding: None. Details: SER2027 says it cannot provide travel or accommodation assistance, registration subsidies or waivers",
    "fit": "Fits the mangrove side of SafeSmoke: fish smokers burn mangrove wood (Keta), and your community fund can pay for replanting. Has a finance and socioeconomic impact series.",
@@ -107,7 +107,7 @@
    "remindOn": "2026-12-03",
    "priority": 3,
    "added": "2026-11-25",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "ecas-2027",
@@ -116,10 +116,10 @@
    "start": "2027-06-30",
    "end": "2027-07-03",
    "city": "Lisbon, Portugal",
-   "mode": "In person (face-to-face event)",
+   "mode": "In person only: 'a fully face-to-face conference'; online attendance is not offered",
    "kind": "Call for papers (into panels)",
    "deadline": "2027-01-04",
-   "deadlineNote": "Call for papers open 26 Oct 2026 to 4 January 2027, 23:59 Lisbon time. Submit through each accepted panel's online form (not by email). Waiver and funding call 15 Jan–1 Mar 2027; early-bird registration 1 Feb–1 Mar 2027.",
+   "deadlineNote": "Call for papers open until 4 January 2027, 23:59 Lisbon time; no extension. Submit through each accepted panel's online form. Fee-waiver call opens late January/early February 2027 (limited funds, no travel grants). Early-bird registration 1 Feb–1 Mar 2027.",
    "fee": "Not stated",
    "support": "Funding: Partial support may be available. Details: call for waivers and funding 15 January–1 March 2027",
    "fit": "Large African studies meeting with panels on environment, gender and livelihoods. Look for a panel on climate, fisheries or carbon.",
@@ -129,7 +129,7 @@
    "remindOn": "2026-12-20",
    "priority": 1,
    "added": "2026-11-25",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "i4c-2027",
@@ -141,17 +141,17 @@
    "mode": "In person",
    "kind": "Attend and network",
    "deadline": null,
-   "deadlineNote": "Registration details to come on the official site.",
+   "deadlineNote": "No official World Bank / Innovate4Climate page for a 2027 edition could be found (7 Dec 2026); the 26–28 May Berlin dates come from a third-party listing only. Treat as unconfirmed.",
    "fee": "Not stated",
    "support": "Funding: Not fully funded as far as stated: no support published yet. Details: Not stated",
    "fit": "The World Bank's flagship meeting on carbon pricing and carbon markets: buyers, developers and governments, including Article 6 deals.",
    "angle": "Networking: meet buyers and developers for a pilot of SafeSmoke credits.",
    "link": "https://netzerocompare.com/events/innovate4climate-2027",
-   "status": "Upcoming",
+   "status": "Check",
    "remindOn": "2027-02-01",
    "priority": 3,
    "added": "2026-11-25",
-   "checked": "2026-11-25"
+   "checked": "2026-12-07"
   },
   {
    "id": "isee-2027",
@@ -214,7 +214,7 @@
    "status": "Check",
    "priority": 2,
    "added": "2026-11-26",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "csae-2027",
@@ -268,16 +268,16 @@
    "mode": "Hybrid (in person and online)",
    "kind": "Call for abstracts",
    "deadline": "2027-01-12",
-   "deadlineNote": "Abstracts by 12 January 2027, 13:00 CET (€50 processing charge per abstract). Roland Schlich travel support closed 1 December 2026. You can choose to present on-site or virtually. EDI participation support (EGU members) by 5 February 2027; invitation letters by 8 March 2027.",
-   "fee": "€50 abstract processing charge; registration extra. Virtual registration waivers for scientists in low- and lower-middle-income countries and for students",
+   "deadlineNote": "Abstracts by 12 January 2027, 13:00 CET (emergency abstracts via conveners until 15 January, €95). First author needs 2027 EGU membership. You choose on-site or virtual presentation. Roland Schlich travel support closed 1 December 2026. EDI participation support by 5 February 2027. Invitation-letter request page: egu27.eu/attendance/letter-of-invitation.html.",
+   "fee": "€50 abstract charge. Virtual registration (early bird to 1 Mar 2027): non-member €380, PhD non-member €190, BSc/MSc students free; free virtual registration for scientists permanently affiliated in low- and lower-middle-income countries (Ghana qualifies). On site: non-member €715, PhD non-member €465.",
    "support": "Funding: Not fully funded. Partial support you can apply for. Details: Financial support and waivers (check the EGU27 page)",
    "fit": "Huge hybrid meeting with an online option. The energy-access and climate-risk session matches clean fish-smoking energy and measured savings.",
    "angle": "Measuring energy access at the kiln: sensor evidence of fuel savings in Ghana's fish smoking.",
-   "link": "https://meetingorganizer.copernicus.org/EGU27/session/60039",
+   "link": "https://www.egu27.eu/authors/how-to-submit.html",
    "status": "Open",
    "priority": 2,
    "added": "2026-11-27",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "remindOn": "2027-01-05"
   },
   {
@@ -365,7 +365,7 @@
    "remindOn": "2026-12-14",
    "priority": 2,
    "added": "2026-11-27",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "biee-2027",
@@ -399,7 +399,7 @@
    "mode": "Hybrid",
    "kind": "Call for papers (into panels)",
    "deadline": "2027-01-07",
-   "deadlineNote": "Call for papers open until 7 January 2027 (papers go into accepted panels). DSA funding call 25 January–25 February 2027; results 11 March. Early-bird registration dates TBC.",
+   "deadlineNote": "Call for papers open until 7 January 2027 (papers go into accepted panels). DSA funding call 25 January–25 February 2027; results 11 March. Early-bird registration dates TBC. The conference is hybrid (attend in person or remotely), but the call page does not say whether papers can be presented remotely.",
    "fee": "Not stated; reduced rates usually for Global South participants",
    "support": "Funding: Very limited. Details: DSA call for funding 25 Jan–25 Feb 2027",
    "fit": "UK: South Sudanese passport holders need a UK Standard Visitor visa (apply online, biometrics at the visa centre in Accra). Apply as soon as you're accepted. Hybrid, so you can present online without a visa. The UK's main development conference, co-hosted by IDS, with very strong interest in inclusion, displacement and just transitions. Excellent fit for the challenge themes.",
@@ -409,7 +409,7 @@
    "remindOn": "2026-12-28",
    "priority": 1,
    "added": "2026-11-27",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "caacc-2027",
@@ -464,17 +464,17 @@
    "mode": "In person, plus an online day on 21 May 2027",
    "kind": "Call for papers (expected)",
    "deadline": "2027-02-12",
-   "deadlineNote": "Submission deadline 12 February 2027 via the 2027 submission portal. An online day of meetings runs on 21 May 2027. Presenters need CEA membership.",
+   "deadlineNote": "Dates confirmed (28–29 May 2027, online day 21 May, EMBRACE day 27 May). The 12 February 2027 deadline could not be re-confirmed: on 7 Dec 2026 economics.ca's submission pages still showed the 2026 call. Check the portal in January. Presenters need CEA membership.",
    "fee": "CEA membership plus registration (student rates available)",
    "support": "Funding: Not fully funded as far as stated: no support published yet. Details: Not stated",
    "fit": "Canada: you need a Canadian visitor visa (apply online with IRCC, biometrics at the VFS centre in Accra). Processing can take months, so apply as soon as you're accepted. Large economics meeting with environment, resource and development sessions; the CREEA environmental economists also take part.",
    "angle": "Do carbon payments reach women? Mobile-money benefit sharing in Ghana's clean-cooking projects.",
    "link": "https://www.economics.ca/annual-meeting",
-   "status": "Upcoming",
+   "status": "Check",
    "remindOn": "2027-01-15",
    "priority": 3,
    "added": "2026-11-27",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "congress-casid-2027",
@@ -518,7 +518,7 @@
    "remindOn": "2027-06-15",
    "priority": 3,
    "added": "2026-11-27",
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   {
    "id": "iaffe-2027",
@@ -540,7 +540,7 @@
    "remindOn": "2027-01-18",
    "priority": 3,
    "added": "2026-11-27",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "setac-africa-2027",
@@ -561,7 +561,7 @@
    "status": "Open",
    "priority": 1,
    "added": "2026-12-03",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "uu-migration-2027",
@@ -582,7 +582,7 @@
    "status": "Open",
    "priority": 2,
    "added": "2026-12-03",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "esg-uppsala-2027",
@@ -603,7 +603,7 @@
    "status": "Upcoming",
    "priority": 2,
    "added": "2026-12-03",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "eafe-2027",
@@ -624,7 +624,94 @@
    "status": "Upcoming",
    "priority": 3,
    "added": "2026-12-03",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "ecmn27-accra-2027",
+   "name": "ECMN27: 5th Conference of the Environmental & Climate Mobilities Network",
+   "organiser": "Environmental & Climate Mobilities Network, hosted by the University of Ghana (Regional Institute for Population Studies)",
+   "start": "2027-07-14",
+   "end": "2027-07-17",
+   "city": "University of Ghana, Legon, Accra",
+   "mode": "In person in Accra (online option not yet stated)",
+   "kind": "Call for papers",
+   "deadline": null,
+   "deadlineNote": "Call for papers not yet published: the network says it 'will be announced here, on LinkedIn and via our member mailing list'. Theme also to be announced. Join the mailing list on the site.",
+   "fee": "Not yet published",
+   "support": "Funding: None published yet. Details: no visa needed, as it is held in Accra where you live.",
+   "fit": "Right at home: a leading research network on climate mobility and displacement, meeting at UG Legon with no travel or visa barrier. Directly matches SafeSmoke's women-first benefit sharing for displaced and host communities, and a good place to meet UG/RIPS researchers and potential supervisors' networks.",
+   "angle": "Cleaner kilns in host and displaced fish-processing communities: who benefits from carbon revenue, and does a women-first sharing rule reduce tension between displaced and host processors?",
+   "link": "https://www.climatemobilities.network/conferences/",
+   "status": "Upcoming",
+   "remindOn": "2027-01-15",
+   "priority": 1,
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "iaee-europe-madrid-2027",
+   "name": "20th IAEE European Conference (International Association for Energy Economics)",
+   "organiser": "IAEE, hosted by Universidad Pontificia Comillas",
+   "start": "2027-06-22",
+   "end": "2027-06-25",
+   "city": "Madrid, Spain (Universidad Pontificia Comillas)",
+   "mode": "In person (no online option stated)",
+   "kind": "Call for abstracts",
+   "deadline": "2027-01-25",
+   "deadlineNote": "Abstract submission opened 1 November 2026; deadline 25 January 2027. Notification 8 March 2027; presenter and early-bird registration by 19 April 2027. PhD Day for PhD candidates and early-career researchers 26–27 June. The page header says 23–26 June while the programme says 22–25 June; confirm. Schengen visa needed: ask for an invitation letter soon after acceptance.",
+   "fee": "Not stated on the conference page (see madrid.iaee.org)",
+   "support": "Funding: Unclear. Details: a 'Student Sponsorship Fund' is linked but no details are published; invitation letters not stated.",
+   "fit": "The main European meeting for energy economists, with an early-career PhD Day. A strong venue for the measured fuel-saving and cost-benefit side of SafeSmoke and for carbon pricing and market-design work on Ghana's carbon market.",
+   "angle": "Fuelwood savings and household returns from improved fish-smoking kilns in Ghana: sensor data and carbon-credit revenue scenarios.",
+   "link": "https://iaee.org/events/madrid2027",
+   "status": "Open",
+   "remindOn": "2027-01-15",
+   "priority": 2,
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "eee-tallinn-2027",
+   "name": "EEE 2027: Energy Evaluation Europe Conference",
+   "organiser": "Energy Evaluation Europe, hosted by TalTech",
+   "start": "2027-10-06",
+   "end": "2027-10-08",
+   "city": "Tallinn, Estonia (TalTech)",
+   "mode": "In person (online option not stated)",
+   "kind": "Call for papers",
+   "deadline": "2026-12-16",
+   "deadlineNote": "Extended deadline 16 December 2026 for papers, extended abstracts, panels and posters. Schengen visa needed.",
+   "fee": "Not listed; presenters, panelists and moderators must pay the conference fees",
+   "support": "Funding: None. Details: no reduced fees or travel support mentioned.",
+   "fit": "Evaluation-focused meeting (measured savings, energy poverty, evaluation methods, digitalisation). Fits SafeSmoke's IoT measurement of wood saved, which is the evidence base for any carbon claim. Tight deadline and no fee support, so lower priority.",
+   "angle": "Measuring, not modelling: IoT monitoring of fuelwood savings from fish-smoking kilns as an evaluation method for carbon crediting.",
+   "link": "https://energy-evaluation.org/eee-conference-2027/",
+   "status": "Open",
+   "priority": 3,
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "littoral-2027",
+   "name": "LITTORAL 2027 'Inclusive Coasts': 18th EUCC International Conference",
+   "organiser": "University of Greenwich with the Coastal and Marine Union (EUCC)",
+   "start": "2027-09-07",
+   "end": "2027-09-09",
+   "city": "Maritime Greenwich campus, London, UK",
+   "mode": "In person (online option not stated)",
+   "kind": "Call for abstracts",
+   "deadline": null,
+   "deadlineNote": "Call for presentations, posters, panels and workshops opens December 2026 and closes March 2027; exact date 'to be announced soon'. Delegate registration expected January–July 2027. UK visitor visa needed.",
+   "fee": "Not yet listed ('Earlybird ticket available soon')",
+   "support": "Funding: None mentioned. Details: no bursaries listed yet.",
+   "fit": "Coastal conference with themes on coastal justice, 'equity, migration, wellbeing', participatory research and blue growth. Fits SafeSmoke's coastal women fish processors and displaced/host community angle, and the UK is a preferred venue.",
+   "angle": "Inclusive coasts in practice: women fish smokers, cleaner kilns and fair sharing of carbon benefits in Ghana's coastal communities.",
+   "link": "https://www.eucc.net/littoral27",
+   "status": "Upcoming",
+   "remindOn": "2027-01-15",
+   "priority": 3,
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
   }
  ]
 }
