@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "headline": "Barrow wins a third term in The Gambia, Eisenkot races Israel's coalition deadline, the Fed is expected to raise rates again on Wednesday, and the IEA says the Hormuz energy shock is speeding up the switch to electricity.",
+  "updated": "2026-12-08",
+  "headline": "Eisenkot tells Herzog he has a government ready to replace Netanyahu, Nigeria declares itself Ebola-free, Tesla and SpaceX drop their merger, and November became the first month ever measured at 2C above pre-industrial levels.",
   "sections": [
     {
       "id": "world",
@@ -8,20 +8,21 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Eisenkot moves to declare he can form Israel's government",
-          "summary": "With his mandate running out on Sunday, Gadi Eisenkot was expected to tell President Herzog he can form a government, possibly starting with a 47-seat core and continuing talks with the ultra-Orthodox UTJ party after the swearing-in. UTJ says key issues, including a military conscription bill, are still unresolved, while Naftali Bennett has ruled out backing a minority government that relies on the Arab-led Joint List.",
+          "title": "Eisenkot says he has formed Israel's next government",
+          "summary": "Less than three hours before his mandate ran out on Sunday, Gadi Eisenkot told President Herzog he has formed an emergency government, a minority coalition of about 47 lawmakers expected to rely on outside support from Arab-led parties. The Knesset now has seven days to hold a confidence vote; Likud called it a coalition dependent on 'supporters of terrorism' and Netanyahu vowed to fight it.",
           "source": "Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog-december-06-2026/",
+          "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/",
           "date": "2026-12-06",
-          "videoQuery": "Eisenkot form government Herzog deadline"
+          "videoQuery": "Eisenkot forms government Herzog Netanyahu"
         },
         {
-          "title": "Zelensky makes surprise UK visit before Crimea Platform summit",
-          "summary": "Ukraine's president arrived in Britain unannounced on 6 December, promising 'important joint decisions' with London but giving no details. The trip comes ahead of a Crimea Platform parliamentary summit in London on 7 December, and after the UK announced a £10 billion support package for Ukraine in 2027.",
-          "source": "Kyiv Independent",
-          "url": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london",
-          "date": "2026-12-06",
-          "videoQuery": "Zelensky UK visit Crimea Platform London"
+          "title": "Senegalese march for easier EU visas after deadly shipwreck",
+          "summary": "Hundreds protested in Dakar on Sunday after a boat that left Bargny sank off Mauritania; local authorities say 224 of 395 people aboard are believed dead, while AP-based reports put the missing at over 100. Protesters object to a $90 non-refundable Schengen fee and rising refusal rates; the EU says it is stepping up action against smuggling networks and links visas to cooperation on returns.",
+          "source": "GBC Ghana",
+          "url": "https://www.gbcghanaonline.com/africa/senegal-protesters/2026/",
+          "date": "2026-12-07",
+          "why": "Migration and visa access are a live issue for West Africans applying to study or work abroad.",
+          "videoQuery": "Senegal protest EU visas Mauritania shipwreck"
         }
       ]
     },
@@ -31,21 +32,30 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "IEA: the Hormuz crisis is speeding up electrification",
-          "summary": "The IEA's World Energy Outlook 2026 calls the Hormuz crisis the largest energy shock in history and says global energy CO2 emissions may have peaked in 2025, though the world is still heading for at least 2.4°C of warming by 2100. It also expects cooling demand to overtake heating in 2026 and renewables to become the biggest energy source in the early 2040s.",
-          "source": "Carbon Brief",
-          "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+          "title": "November was the first month on record at 2C above pre-industrial",
+          "summary": "Preliminary Copernicus data put November 2026 about 2.05C above the 1850-1900 average, beating the previous monthly record by 0.27C, with a very strong El Niño adding heat. Scientists stress one month does not mean the Paris 2C limit, which is measured over decades, has been breached.",
+          "source": "The Nation (Thailand), citing Copernicus",
+          "url": "https://www.nationthailand.com/sustaination/40074248",
           "date": "2026-12-04",
-          "why": "Expensive imported fuel strengthens the business case for efficient ovens and electric or solar heat in Ghana.",
-          "videoQuery": "IEA World Energy Outlook 2026 Birol"
+          "videoQuery": "November 2026 2C warming record Copernicus"
         },
         {
-          "title": "About 80 countries back an electricity target COP31 didn't adopt",
-          "summary": "COP31 did not agree a goal of getting 35% of energy from electricity by 2035, but IEA chief Fatih Birol says around 80 countries have signed up voluntarily. If met, global electrification could reach about 33% by 2035, and the IEA says importers could save $400 billion a year.",
-          "source": "Carbon Brief",
-          "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-          "date": "2026-12-04",
-          "videoQuery": "35 by 35 electrification pledge COP31"
+          "title": "EU agrees to widen its carbon border levy to 417 more products",
+          "summary": "EU negotiators provisionally agreed to extend CBAM from 1 January 2028 to 417 lightly processed goods made from iron, steel and aluminium, with tougher enforcement. The Council and Parliament still need to formally adopt it.",
+          "source": "Fix The News, citing Reuters",
+          "url": "https://fixthenews.com/s/eu-expands-carbon-border-levy-to-417-downstream-goods-from-6644a0",
+          "date": "2026-12-01",
+          "why": "Carbon pricing at Europe's border raises the value of credible emissions data for exporters, including in Africa.",
+          "videoQuery": "EU CBAM expansion downstream goods"
+        },
+        {
+          "title": "Ghana set to earn about $68 million from forest carbon credits",
+          "summary": "Ghana became the first African country to receive jurisdictional forest credits under the ART TREES standard: 6.5 million credits, with buyers already committed for 4 million. The Forestry Commission says the money has not yet been received.",
+          "source": "Ghana News Agency",
+          "url": "https://gna.org.gh/2026/11/ghana-set-to-earn-us68-million-from-landmark-forest-carbon-credits-achievement/",
+          "date": "2026-11-24",
+          "why": "A key precedent for how Ghana sells high-integrity credits and shares the benefits.",
+          "videoQuery": "Ghana ART TREES forest carbon credits"
         }
       ]
     },
@@ -55,29 +65,29 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Barrow re-elected for a third term in The Gambia",
-          "summary": "The electoral commission announced on 6 December that President Adama Barrow won about 39% of the vote, ahead of the UDP's Ousainou Darboe on about 34%. Critics note he once promised to serve only two terms; Barrow says the opposition blocked term-limit reforms and that he still supports them.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
-          "date": "2026-12-06",
-          "videoQuery": "Gambia election Barrow third term results"
+          "title": "Nigeria declares itself Ebola-free",
+          "summary": "Health Minister Muhammad Pate declared Nigeria Ebola-free on Monday, 42 days after its only confirmed patient, an imported case, was evacuated to Switzerland. All 62 contacts finished monitoring without a positive test; officials warn imported cases remain a risk while outbreaks continue elsewhere, including in DR Congo.",
+          "source": "Premium Times",
+          "url": "https://www.premiumtimesng.com/health/health-news/930674-nigeria-declares-end-of-ebola-outbreak.html",
+          "date": "2026-12-07",
+          "videoQuery": "Nigeria declared Ebola free"
         },
         {
-          "title": "Mahama: Pwalugu dam work restarts in 2027 with $1 billion",
-          "summary": "Speaking at National Farmers Day in Fiapre, President Mahama said construction on the stalled Pwalugu multi-purpose dam will resume in 2027, with US$1 billion set aside in the 2027 budget. The project is meant to irrigate about 25,000 hectares and generate hydropower.",
-          "source": "Ghana News Agency",
-          "url": "https://gna.org.gh/2026/12/government-to-resume-construction-work-on-pwalugu-dam-project-in-2027/",
-          "date": "2026-12-05",
-          "why": "Big public spending on irrigation and power in the north shows where Ghana's climate and agriculture money is heading.",
-          "videoQuery": "Pwalugu dam Mahama Farmers Day 2026"
+          "title": "Ethiopia moves to an executive presidency",
+          "summary": "Lawmakers approved the first major constitutional changes since 1995, giving the presidency executive powers; Abiy Ahmed is due to be sworn in as president in April 2027 for a six-year term and the changes also partly liberalise land ownership. Abiy says the changes were inevitable after decades of change; critics warn of concentrated power amid armed conflict.",
+          "source": "Al Jazeera / Reuters",
+          "url": "https://www.aljazeera.com/amp/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul",
+          "date": "2026-12-03",
+          "videoQuery": "Ethiopia constitution Abiy president"
         },
         {
-          "title": "Libya frees four Ghanaian community leaders",
-          "summary": "Foreign Minister Samuel Okudzeto Ablakwa said Libya released four leaders of the Ghanaian community without conditions after Ghana appealed. He said 69 other Ghanaians are still held in Libyan detention centres.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/four-ghanaians-released-from-detention-in-libya-after-ghanas-appeal/",
-          "date": "2026-12-06",
-          "videoQuery": "Ablakwa Libya Ghanaians released"
+          "title": "Ghana's probe into bank cyberattacks continues",
+          "summary": "President Mahama ordered a Cyber Security Authority-led task force, including the Bank of Ghana and mobile money operators, to investigate attacks that disrupted banking apps and digital payments, with a preliminary report due within seven days. The government says it will set out further measures once the findings are in.",
+          "source": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/president-mahama-sets-up-task-force-to-probe-cyber-attacks-on-financial-institutions.html",
+          "date": "2026-11-30",
+          "why": "Digital payments and data security matter for any sensor-and-credits business like Carbon Clarity.",
+          "videoQuery": "Ghana banks cyber attack task force"
         }
       ]
     },
@@ -87,21 +97,21 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Fed expected to raise rates again on Wednesday",
-          "summary": "Futures markets price a near-certain quarter-point rise at the Federal Reserve's last meeting of 2026, with core inflation at 3.3% in October; US November inflation data follow on Thursday. Canada's central bank is also widely expected to raise rates the same day.",
-          "source": "Reuters via Business Recorder",
-          "url": "https://www.brecorder.com/news/40452392/wall-street-week-ahead-fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound",
+          "title": "Tesla and SpaceX call off merger talks",
+          "summary": "Tesla told regulators on Monday that special committees of the two Musk companies could not agree terms, including valuation, ending talks on what would have been the largest corporate deal ever. Tesla shares fell more than 10% on the news.",
+          "source": "PBS NewsHour / AP",
+          "url": "https://www.pbs.org/newshour/economy/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms",
           "date": "2026-12-07",
-          "why": "Higher US rates tend to pull money away from African markets and pressure currencies like the cedi.",
-          "videoQuery": "Fed rate decision December 2026 Warsh"
+          "videoQuery": "Tesla SpaceX merger talks ended"
         },
         {
-          "title": "OECD raises world growth forecast but warns buffers are thin",
-          "summary": "The OECD now expects the world economy to grow 3.2% in 2026 and 3.3% in 2027, up from its June forecasts. It warns that a wider Middle East conflict, a sharp repricing of AI companies and high public debt could knock growth down.",
-          "source": "OECD",
-          "url": "https://oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
-          "date": "2026-12-04",
-          "videoQuery": "OECD Economic Outlook December 2026"
+          "title": "Fed widely expected to raise rates on Wednesday",
+          "summary": "Markets expect the US Federal Reserve to lift rates by a quarter point on 9 December because inflation remains above its 2% target, with November inflation data also due this week. Wall Street fell on Monday on AI-stock worries, while oil slid for a third day.",
+          "source": "Saxo",
+          "url": "https://home.saxo/en-hk/content/articles/macro/asia-market-quick-take-08-december-2026-08122026",
+          "date": "2026-12-08",
+          "why": "Higher US rates tend to strengthen the dollar and raise borrowing costs for emerging markets like Ghana.",
+          "videoQuery": "Fed rate hike December 9 2026"
         }
       ]
     },
@@ -111,97 +121,102 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Climate change made this year's El Niño 6.5 times more likely",
-          "summary": "A study in Environmental Research Letters finds human-caused warming made the 2026–27 El Niño 6.5 times more likely and 0.61°C stronger; it is forecast to peak at a record level. One outside expert praised the method as sound, while another urged caution because models and observations disagree on long-term Pacific trends.",
-          "source": "Carbon Brief",
-          "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
-          "date": "2026-12-01",
-          "why": "Strong El Niño years often bring drier, hotter weather to parts of West Africa, affecting harvests and fish catches.",
-          "videoQuery": "El Nino 2026 record climate change study"
+          "title": "Measles deaths hit a record low, but gaps remain",
+          "summary": "WHO estimates about 72,000 measles deaths in 2025, down 91% since 2000, with vaccines saving more than 60 million lives. Africa, with 16% of the world's people, had almost 40% of the deaths, and 29 million children were unvaccinated or under-vaccinated.",
+          "source": "PAHO / WHO",
+          "url": "https://www.paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress",
+          "date": "2026-11-30",
+          "videoQuery": "WHO measles deaths historic low"
         },
         {
-          "title": "Uganda starts Africa's first mRNA Ebola vaccine trial",
-          "summary": "Uganda's Virus Research Institute and Moderna began a first-stage trial of an mRNA vaccine against the Bundibugyo Ebola strain, enrolling 224 volunteers aged 1 to 65. The strain has no approved vaccine, and WHO says an outbreak in Congo has killed more than 5,700 people since May.",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial",
+          "title": "Sinking African cities face rising flood risk",
+          "summary": "A Science Advances study of 20 large African coastal cities finds more than seven million people could be exposed to flooding by 2050 as seas rise and land sinks, with Lagos and Alexandria most at risk. It assumes no new coastal defences.",
+          "source": "Carbon Brief",
+          "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
           "date": "2026-11-27",
-          "videoQuery": "Uganda mRNA Ebola vaccine trial Bundibugyo"
+          "why": "Coastal communities like James Town face the same mix of sea-level rise and subsidence.",
+          "videoQuery": "African coastal cities sinking flood risk study"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Namibia eliminates trachoma",
-      "summary": "WHO has validated Namibia as having eliminated the blinding eye disease trachoma as a public health problem, making it the 12th country in Africa and the 35th worldwide to do so.",
-      "source": "WHO Africa",
-      "url": "https://afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
-      "date": "2026-12-02",
-      "videoQuery": "Namibia eliminates trachoma WHO"
+      "title": "Nigeria contains Ebola with zero spread",
+      "summary": "All 62 contacts of Nigeria's only imported Ebola case were monitored and none fell ill, allowing the country to declare itself Ebola-free.",
+      "source": "Premium Times",
+      "url": "https://www.premiumtimesng.com/health/health-news/930674-nigeria-declares-end-of-ebola-outbreak.html",
+      "date": "2026-12-07"
     },
     {
-      "title": "$40-a-year HIV prevention shot reaches Africa",
-      "summary": "The first generic doses of lenacapavir, a twice-yearly injection that almost fully prevents HIV infection, have arrived in Zambia at about $40 per person per year, with Uganda next. More than 180,000 people in ten African countries have already had at least one dose of the drug.",
-      "source": "Clinton Health Access Initiative",
-      "url": "https://www.clintonhealthaccess.org/news/generic-lenacapavir-set-to-expand-access-to-hiv-prevention-in-zambia/",
-      "date": "2026-11-30",
-      "videoQuery": "generic lenacapavir Zambia arrives"
+      "title": "Four African nations win first UNESCO living-heritage listings",
+      "summary": "Lesotho, Eswatini, South Sudan and Tanzania (with singeli music) gained their first entries on UNESCO's intangible cultural heritage lists, part of 19 African countries recognised this session.",
+      "source": "OkayAfrica",
+      "url": "https://www.okayafrica.com/today-in-africa-december-7-2026-four-african-nations-earn-first-ever-unesco-living-heritage-spots-afro-optimism-surges-back-to-pre-2020-highs/1442665",
+      "date": "2026-12-07"
     },
     {
-      "title": "Four Ghanaians home free after diplomacy",
-      "summary": "Libya released four leaders of the Ghanaian community after a direct appeal from Ghana's foreign minister, who is now pressing for the release of 69 more.",
-      "source": "Citi Newsroom",
-      "url": "https://www.citinewsroom.com/2026/12/four-ghanaians-released-from-detention-in-libya-after-ghanas-appeal/",
-      "date": "2026-12-06"
+      "title": "Young Africans feel more optimistic",
+      "summary": "A survey of 4,901 young people in 16 countries found 51% optimistic or excited, up from 35% in 2024, with Ghana among the most positive about their country's direction.",
+      "source": "OkayAfrica, citing the African Youth Survey",
+      "url": "https://www.okayafrica.com/today-in-africa-december-7-2026-four-african-nations-earn-first-ever-unesco-living-heritage-spots-afro-optimism-surges-back-to-pre-2020-highs/1442665",
+      "date": "2026-12-07"
     },
     {
-      "title": "World coal demand set to peak this year",
-      "summary": "The IEA expects global coal demand to peak in 2026 and renewables to overtake oil, coal, gas and nuclear as the world's largest energy source in the early 2040s.",
-      "source": "Carbon Brief",
-      "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-      "date": "2026-12-04"
+      "title": "Measles deaths fall 91% since 2000",
+      "summary": "Vaccination has driven measles deaths to an estimated 72,000 in 2025, the lowest ever recorded.",
+      "source": "PAHO / WHO",
+      "url": "https://www.paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Electric cars outsell petrol and diesel combined in the EU",
+      "summary": "In October, fully electric car registrations in the EU (279,799) beat petrol and diesel together (210,147) for the first time in a single month.",
+      "source": "Fix The News, citing InsideEVs",
+      "url": "https://fixthenews.com/s/eu-electric-cars-outsell-petrol-and-diesel-combined-for-6f3918",
+      "date": "2026-11-27"
     }
   ],
   "watch": [
-    "The US Federal Reserve decision on Wednesday and US inflation data on Thursday",
-    "Whether Eisenkot's government is approved or he seeks more time",
-    "What the UK and Ukraine announce around the Crimea Platform summit",
-    "The opposition's response to Barrow's win in The Gambia",
-    "How the record El Niño affects West African rainfall and harvests into 2027"
+    "The Knesset confidence vote on Eisenkot's government, due within seven days",
+    "The Fed decision on Wednesday and US November inflation data",
+    "Findings of Ghana's cyberattack task force and any new rules for banks and mobile money",
+    "Payments from Ghana's ART TREES forest credits and how benefits are shared",
+    "How the record El Niño shapes West African weather and harvests into 2027"
   ],
   "quiz": [
     {
-      "q": "About what share of the vote did Adama Barrow win in The Gambia's presidential election?",
+      "q": "How many contacts of Nigeria's only Ebola case were monitored without anyone testing positive?",
       "options": [
-        "29%",
-        "39%",
-        "49%",
-        "53%"
+        "12",
+        "38",
+        "62",
+        "140"
       ],
-      "a": "39%",
-      "why": "Barrow took about 39% to Ousainou Darboe's roughly 34%, winning a third term."
+      "a": "62",
+      "why": "All 62 contacts finished monitoring with no positive test, so Nigeria declared itself Ebola-free after 42 days."
     },
     {
-      "q": "How much has Ghana set aside in the 2027 budget to finish the Pwalugu dam?",
+      "q": "From 2028, the EU plans to extend its carbon border levy (CBAM) to how many downstream iron, steel and aluminium goods?",
       "options": [
-        "US$100 million",
-        "US$500 million",
-        "US$1 billion",
-        "US$2 billion"
+        "57",
+        "117",
+        "417",
+        "1,017"
       ],
-      "a": "US$1 billion",
-      "why": "Mahama announced the figure at National Farmers Day; the dam should irrigate about 25,000 hectares."
+      "a": "417",
+      "why": "The provisional deal adds 417 lightly processed goods from 1 January 2028."
     },
     {
-      "q": "According to a new study, how much more likely did climate change make the 2026–27 El Niño?",
+      "q": "Under which standard did Ghana become the first African country to receive jurisdictional forest carbon credits?",
       "options": [
-        "2 times",
-        "3.2 times",
-        "6.5 times",
-        "17.8 times"
+        "Gold Standard",
+        "Verra VCS",
+        "ART TREES",
+        "Plan Vivo"
       ],
-      "a": "6.5 times",
-      "why": "The study also found the event 0.61°C stronger; 3.2 and 17.8 were the low and high ends across individual models."
+      "a": "ART TREES",
+      "why": "Ghana received 6.5 million ART TREES credits, worth about $68 million."
     }
   ],
   "future": [
