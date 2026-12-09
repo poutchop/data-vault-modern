@@ -1,15 +1,26 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "suggestion": {
-    "date": "2026-12-08",
-    "part": "Sensors and data",
-    "title": "Turn the sensor kit into an 'A6.4-ready monitoring spec': stove use logged like a 2028 monitor, samples sized to 95/10",
-    "why": "In October 2026 the Article 6.4 Supervisory Body adopted A6.4-AMM-005, the replacement for AMS-II.G, which requires stove use monitors from January 2028, plus a sampling tool demanding 95% confidence and ±10% precision. It also set a 20% default reversal-risk deduction that Climate Focus says could cut cookstove credit volumes by 6–60%. SafeSmoke's temperature sensor and connected scale can already meet the monitoring rule, so saying so explicitly turns the pilot's data into evidence a future PACM or VM0050 auditor would accept, rather than a nice-to-have.",
-    "action": "Add a half-page box to the sensors section titled 'A6.4-ready monitoring spec' with three rows: (1) Stove use: the chamber temperature sensor logs every firing with a timestamp and kiln ID, which counts as the stove use monitor A6.4-AMM-005 needs from Jan 2028; (2) Sampling: state the number of baseline and project batches you will weigh per kiln type, and add one line saying the sample will be checked against the A6.4 sampling tool (95% confidence, ±10% precision) at week 8 and topped up if short; (3) Conservative revenue: in the benefit-sharing forecast, apply a 20% reversal-risk deduction before computing the 60/15/15/10 split. Replace any remaining AMS-II.G citation with 'A6.4-AMM-005 (replaces AMS-II.G); Verra VM0050 v2 draft' and cite the Climate Focus SBM 023 summary.",
-    "source": "Climate Focus, SBM 023 meeting summary (16 Oct 2026)",
-    "url": "https://climatefocus.com/sbm-023-summary/"
+    "date": "2026-12-09",
+    "part": "Ghana market",
+    "title": "Add a 'Why SafeSmoke fits Ghana's CMO' box: activity rights where land rights failed, and community literacy the CMO doesn't yet run",
+    "why": "The Carbon Market Office's own mid-2026 report shows women's participation in its rice carbon pilot was low because of land ownership barriers, and its Gender Action Plan is still forthcoming. The same report lists 36 cookstove projects aiming for 5.1 million stoves by 2030, but its training reaches MPs, experts and rice farmers, with no community carbon literacy programme described. Quoting Ghana's regulator on its own gaps makes SafeSmoke's activity rights and literacy toolkit look like the fix, not a nice extra.",
+    "action": "In the Ghana context section, add a three-row box headed 'Why SafeSmoke fits Ghana's Carbon Market Office': (1) Gap: women excluded where land ownership is required (CMO AWD pilot) → SafeSmoke ties carbon income to logged batches (activity rights), so renters and commission smokers qualify without owning land; (2) Gap: no community carbon literacy programme in the CMO's training list → offer the picture cards, Ga/Fante/Ewe drama and 10-question quiz as a ready module the CMO can reuse; (3) Gap: Carbon Market Regulations, 2026 still with the Attorney-General → commit to register the pilot's data on the Ghana Carbon Registry and to align the signed benefit rules with the Regulations once passed. Cite the report with its URL and add one line to the 17-week plan: 'Week 15: share pilot results and the literacy module with the CMO.'",
+    "source": "Carbon Market Office, EPA Ghana / UNDP Ghana, 'Making the Carbon Market Work for All: Ghana's 2025-2026 Progress' (2026)",
+    "url": "https://www.undp.org/ghana/publications/making-carbon-market-work-all-ghanas-2025-2026-progress"
   },
   "evidence": [
+    {
+      "id": "cmo-progress-2026-08",
+      "date": "2026-09-10",
+      "added": "2026-12-09",
+      "part": "Ghana market",
+      "title": "Ghana's Carbon Market Office progress report: 36 cookstove projects, regulations still pending, and women left out where land is required",
+      "summary": "The CMO's 2025 to mid-2026 report (published by UNDP) counts 91 projects in Ghana's pipeline, 51 of them on the Ghana Carbon Registry, and 11 projects authorised for transfer (about 12.7 MtCO2e). Cookstoves dominate: 36 projects aim to distribute 5.1 million stoves by 2030. The draft Carbon Market Regulations, 2026 sit with the Attorney-General, and the Carbon Market Committee was still to be inaugurated in H2 2026. In the rice (AWD) pilot, women's participation was low because of land ownership barriers, and its Gender Action Plan is still forthcoming. Training covers MPs, local experts and rice farmers, but the report describes no community carbon literacy programme.",
+      "use": "Cite in the inclusion section to justify 'activity rights, not land rights' with Ghana's own evidence, and in the Ghana-market section to show SafeSmoke stands out among 36 cookstove projects and is ready for the 2026 Regulations.",
+      "source": "Carbon Market Office, EPA Ghana / UNDP Ghana, 'Making the Carbon Market Work for All: Ghana's 2025-2026 Progress' (Aug/Sep 2026)",
+      "url": "https://www.undp.org/ghana/publications/making-carbon-market-work-all-ghanas-2025-2026-progress"
+    },
     {
       "id": "climatefocus-sbm023-2026-10",
       "date": "2026-10-16",
@@ -427,17 +438,6 @@
       "use": "Your 60% is of 'net' carbon income: define net in one line (which costs may be deducted, with a cap) or show the women's share as a % of gross too, citing this as the model reviewers now expect.",
       "source": "Carbon Market Watch",
       "url": "https://carbonmarketwatch.org/2025/12/03/sierra-leone-carbon-market-project-demonstrates-more-equitable-benefit-sharing-is-possible/"
-    },
-    {
-      "id": "a64-cooking-2026-10",
-      "date": "2026-10-09",
-      "added": "2026-11-20",
-      "part": "Carbon method",
-      "title": "UN Article 6.4 mechanism adopts two clean-cooking methodologies",
-      "summary": "The Supervisory Body adopted its first two clean-cooking methodologies (efficient wood and charcoal stoves, and a wider switch to cleaner cooking) plus a tool for reversal risk. Both are described as household methods.",
-      "use": "Fish smoking is a business use, so ask Ghana's Carbon Market Office whether commercial kilns fit under Article 6.4 or need the VM0050 SME route.",
-      "source": "UNFCCC",
-      "url": "https://unfccc.int/news/clean-cooking-projects-gain-access-to-un-carbon-market"
     },
     {
       "id": "csirfri-2026-09",
