@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08",
-  "headline": "Eisenkot tells Herzog he has a government ready to replace Netanyahu, Nigeria declares itself Ebola-free, Tesla and SpaceX drop their merger, and November became the first month ever measured at 2C above pre-industrial levels.",
+  "updated": "2026-12-09",
+  "headline": "Germany's AfD takes its first state premiership, the Fed is expected to raise rates today, shipping's carbon price slips to 2029, and Barrow wins a third term in The Gambia.",
   "sections": [
     {
       "id": "world",
@@ -8,21 +8,21 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Eisenkot says he has formed Israel's next government",
-          "summary": "Less than three hours before his mandate ran out on Sunday, Gadi Eisenkot told President Herzog he has formed an emergency government, a minority coalition of about 47 lawmakers expected to rely on outside support from Arab-led parties. The Knesset now has seven days to hold a confidence vote; Likud called it a coalition dependent on 'supporters of terrorism' and Netanyahu vowed to fight it.",
-          "source": "Times of Israel",
-          "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/",
-          "date": "2026-12-06",
-          "videoQuery": "Eisenkot forms government Herzog Netanyahu"
+          "title": "Far-right AfD takes power in a German state for the first time",
+          "summary": "Ulrich Siegmund of the AfD was elected premier of Saxony-Anhalt on 8 December, winning 44 of 83 votes in a second-round secret ballot. Chancellor Merz called it a profound turning point but said Germany's institutions can defend themselves, while hundreds protested in Magdeburg.",
+          "source": "Al Jazeera (DPA/AP); JTA",
+          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
+          "date": "2026-12-08",
+          "videoQuery": "AfD Siegmund Saxony-Anhalt premier elected"
         },
         {
-          "title": "Senegalese march for easier EU visas after deadly shipwreck",
-          "summary": "Hundreds protested in Dakar on Sunday after a boat that left Bargny sank off Mauritania; local authorities say 224 of 395 people aboard are believed dead, while AP-based reports put the missing at over 100. Protesters object to a $90 non-refundable Schengen fee and rising refusal rates; the EU says it is stepping up action against smuggling networks and links visas to cooperation on returns.",
-          "source": "GBC Ghana",
-          "url": "https://www.gbcghanaonline.com/africa/senegal-protesters/2026/",
+          "title": "UN asks for $37 billion in aid for 2027",
+          "summary": "The UN's humanitarian office is seeking $37 billion to help 148 million people in 41 countries next year, up $4 billion on 2026. It points to Congo's Ebola outbreak and El Niño droughts as major drivers, while donors covered less than half of this year's appeal.",
+          "source": "Al Jazeera; Africanews",
+          "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino",
           "date": "2026-12-07",
-          "why": "Migration and visa access are a live issue for West Africans applying to study or work abroad.",
-          "videoQuery": "Senegal protest EU visas Mauritania shipwreck"
+          "why": "El Niño drought warnings are rising across Africa, including food-price risks for West African households.",
+          "videoQuery": "UN humanitarian appeal 2027 Tom Fletcher"
         }
       ]
     },
@@ -32,30 +32,21 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "November was the first month on record at 2C above pre-industrial",
-          "summary": "Preliminary Copernicus data put November 2026 about 2.05C above the 1850-1900 average, beating the previous monthly record by 0.27C, with a very strong El Niño adding heat. Scientists stress one month does not mean the Paris 2C limit, which is measured over decades, has been breached.",
-          "source": "The Nation (Thailand), citing Copernicus",
-          "url": "https://www.nationthailand.com/sustaination/40074248",
+          "title": "Global shipping carbon price delayed again",
+          "summary": "Talks at the UN's International Maritime Organization ended on 4 December without agreeing a carbon price for shipping, pushing any scheme to 2029 at the earliest. The US and Saudi Arabia opposed a mandatory levy, the EU and Pacific states backed one, and the industry says it needs regulatory certainty.",
+          "source": "Reuters via Baird Maritime; Carbon Brief",
+          "url": "https://www.bairdmaritime.com/shipping/no-deal-imo-carbon-price-talks-end-in-deadlock-again",
           "date": "2026-12-04",
-          "videoQuery": "November 2026 2C warming record Copernicus"
+          "why": "Shipping was set to become one of the biggest new carbon-pricing systems; the delay shapes demand for credits and green fuels.",
+          "videoQuery": "IMO shipping carbon price talks no deal"
         },
         {
-          "title": "EU agrees to widen its carbon border levy to 417 more products",
-          "summary": "EU negotiators provisionally agreed to extend CBAM from 1 January 2028 to 417 lightly processed goods made from iron, steel and aluminium, with tougher enforcement. The Council and Parliament still need to formally adopt it.",
-          "source": "Fix The News, citing Reuters",
-          "url": "https://fixthenews.com/s/eu-expands-carbon-border-levy-to-417-downstream-goods-from-6644a0",
-          "date": "2026-12-01",
-          "why": "Carbon pricing at Europe's border raises the value of credible emissions data for exporters, including in Africa.",
-          "videoQuery": "EU CBAM expansion downstream goods"
-        },
-        {
-          "title": "Ghana set to earn about $68 million from forest carbon credits",
-          "summary": "Ghana became the first African country to receive jurisdictional forest credits under the ART TREES standard: 6.5 million credits, with buyers already committed for 4 million. The Forestry Commission says the money has not yet been received.",
-          "source": "Ghana News Agency",
-          "url": "https://gna.org.gh/2026/11/ghana-set-to-earn-us68-million-from-landmark-forest-carbon-credits-achievement/",
-          "date": "2026-11-24",
-          "why": "A key precedent for how Ghana sells high-integrity credits and shares the benefits.",
-          "videoQuery": "Ghana ART TREES forest carbon credits"
+          "title": "EU governments close in on softer 2035 car CO2 rules",
+          "summary": "An Irish presidency compromise keeps a 90% cut in new-car emissions by 2035 instead of 100%, with room for cars running only on renewable fuels and extra credit for EU-made EVs. Germany and France pushed for flexibility; Denmark, Sweden, Spain and others warned against weakening the rules, and campaigners called it a mistake.",
+          "source": "Euronews; Bloomberg via Energy Connects",
+          "url": "https://www.euronews.com/2026/12/07/eu-moves-to-water-down-car-emissions-rules-after-franco-german-push",
+          "date": "2026-12-07",
+          "videoQuery": "EU 2035 car emissions compromise"
         }
       ]
     },
@@ -65,29 +56,29 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Nigeria declares itself Ebola-free",
-          "summary": "Health Minister Muhammad Pate declared Nigeria Ebola-free on Monday, 42 days after its only confirmed patient, an imported case, was evacuated to Switzerland. All 62 contacts finished monitoring without a positive test; officials warn imported cases remain a risk while outbreaks continue elsewhere, including in DR Congo.",
-          "source": "Premium Times",
-          "url": "https://www.premiumtimesng.com/health/health-news/930674-nigeria-declares-end-of-ebola-outbreak.html",
+          "title": "Ghana arrests six over cyberattack on banks",
+          "summary": "Communications Minister Samuel Nartey George told Parliament six suspects have been arrested over the recent cyberattack on the banking sector and said the Bank of Ghana was not compromised. The Minority said the update lacked figures on affected customers, banks and losses.",
+          "source": "Ghanaian Times",
+          "url": "https://ghanaiantimes.com.gh/6-arrested-in-connection-with-cyberattack-sam-george/",
+          "date": "2026-12-08",
+          "why": "Digital payments and MRV data both depend on trust in Ghana's financial and data systems.",
+          "videoQuery": "Ghana banks cyberattack arrests Sam George"
+        },
+        {
+          "title": "Barrow wins a third term in The Gambia",
+          "summary": "President Adama Barrow won about 39% of the vote against about 34% for opposition leader Ousainou Darboe, with turnout near 69%. Critics say he broke an earlier two-term pledge; Barrow says he still backs term-limit reform and blames the opposition for blocking it.",
+          "source": "Al Jazeera; Africanews",
+          "url": "https://www.africanews.com/2026/12/07/gambias-adama-barrow-clinches-third-presidential-term/",
           "date": "2026-12-07",
-          "videoQuery": "Nigeria declared Ebola free"
+          "videoQuery": "Gambia election Barrow third term"
         },
         {
-          "title": "Ethiopia moves to an executive presidency",
-          "summary": "Lawmakers approved the first major constitutional changes since 1995, giving the presidency executive powers; Abiy Ahmed is due to be sworn in as president in April 2027 for a six-year term and the changes also partly liberalise land ownership. Abiy says the changes were inevitable after decades of change; critics warn of concentrated power amid armed conflict.",
-          "source": "Al Jazeera / Reuters",
-          "url": "https://www.aljazeera.com/amp/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul",
-          "date": "2026-12-03",
-          "videoQuery": "Ethiopia constitution Abiy president"
-        },
-        {
-          "title": "Ghana's probe into bank cyberattacks continues",
-          "summary": "President Mahama ordered a Cyber Security Authority-led task force, including the Bank of Ghana and mobile money operators, to investigate attacks that disrupted banking apps and digital payments, with a preliminary report due within seven days. The government says it will set out further measures once the findings are in.",
-          "source": "Graphic Online",
-          "url": "https://www.graphic.com.gh/news/general-news/president-mahama-sets-up-task-force-to-probe-cyber-attacks-on-financial-institutions.html",
-          "date": "2026-11-30",
-          "why": "Digital payments and data security matter for any sensor-and-credits business like Carbon Clarity.",
-          "videoQuery": "Ghana banks cyber attack task force"
+          "title": "Deadly attacks in Nigeria's Plateau State",
+          "summary": "Gunmen killed at least 80 people in Barkin Ladi, Plateau State, and a local youth group puts the toll at 98 with over 2,000 homes destroyed. President Tinubu ordered an investigation and a military offensive, while opposition figures and civil-society groups called it a security failure.",
+          "source": "Legit.ng; ThisDay",
+          "url": "https://www.thisdaylive.com/2026/12/07/outrage-over-plateau-carnage-as-youths-report-nearly-100-deaths/",
+          "date": "2026-12-07",
+          "videoQuery": "Plateau State Barkin Ladi attack"
         }
       ]
     },
@@ -97,21 +88,21 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Tesla and SpaceX call off merger talks",
-          "summary": "Tesla told regulators on Monday that special committees of the two Musk companies could not agree terms, including valuation, ending talks on what would have been the largest corporate deal ever. Tesla shares fell more than 10% on the news.",
-          "source": "PBS NewsHour / AP",
-          "url": "https://www.pbs.org/newshour/economy/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms",
-          "date": "2026-12-07",
-          "videoQuery": "Tesla SpaceX merger talks ended"
+          "title": "Fed expected to raise rates today",
+          "summary": "The US Federal Reserve announces its decision on 9 December at 2pm ET, and markets price a quarter-point rise to 4.00–4.25% under Chair Kevin Warsh. Core inflation is at 3.3%, but November jobs fell slightly, which makes the outlook for 2027 contested.",
+          "source": "Unusual Whales; Admiral Markets",
+          "url": "https://unusualwhales.com/news/fed-decision-preview-quarter-point-hike-odds-dot-plot-2026-12-08",
+          "date": "2026-12-08",
+          "why": "Higher US rates strengthen the dollar and raise borrowing costs for projects priced in cedis and dollars.",
+          "videoQuery": "Fed rate decision Warsh December 2026"
         },
         {
-          "title": "Fed widely expected to raise rates on Wednesday",
-          "summary": "Markets expect the US Federal Reserve to lift rates by a quarter point on 9 December because inflation remains above its 2% target, with November inflation data also due this week. Wall Street fell on Monday on AI-stock worries, while oil slid for a third day.",
-          "source": "Saxo",
-          "url": "https://home.saxo/en-hk/content/articles/macro/asia-market-quick-take-08-december-2026-08122026",
+          "title": "US widens chip-smuggling case around Nvidia buyer Megaspeed",
+          "summary": "US prosecutors accused a Chinese businessman of working with Singapore cloud firm Megaspeed to divert servers with Nvidia technology to China. The Justice Department leads a criminal probe into Megaspeed, which Nvidia put on a no-sell list in 2025.",
+          "source": "SCMP; The Standard; CNN",
+          "url": "https://scmp.com/tech/tech-war/article/3374742/us-details-criminal-probe-nvidia-customer-megaspeed-over-potential-chip-diversion",
           "date": "2026-12-08",
-          "why": "Higher US rates tend to strengthen the dollar and raise borrowing costs for emerging markets like Ghana.",
-          "videoQuery": "Fed rate hike December 9 2026"
+          "videoQuery": "Megaspeed Nvidia indictment"
         }
       ]
     },
@@ -121,102 +112,105 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Measles deaths hit a record low, but gaps remain",
-          "summary": "WHO estimates about 72,000 measles deaths in 2025, down 91% since 2000, with vaccines saving more than 60 million lives. Africa, with 16% of the world's people, had almost 40% of the deaths, and 29 million children were unvaccinated or under-vaccinated.",
-          "source": "PAHO / WHO",
-          "url": "https://www.paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress",
-          "date": "2026-11-30",
-          "videoQuery": "WHO measles deaths historic low"
+          "title": "China's Tianwen-2 collects samples from Earth's 'quasi-moon'",
+          "summary": "China's Tianwen-2 probe touched down on the small asteroid Kamo'oalewa on 5 December and collected surface samples, making China the third nation to sample an asteroid. The capsule is due back on Earth in late 2027.",
+          "source": "Space.com; Daily Galaxy",
+          "url": "https://space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
+          "date": "2026-12-05",
+          "videoQuery": "Tianwen-2 Kamo'oalewa sample collection"
         },
         {
-          "title": "Sinking African cities face rising flood risk",
-          "summary": "A Science Advances study of 20 large African coastal cities finds more than seven million people could be exposed to flooding by 2050 as seas rise and land sinks, with Lagos and Alexandria most at risk. It assumes no new coastal defences.",
-          "source": "Carbon Brief",
-          "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
-          "date": "2026-11-27",
-          "why": "Coastal communities like James Town face the same mix of sea-level rise and subsidence.",
-          "videoQuery": "African coastal cities sinking flood risk study"
+          "title": "First vaccine against the Bundibugyo Ebola virus begins trials in Congo",
+          "summary": "Oxford and the Serum Institute of India began testing a vaccine built for the Bundibugyo strain in Bunia, eastern Congo, where the outbreak has killed more than 6,000 people. MSF welcomed the trial but urged affordable pricing.",
+          "source": "AP via PBS; ABC News",
+          "url": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
+          "date": "2026-12-01",
+          "videoQuery": "Bundibugyo Ebola vaccine trial Congo"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Nigeria contains Ebola with zero spread",
-      "summary": "All 62 contacts of Nigeria's only imported Ebola case were monitored and none fell ill, allowing the country to declare itself Ebola-free.",
-      "source": "Premium Times",
-      "url": "https://www.premiumtimesng.com/health/health-news/930674-nigeria-declares-end-of-ebola-outbreak.html",
+      "title": "Germany hits record 65.4% renewable power",
+      "summary": "Wind and solar helped renewables supply 65.4% of the electricity fed into Germany's grid from July to September, a record for that quarter. Wind was the largest single source at 28.3%.",
+      "source": "Clean Energy Wire; OilPrice",
+      "url": "https://www.cleanenergywire.org/news/german-renewable-power-share-hits-third-quarter-high-coal-output-also",
+      "date": "2026-12-04",
+      "videoQuery": "Germany renewable electricity record"
+    },
+    {
+      "title": "New method destroys 'forever chemicals' in water",
+      "summary": "Arizona State researchers used hydrogen-delivering membranes coated with palladium to break down PFAS, removing over 90% of six compounds during a 58-day test. Cost is still a hurdle before wide use.",
+      "source": "ScienceDaily (Arizona State University)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+      "date": "2026-12-07",
+      "videoQuery": "PFAS forever chemicals destroyed palladium"
+    },
+    {
+      "title": "Nigeria starts a cleaner E10 petrol pilot",
+      "summary": "Regulator NMDPRA launched a six-month voluntary trial of petrol blended with 10% ethanol at four NNPC stations in Lagos and Abuja, selling at N1,080 a litre. It aims to cut fuel imports and create demand for farm crops.",
+      "source": "Nairametrics; Legit.ng",
+      "url": "https://nairametrics.com/2026/12/07/nmdpra-rolls-out-10-ethanol-petrol-at-nnpc-stations-to-boost-energy-security/",
+      "date": "2026-12-07",
+      "why": "Biofuel blending is a growing West African market linking farms, fuel and emissions cuts.",
+      "videoQuery": "Nigeria E10 ethanol petrol pilot"
+    },
+    {
+      "title": "$10 million diagnostics centre for Accra's Ridge Hospital",
+      "summary": "KGL Group's US$10 million commitment for a diagnostic and imaging centre at Ridge Hospital, which sees around 800 patients a day, is now being implemented, the Ghana Medical Trust Fund said.",
+      "source": "Citinewsroom",
+      "url": "https://www.citinewsroom.com/2026/12/kgls-us10m-commitment-to-ridge-hospital-offers-model-for-corporate-support-gmtf/",
       "date": "2026-12-07"
     },
     {
-      "title": "Four African nations win first UNESCO living-heritage listings",
-      "summary": "Lesotho, Eswatini, South Sudan and Tanzania (with singeli music) gained their first entries on UNESCO's intangible cultural heritage lists, part of 19 African countries recognised this session.",
-      "source": "OkayAfrica",
-      "url": "https://www.okayafrica.com/today-in-africa-december-7-2026-four-african-nations-earn-first-ever-unesco-living-heritage-spots-afro-optimism-surges-back-to-pre-2020-highs/1442665",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Young Africans feel more optimistic",
-      "summary": "A survey of 4,901 young people in 16 countries found 51% optimistic or excited, up from 35% in 2024, with Ghana among the most positive about their country's direction.",
-      "source": "OkayAfrica, citing the African Youth Survey",
-      "url": "https://www.okayafrica.com/today-in-africa-december-7-2026-four-african-nations-earn-first-ever-unesco-living-heritage-spots-afro-optimism-surges-back-to-pre-2020-highs/1442665",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Measles deaths fall 91% since 2000",
-      "summary": "Vaccination has driven measles deaths to an estimated 72,000 in 2025, the lowest ever recorded.",
-      "source": "PAHO / WHO",
-      "url": "https://www.paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Electric cars outsell petrol and diesel combined in the EU",
-      "summary": "In October, fully electric car registrations in the EU (279,799) beat petrol and diesel together (210,147) for the first time in a single month.",
-      "source": "Fix The News, citing InsideEVs",
-      "url": "https://fixthenews.com/s/eu-electric-cars-outsell-petrol-and-diesel-combined-for-6f3918",
-      "date": "2026-11-27"
+      "title": "A new Ebola vaccine reaches the outbreak zone",
+      "summary": "Volunteers in Bunia, eastern Congo, received the first doses of a vaccine designed specifically for the Bundibugyo virus, a step WHO chief Tedros welcomed.",
+      "source": "AP via ABC News",
+      "url": "https://abcnews.com/International/wireStory/testing-ebola-vaccine-begins-congo-6000-people-died-138562980",
+      "date": "2026-12-01"
     }
   ],
   "watch": [
-    "The Knesset confidence vote on Eisenkot's government, due within seven days",
-    "The Fed decision on Wednesday and US November inflation data",
-    "Findings of Ghana's cyberattack task force and any new rules for banks and mobile money",
-    "Payments from Ghana's ART TREES forest credits and how benefits are shared",
-    "How the record El Niño shapes West African weather and harvests into 2027"
+    "Fed decision and Warsh's guidance on 2027 rates (9 Dec) — and what it means for the dollar and the cedi",
+    "EU climate ministers meet 11 Dec on car CO2 rules and the post-2030 carbon market",
+    "Shipping carbon price: IMO talks resume April 2027",
+    "El Niño drought warnings across Africa and their effect on food prices",
+    "How German politics responds to the first AfD-led state government"
   ],
   "quiz": [
     {
-      "q": "How many contacts of Nigeria's only Ebola case were monitored without anyone testing positive?",
+      "q": "How many votes did Ulrich Siegmund win to become premier of Saxony-Anhalt?",
       "options": [
-        "12",
         "38",
-        "62",
-        "140"
+        "42",
+        "44",
+        "51"
       ],
-      "a": "62",
-      "why": "All 62 contacts finished monitoring with no positive test, so Nigeria declared itself Ebola-free after 42 days."
+      "a": "44",
+      "why": "He won 44 of 83 votes in the second round, two more than the 42 needed."
     },
     {
-      "q": "From 2028, the EU plans to extend its carbon border levy (CBAM) to how many downstream iron, steel and aluminium goods?",
+      "q": "What share of electricity fed into Germany's grid came from renewables in Q3 2026?",
       "options": [
-        "57",
-        "117",
-        "417",
-        "1,017"
+        "52.1%",
+        "61.0%",
+        "65.4%",
+        "72.8%"
       ],
-      "a": "417",
-      "why": "The provisional deal adds 417 lightly processed goods from 1 January 2028."
+      "a": "65.4%",
+      "why": "Destatis data showed a record 65.4%, led by wind at 28.3%."
     },
     {
-      "q": "Under which standard did Ghana become the first African country to receive jurisdictional forest carbon credits?",
+      "q": "After the IMO talks failed, what is the earliest year a global shipping carbon-pricing regime could start?",
       "options": [
-        "Gold Standard",
-        "Verra VCS",
-        "ART TREES",
-        "Plan Vivo"
+        "2027",
+        "2028",
+        "2029",
+        "2035"
       ],
-      "a": "ART TREES",
-      "why": "Ghana received 6.5 million ART TREES credits, worth about $68 million."
+      "a": "2029",
+      "why": "The deadlock pushes any regime to 2029 at the earliest, with a first compliance year of 2030."
     }
   ],
   "future": [
