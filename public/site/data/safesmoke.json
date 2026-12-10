@@ -1,15 +1,26 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "suggestion": {
-    "date": "2026-12-09",
-    "part": "Ghana market",
-    "title": "Add a 'Why SafeSmoke fits Ghana's CMO' box: activity rights where land rights failed, and community literacy the CMO doesn't yet run",
-    "why": "The Carbon Market Office's own mid-2026 report shows women's participation in its rice carbon pilot was low because of land ownership barriers, and its Gender Action Plan is still forthcoming. The same report lists 36 cookstove projects aiming for 5.1 million stoves by 2030, but its training reaches MPs, experts and rice farmers, with no community carbon literacy programme described. Quoting Ghana's regulator on its own gaps makes SafeSmoke's activity rights and literacy toolkit look like the fix, not a nice extra.",
-    "action": "In the Ghana context section, add a three-row box headed 'Why SafeSmoke fits Ghana's Carbon Market Office': (1) Gap: women excluded where land ownership is required (CMO AWD pilot) → SafeSmoke ties carbon income to logged batches (activity rights), so renters and commission smokers qualify without owning land; (2) Gap: no community carbon literacy programme in the CMO's training list → offer the picture cards, Ga/Fante/Ewe drama and 10-question quiz as a ready module the CMO can reuse; (3) Gap: Carbon Market Regulations, 2026 still with the Attorney-General → commit to register the pilot's data on the Ghana Carbon Registry and to align the signed benefit rules with the Regulations once passed. Cite the report with its URL and add one line to the 17-week plan: 'Week 15: share pilot results and the literacy module with the CMO.'",
-    "source": "Carbon Market Office, EPA Ghana / UNDP Ghana, 'Making the Carbon Market Work for All: Ghana's 2025-2026 Progress' (2026)",
-    "url": "https://www.undp.org/ghana/publications/making-carbon-market-work-all-ghanas-2025-2026-progress"
+    "date": "2026-12-10",
+    "part": "Sensors and data",
+    "title": "Turn the IoT sensors into a 'VM0050 v2 monitoring map' so the pilot's data is credit-ready from batch one",
+    "why": "Verra's draft VM0050 v2.0 (July 2026) brings micro enterprises into scope, adds the Hawthorne effect to the calculation, and sets requirements for stove use monitors, kitchen performance tests and controlled cooking tests. It also asks for baseline surveys at 90% confidence and 10% precision and suggests recruiting 150% of the control households needed. SafeSmoke already plans temperature sensors and a connected scale on both new and traditional kilns, so showing they meet these rules turns the sensors from a gadget into the project's main credibility argument.",
+    "action": "Add a half-page table to the Sensors and data section headed 'How SafeSmoke data meets Verra VM0050 v2.0 (draft)', with three columns (VM0050 v2 requirement / SafeSmoke tool / pilot week): (1) Stove use monitor → chamber temperature logger records every batch, start/stop and duration; (2) Kitchen performance test → connected scale logs kg wood per kg fish on every batch, not just a test week; (3) Control group and Hawthorne effect → keep sensors and scales on a set of traditional Chorkor kilns as controls, recruiting 1.5 times the number needed so drop-outs don't break the sample; (4) Controlled cooking test → one side-by-side batch test against the CSIR-FRI oven results; (5) fNRB → note that v2 uses MoFuSS-DS and plan to cite its Ghana coastal value. Then change every AMS-II.G mention to 'VM0050 v2.0 (draft, July 2026; to be finalised and resubmitted to ICVCM)'.",
+    "source": "Verra, 'Consultation: Major Revision to Cookstoves Methodology (VM0050)' (9 July 2026)",
+    "url": "https://verra.org/consultation-major-revision-to-cookstoves-methodology-vm0050/"
   },
   "evidence": [
+    {
+      "id": "verra-vm0050v2-draft-2026-07",
+      "date": "2026-07-09",
+      "added": "2026-12-10",
+      "part": "Carbon method",
+      "title": "Verra's VM0050 v2.0 draft: micro enterprises in scope, Hawthorne effect counted, stove use monitors required by rule",
+      "summary": "Verra put a major revision of its CCP-approved cookstove method (VM0050) out for consultation from 9 July to 10 August 2026; it would become version 2.0 and go back to the ICVCM once final. The draft covers households, institutions and SMEs, with a footnote that this includes micro enterprises. It adds MoFuSS-DS for fNRB (dropping CDM TOOL30), factors the Hawthorne effect into the emission reduction sums, and sets requirements for stove use monitors, kitchen performance tests and controlled cooking tests under the CLEAR approach. Baseline surveys need 90% confidence and 10% precision, and Verra suggests recruiting 150% of the control households needed.",
+      "use": "In the Carbon method section, replace AMS-II.G with 'VM0050 v2.0 (draft, July 2026)' and show that the kiln's temperature sensor and connected scale act as the stove use monitor and KPT data the draft asks for.",
+      "source": "Verra, 'Consultation: Major Revision to Cookstoves Methodology (VM0050)' and Draft Version 2.0 (9 July 2026)",
+      "url": "https://verra.org/consultation-major-revision-to-cookstoves-methodology-vm0050/"
+    },
     {
       "id": "cmo-progress-2026-08",
       "date": "2026-09-10",
@@ -438,17 +449,6 @@
       "use": "Your 60% is of 'net' carbon income: define net in one line (which costs may be deducted, with a cap) or show the women's share as a % of gross too, citing this as the model reviewers now expect.",
       "source": "Carbon Market Watch",
       "url": "https://carbonmarketwatch.org/2025/12/03/sierra-leone-carbon-market-project-demonstrates-more-equitable-benefit-sharing-is-possible/"
-    },
-    {
-      "id": "csirfri-2026-09",
-      "date": "2026-09-11",
-      "added": "2026-11-20",
-      "part": "Kiln",
-      "title": "CSIR-FRI is testing three fish-smoking ovens in six communities",
-      "summary": "CSIR-FRI, with the University of Bergen and the Fisheries Commission, is comparing the Chorkor, a redesigned (2022) Ahotor and a cheap retrofitted Chorkor with a fat tray in Akosombo, Kpong, Ahwiam, Joma, Vodza and Saltpond-Ankaful. PAH results are not yet published.",
-      "use": "Your kiln must beat the cheap retrofit on cost per kg of wood saved. CSIR-FRI (Dr Amy Atter) is a natural design and PAH-testing partner.",
-      "source": "Ghana News Agency",
-      "url": "https://gna.org.gh/2026/09/csir-fri-pilot-tests-safer-fish-smoking-ovens-for-food-safety-climate-resilience/"
     }
   ]
 }
