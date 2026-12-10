@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09",
-  "headline": "Germany's AfD takes its first state premiership, the Fed is expected to raise rates today, shipping's carbon price slips to 2029, and Barrow wins a third term in The Gambia.",
+  "updated": "2026-12-10",
+  "headline": "The Fed raises rates again, Israel's parliament votes on an Eisenkot government, the EU delays its carbon market overhaul, and Ghana's economy grows 6.9%.",
   "sections": [
     {
       "id": "world",
@@ -8,21 +8,21 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Far-right AfD takes power in a German state for the first time",
-          "summary": "Ulrich Siegmund of the AfD was elected premier of Saxony-Anhalt on 8 December, winning 44 of 83 votes in a second-round secret ballot. Chancellor Merz called it a profound turning point but said Germany's institutions can defend themselves, while hundreds protested in Magdeburg.",
-          "source": "Al Jazeera (DPA/AP); JTA",
-          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
-          "date": "2026-12-08",
-          "videoQuery": "AfD Siegmund Saxony-Anhalt premier elected"
+          "title": "Israel's parliament votes today on an Eisenkot-led government",
+          "summary": "Gadi Eisenkot told President Herzog on 6 December that he had formed a government that could end Benjamin Netanyahu's time in office. The Knesset confidence vote, which needs only a simple majority, is set for Thursday; Likud has urged lawmakers to reject the new government.",
+          "source": "Times of Israel / Al Jazeera",
+          "url": "https://www.timesofisrael.com/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/",
+          "date": "2026-12-06",
+          "videoQuery": "Eisenkot government Knesset vote"
         },
         {
-          "title": "UN asks for $37 billion in aid for 2027",
-          "summary": "The UN's humanitarian office is seeking $37 billion to help 148 million people in 41 countries next year, up $4 billion on 2026. It points to Congo's Ebola outbreak and El Niño droughts as major drivers, while donors covered less than half of this year's appeal.",
-          "source": "Al Jazeera; Africanews",
-          "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino",
-          "date": "2026-12-07",
-          "why": "El Niño drought warnings are rising across Africa, including food-price risks for West African households.",
-          "videoQuery": "UN humanitarian appeal 2027 Tom Fletcher"
+          "title": "US Federal Reserve raises rates to 4–4.25%",
+          "summary": "The Fed lifted its key rate by a quarter point on Wednesday, its second rise this year, saying the economy is growing strongly while inflation stays high. Chair Kevin Warsh stressed the Fed's independence after President Trump had called for a big cut.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+          "date": "2026-12-09",
+          "why": "Higher US rates usually make dollar borrowing dearer and can weigh on the cedi and on investor appetite for African projects.",
+          "videoQuery": "Fed raises interest rates December 2026 Warsh"
         }
       ]
     },
@@ -32,21 +32,21 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "Global shipping carbon price delayed again",
-          "summary": "Talks at the UN's International Maritime Organization ended on 4 December without agreeing a carbon price for shipping, pushing any scheme to 2029 at the earliest. The US and Saudi Arabia opposed a mandatory levy, the EU and Pacific states backed one, and the industry says it needs regulatory certainty.",
-          "source": "Reuters via Baird Maritime; Carbon Brief",
-          "url": "https://www.bairdmaritime.com/shipping/no-deal-imo-carbon-price-talks-end-in-deadlock-again",
-          "date": "2026-12-04",
-          "why": "Shipping was set to become one of the biggest new carbon-pricing systems; the delay shapes demand for credits and green fuels.",
-          "videoQuery": "IMO shipping carbon price talks no deal"
+          "title": "EU Parliament postpones vote on carbon market overhaul",
+          "summary": "Parliament leaders pulled this month's vote on changes to the EU Emissions Trading System after the centre-right EPP asked for more time; it is now expected in January or February. Some countries want the new ETS2 for heating and transport delayed beyond 2028, while others want to keep the timetable.",
+          "source": "Briefs Finance (citing Bloomberg)",
+          "url": "https://www.briefs.co/news/european-parliament-postpones-december-vote-after-epp-seeks/",
+          "date": "2026-12-09",
+          "why": "The EU ETS sets the tone for carbon prices worldwide, including demand for credits from projects like yours.",
+          "videoQuery": "EU emissions trading system vote delay"
         },
         {
-          "title": "EU governments close in on softer 2035 car CO2 rules",
-          "summary": "An Irish presidency compromise keeps a 90% cut in new-car emissions by 2035 instead of 100%, with room for cars running only on renewable fuels and extra credit for EU-made EVs. Germany and France pushed for flexibility; Denmark, Sweden, Spain and others warned against weakening the rules, and campaigners called it a mistake.",
-          "source": "Euronews; Bloomberg via Energy Connects",
-          "url": "https://www.euronews.com/2026/12/07/eu-moves-to-water-down-car-emissions-rules-after-franco-german-push",
+          "title": "November was the first month above 2°C of warming",
+          "summary": "Preliminary Copernicus data analysed by scientists put November 2026 at about 2.04–2.05°C above pre-industrial levels, the first month ever over that line and far above the previous November record. A strong El Niño on top of human-caused warming is behind the spike, and the figures are still provisional.",
+          "source": "Down To Earth / Carbon Brief",
+          "url": "https://www.downtoearth.org.in/climate-change/global-temperatures-cross-2c-november-2026-set-to-be-hottest-on-record",
           "date": "2026-12-07",
-          "videoQuery": "EU 2035 car emissions compromise"
+          "videoQuery": "November 2026 2C global temperature Copernicus"
         }
       ]
     },
@@ -56,29 +56,29 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Ghana arrests six over cyberattack on banks",
-          "summary": "Communications Minister Samuel Nartey George told Parliament six suspects have been arrested over the recent cyberattack on the banking sector and said the Bank of Ghana was not compromised. The Minority said the update lacked figures on affected customers, banks and losses.",
-          "source": "Ghanaian Times",
-          "url": "https://ghanaiantimes.com.gh/6-arrested-in-connection-with-cyberattack-sam-george/",
-          "date": "2026-12-08",
-          "why": "Digital payments and MRV data both depend on trust in Ghana's financial and data systems.",
-          "videoQuery": "Ghana banks cyberattack arrests Sam George"
+          "title": "Ghana commits US$67 million to a five-year anti-corruption plan",
+          "summary": "The government launched its National Ethics and Anti-Corruption Action Plan for 2026–2030, with cabinet approving about US$67 million so the plan does not stall for lack of money as the last one did. A 43-member body will oversee it.",
+          "source": "Citi Newsroom",
+          "url": "https://www.citinewsroom.com/2026/12/neacap-govt-commits-us67m-to-five-year-anti-corruption-plan/",
+          "date": "2026-12-09",
+          "why": "Strong governance is something carbon credit buyers check closely when choosing host countries under Article 6.",
+          "videoQuery": "Ghana National Ethics and Anti-Corruption Action Plan"
         },
         {
-          "title": "Barrow wins a third term in The Gambia",
-          "summary": "President Adama Barrow won about 39% of the vote against about 34% for opposition leader Ousainou Darboe, with turnout near 69%. Critics say he broke an earlier two-term pledge; Barrow says he still backs term-limit reform and blames the opposition for blocking it.",
-          "source": "Al Jazeera; Africanews",
-          "url": "https://www.africanews.com/2026/12/07/gambias-adama-barrow-clinches-third-presidential-term/",
-          "date": "2026-12-07",
-          "videoQuery": "Gambia election Barrow third term"
+          "title": "FAO chief warns Ghana is losing farmland to buildings",
+          "summary": "Speaking in Accra, FAO Director-General Qu Dongyu urged better planning, suggesting compact rural settlements that share facilities. Agriculture Minister Eric Opoku pointed to the Feed Ghana Programme and a 2026–2029 investment plan.",
+          "source": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/ghana-risks-losing-farmlands-to-buildings-fao-chief-warns.html",
+          "date": "2026-12-09",
+          "videoQuery": "FAO Qu Dongyu Accra Ghana"
         },
         {
-          "title": "Deadly attacks in Nigeria's Plateau State",
-          "summary": "Gunmen killed at least 80 people in Barkin Ladi, Plateau State, and a local youth group puts the toll at 98 with over 2,000 homes destroyed. President Tinubu ordered an investigation and a military offensive, while opposition figures and civil-society groups called it a security failure.",
-          "source": "Legit.ng; ThisDay",
-          "url": "https://www.thisdaylive.com/2026/12/07/outrage-over-plateau-carnage-as-youths-report-nearly-100-deaths/",
-          "date": "2026-12-07",
-          "videoQuery": "Plateau State Barkin Ladi attack"
+          "title": "Eight arrested for illegal mining in Ghana's first forest reserve",
+          "summary": "Forestry Commission officers arrested eight people at a 2.1-hectare mining pit in the Pra Anum Forest Reserve in the Eastern Region and destroyed pumps and fuel tanks. The suspects, who had no permit, were granted bail by a court in Juaso.",
+          "source": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/eight-arrested-over-illegal-mining-in-pra-anum-forest-reserve.html",
+          "date": "2026-12-09",
+          "videoQuery": "galamsey forest reserve Ghana arrests"
         }
       ]
     },
@@ -88,21 +88,21 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Fed expected to raise rates today",
-          "summary": "The US Federal Reserve announces its decision on 9 December at 2pm ET, and markets price a quarter-point rise to 4.00–4.25% under Chair Kevin Warsh. Core inflation is at 3.3%, but November jobs fell slightly, which makes the outlook for 2027 contested.",
-          "source": "Unusual Whales; Admiral Markets",
-          "url": "https://unusualwhales.com/news/fed-decision-preview-quarter-point-hike-odds-dot-plot-2026-12-08",
-          "date": "2026-12-08",
-          "why": "Higher US rates strengthen the dollar and raise borrowing costs for projects priced in cedis and dollars.",
-          "videoQuery": "Fed rate decision Warsh December 2026"
+          "title": "Ghana's economy grew 6.9% in the third quarter",
+          "summary": "The Ghana Statistical Service said GDP grew 6.9% in July–September, up from 5.3% a year earlier, led by services at 9% and industry at 5.7%. Agriculture slowed to 3.8%, and fishing shrank by 17.5%.",
+          "source": "Graphic Online / Rio Times",
+          "url": "https://www.graphic.com.gh/news/general-news/ghanas-economy-grows-6-9-in-q3-2026.html",
+          "date": "2026-12-09",
+          "why": "The sharp fall in fishing affects the fish-processing women Carbon Clarity works with; it's worth tracking in your pitch and impact data.",
+          "videoQuery": "Ghana GDP third quarter 2026"
         },
         {
-          "title": "US widens chip-smuggling case around Nvidia buyer Megaspeed",
-          "summary": "US prosecutors accused a Chinese businessman of working with Singapore cloud firm Megaspeed to divert servers with Nvidia technology to China. The Justice Department leads a criminal probe into Megaspeed, which Nvidia put on a no-sell list in 2025.",
-          "source": "SCMP; The Standard; CNN",
-          "url": "https://scmp.com/tech/tech-war/article/3374742/us-details-criminal-probe-nvidia-customer-megaspeed-over-potential-chip-diversion",
-          "date": "2026-12-08",
-          "videoQuery": "Megaspeed Nvidia indictment"
+          "title": "Nvidia's quarterly filing held up by control weaknesses",
+          "summary": "Nvidia delayed its quarterly report after finding material weaknesses in its financial controls, linked to a board investigation into CEO Jensen Huang. The company says earlier results were not misstated; its extended deadline was 9 December.",
+          "source": "StockAnalysis / Stocktwits",
+          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses",
+          "date": "2026-12-04",
+          "videoQuery": "Nvidia delayed 10-Q material weakness"
         }
       ]
     },
@@ -112,105 +112,102 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "China's Tianwen-2 collects samples from Earth's 'quasi-moon'",
-          "summary": "China's Tianwen-2 probe touched down on the small asteroid Kamo'oalewa on 5 December and collected surface samples, making China the third nation to sample an asteroid. The capsule is due back on Earth in late 2027.",
-          "source": "Space.com; Daily Galaxy",
-          "url": "https://space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
-          "date": "2026-12-05",
-          "videoQuery": "Tianwen-2 Kamo'oalewa sample collection"
+          "title": "Nipah virus kills two in India's Telangana state",
+          "summary": "Two people died of Nipah virus in Jagtial district, making Telangana the third Indian state to report human cases. Officials halted palm toddy sales, a suspected route for the bat-borne virus, and set up committees for contact tracing.",
+          "source": "Ummid / Al Jazeera",
+          "url": "https://ummid.com/news/2026/12/7/telangana-reports-two-nipah-virus-deaths.html",
+          "date": "2026-12-07",
+          "videoQuery": "Nipah virus Telangana"
         },
         {
-          "title": "First vaccine against the Bundibugyo Ebola virus begins trials in Congo",
-          "summary": "Oxford and the Serum Institute of India began testing a vaccine built for the Bundibugyo strain in Bunia, eastern Congo, where the outbreak has killed more than 6,000 people. MSF welcomed the trial but urged affordable pricing.",
-          "source": "AP via PBS; ABC News",
-          "url": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
-          "date": "2026-12-01",
-          "videoQuery": "Bundibugyo Ebola vaccine trial Congo"
+          "title": "Sound waves help explain why the solar wind is so hot",
+          "summary": "A Harvard-Smithsonian team combined eclipse observations with Parker Solar Probe and Solar Orbiter data and found sound waves give the solar wind energy near the Sun, while other waves heat it further out. It helps answer a puzzle that is about 50 years old.",
+          "source": "ScienceDaily (Center for Astrophysics)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+          "date": "2026-12-08",
+          "videoQuery": "solar wind heating mystery sound waves"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Germany hits record 65.4% renewable power",
-      "summary": "Wind and solar helped renewables supply 65.4% of the electricity fed into Germany's grid from July to September, a record for that quarter. Wind was the largest single source at 28.3%.",
-      "source": "Clean Energy Wire; OilPrice",
-      "url": "https://www.cleanenergywire.org/news/german-renewable-power-share-hits-third-quarter-high-coal-output-also",
-      "date": "2026-12-04",
-      "videoQuery": "Germany renewable electricity record"
+      "title": "New oxygen plant for Tamale Teaching Hospital",
+      "summary": "The Ghana Medical Trust Fund (Mahama Cares) broke ground on a fully funded oxygen plant expected to more than double the hospital's production, with handover planned for March 2027.",
+      "source": "Citi Newsroom",
+      "url": "https://www.citinewsroom.com/2026/12/gmtf-to-build-new-oxygen-plant-at-tamale-teaching-hospital/",
+      "date": "2026-12-09"
     },
     {
-      "title": "New method destroys 'forever chemicals' in water",
-      "summary": "Arizona State researchers used hydrogen-delivering membranes coated with palladium to break down PFAS, removing over 90% of six compounds during a 58-day test. Cost is still a hurdle before wide use.",
-      "source": "ScienceDaily (Arizona State University)",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-      "date": "2026-12-07",
-      "videoQuery": "PFAS forever chemicals destroyed palladium"
+      "title": "Zambia approves its first clean cooking credits for aviation",
+      "summary": "Zambia gave BURN its first authorisation letter allowing clean cookstove credits to be used under CORSIA, the airline carbon scheme. BURN has distributed about 67,000 stoves in Zambia.",
+      "source": "Carbon Herald",
+      "url": "https://carbonherald.com/burn-secures-zambias-first-corsia-authorization-for-clean-cooking-credits/",
+      "date": "2026-11-04",
+      "why": "This is a direct model for how Ghana could authorise clean fish-smoking credits."
     },
     {
-      "title": "Nigeria starts a cleaner E10 petrol pilot",
-      "summary": "Regulator NMDPRA launched a six-month voluntary trial of petrol blended with 10% ethanol at four NNPC stations in Lagos and Abuja, selling at N1,080 a litre. It aims to cut fuel imports and create demand for farm crops.",
-      "source": "Nairametrics; Legit.ng",
-      "url": "https://nairametrics.com/2026/12/07/nmdpra-rolls-out-10-ethanol-petrol-at-nnpc-stations-to-boost-energy-security/",
-      "date": "2026-12-07",
-      "why": "Biofuel blending is a growing West African market linking farms, fuel and emissions cuts.",
-      "videoQuery": "Nigeria E10 ethanol petrol pilot"
+      "title": "Ghana's economy keeps speeding up",
+      "summary": "Third-quarter growth of 6.9% is well above Ghana's 2014–2025 average of 4.6%, according to official figures.",
+      "source": "Graphic Online",
+      "url": "https://www.graphic.com.gh/news/general-news/ghanas-economy-grows-6-9-in-q3-2026.html",
+      "date": "2026-12-09"
     },
     {
-      "title": "$10 million diagnostics centre for Accra's Ridge Hospital",
-      "summary": "KGL Group's US$10 million commitment for a diagnostic and imaging centre at Ridge Hospital, which sees around 800 patients a day, is now being implemented, the Ghana Medical Trust Fund said.",
-      "source": "Citinewsroom",
-      "url": "https://www.citinewsroom.com/2026/12/kgls-us10m-commitment-to-ridge-hospital-offers-model-for-corporate-support-gmtf/",
-      "date": "2026-12-07"
+      "title": "A 'forgotten' snake from 1965 is a new species",
+      "summary": "Scientists found that a garter snake collected in Mexico's cloud forests in 1965 is a species new to science, and then found six more living ones in the wild.",
+      "source": "ScienceDaily (University of Illinois)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+      "date": "2026-12-09"
     },
     {
-      "title": "A new Ebola vaccine reaches the outbreak zone",
-      "summary": "Volunteers in Bunia, eastern Congo, received the first doses of a vaccine designed specifically for the Bundibugyo virus, a step WHO chief Tedros welcomed.",
-      "source": "AP via ABC News",
-      "url": "https://abcnews.com/International/wireStory/testing-ebola-vaccine-begins-congo-6000-people-died-138562980",
-      "date": "2026-12-01"
+      "title": "Gaia releases its biggest map of the Milky Way",
+      "summary": "The European Space Agency published Gaia's fourth data release, covering about two billion objects measured over five and a half years.",
+      "source": "Next Horizon (citing ESA and Reuters)",
+      "url": "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-2-2026.html",
+      "date": "2026-12-02"
     }
   ],
   "watch": [
-    "Fed decision and Warsh's guidance on 2027 rates (9 Dec) — and what it means for the dollar and the cedi",
-    "EU climate ministers meet 11 Dec on car CO2 rules and the post-2030 carbon market",
-    "Shipping carbon price: IMO talks resume April 2027",
-    "El Niño drought warnings across Africa and their effect on food prices",
-    "How German politics responds to the first AfD-led state government"
+    "Will higher US interest rates push up borrowing costs and pressure the cedi?",
+    "EU carbon market reform and ETS2 timing, now slipping to early 2027",
+    "More African countries issuing authorisations for clean cooking credits",
+    "Ghana's falling fish catch and what it means for coastal processors",
+    "Record heat from El Niño expected to peak into early 2027"
   ],
   "quiz": [
     {
-      "q": "How many votes did Ulrich Siegmund win to become premier of Saxony-Anhalt?",
+      "q": "What range did the US Federal Reserve set for its key rate on 9 December 2026?",
       "options": [
-        "38",
-        "42",
-        "44",
-        "51"
+        "3.5%–3.75%",
+        "3.75%–4%",
+        "4%–4.25%",
+        "4.5%–4.75%"
       ],
-      "a": "44",
-      "why": "He won 44 of 83 votes in the second round, two more than the 42 needed."
+      "a": "4%–4.25%",
+      "why": "It raised rates by a quarter point to 4%–4.25%, its second rise of 2026."
     },
     {
-      "q": "What share of electricity fed into Germany's grid came from renewables in Q3 2026?",
+      "q": "How much did Ghana's fishing sub-sector change in Q3 2026?",
       "options": [
-        "52.1%",
-        "61.0%",
-        "65.4%",
-        "72.8%"
+        "Grew 9%",
+        "Grew 3.8%",
+        "Shrank 5.7%",
+        "Shrank 17.5%"
       ],
-      "a": "65.4%",
-      "why": "Destatis data showed a record 65.4%, led by wind at 28.3%."
+      "a": "Shrank 17.5%",
+      "why": "GSS data show fishing contracted 17.5% even as overall GDP grew 6.9%."
     },
     {
-      "q": "After the IMO talks failed, what is the earliest year a global shipping carbon-pricing regime could start?",
+      "q": "Which scheme can now use BURN's Zambian clean cooking credits?",
       "options": [
-        "2027",
-        "2028",
-        "2029",
-        "2035"
+        "EU ETS",
+        "CORSIA",
+        "California cap-and-trade",
+        "China ETS"
       ],
-      "a": "2029",
-      "why": "The deadlock pushes any regime to 2029 at the earliest, with a first compliance year of 2030."
+      "a": "CORSIA",
+      "why": "Zambia issued its first CORSIA authorisation letter for BURN's credits."
     }
   ],
   "future": [
