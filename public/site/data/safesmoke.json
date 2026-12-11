@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "suggestion": {
-    "date": "2026-12-10",
-    "part": "Sensors and data",
-    "title": "Turn the IoT sensors into a 'VM0050 v2 monitoring map' so the pilot's data is credit-ready from batch one",
-    "why": "Verra's draft VM0050 v2.0 (July 2026) brings micro enterprises into scope, adds the Hawthorne effect to the calculation, and sets requirements for stove use monitors, kitchen performance tests and controlled cooking tests. It also asks for baseline surveys at 90% confidence and 10% precision and suggests recruiting 150% of the control households needed. SafeSmoke already plans temperature sensors and a connected scale on both new and traditional kilns, so showing they meet these rules turns the sensors from a gadget into the project's main credibility argument.",
-    "action": "Add a half-page table to the Sensors and data section headed 'How SafeSmoke data meets Verra VM0050 v2.0 (draft)', with three columns (VM0050 v2 requirement / SafeSmoke tool / pilot week): (1) Stove use monitor → chamber temperature logger records every batch, start/stop and duration; (2) Kitchen performance test → connected scale logs kg wood per kg fish on every batch, not just a test week; (3) Control group and Hawthorne effect → keep sensors and scales on a set of traditional Chorkor kilns as controls, recruiting 1.5 times the number needed so drop-outs don't break the sample; (4) Controlled cooking test → one side-by-side batch test against the CSIR-FRI oven results; (5) fNRB → note that v2 uses MoFuSS-DS and plan to cite its Ghana coastal value. Then change every AMS-II.G mention to 'VM0050 v2.0 (draft, July 2026; to be finalised and resubmitted to ICVCM)'.",
-    "source": "Verra, 'Consultation: Major Revision to Cookstoves Methodology (VM0050)' (9 July 2026)",
-    "url": "https://verra.org/consultation-major-revision-to-cookstoves-methodology-vm0050/"
+    "date": "2026-12-11",
+    "part": "Kiln",
+    "title": "Add a 'Kiln without the upfront cost' box: the women's group owns the kilns, each woman pays per logged batch, and the pilot tests the price premium",
+    "why": "Cost, not interest, is what keeps women off improved ovens: the Ahotor oven sold for about GHS 10,000 while fishmongers reported earning under GHS 100 a day, and a May 2026 Volta report says many women cannot meet the upfront cost of ovens, trays or labour. The same report notes improved-oven fish often fetch higher prices, and a 2026 Frontiers review puts the carcinogen cut from improved kilns and clean fuels at 50 to 85%. Showing how a woman gets a SafeSmoke kiln without paying upfront, and how better fish pays her back, answers the first question any funder or committee will ask.",
+    "action": "In the Kiln section, add a half-page box titled 'Kiln without the upfront cost' with four lines: (1) Ownership: kilns are held by the women's committee and kept up by the 15% maintenance fund, so no woman buys one; (2) Access: any processor, including renters and commission smokers, books a batch slot and pays a small per-batch fee logged by the connected scale (leave the fee blank, to be set by the committee in week 2); (3) Payback test: in weeks 10–12 sell matched batches of SafeSmoke and Chorkor fish at the same market and record price per kg and buyer feedback on colour and taste; (4) Health proof: send one sample from each kiln for PAH4 testing in week 17, citing the 50–85% range as the expected benefit. Add both sources under the box.",
+    "source": "MyJoyOnline, 'A coastal fishmonger's honest view on climate change…' (5 May 2026); Ndebia & Kamsu, Frontiers in Oncology (30 Apr 2026)",
+    "url": "https://www.myjoyonline.com/a-coastal-fishmongers-honest-view-on-climate-change-and-the-search-for-sustainable-alternatives/"
   },
   "evidence": [
+    {
+      "id": "joy-volta-fishmonger-2026-05",
+      "date": "2026-05-05",
+      "added": "2026-12-11",
+      "part": "Kiln",
+      "title": "Volta coast fishmonger: firewood is scarce and dear, improved ovens sell better fish, but women can't pay upfront",
+      "summary": "A MyJoyOnline feature (with CDKN Ghana and the University of Ghana climate centre, funded by CLARE R4I) follows a Volta Region fishmonger. Firewood for smoking is described as dwindling and expensive, and kiln smoke is tied to heart disease, lung cancer, cataracts, anaemia and miscarriage for women and children. Women's cooperatives promote Chorkor and FASO ovens, which cut smoke and wood use, and fish from improved ovens often fetch higher prices. The main barrier is cash: many women cannot cover the upfront cost of building ovens, trays or labour. No prices or incomes are given; it is journalism, not a measured study.",
+      "use": "Kiln and Benefit sharing sections: cite it next to the Ahotor price-to-income gap to justify kilns owned by the women's group and paid per logged batch, plus a pilot price test on SafeSmoke fish.",
+      "source": "Seth Nyasorgbo, MyJoyOnline Features with CDKN Ghana and UG-CCCSS, 5 May 2026",
+      "url": "https://www.myjoyonline.com/a-coastal-fishmongers-honest-view-on-climate-change-and-the-search-for-sustainable-alternatives/"
+    },
+    {
+      "id": "frontonc-africa-exposome-2026-04",
+      "date": "2026-04-30",
+      "added": "2026-12-11",
+      "part": "Health and food safety",
+      "title": "Frontiers in Oncology review: smoked fish is a priority cancer-exposure target in Africa; improved kilns and clean fuels cut carcinogens",
+      "summary": "A 2026 review by Ndebia and Kamsu (Walter Sisulu University) maps how traditional smoking, grilling and dirty fuels such as tyres, waste plastic and used motor oil load African meat and fish with PAHs and other carcinogens. It names traditionally smoked fish as a priority for national sampling, and reports that clean fuels and improved kilns can cut cancer-causing contaminants by 50 to 85%. It is a review drawing on other studies, so the range is the authors' synthesis, not a new measurement; Ghana-specific figures in the paper should be checked against the full text before quoting.",
+      "use": "Health and food safety section: cite the 50–85% range as the expected size of the PAH benefit, and the 'priority sampling target' point to justify lab-testing SafeSmoke fish against EU limits in week 17.",
+      "source": "Ndebia EJ & Kamsu GT, Frontiers in Oncology 16:1749287 (30 Apr 2026)",
+      "url": "https://doi.org/10.3389/fonc.2026.1749287"
+    },
     {
       "id": "verra-vm0050v2-draft-2026-07",
       "date": "2026-07-09",
@@ -427,28 +449,6 @@
       "use": "Use in Displacement and Inclusion as the critique you answer head-on: show that SafeSmoke pays each woman directly by logged batch, uses measured (not assumed) wood savings, and obtains consent the woman can explain back.",
       "source": "Beuret, Fitzmaurice & Harvie, University of Essex repository (accepted manuscript, Race & Class)",
       "url": "https://repository.essex.ac.uk/42323/1/Beuret%20Fitzmaurice%20%20Harvie%20Carbon%20credits%20revised%205%20Nov%202025.pdf"
-    },
-    {
-      "id": "unhcr-energy-2025",
-      "date": "2026-05-01",
-      "added": "2026-11-21",
-      "part": "Displacement",
-      "title": "UNHCR energy report: carbon pilots for refugee and host households, and a refugee-host revenue rule",
-      "summary": "UNHCR's Annual Report 2025 on Sustainable Energy (released May 2026) says its Refugee Environmental Protection Fund began pilots in 2025 in Bidibidi and Kyangwali (Uganda) and Kigeme (Rwanda), aiming at clean cooking for about 90,000 refugee and host households and an estimated USD 95 million in carbon revenue. A planned solar mini-grid in Pakistan gives 35% of its power free to refugee-run shops, bills host shops below the grid tariff, and is run by a Power Committee of refugee, host and private-sector members.",
-      "use": "Cite in the Displacement and Inclusion sections as UN precedent for a written refugee/newcomer-host split and a mixed committee; it backs your host and newcomer community fund and guaranteed seats.",
-      "source": "UNHCR",
-      "url": "https://www.unhcr.org/sites/default/files/2026-05/2025-annual-report-on-sustainable-energy.pdf"
-    },
-    {
-      "id": "cmw-sierraleone-2025-12",
-      "date": "2025-12-03",
-      "added": "2026-11-21",
-      "part": "Benefit sharing",
-      "title": "Sierra Leone mangrove project gives 200+ communities 40% of gross carbon revenue",
-      "summary": "Carbon Market Watch reports a benefit-sharing deal between Africa Conservation Initiative and more than 200 communities in Sittia Chiefdom: communities get 40% of gross revenue and co-run a joint company that manages the money. It argues shares of gross revenue beat profit-based shares, which push risk onto communities and invite creative accounting, and notes Article 6.2 sets no benefit-sharing rules.",
-      "use": "Your 60% is of 'net' carbon income: define net in one line (which costs may be deducted, with a cap) or show the women's share as a % of gross too, citing this as the model reviewers now expect.",
-      "source": "Carbon Market Watch",
-      "url": "https://carbonmarketwatch.org/2025/12/03/sierra-leone-carbon-market-project-demonstrates-more-equitable-benefit-sharing-is-possible/"
     }
   ]
 }
