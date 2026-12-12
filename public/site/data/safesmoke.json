@@ -1,15 +1,48 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "suggestion": {
-    "date": "2026-12-11",
-    "part": "Kiln",
-    "title": "Add a 'Kiln without the upfront cost' box: the women's group owns the kilns, each woman pays per logged batch, and the pilot tests the price premium",
-    "why": "Cost, not interest, is what keeps women off improved ovens: the Ahotor oven sold for about GHS 10,000 while fishmongers reported earning under GHS 100 a day, and a May 2026 Volta report says many women cannot meet the upfront cost of ovens, trays or labour. The same report notes improved-oven fish often fetch higher prices, and a 2026 Frontiers review puts the carcinogen cut from improved kilns and clean fuels at 50 to 85%. Showing how a woman gets a SafeSmoke kiln without paying upfront, and how better fish pays her back, answers the first question any funder or committee will ask.",
-    "action": "In the Kiln section, add a half-page box titled 'Kiln without the upfront cost' with four lines: (1) Ownership: kilns are held by the women's committee and kept up by the 15% maintenance fund, so no woman buys one; (2) Access: any processor, including renters and commission smokers, books a batch slot and pays a small per-batch fee logged by the connected scale (leave the fee blank, to be set by the committee in week 2); (3) Payback test: in weeks 10–12 sell matched batches of SafeSmoke and Chorkor fish at the same market and record price per kg and buyer feedback on colour and taste; (4) Health proof: send one sample from each kiln for PAH4 testing in week 17, citing the 50–85% range as the expected benefit. Add both sources under the box.",
-    "source": "MyJoyOnline, 'A coastal fishmonger's honest view on climate change…' (5 May 2026); Ndebia & Kamsu, Frontiers in Oncology (30 Apr 2026)",
-    "url": "https://www.myjoyonline.com/a-coastal-fishmongers-honest-view-on-climate-change-and-the-search-for-sustainable-alternatives/"
+    "date": "2026-12-12",
+    "part": "Displacement",
+    "title": "Write the 'Host and newcomer fund rule': one page that says who sits on the 10% community fund committee and how newcomers get their share",
+    "why": "The REP Fund, the largest carbon facility for refugee and host communities, expects clean cooking for tens of thousands of households yet publishes no rule on how revenue is split between hosts and refugees. UNHCR's own 2025 energy report shows a working alternative in Pakistan: a written cross-subsidy (35% of power free to refugee-run shops, 65% billed to host shops) with a mixed refugee–host committee deciding how surplus is reinvested. A written rule like this answers the challenge's fair-access and transparency asks directly for erosion-displaced smokers from Fuveme and Keta and for migrant processors.",
+    "action": "Under part (5) Inclusion, add a one-page 'Host and newcomer fund rule' with five lines: (1) Committee: seats for host-community smokers, newcomer smokers (erosion-displaced, migrant, renters, commission smokers) and one chief's or assembly nominee, with women in the majority; (2) Split: a stated minimum share of the 10% community fund goes to projects newcomers name, with the figure left blank for the committee to vote in week 3; (3) Eligibility: any woman with logged batches, whatever her landholding or hometown (activity rights, not land rights); (4) Open books: the fund ledger read aloud at the monthly meeting and posted as a WhatsApp voice note; (5) Appeals: disputes go to the independent grievance line. Cite the UNHCR 2025 report's Pakistan Power Committee as precedent and the REP Fund/AIMS page as the gap SafeSmoke fills.",
+    "source": "UNHCR, Annual Report 2025 on Sustainable Energy (2026); UNHCR Blog, REP Fund and WFP AIMS at COP31 (17 Nov 2026)",
+    "url": "https://www.unhcr.org/sites/default/files/2026-05/2025-annual-report-on-sustainable-energy.pdf"
   },
   "evidence": [
+    {
+      "id": "unhcr-energy-ar-2025",
+      "date": "2026-05",
+      "added": "2026-12-12",
+      "part": "Displacement",
+      "title": "UNHCR Annual Report 2025 on Sustainable Energy",
+      "summary": "UNHCR's review of its 2019–2025 energy strategy. Clean cooking use worsened in a third of reporting countries in 2025, and 15% of surveyed households spent cash aid on firewood. The REP Fund pilots in Bidibidi, Kyangwali and Kigeme aim at about 90,000 refugee and host households and an estimated USD 95 million in lifetime carbon revenue, but the report gives no revenue split. A Pakistan solar minigrid shows a written host–refugee rule: 35% of power free to refugee-run shops, 65% billed to host shops, surplus to community projects, overseen by a mixed refugee–host Power Committee.",
+      "use": "In the host and newcomer community fund section, cite the Pakistan Power Committee as a working precedent for a written host–newcomer split overseen by a mixed committee, and the REP Fund's missing split as the gap SafeSmoke fills.",
+      "source": "UNHCR, Annual Report 2025 on Sustainable Energy (2026)",
+      "url": "https://www.unhcr.org/sites/default/files/2026-05/2025-annual-report-on-sustainable-energy.pdf"
+    },
+    {
+      "id": "unhcr-wfp-aims-cop31-2026-11",
+      "date": "2026-11-17",
+      "added": "2026-12-12",
+      "part": "Displacement",
+      "title": "UNHCR REP Fund and WFP AIMS partner at COP31 on climate-finance evidence in displacement settings",
+      "summary": "A five-year UNHCR–WFP partnership links the REP Fund, billed as the first large carbon-finance facility for refugee and host communities, with WFP's satellite monitoring to verify land and water outcomes. The first phase in Uganda and Rwanda expects clean cooking for more than 50,000 households and about 7,000 hectares restored. The page promises participation for refugees and hosts but names no sharing formula, women's role or grievance route.",
+      "use": "In the umbrella-programme and MRV pitch, note that the biggest displacement carbon fund is investing in independent verification but publishes no benefit split, so SafeSmoke's 60/15/15/10 rule plus sensor logs offers what it lacks.",
+      "source": "UNHCR Blog (17 Nov 2026)",
+      "url": "https://www.unhcr.org/blogs/unhcr-rep-fund-and-wfp-aims-partner-at-cop31-to-strengthen-evidence-for-climate-finance-in-displacement-settings/"
+    },
+    {
+      "id": "gna-csirfri-pilot-2026-09",
+      "date": "2026-09-11",
+      "added": "2026-12-12",
+      "part": "Kiln",
+      "title": "CSIR-FRI pilot tests safer fish smoking ovens for food safety and climate resilience",
+      "summary": "GNA reports a CSIR-FRI and University of Bergen study, funded by the Research Council of Norway, comparing the traditional Chorkor, a modified Ahotor and a Chorkor retrofitted with a fat-collecting tray across six communities (Akosombo, Kpong, Ahwiam, Joma, Vodza, Saltpond-Ankaful). Researchers say original Ahotor ovens were expensive and hard to operate, so uptake stayed low, and that evidence is still needed on how far the ovens cut PAHs. The article gives no measured figures yet.",
+      "use": "In the Kiln section, cite this as the live Ghana comparison SafeSmoke's kiln should be tested against, and offer CSIR-FRI the pilot's batch logs and PAH samples as a matched fourth design.",
+      "source": "Ghana News Agency (11 Sep 2026)",
+      "url": "https://gna.org.gh/2026/09/csir-fri-pilot-tests-safer-fish-smoking-ovens-for-food-safety-climate-resilience/"
+    },
     {
       "id": "joy-volta-fishmonger-2026-05",
       "date": "2026-05-05",
@@ -416,39 +449,6 @@
       "use": "Benefit-sharing section: cite as proof that 'upfront plus results' finance already works in Ghana's Article 6 market, and model SafeSmoke's pre-finance on milestone release (kilns built, baseline measured, batches logged).",
       "source": "World Bank feature 'Cooking up Change' (5 Dec 2025); Standard Chartered (24 Sep 2026)",
       "url": "https://www.worldbank.org/en/news/feature/2025/12/05/cooking-up-change-how-financial-innovation-can-help-transform-lives"
-    },
-    {
-      "id": "gna-amcen-2026-11",
-      "date": "2026-11-16",
-      "added": "2026-11-22",
-      "part": "Ghana market",
-      "title": "Ghana offers Africa its Article 6 playbook after transferring 34,705 cookstove ITMOs",
-      "summary": "At the AMCEN meeting beside COP31 (Antalya), Environment Minister Dr Zanetor Agyeman-Rawlings said Ghana is the first African country to complete authorisation, issuance, transfer and reporting of ITMOs under Article 6, transferring 34,705 ITMOs to Switzerland from a rural cookstove project. She offered to lead an AMCEN-African Group of Negotiators peer-learning programme on registries, project approval and accounting; Ghana already hosted Rwanda, Uganda, Sierra Leone and Mozambique in 2025.",
-      "use": "Cite in 'Ghana market' and in your 'one umbrella programme across Africa' idea: Ghana is positioning itself as the Article 6 teacher for the continent, so SafeSmoke can pitch its rules and literacy kit as a Ghana-made template to share through that peer-learning channel.",
-      "source": "Ghana News Agency",
-      "url": "https://gna.org.gh/2026/11/ghana-offers-carbon-market-roadmap-to-african-countries/"
-    },
-    {
-      "id": "undp-liberia-coldroom-2026-03",
-      "date": "2026-03-13",
-      "added": "2026-11-22",
-      "part": "Innovation",
-      "title": "Liberia: 28-tonne solar cold room for a women fish processors' association",
-      "summary": "UNDP Liberia and the government commissioned a 28-metric-ton solar-powered prefab cold storage room in Robertsport on 12 March 2026 for the Robertsport City Women Association, certified by UNDP engineers and the fisheries authority NaFAA. It is community-owned and meant to cut post-harvest losses from spoilage; the release gives no loss figures.",
-      "use": "Cite under the spoilage problem as a West African precedent for a women-owned add-on; list solar cold storage as a phase-2 option the 10% community fund could co-finance for bumper seasons.",
-      "source": "UNDP Liberia",
-      "url": "https://www.undp.org/liberia/press-releases/prefab-solar-facility-sparks-hope-women-fisherfolks-robertsport"
-    },
-    {
-      "id": "essex-repfund-critique-2025",
-      "date": "2025-11-05",
-      "added": "2026-11-22",
-      "part": "Displacement",
-      "title": "Academic critique: refugee carbon projects risk weak consent and little cash for refugees",
-      "summary": "Beuret, Fitzmaurice and Harvie (accepted in Race & Class) examine UNHCR's REP Fund pilots (Bidibidi, Kyangwali, Kigeme; about 90,000 households to get eco-stoves and fuels). By their own estimate the credits would cover only about 14% of current funding for the roughly 388,000 people at the pilot sites. They argue refugees' labour and stove use are the main input while only a small share of money reaches them, that many participants do not fully understand the carbon rights they sign over, and that cookstove credits may be overstated.",
-      "use": "Use in Displacement and Inclusion as the critique you answer head-on: show that SafeSmoke pays each woman directly by logged batch, uses measured (not assumed) wood savings, and obtains consent the woman can explain back.",
-      "source": "Beuret, Fitzmaurice & Harvie, University of Essex repository (accepted manuscript, Race & Class)",
-      "url": "https://repository.essex.ac.uk/42323/1/Beuret%20Fitzmaurice%20%20Harvie%20Carbon%20credits%20revised%205%20Nov%202025.pdf"
     }
   ]
 }
