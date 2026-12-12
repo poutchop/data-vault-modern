@@ -1,297 +1,325 @@
 {
- "updated": "2026-12-11",
- "headline": "Eisenkot replaces Netanyahu in Israel, Trump says the China trade truce will be extended, the Met Office expects 2027 to be the hottest year on record, and Mahama visits Burkina Faso.",
- "sections": [
-  {
-   "id": "world",
-   "title": "World",
-   "icon": "🌐",
-   "items": [
+  "updated": "2026-12-12",
+  "headline": "EU ministers fail to agree an overhaul of Europe's carbon market, November becomes the first month above 2°C of warming, the Fed's rate rise rattles markets, and Dangote unveils a $68 billion Africa plan.",
+  "sections": [
     {
-     "title": "Eisenkot replaces Netanyahu as Israel's prime minister",
-     "summary": "The Knesset approved Gadi Eisenkot's government by 58 votes to 50 on 10 December, ending Benjamin Netanyahu's 19 years in power. The coalition governs without a 61-seat majority, relying on the Arab party Ra'am while the Joint List abstained; Netanyahu said he would fight to return.",
-     "source": "Al Jazeera / JNS",
-     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-     "date": "2026-12-10",
-     "videoQuery": "Eisenkot sworn in prime minister Knesset vote"
+      "id": "world",
+      "title": "World",
+      "icon": "🌐",
+      "items": [
+        {
+          "title": "Canada creates its own foreign spy service",
+          "summary": "Prime Minister Mark Carney revealed that Canada has quietly set up a full foreign intelligence service, run for now under the CSIS Act, with legislation on its mandate planned for the new year. The budget sets aside $6 billion over 10 years from 2027-28 to expand CSIS; Carney said all of Canada's rivals already have such agencies.",
+          "source": "The Canadian Press via CP24",
+          "url": "https://www.cp24.com/news/canada/2026/12/10/canada-is-creating-a-full-fledged-foreign-spy-service/",
+          "date": "2026-12-10",
+          "videoQuery": "Carney Canada foreign intelligence service announcement"
+        },
+        {
+          "title": "Eisenkot sworn in as Israel's 15th prime minister",
+          "summary": "Former army chief Gadi Eisenkot took office after the Knesset approved his minority government 58–50, naming Yair Lapid foreign minister and Avigdor Liberman defence minister. He promised unifying leadership, while Netanyahu said he expects to return sooner than people think.",
+          "source": "Times of Israel / Democracy Now",
+          "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
+          "date": "2026-12-10",
+          "videoQuery": "Eisenkot sworn in prime minister Israel"
+        },
+        {
+          "title": "Journalist killings fall to a 20-year low, but RSF warns of new risks",
+          "summary": "Reporters Without Borders counted 35 journalists killed for their work in the past year, down 49% and the lowest in two decades of records, mainly because fewer died in Gaza. It warned that drones now dominate attacks on reporters in Ukraine and that 474 journalists are jailed worldwide.",
+          "source": "Al Jazeera / Reuters via Devdiscourse",
+          "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf",
+          "date": "2026-12-09",
+          "videoQuery": "RSF 2026 round-up journalists killed"
+        }
+      ]
     },
     {
-     "title": "Trump says the US–China trade truce will be extended",
-     "summary": "President Trump said the truce, due to expire on 10 January, will be extended before he meets Xi Jinping at the G20 summit in Doral, Florida, early next week. He also said China will buy more US soybeans; a Brookings analyst expects some Chinese retaliation over planned US chip-equipment curbs, but not enough to end the truce.",
-     "source": "AP via ClickOnDetroit / Korea Times",
-     "url": "https://www.clickondetroit.com/business/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/",
-     "date": "2026-12-10",
-     "why": "US–China tariffs move commodity prices and shipping costs that reach Ghana's markets.",
-     "videoQuery": "Trump extend China trade truce G20 Xi"
+      "id": "climate",
+      "title": "Climate and carbon markets",
+      "icon": "🌍",
+      "items": [
+        {
+          "title": "EU ministers fail to agree an overhaul of the carbon market",
+          "summary": "After more than ten hours of talks in Brussels on 11 December, environment ministers could not reach a qualified majority on revising the EU Emissions Trading System, so the file moves into 2027. Italy, Poland and several central European states objected over energy costs, while France and the Nordic group warned that delay risks years of progress.",
+          "why": "The draft deal would allow a limited role for international (Article 6) credits in the EU ETS: a possible future buyer for Ghanaian credits is now on hold.",
+          "source": "Reuters via Devdiscourse / Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/14002/3/eu-environment-ministers-struggle-to-agree-on-revision-of-emissions-trading-system",
+          "date": "2026-12-11",
+          "videoQuery": "EU environment ministers ETS reform no agreement"
+        },
+        {
+          "title": "November 2026: first month ever above 2°C of warming",
+          "summary": "The EU's Copernicus service said last month was the warmest November on record and the first month with global temperatures more than 2°C above pre-industrial levels. It puts the chance that 2026 matches or beats the 2024 record at over 70%, with a very strong El Niño adding to the heat.",
+          "why": "Hotter, drier seasons hit fish stocks and smoking work on the coast, and strengthen the case for climate finance.",
+          "source": "Copernicus / Al Jazeera",
+          "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+          "date": "2026-12-10",
+          "videoQuery": "Copernicus November 2026 2 degrees record"
+        },
+        {
+          "title": "Europe's draft deal would earmark 40% of carbon revenue for green investment",
+          "summary": "Before the talks broke down, the Irish presidency's compromise would have sent 40% of auction revenue to green investment, dropped a plan to cover longer flights, and given extra free allowances to industries facing foreign competition. Parliament's own vote has also been delayed after a revolt by some centre-right MEPs.",
+          "source": "Reuters via KFGO / Euronews",
+          "url": "https://kfgo.com/2026/12/11/eu-ministers-meet-to-negotiate-carbon-market-review/",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "africa",
+      "title": "Ghana and Africa",
+      "icon": "🇬🇭",
+      "items": [
+        {
+          "title": "Mahama pitches a Ghana–Burkina Faso trade corridor",
+          "summary": "Speaking to Burkina Faso's legislative assembly, President Mahama proposed an inland container terminal in northern Ghana with Meridian Port Services and more use of Lake Volta for Sahel-bound goods. He also restated plans to stop exporting raw cocoa and unprocessed mineral ores by 2030.",
+          "why": "Regional trade routes and local processing shape where new businesses in Ghana will grow.",
+          "source": "Information Services Department (Ghana)",
+          "url": "https://www.isd.gov.gh/president-mahama-pushes-ghana-burkina-economic-corridor-to-boost-regional-trade/",
+          "date": "2026-12-11",
+          "videoQuery": "Mahama Burkina Faso National Assembly address"
+        },
+        {
+          "title": "Dangote plans at least $68 billion of investment across Africa by 2030",
+          "summary": "Dangote Group said more than two-thirds will go to oil refining, including new 700,000-barrel-a-day refineries planned for Egypt and Kenya and a doubling of the Lagos plant, with 11% for fertiliser. Its finance chief said more than half will be funded from the company's own cash.",
+          "source": "Nairametrics (Reuters)",
+          "url": "https://nairametrics.com/2026/12/09/dangote-group-plans-68-billion-investment-across-africa-by-2030/",
+          "date": "2026-12-09",
+          "videoQuery": "Dangote 68 billion investment plan Africa"
+        },
+        {
+          "title": "Ebola cases in DR Congo pass 13,000",
+          "summary": "Congolese authorities have confirmed 13,037 cases and 6,495 deaths since the Bundibugyo-strain outbreak began in May, with Ituri and North Kivu accounting for almost all new infections. WHO chief Tedros has asked the UN Security Council for a six-month truce, saying insecurity is now the biggest obstacle.",
+          "source": "UN News / allAfrica",
+          "url": "https://news.un.org/en/story/2026/12/1168991",
+          "date": "2026-12-11",
+          "videoQuery": "DR Congo Ebola 13000 cases UN"
+        },
+        {
+          "title": "8.7 million people in South Sudan face hunger next year",
+          "summary": "A UN-backed assessment by WFP, FAO and UNICEF projects 8.7 million people will face acute food insecurity in the 2027 lean season, with famine risk rising in five counties. About 111,000 are expected to face catastrophic hunger.",
+          "source": "AP via WSB-TV / allAfrica",
+          "url": "https://www.wsbtv.com/news/health/87-million-south/EFSLYPABZE2LFPF4MG7TGEHT3Y/",
+          "date": "2026-12-11",
+          "videoQuery": "South Sudan hunger 8.7 million famine risk"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business and tech",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Fed raises rates again and signals more hikes in 2027",
+          "summary": "The US Federal Reserve lifted its key rate by a quarter point on 9 December, its second rise this year, and projected two more increases next year despite President Trump's calls for cuts. US stocks then had their worst day in months on 10 December, with the S&P 500 down 2.9%.",
+          "why": "Higher US rates usually pressure currencies like the cedi and make borrowing for African projects dearer.",
+          "source": "OPB (AP) / La Nación (AP)",
+          "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/",
+          "date": "2026-12-09",
+          "videoQuery": "Fed raises rates Warsh press conference December 2026"
+        },
+        {
+          "title": "Markets steady Friday as oil falls and Broadcom jumps",
+          "summary": "The Nasdaq rose about 1.1% and the S&P 500 edged up on 11 December after Broadcom gained nearly 9% on strong results, while the Dow slipped. US crude fell about 6% to around $77 a barrel, hitting energy shares but lifting airlines.",
+          "source": "The Motley Fool / Vista Partners",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Time names Anthropic's Dario Amodei Person of the Year",
+          "summary": "Time magazine picked the Anthropic chief executive as its 2026 Person of the Year, citing his role in developing a new form of intelligence. The same week, music publishers filed a new copyright lawsuit against the company.",
+          "source": "CNN Newsource via AZFamily / Democracy Now",
+          "url": "https://www.azfamily.com/2026/12/10/time-reveals-its-2026-person-year/",
+          "date": "2026-12-10",
+          "videoQuery": "Time Person of the Year 2026 Dario Amodei"
+        },
+        {
+          "title": "Cedi firms against the dollar, pound and euro",
+          "summary": "Bank of Ghana figures put the average dollar rate at GH¢11.85 at close of business on 9 December, stronger than the previous day's GH¢11.95. The cedi also gained against the pound and the euro.",
+          "why": "A steadier cedi helps when pricing imported sensors and equipment.",
+          "source": "Pulse Ghana (Bank of Ghana data)",
+          "url": "https://www.pulse.com.gh/story/ghana-cedi-strengthens-dollar-pound-euro-bog-rates-2026121007520154001",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "Science and health",
+      "icon": "🔬",
+      "items": [
+        {
+          "title": "Nipah virus outbreak kills five in southern India",
+          "summary": "Health officials in Telangana reported at least five deaths and nearly 700 people quarantined, with contaminated palm sap drunk at a gathering suspected as the source. Nipah has no approved vaccine and kills a large share of those infected.",
+          "source": "Al Jazeera / Reuters via Devdiscourse",
+          "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india",
+          "date": "2026-12-09",
+          "videoQuery": "Nipah virus Telangana outbreak"
+        },
+        {
+          "title": "mRNA vaccine shrinks childhood-cancer tumours in mice",
+          "summary": "Researchers at RCSI in Ireland reported that an experimental mRNA vaccine targeting neuroblastoma cells cut tumour size by 70% in mice. It has not yet been tested in people.",
+          "source": "ScienceDaily (RCSI)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "WHO pushes for a truce to fight Ebola",
+          "summary": "WHO says 119 attacks on health workers have been verified in eastern DR Congo, and that fighting, more than a lack of vaccines or money, is now slowing the response. Five of the eight affected provinces reported no new cases in the latest 24 hours.",
+          "source": "UN News / allAfrica",
+          "url": "https://news.un.org/en/story/2026/12/1168991",
+          "date": "2026-12-11"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "climate",
-   "title": "Climate and carbon markets",
-   "icon": "🌍",
-   "items": [
+  ],
+  "good": [
     {
-     "title": "Met Office: 2027 is 'virtually certain' to be the hottest year on record",
-     "summary": "The UK Met Office forecasts the global average in 2027 at about 1.7°C above pre-industrial levels, beating 2024's record of 1.55°C. A strong El Niño adds a temporary boost, but the forecasters say greenhouse gases explain almost all of the warming.",
-     "source": "Irish Examiner / Carbon Pulse",
-     "url": "https://www.irishexaminer.com/world/arid-41948782.html",
-     "date": "2026-12-10",
-     "why": "Hotter years hit fish stocks and coastal livelihoods in Ghana, and strengthen the case for adaptation finance.",
-     "videoQuery": "Met Office 2027 hottest year forecast"
+      "title": "Africa heads for a record solar year",
+      "summary": "Ember estimates Africa will install 17 GW of solar in 2026, up 45%, with 36 countries setting records, driven mostly by rooftop and small systems.",
+      "source": "Ember / Yale E360",
+      "url": "https://ember-energy.org/latest-insights/the-take-off-in-african-solar-that-official-statistics-cant-yet-see/",
+      "date": "2026-08-26",
+      "videoQuery": "Africa solar boom distributed solar 2026"
     },
     {
-     "title": "EU ministers meet today on carbon market overhaul after Parliament delay",
-     "summary": "EU environment ministers meet on 11 December to agree their position on the EU ETS review, after the European Parliament pulled its own vote to early 2027 because about 60 centre-right MEPs opposed the compromise. The two sides differ on how many international credits could be used (up to 260 million versus 140 million).",
-     "source": "ClearBlue Markets",
-     "url": "https://www.clearbluemarkets.com/knowledge-base/eu-parliament-delays-ets-review-vote-to-2027-as-council-heads-for-friday-deal",
-     "date": "2026-12-09",
-     "why": "If the EU lets companies use international credits, Article 6 credits from countries like Ghana could gain a big new buyer.",
-     "videoQuery": "EU ETS review environment ministers"
+      "title": "Zambia signs deal for a 250 MW solar plant",
+      "summary": "Zambia's utility ZESCO signed a power purchase agreement with an Orascom-led venture for the Mumbwa solar project, part of a push away from drought-hit hydropower.",
+      "source": "PV Tech / Billionaires.Africa",
+      "url": "https://www.pv-tech.org/ppa-250mw-zambian-pv-power-plant-mumbwa/",
+      "date": "2026-12-09"
     },
     {
-     "title": "Brazil expects its first Article 6 credit sales in 2027",
-     "summary": "The head of Brazil's carbon market secretariat said offtake deals for internationally transferred credits (ITMOs) could start in the second half of 2027, once certificates are issued and methodologies approved. Brazil's Finance Ministry also signed a two-year deal with exchange B3 to design market infrastructure.",
-     "source": "Fastmarkets",
-     "url": "https://www.fastmarkets.com/insights/brazil-expects-international-carbon-credit-offtake-deals-in-2027-exchange-partnership-to-shape-market-infrastructure/",
-     "date": "2026-12-08",
-     "why": "Brazil will compete with Ghana for Article 6 buyers; its timeline is a useful benchmark for your research."
+      "title": "Ghana's amputee football team are world champions",
+      "summary": "The Black Challenge presented their Amputee World Cup trophy to President Mahama, who gave the team GH¢2 million and promised a training base at Borteyman.",
+      "source": "GBC / The Presidency via APO",
+      "url": "https://www.gbcghanaonline.com/general-news/mahama-black-challenge/2026/",
+      "date": "2026-12-05",
+      "videoQuery": "Ghana Black Challenge amputee World Cup champions"
+    },
+    {
+      "title": "Fewest journalists killed in 20 years",
+      "summary": "RSF's annual count found 35 journalists killed for their work, down by about half on the previous year.",
+      "source": "Al Jazeera / Reuters",
+      "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Hope for a hard-to-treat childhood cancer",
+      "summary": "An Irish team's mRNA vaccine cut neuroblastoma tumours by 70% in mice, an early step towards new treatments for children.",
+      "source": "ScienceDaily (RCSI)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
+      "date": "2026-12-07"
     }
-   ]
-  },
-  {
-   "id": "africa",
-   "title": "Ghana and Africa",
-   "icon": "🇬🇭",
-   "items": [
+  ],
+  "watch": [
+    "Whether the EU ETS revision, and its limited role for international credits, is revived in 2027",
+    "Further US rate rises in 2027 and what they mean for the cedi and African borrowing",
+    "Africa's distributed-solar boom and the data gap around it",
+    "Ghana's push to process cocoa and minerals at home by 2030",
+    "The Ebola response in eastern DR Congo and calls for a truce"
+  ],
+  "quiz": [
     {
-     "title": "Mahama on state visit to Burkina Faso: 'Ghana won't abandon' its neighbour",
-     "summary": "President Mahama began a three-day visit to Ouagadougou on 10 December, holding talks with Captain Ibrahim Traoré on security, trade and a planned railway toward the Sahel. Addressing Burkina Faso's parliament, he said Ghana would stand with it against terrorism but argued that jobs and education are needed, not only military action.",
-     "source": "Citinewsroom / 3News",
-     "url": "https://www.citinewsroom.com/2026/12/fight-against-terrorism-ghana-wont-abandon-burkina-faso-mahama/",
-     "date": "2026-12-10",
-     "why": "Ghana's exports to Burkina Faso rose to $637 million in 2025, and the rail plan could open northern markets.",
-     "videoQuery": "Mahama Burkina Faso state visit Traore"
+      "q": "According to Copernicus, what record did November 2026 set?",
+      "options": [
+        "Wettest month on record",
+        "First month more than 2°C above pre-industrial levels",
+        "Coolest November since 2000",
+        "First month below 1.5°C in five years"
+      ],
+      "a": "First month more than 2°C above pre-industrial levels",
+      "why": "Copernicus said November 2026 was the first month with global temperatures over 2°C above pre-industrial levels."
     },
     {
-     "title": "ISSER: Ghana's fisheries keep shrinking despite 6.9% growth",
-     "summary": "ISSER's Prof. Fred Dzanku welcomed Ghana's 6.9% third-quarter growth but said it leaned on a rebound in oil, while fisheries contracted in all three quarters and sit about 20% below the same period of 2025. He said the real test is jobs and real wages.",
-     "source": "Citinewsroom",
-     "url": "https://www.citinewsroom.com/2026/12/ghana-must-turn-gdp-growth-into-jobs-and-higher-earnings-isser/",
-     "date": "2026-12-10",
-     "why": "Less fish means less work and income for James Town processors: the people Carbon Clarity serves."
+      "q": "How much solar does Ember estimate Africa will install in 2026?",
+      "options": [
+        "5 GW",
+        "9 GW",
+        "17 GW",
+        "40 GW"
+      ],
+      "a": "17 GW",
+      "why": "Ember's estimate is a record 17 GW, up 45% on the year before."
     },
     {
-     "title": "Ghana seeks $25 million from the Green Climate Fund for early warning",
-     "summary": "The EPA says Ghana is applying for US$25 million from the Green Climate Fund for GH-RESPOND, a multi-hazard early warning system. The project is coordinated by Dr Antwi-Boasiako Amoah, with the Finance Ministry acting as the national authority.",
-     "source": "Citinewsroom (GNA)",
-     "url": "https://www.citinewsroom.com/2026/12/ghana-seeks-25m-to-strengthen-climate-resilience-and-early-warning-systems/",
-     "date": "2026-12-10",
-     "why": "Amoah also leads Ghana's carbon market work; this shows how Ghana packages climate projects for global funds."
-    },
-    {
-     "title": "Nigeria's Tinubu signs law allowing state police forces",
-     "summary": "President Bola Tinubu signed a constitutional amendment on 8 December moving policing to the concurrent list, so Nigeria's 36 states can set up their own police services; all 36 state assemblies had ratified it. Supporters say it will improve security, while critics, including Amnesty International, warn governors could misuse the forces.",
-     "source": "Channels TV / State House Abuja",
-     "url": "https://www.channelstv.com/2026/12/08/breaking-tinubu-signs-state-police-bill-into-law/",
-     "date": "2026-12-08",
-     "videoQuery": "Tinubu signs state police bill"
+      "q": "What happened when EU environment ministers met on 11 December to revise the Emissions Trading System?",
+      "options": [
+        "They agreed a full deal",
+        "They failed to reach a qualified majority",
+        "They abolished free allowances",
+        "They banned international credits"
+      ],
+      "a": "They failed to reach a qualified majority",
+      "why": "After more than ten hours of talks, no qualified majority was reached and the file moves into 2027."
     }
-   ]
-  },
-  {
-   "id": "business",
-   "title": "Business and tech",
-   "icon": "📈",
-   "items": [
+  ],
+  "future": [
     {
-     "title": "Wall Street slides as AI financing worries grow",
-     "summary": "US stocks fell sharply on 10 December, with Nvidia down about 4% after warning that data-centre partners struggle to secure financing, land and power. Sticky November inflation also pushed traders' odds of another US rate rise in January to about 80%.",
-     "source": "Reuters via MarketScreener",
-     "url": "https://www.marketscreener.com/news/wall-st-tumbles-as-renewed-ai-fears-jolt-tech-shares-rate-hike-bets-build-ce7850d8db8df224",
-     "date": "2026-12-10",
-     "why": "Higher US rates tend to strengthen the dollar and put pressure on the cedi.",
-     "videoQuery": "Wall Street AI selloff stocks"
+      "title": "Clean cooking financed by carbon credits",
+      "why": "New government policies across Africa have helped secure about $900 million in new clean-cooking finance, with carbon credits as the main engine. The catch: it only lasts if buyers trust the credits.",
+      "fit": "This is Carbon Clarity's core. The winners will be projects with measured, audit-ready data.",
+      "step": "This month: map which Gold Standard metered-method requirements your pilot data already meets.",
+      "source": "AP via Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/09/carbon-credit-financing-emerges-as-africas-biggest-bet-for-expanding-clean-cooking/"
     },
     {
-     "title": "France's EDF commits to six new nuclear reactors",
-     "summary": "EDF's board approved the final investment decision for six EPR2 reactors at Penly, Gravelines and Bugey, estimated at €72.8 billion (2020 euros), with the first unit targeted for 2038. The plan still needs EU state-aid approval, and studies begin on eight more reactors.",
-     "source": "EDF press release / GuruFocus",
-     "url": "https://www.globenewswire.com/news-release/2026/12/10/3419528/0/en/edf-the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors.html",
-     "date": "2026-12-10",
-     "videoQuery": "EDF EPR2 six reactors investment decision"
-    }
-   ]
-  },
-  {
-   "id": "science",
-   "title": "Science and health",
-   "icon": "🔬",
-   "items": [
-    {
-     "title": "WHO: progress against malaria is slowing",
-     "summary": "The World Malaria Report estimates 287 million cases and about 634,000 deaths in 2025, mostly young African children, and says global goals were missed. Only $3.55 billion, 38% of what is needed, was available; drug resistance is now confirmed or suspected in 10 African countries.",
-     "source": "UN News via allAfrica / Africanews",
-     "url": "https://allafrica.com/stories/202612100017.html",
-     "date": "2026-12-09",
-     "why": "Malaria remains one of Ghana's biggest health burdens.",
-     "videoQuery": "World Malaria Report 2026 WHO"
+      "title": "Digital MRV and high-integrity credit data",
+      "why": "Credit buyers increasingly pay only for credits they can verify. Sensor-based monitoring and clean data trails are becoming the difference between credits that sell and credits that don't.",
+      "fit": "Your Data Vault idea could become a service for other cookstove and agriculture projects in Ghana.",
+      "step": "Write a one-page description of the Data Vault as a service: who pays, what it proves.",
+      "source": "AP via Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/09/carbon-credit-financing-emerges-as-africas-biggest-bet-for-expanding-clean-cooking/"
     },
     {
-     "title": "Uganda starts Africa's first mRNA Ebola vaccine trial",
-     "summary": "Uganda's Virus Research Institute, with Moderna, launched a trial of an mRNA vaccine against the Bundibugyo Ebola strain, aiming to enrol 224 volunteers and to test children aged one and above for the first time. The strain is behind a large outbreak in DR Congo.",
-     "source": "Reuters via CP24 / Africanews",
-     "url": "https://www.cp24.com/news/world/2026/11/27/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine/",
-     "date": "2026-11-27",
-     "videoQuery": "Uganda mRNA Ebola vaccine trial"
+      "title": "Clean heat for small industries",
+      "why": "RMI lists clean industrial heat among Africa's six emerging climate-tech opportunities. Fish smoking is exactly this: small-scale process heat.",
+      "fit": "Improved ovens for fish processors are a clean-heat business with income for women, not just a stove programme.",
+      "step": "Estimate the market: how many processors in Greater Accra and coastal Ghana, and how much wood they burn.",
+      "source": "RMI",
+      "url": "https://rmi.org/resources/emergent-climate-tech-africa/"
+    },
+    {
+      "title": "Carbon removal from biomass: biochar",
+      "why": "RMI also highlights carbon dioxide removal that uses Africa's biomass and soils, a market where removal credits sell for far more than avoidance credits.",
+      "fit": "Waste biomass from smoking (husks, offcuts) could be turned into biochar: a second revenue stream.",
+      "step": "Read one biochar removal methodology and list what you'd need to measure.",
+      "source": "RMI",
+      "url": "https://rmi.org/resources/emergent-climate-tech-africa/"
+    },
+    {
+      "title": "Article 6 advisory for Ghanaian projects",
+      "why": "Ghana is among the first countries trading credits between governments under Article 6. The African Group of Negotiators, chaired by Ghana's Antwi-Boasiako Amoah, says Africa's carbon markets could earn up to $6 billion a year by 2030, and is urging countries not to sell their credits cheaply. Developers need people who understand authorisation, corresponding adjustments and pricing.",
+      "fit": "Your Ghana carbon market research makes you one of those people: it can become consulting work or a job.",
+      "step": "Turn your Step 3 agreement table into a two-page brief you can share on LinkedIn.",
+      "source": "MyJoyOnline",
+      "url": "https://www.myjoyonline.com/africa-demands-sovereign-control-and-fair-value-in-global-carbon-markets-ahead-of-cop32/"
+    },
+    {
+      "title": "Solar for productive use in Africa",
+      "why": "Ember and the African Tech Futures Lab estimate Africa will install a record 17 GW of solar in 2026, up 45% on last year, with 36 countries setting records. Most of the growth is rooftop and small distributed systems that official statistics miss, and Zambia's installs more than doubled.",
+      "fit": "Solar-powered fish drying, cold storage or sensor power for processors could sit alongside Carbon Clarity ovens.",
+      "step": "Price a small solar cold-storage or dryer unit for one James Town processing group.",
+      "source": "Ember",
+      "url": "https://ember-energy.org/latest-insights/the-take-off-in-african-solar-that-official-statistics-cant-yet-see/"
+    },
+    {
+      "title": "Benefit-sharing services for jurisdictional carbon credits",
+      "why": "Ghana's first ART TREES credits (6.5 million tonnes, about $68m) come with a promise that communities, farmers and traditional authorities share the proceeds. Tracking who gets paid is becoming its own job.",
+      "fit": "Your data and community skills could support transparent payment tracking for forest and cookstove programmes.",
+      "step": "Read how Ghana's REDD+ benefit-sharing plan works and note what data it needs.",
+      "source": "Graphic Online",
+      "url": "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-to-receive-68m-for-forest-carbon-credits-initial-43m-revenue-expected-in-jan.html"
+    },
+    {
+      "title": "Local-currency blended finance for distributed solar",
+      "why": "A UK-backed facility in Nigeria has unlocked nearly N27 billion in long-term naira loans for 10 solar developers since 2022, matching every naira with domestic money. Two projects already report over 3,000 jobs against about 740 projected.",
+      "fit": "Ghanaian lenders face the same currency risk. A similar cedi structure could fund ovens, solar dryers or cold rooms for processors.",
+      "step": "Look up whether InfraCredit-style guarantee or blending facilities operate in Ghana, and list who manages them.",
+      "source": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/03/uk-climate-finance-facility-mobilises-nearly-n27-billion-for-solar-projects-across-13-states-in-nigeria/"
     }
-   ]
-  }
- ],
- "good": [
-  {
-   "title": "Cheap generic HIV-prevention shot reaches Africa",
-   "summary": "The first generic shipments of lenacapavir, a twice-yearly HIV prevention injection, arrived in Zambia, with Uganda next. It is expected to cost about $40 per person per year, and the Global Fund plans four times more deliveries in 2027.",
-   "source": "Euronews (AP) / TimesLIVE (Reuters)",
-   "url": "https://www.euronews.com/2026/11/26/cheaper-generic-hiv-prevention-drug-arrives-in-zambia",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "A record 8 million fewer Africans without electricity",
-   "summary": "IEA figures show the number of people in sub-Saharan Africa without power fell by a record 8 million in 2025. Kenya alone connected about 5 million people.",
-   "source": "HumanProgress (IEA data)",
-   "url": "https://humanprogress.org/global-electricity-access-made-its-biggest-gain-since-2020/",
-   "date": "2026-11-25"
-  },
-  {
-   "title": "Electric cars outsell petrol cars in the EU over a full year",
-   "summary": "Ember data show fully electric cars took 23% of new EU registrations in the 12 months to October 2026, edging out petrol at 22% for the first time.",
-   "source": "Irish Examiner",
-   "url": "https://www.irishexaminer.com/world/arid-41945343.html",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Childhood cancer vaccine shrinks tumours in early tests",
-   "summary": "Researchers at RCSI in Dublin built an mRNA vaccine against neuroblastoma that cut tumour size by 70% in mice. It has not yet been tested in people.",
-   "source": "ScienceDaily (RCSI)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Uganda tests an Ebola vaccine on home soil",
-   "summary": "Africa is running its first mRNA Ebola vaccine trial, led by Ugandan scientists, a step toward the continent developing its own medicines.",
-   "source": "Africanews",
-   "url": "https://www.africanews.com/amp/2026/11/28/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine/",
-   "date": "2026-11-28"
-  }
- ],
- "watch": [
-  "Whether EU ministers agree to let companies use international (Article 6) credits in the EU ETS",
-  "Trump–Xi meeting at the G20 and the future of the US–China trade truce",
-  "A possible US rate rise in January and its effect on the cedi",
-  "Ghana–Burkina Faso security and rail deals from Mahama's visit",
-  "Falling fish catches in Ghana and pressure on coastal processors"
- ],
- "quiz": [
-  {
-   "q": "By what vote did Israel's Knesset approve Gadi Eisenkot's government?",
-   "options": [
-    "61–59",
-    "58–50",
-    "64–56",
-    "55–52"
-   ],
-   "a": "58–50",
-   "why": "The government won 58 votes to 50, without an absolute 61-seat majority."
-  },
-  {
-   "q": "What global temperature does the Met Office forecast for 2027, compared with pre-industrial levels?",
-   "options": [
-    "About 1.2°C",
-    "About 1.4°C",
-    "About 1.7°C",
-    "About 2.1°C"
-   ],
-   "a": "About 1.7°C",
-   "why": "It forecasts about 1.7°C, above the 2024 record of 1.55°C."
-  },
-  {
-   "q": "How much is the generic HIV-prevention shot lenacapavir expected to cost per person per year?",
-   "options": [
-    "$4",
-    "$40",
-    "$400",
-    "$4,000"
-   ],
-   "a": "$40",
-   "why": "The generic version arriving in Zambia is expected to cost about $40 a year."
-  }
- ],
- "future": [
-  {
-   "title": "Clean cooking financed by carbon credits",
-   "why": "New government policies across Africa have helped secure about $900 million in new clean-cooking finance, with carbon credits as the main engine. The catch: it only lasts if buyers trust the credits.",
-   "fit": "This is Carbon Clarity's core. The winners will be projects with measured, audit-ready data.",
-   "step": "This month: map which Gold Standard metered-method requirements your pilot data already meets.",
-   "source": "AP via Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/09/carbon-credit-financing-emerges-as-africas-biggest-bet-for-expanding-clean-cooking/"
-  },
-  {
-   "title": "Digital MRV and high-integrity credit data",
-   "why": "Credit buyers increasingly pay only for credits they can verify. Sensor-based monitoring and clean data trails are becoming the difference between credits that sell and credits that don't.",
-   "fit": "Your Data Vault idea could become a service for other cookstove and agriculture projects in Ghana.",
-   "step": "Write a one-page description of the Data Vault as a service: who pays, what it proves.",
-   "source": "AP via Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/09/carbon-credit-financing-emerges-as-africas-biggest-bet-for-expanding-clean-cooking/"
-  },
-  {
-   "title": "Clean heat for small industries",
-   "why": "RMI lists clean industrial heat among Africa's six emerging climate-tech opportunities. Fish smoking is exactly this: small-scale process heat.",
-   "fit": "Improved ovens for fish processors are a clean-heat business with income for women, not just a stove programme.",
-   "step": "Estimate the market: how many processors in Greater Accra and coastal Ghana, and how much wood they burn.",
-   "source": "RMI",
-   "url": "https://rmi.org/resources/emergent-climate-tech-africa/"
-  },
-  {
-   "title": "Carbon removal from biomass: biochar",
-   "why": "RMI also highlights carbon dioxide removal that uses Africa's biomass and soils, a market where removal credits sell for far more than avoidance credits.",
-   "fit": "Waste biomass from smoking (husks, offcuts) could be turned into biochar: a second revenue stream.",
-   "step": "Read one biochar removal methodology and list what you'd need to measure.",
-   "source": "RMI",
-   "url": "https://rmi.org/resources/emergent-climate-tech-africa/"
-  },
-  {
-   "title": "Article 6 advisory for Ghanaian projects",
-   "why": "Ghana is among the first countries trading credits between governments under Article 6. The African Group of Negotiators, chaired by Ghana's Antwi-Boasiako Amoah, says Africa's carbon markets could earn up to $6 billion a year by 2030, and is urging countries not to sell their credits cheaply. Developers need people who understand authorisation, corresponding adjustments and pricing.",
-   "fit": "Your Ghana carbon market research makes you one of those people: it can become consulting work or a job.",
-   "step": "Turn your Step 3 agreement table into a two-page brief you can share on LinkedIn.",
-   "source": "MyJoyOnline",
-   "url": "https://www.myjoyonline.com/africa-demands-sovereign-control-and-fair-value-in-global-carbon-markets-ahead-of-cop32/"
-  },
-  {
-   "title": "Solar for productive use in Africa",
-   "why": "The IEA's World Energy Outlook 2026 projects Africa's solar capacity rising about sixfold to 234 GW by 2035 and electricity demand up 50%, yet the continent still gets only about 3% of global energy investment.",
-   "fit": "Solar-powered fish drying, cold storage or sensor power for processors could sit alongside Carbon Clarity ovens.",
-   "step": "Price a small solar cold-storage or dryer unit for one James Town processing group.",
-   "source": "IEA via GreenTechLead",
-   "url": "https://greentechlead.com/renewable-energy/africa-solar-capacity-to-grow-sixfold-by-2035-as-energy-investment-reaches-110-billion-in-2026-iea-56680"
-  },
-  {
-   "title": "Benefit-sharing services for jurisdictional carbon credits",
-   "why": "Ghana's first ART TREES credits (6.5 million tonnes, about $68m) come with a promise that communities, farmers and traditional authorities share the proceeds. Tracking who gets paid is becoming its own job.",
-   "fit": "Your data and community skills could support transparent payment tracking for forest and cookstove programmes.",
-   "step": "Read how Ghana's REDD+ benefit-sharing plan works and note what data it needs.",
-   "source": "Graphic Online",
-   "url": "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-to-receive-68m-for-forest-carbon-credits-initial-43m-revenue-expected-in-jan.html"
-  },
-  {
-   "title": "Local-currency blended finance for distributed solar",
-   "why": "A UK-backed facility in Nigeria has unlocked nearly N27 billion in long-term naira loans for 10 solar developers since 2022, matching every naira with domestic money. Two projects already report over 3,000 jobs against about 740 projected.",
-   "fit": "Ghanaian lenders face the same currency risk. A similar cedi structure could fund ovens, solar dryers or cold rooms for processors.",
-   "step": "Look up whether InfraCredit-style guarantee or blending facilities operate in Ghana, and list who manages them.",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/03/uk-climate-finance-facility-mobilises-nearly-n27-billion-for-solar-projects-across-13-states-in-nigeria/"
-  }
- ],
- "futureUpdated": "2026-12-04"
+  ],
+  "futureUpdated": "2026-12-12"
 }
