@@ -1,25 +1,47 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "suggestion": {
-    "date": "2026-12-12",
-    "part": "Displacement",
-    "title": "Write the 'Host and newcomer fund rule': one page that says who sits on the 10% community fund committee and how newcomers get their share",
-    "why": "The REP Fund, the largest carbon facility for refugee and host communities, expects clean cooking for tens of thousands of households yet publishes no rule on how revenue is split between hosts and refugees. UNHCR's own 2025 energy report shows a working alternative in Pakistan: a written cross-subsidy (35% of power free to refugee-run shops, 65% billed to host shops) with a mixed refugee–host committee deciding how surplus is reinvested. A written rule like this answers the challenge's fair-access and transparency asks directly for erosion-displaced smokers from Fuveme and Keta and for migrant processors.",
-    "action": "Under part (5) Inclusion, add a one-page 'Host and newcomer fund rule' with five lines: (1) Committee: seats for host-community smokers, newcomer smokers (erosion-displaced, migrant, renters, commission smokers) and one chief's or assembly nominee, with women in the majority; (2) Split: a stated minimum share of the 10% community fund goes to projects newcomers name, with the figure left blank for the committee to vote in week 3; (3) Eligibility: any woman with logged batches, whatever her landholding or hometown (activity rights, not land rights); (4) Open books: the fund ledger read aloud at the monthly meeting and posted as a WhatsApp voice note; (5) Appeals: disputes go to the independent grievance line. Cite the UNHCR 2025 report's Pakistan Power Committee as precedent and the REP Fund/AIMS page as the gap SafeSmoke fills.",
-    "source": "UNHCR, Annual Report 2025 on Sustainable Energy (2026); UNHCR Blog, REP Fund and WFP AIMS at COP31 (17 Nov 2026)",
-    "url": "https://www.unhcr.org/sites/default/files/2026-05/2025-annual-report-on-sustainable-energy.pdf"
+    "date": "2026-12-13",
+    "part": "Benefit sharing",
+    "title": "Add a 'Your share on one page' payslip: state the woman's 60% as a share of the gross credit price, and print the price and fNRB on every payout",
+    "why": "In Ghana's flagship Swiss Article 6 cookstove deal, reporters could not get basic parameters: stove sales are secret, and the fNRB was argued between 30% and nearly 80%, which cut projected savings from 3.2 to 1.3 million tonnes. Meanwhile a FairClimateFund pilot with ATEC sends 70% of the credit purchase price to households by mobile payment, based on metered use. SafeSmoke's '60% of net income' sounds generous but cannot be compared with that, or checked by a smoker, unless the deductions, price and fNRB are shown.",
+    "action": "Under part (4) Benefit sharing, add a box with: (a) a worked example per 100 credits: gross price, each deduction named (verification, registry, broker), net income, then the 60/15/15/10 split, with the woman's 60% also shown as a percentage of the gross price; (b) a commitment that her share never falls below a stated percentage of gross (leave the figure for the women's committee to set); (c) a sample payslip/voice-note script read at each payout: 'Credits sold: __ at $__ each; fNRB used: __; your logged batches: __; your share: GH¢__ to your MoMo.' Cite the ATEC/FairClimateFund 70% model as the benchmark and the MyJoyOnline investigation as the transparency gap SafeSmoke closes.",
+    "source": "GSMA, ATEC's carbon market story (9 Sep 2025); MyJoyOnline/Ghana Business News/Beobachter investigation (26 Sep 2025)",
+    "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/atecs-carbon-market-story/"
   },
   "evidence": [
     {
-      "id": "unhcr-energy-ar-2025",
-      "date": "2026-05",
-      "added": "2026-12-12",
-      "part": "Displacement",
-      "title": "UNHCR Annual Report 2025 on Sustainable Energy",
-      "summary": "UNHCR's review of its 2019–2025 energy strategy. Clean cooking use worsened in a third of reporting countries in 2025, and 15% of surveyed households spent cash aid on firewood. The REP Fund pilots in Bidibidi, Kyangwali and Kigeme aim at about 90,000 refugee and host households and an estimated USD 95 million in lifetime carbon revenue, but the report gives no revenue split. A Pakistan solar minigrid shows a written host–refugee rule: 35% of power free to refugee-run shops, 65% billed to host shops, surplus to community projects, overseen by a mixed refugee–host Power Committee.",
-      "use": "In the host and newcomer community fund section, cite the Pakistan Power Committee as a working precedent for a written host–newcomer split overseen by a mixed committee, and the REP Fund's missing split as the gap SafeSmoke fills.",
-      "source": "UNHCR, Annual Report 2025 on Sustainable Energy (2026)",
-      "url": "https://www.unhcr.org/sites/default/files/2026-05/2025-annual-report-on-sustainable-energy.pdf"
+      "id": "unfccc-a64-cooking-news-2026-10",
+      "date": "2026-10-09",
+      "added": "2026-12-13",
+      "part": "Carbon method",
+      "title": "Clean cooking projects gain access to UN carbon market",
+      "summary": "UNFCCC's official announcement that the Article 6.4 Supervisory Body adopted two methodologies for household cooking (efficient wood and charcoal stoves, and a broader switch to cleaner cooking) plus a first tool for assessing reversal risk in activities that cut non-renewable biomass use. Countries may use country-specific values for natural risks where data allow. The text speaks only of household cooking and does not mention commercial or micro-enterprise use.",
+      "use": "Carbon method: state in the document that the new A6.4 methods are household-only, so a commercial fish-smoking kiln should be designed against VM0050 v2 (SMEs and micro enterprises) while tracking A6.4 for later Article 6 deals.",
+      "source": "UNFCCC News",
+      "url": "https://unfccc.int/news/clean-cooking-projects-gain-access-to-un-carbon-market"
+    },
+    {
+      "id": "joy-swiss-itmo-ghana-2025-09",
+      "date": "2025-09-26",
+      "added": "2026-12-13",
+      "part": "Ghana market",
+      "title": "The Swiss financed carbon credit project in Ghana partners don't want to talk about",
+      "summary": "A joint investigation (MyJoyOnline, Ghana Business News, Beobachter) into the Ghana–Switzerland Article 6.2 cookstove deal. 11,733 ITMOs were issued on 7 July 2025 for a 180,000-stove programme, but actual stove sales are not public. The Swiss environment office set the fNRB at 30% while the developers had pushed for nearly 80%, and projected savings were cut from 3.2 to 1.3 million tonnes. Reporters found the stoves too small for large meals, so families kept their open fires.",
+      "use": "Inclusion/transparency: cite as the reason SafeSmoke publishes its fNRB, baseline (kg wood per kg fish), credit price and payout ledger openly, and measures real kiln use rather than kilns sold.",
+      "source": "MyJoyOnline / Ghana Business News / Beobachter (Dogbevi, Berg, Ariëns)",
+      "url": "https://www.myjoyonline.com/the-swiss-financed-carbon-credit-project-in-ghana-partners-dont-want-to-talk-about"
+    },
+    {
+      "id": "gsma-atec-carbon-2025-09",
+      "date": "2025-09-09",
+      "added": "2026-12-13",
+      "part": "Benefit sharing",
+      "title": "ATEC's carbon market story",
+      "summary": "GSMA case study of ATEC, whose IoT induction stoves and biodigesters carry SIM cards for usage tracking and pay-as-you-go payments, with daily data fed into SustainCERT dMRV under Gold Standard's metered-and-measured method. A revenue-sharing pilot with FairClimateFund sends 70% of the credit purchase price to households as mobile payments, based on verified usage data. 34% of 4,464 new users named PAYG affordability as their main reason to switch; a KliK-backed Malawi project is preparing fully data-auditable ITMOs under Article 6.2.",
+      "use": "Benefit sharing: a working precedent for paying carbon income straight to mobile money by metered use; benchmark SafeSmoke's 60%-of-net share against this 70%-of-gross-price model.",
+      "source": "GSMA Mobile for Development (Gouri Ramkumar)",
+      "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/atecs-carbon-market-story/"
     },
     {
       "id": "unhcr-wfp-aims-cop31-2026-11",
@@ -42,6 +64,17 @@
       "use": "In the Kiln section, cite this as the live Ghana comparison SafeSmoke's kiln should be tested against, and offer CSIR-FRI the pilot's batch logs and PAH samples as a matched fourth design.",
       "source": "Ghana News Agency (11 Sep 2026)",
       "url": "https://gna.org.gh/2026/09/csir-fri-pilot-tests-safer-fish-smoking-ovens-for-food-safety-climate-resilience/"
+    },
+    {
+      "id": "unhcr-energy-ar-2025",
+      "date": "2026-05",
+      "added": "2026-12-12",
+      "part": "Displacement",
+      "title": "UNHCR Annual Report 2025 on Sustainable Energy",
+      "summary": "UNHCR's review of its 2019–2025 energy strategy. Clean cooking use worsened in a third of reporting countries in 2025, and 15% of surveyed households spent cash aid on firewood. The REP Fund pilots in Bidibidi, Kyangwali and Kigeme aim at about 90,000 refugee and host households and an estimated USD 95 million in lifetime carbon revenue, but the report gives no revenue split. A Pakistan solar minigrid shows a written host–refugee rule: 35% of power free to refugee-run shops, 65% billed to host shops, surplus to community projects, overseen by a mixed refugee–host Power Committee.",
+      "use": "In the host and newcomer community fund section, cite the Pakistan Power Committee as a working precedent for a written host–newcomer split overseen by a mixed committee, and the REP Fund's missing split as the gap SafeSmoke fills.",
+      "source": "UNHCR, Annual Report 2025 on Sustainable Energy (2026)",
+      "url": "https://www.unhcr.org/sites/default/files/2026-05/2025-annual-report-on-sustainable-energy.pdf"
     },
     {
       "id": "joy-volta-fishmonger-2026-05",
@@ -416,39 +449,6 @@
       "use": "Kiln and financing section: cite the price-to-income gap (roughly 100 days of income) to justify pay-as-you-go or carbon pre-finance, and the 'does not smoke well' complaint to justify a taste and colour test in the pilot.",
       "source": "Prince Owusu Asiedu, MyJoyOnline / Adom TV (Clean Air Reporting Project), 23 Mar 2024",
       "url": "https://www.myjoyonline.com/clean-cookstoves-offer-benefits-but-many-fishmongers-cannot-afford-them/"
-    },
-    {
-      "id": "gs-dsmart-2026-05",
-      "date": "2026-05-05",
-      "added": "2026-11-23",
-      "part": "Sensors and data",
-      "title": "Gold Standard D-SMART: an official rulebook for digital stove and fuel monitoring",
-      "summary": "Gold Standard's new tool (v1.0, May 2026) sets rules for digital MRV of cooking and thermal projects: data-logging scales for digital kitchen performance tests, continuous stove monitors (temperature, infrared or current) that count cooking events per day, and a digital activity database. It asks for 90/10 precision with at least 50 units per stratum, keeps 'orphan' fuel readings (fuel logged with no cooking event) as fuel use rather than deleting them, and allows no claims if average use falls below 0.14 cooking events a day. Its end-user types include household, institutional and commercial.",
-      "use": "Part 2 (Sensors): map your temperature sensor and connected scale to D-SMART's three components so the measured kg wood per kg fish is described as 'designed to D-SMART rules', not a home-made metric.",
-      "source": "Gold Standard, Methodology Tool GS4GG PAA MT400-07 (D-SMART) v1.0, 5 May 2026",
-      "url": "https://globalgoals.goldstandard.org/standards/407.6_V1.0_PAA_MT400-07_D-SMART.pdf"
-    },
-    {
-      "id": "nefco-mcfa-2026-04",
-      "date": "2026-04-22",
-      "added": "2026-11-23",
-      "part": "Benefit sharing",
-      "title": "Nordic fund pays clean-cooking firms only for evidence of sustained use; 68% of buyers were women",
-      "summary": "Nefco's Modern Cooking Facility for Africa reports over EUR 34 million committed to 22 companies by end-2025, with results-based payments linked to evidence of sustained stove and fuel use over time, using regular customer payments as a proxy. Over 68% of services in 2025 were bought by women as primary customers; 178,000 people gained access across Kenya, Tanzania, Zambia and Zimbabwe since 2023.",
-      "use": "Benefit sharing: cite to justify paying the 60% share per logged batch (sustained use), not per kiln handed out, and to show funders already reward women-led uptake.",
-      "source": "Nefco, MCFA Annual Results Report 2025 (22 Apr 2026)",
-      "url": "https://www.nefco.int/news/mcfa-annual-results-report-2025-over-178000-people-in-sub-saharan-africa-have-gained-access-to-modern-cooking-solutions/"
-    },
-    {
-      "id": "wb-outcomebond-ghana-2025-12",
-      "date": "2025-12-05",
-      "added": "2026-11-23",
-      "part": "Ghana market",
-      "title": "World Bank USD 200m outcome bond pays upfront for Ghana clean cooking, repaid from Swiss ITMO sales",
-      "summary": "The World Bank's Clean Cooking Outcome Bond front-loads money to UpEnergy's Ghana projects, released against pre-agreed milestones; investors accept a lower fixed return plus a variable return tied to sales of Article 6 credits (ITMOs) to Switzerland's KliK Foundation. Standard Chartered (Sept 2026) says USD 30.5 million was raised for devices in Ghana, aiming at 415,000 devices and 1.8 million t CO2 avoided; the World Bank page says over 400,000 systems for 1.3 million people.",
-      "use": "Benefit-sharing section: cite as proof that 'upfront plus results' finance already works in Ghana's Article 6 market, and model SafeSmoke's pre-finance on milestone release (kilns built, baseline measured, batches logged).",
-      "source": "World Bank feature 'Cooking up Change' (5 Dec 2025); Standard Chartered (24 Sep 2026)",
-      "url": "https://www.worldbank.org/en/news/feature/2025/12/05/cooking-up-change-how-financial-innovation-can-help-transform-lives"
     }
   ]
 }
