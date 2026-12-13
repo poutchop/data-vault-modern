@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12",
-  "headline": "EU ministers fail to agree an overhaul of Europe's carbon market, November becomes the first month above 2°C of warming, the Fed's rate rise rattles markets, and Dangote unveils a $68 billion Africa plan.",
+  "updated": "2026-12-13",
+  "headline": "EU lawmakers move to cap international credits in Europe's carbon market, the Met Office says 2027 will very likely be the hottest year on record, a tanker blast kills two in Ghana's Bono East, and Canada and India finish a trade deal.",
   "sections": [
     {
       "id": "world",
@@ -8,28 +8,28 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Canada creates its own foreign spy service",
-          "summary": "Prime Minister Mark Carney revealed that Canada has quietly set up a full foreign intelligence service, run for now under the CSIS Act, with legislation on its mandate planned for the new year. The budget sets aside $6 billion over 10 years from 2027-28 to expand CSIS; Carney said all of Canada's rivals already have such agencies.",
-          "source": "The Canadian Press via CP24",
-          "url": "https://www.cp24.com/news/canada/2026/12/10/canada-is-creating-a-full-fledged-foreign-spy-service/",
-          "date": "2026-12-10",
-          "videoQuery": "Carney Canada foreign intelligence service announcement"
+          "title": "Explosions at Serbian explosives factory kill 11",
+          "summary": "Overnight blasts at the Prva Iskra explosives plant in Barič, near Belgrade, killed at least 11 people, and around 1,700 more sought medical help. Officials evacuated the village and Serbia declared three days of national mourning; the defence minister said sabotage has not been ruled out.",
+          "source": "Anadolu Agency (with Xinhua, Al Jazeera)",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-13-december-2026-/4157159",
+          "date": "2026-12-12",
+          "videoQuery": "Serbia Baric explosives factory explosion"
         },
         {
-          "title": "Eisenkot sworn in as Israel's 15th prime minister",
-          "summary": "Former army chief Gadi Eisenkot took office after the Knesset approved his minority government 58–50, naming Yair Lapid foreign minister and Avigdor Liberman defence minister. He promised unifying leadership, while Netanyahu said he expects to return sooner than people think.",
-          "source": "Times of Israel / Democracy Now",
-          "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
-          "date": "2026-12-10",
-          "videoQuery": "Eisenkot sworn in prime minister Israel"
+          "title": "Belgium's government falls over the budget",
+          "summary": "Prime Minister Bart De Wever handed in his government's resignation after coalition talks on the 2027 budget broke down, and King Philippe accepted it this time, asking ministers to stay on as caretakers. De Wever said the savings needed had grown to about €13 billion because of higher interest rates and inflation.",
+          "source": "AFREEQUE (citing Le Monde, Reuters)",
+          "url": "https://afreeque.com/en/news/bart-de-wever-resigns-amid-belgian-budget-crisis",
+          "date": "2026-12-12",
+          "videoQuery": "Bart De Wever resignation Belgium budget"
         },
         {
-          "title": "Journalist killings fall to a 20-year low, but RSF warns of new risks",
-          "summary": "Reporters Without Borders counted 35 journalists killed for their work in the past year, down 49% and the lowest in two decades of records, mainly because fewer died in Gaza. It warned that drones now dominate attacks on reporters in Ukraine and that 474 journalists are jailed worldwide.",
-          "source": "Al Jazeera / Reuters via Devdiscourse",
-          "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf",
-          "date": "2026-12-09",
-          "videoQuery": "RSF 2026 round-up journalists killed"
+          "title": "US Congress avoids a government shutdown",
+          "summary": "The US Senate voted 82-14 for a stopgap bill, already passed by the House, that keeps most of the federal government funded until 19 March 2027, and President Trump signed it. The bill puts no limits on spending for the conflict with Iran.",
+          "source": "Xinhua via Myanmar News",
+          "url": "https://www.myanmarnews.net/news/279500638/daily-world-briefing-dec-13",
+          "date": "2026-12-12",
+          "videoQuery": "Senate stopgap funding bill shutdown averted"
         }
       ]
     },
@@ -39,29 +39,30 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "EU ministers fail to agree an overhaul of the carbon market",
-          "summary": "After more than ten hours of talks in Brussels on 11 December, environment ministers could not reach a qualified majority on revising the EU Emissions Trading System, so the file moves into 2027. Italy, Poland and several central European states objected over energy costs, while France and the Nordic group warned that delay risks years of progress.",
-          "why": "The draft deal would allow a limited role for international (Article 6) credits in the EU ETS: a possible future buyer for Ghanaian credits is now on hold.",
-          "source": "Reuters via Devdiscourse / Agence Europe",
-          "url": "https://agenceurope.eu/en/bulletin/article/14002/3/eu-environment-ministers-struggle-to-agree-on-revision-of-emissions-trading-system",
-          "date": "2026-12-11",
-          "videoQuery": "EU environment ministers ETS reform no agreement"
+          "title": "EU lawmakers back ETS reform that limits international credits",
+          "summary": "The European Parliament's environment committee approved a compromise on reforming the EU Emissions Trading System, backed by five political groups. It would allow up to 140 million international carbon credits, far fewer than the roughly 260 million the Commission proposed for 2036-2040; about 60 centre-right MEPs oppose the text ahead of a full vote set for 15 December.",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/eu-carbon-market-reform-survives-key-vote-but-still-faces-centre-right-rebellion",
+          "date": "2026-12-07",
+          "why": "Europe is one of the few big compliance markets that might buy Article 6 credits; a smaller quota means fewer, pickier buyers for African credits.",
+          "videoQuery": "EU ETS reform environment committee vote"
         },
         {
-          "title": "November 2026: first month ever above 2°C of warming",
-          "summary": "The EU's Copernicus service said last month was the warmest November on record and the first month with global temperatures more than 2°C above pre-industrial levels. It puts the chance that 2026 matches or beats the 2024 record at over 70%, with a very strong El Niño adding to the heat.",
-          "why": "Hotter, drier seasons hit fish stocks and smoking work on the coast, and strengthen the case for climate finance.",
-          "source": "Copernicus / Al Jazeera",
-          "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+          "title": "Met Office: 2027 very likely the hottest year on record",
+          "summary": "The UK Met Office forecasts global temperatures in 2027 of about 1.70°C above pre-industrial levels (range 1.58-1.82°C), driven partly by a very strong El Niño. Its chief scientist said the world will almost certainly reach 1.5°C by the end of the decade.",
+          "source": "Met Office",
+          "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
           "date": "2026-12-10",
-          "videoQuery": "Copernicus November 2026 2 degrees record"
+          "why": "More heat means more pressure for adaptation and climate finance, and a stronger case for projects that cut emissions now.",
+          "videoQuery": "Met Office 2027 hottest year forecast"
         },
         {
-          "title": "Europe's draft deal would earmark 40% of carbon revenue for green investment",
-          "summary": "Before the talks broke down, the Irish presidency's compromise would have sent 40% of auction revenue to green investment, dropped a plan to cover longer flights, and given extra free allowances to industries facing foreign competition. Parliament's own vote has also been delayed after a revolt by some centre-right MEPs.",
-          "source": "Reuters via KFGO / Euronews",
-          "url": "https://kfgo.com/2026/12/11/eu-ministers-meet-to-negotiate-carbon-market-review/",
-          "date": "2026-12-11"
+          "title": "Philippines opens its draft carbon market rules for comment",
+          "summary": "The Philippine environment department asked the public to comment by 14 December on a draft carbon market framework covering carbon rights, safeguards, benefit-sharing and a national carbon registry, with a consultation on 16 December.",
+          "source": "Manila Bulletin",
+          "url": "https://mb.com.ph/2026/12/12/denr-seeks-public-inputs-on-draft-ph-carbon-market-policy-framework",
+          "date": "2026-12-12",
+          "why": "A useful comparison with Ghana's framework: another country building registries and benefit-sharing rules from scratch."
         }
       ]
     },
@@ -71,37 +72,29 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Mahama pitches a Ghana–Burkina Faso trade corridor",
-          "summary": "Speaking to Burkina Faso's legislative assembly, President Mahama proposed an inland container terminal in northern Ghana with Meridian Port Services and more use of Lake Volta for Sahel-bound goods. He also restated plans to stop exporting raw cocoa and unprocessed mineral ores by 2030.",
-          "why": "Regional trade routes and local processing shape where new businesses in Ghana will grow.",
-          "source": "Information Services Department (Ghana)",
-          "url": "https://www.isd.gov.gh/president-mahama-pushes-ghana-burkina-economic-corridor-to-boost-regional-trade/",
-          "date": "2026-12-11",
-          "videoQuery": "Mahama Burkina Faso National Assembly address"
+          "title": "Tanker explosion at Jema kills two, injures about 200",
+          "summary": "A tanker that was leaking fuel exploded at Jema in Kintampo South, Bono East Region, on Saturday, killing a man and a woman and injuring about 200 people, according to the district fire commander. Vehicles, shops and a fuel station were destroyed; the Fire Service is investigating.",
+          "source": "Citi Newsroom (with GhanaWeb)",
+          "url": "https://www.citinewsroom.com/2026/12/gas-explosion-kills-two-injures-about-200-at-jema/",
+          "date": "2026-12-12",
+          "videoQuery": "Jema tanker explosion Ghana"
         },
         {
-          "title": "Dangote plans at least $68 billion of investment across Africa by 2030",
-          "summary": "Dangote Group said more than two-thirds will go to oil refining, including new 700,000-barrel-a-day refineries planned for Egypt and Kenya and a doubling of the Lagos plant, with 11% for fertiliser. Its finance chief said more than half will be funded from the company's own cash.",
-          "source": "Nairametrics (Reuters)",
-          "url": "https://nairametrics.com/2026/12/09/dangote-group-plans-68-billion-investment-across-africa-by-2030/",
+          "title": "Ghana and Burkina Faso sign rail, port and power deals",
+          "summary": "During President Mahama's three-day state visit, the two countries signed agreements on a cross-border railway, an inland port at Paga, flights, electricity and gold, and Ghana plans to export 200 MW more power to Burkina Faso. Mahama said two-way trade has reached about $1 billion; no financing for the railway was announced.",
+          "source": "News Ghana (with GBC)",
+          "url": "https://newsghana.com.gh/ghana-burkina-faso-rail-paga-inland-port-power-gold-deals/",
+          "date": "2026-12-12",
+          "why": "A Ghana-Sahel trade corridor could open markets for Ghanaian products, including smoked fish.",
+          "videoQuery": "Mahama Burkina Faso state visit Traore"
+        },
+        {
+          "title": "WHO asks for a six-month truce to fight Ebola in eastern Congo",
+          "summary": "WHO chief Tedros told the UN Security Council that insecurity is the main obstacle to ending the Bundibugyo Ebola outbreak, which has more than 12,700 confirmed cases and over 6,300 deaths and has no approved vaccine. He called for a truce of at least six months; the UN peacekeeping mandate there ends on 20 December.",
+          "source": "Associated Press via ABC News",
+          "url": "https://abcnews.com/US/wireStory/health-chief-urges-demand-truce-tackle-ebola-epidemic-138798437",
           "date": "2026-12-09",
-          "videoQuery": "Dangote 68 billion investment plan Africa"
-        },
-        {
-          "title": "Ebola cases in DR Congo pass 13,000",
-          "summary": "Congolese authorities have confirmed 13,037 cases and 6,495 deaths since the Bundibugyo-strain outbreak began in May, with Ituri and North Kivu accounting for almost all new infections. WHO chief Tedros has asked the UN Security Council for a six-month truce, saying insecurity is now the biggest obstacle.",
-          "source": "UN News / allAfrica",
-          "url": "https://news.un.org/en/story/2026/12/1168991",
-          "date": "2026-12-11",
-          "videoQuery": "DR Congo Ebola 13000 cases UN"
-        },
-        {
-          "title": "8.7 million people in South Sudan face hunger next year",
-          "summary": "A UN-backed assessment by WFP, FAO and UNICEF projects 8.7 million people will face acute food insecurity in the 2027 lean season, with famine risk rising in five counties. About 111,000 are expected to face catastrophic hunger.",
-          "source": "AP via WSB-TV / allAfrica",
-          "url": "https://www.wsbtv.com/news/health/87-million-south/EFSLYPABZE2LFPF4MG7TGEHT3Y/",
-          "date": "2026-12-11",
-          "videoQuery": "South Sudan hunger 8.7 million famine risk"
+          "videoQuery": "Tedros Security Council Ebola truce Congo"
         }
       ]
     },
@@ -111,36 +104,37 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Fed raises rates again and signals more hikes in 2027",
-          "summary": "The US Federal Reserve lifted its key rate by a quarter point on 9 December, its second rise this year, and projected two more increases next year despite President Trump's calls for cuts. US stocks then had their worst day in months on 10 December, with the S&P 500 down 2.9%.",
-          "why": "Higher US rates usually pressure currencies like the cedi and make borrowing for African projects dearer.",
-          "source": "OPB (AP) / La Nación (AP)",
-          "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/",
-          "date": "2026-12-09",
-          "videoQuery": "Fed raises rates Warsh press conference December 2026"
+          "title": "Canada and India conclude a free trade deal",
+          "summary": "Prime Minister Mark Carney, standing beside Narendra Modi in Ottawa, announced the end of talks on a trade pact that would cut or remove tariffs on more than 95% of trade between the two countries. They aim to sign in 2027 and reach C$70 billion in two-way trade by 2030.",
+          "source": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/americas/canada-india-conclude-free-trade-talks-to-cut-tariffs-on-over-95-of-trade/4157155",
+          "date": "2026-12-12",
+          "videoQuery": "Carney Modi Canada India trade deal"
         },
         {
-          "title": "Markets steady Friday as oil falls and Broadcom jumps",
-          "summary": "The Nasdaq rose about 1.1% and the S&P 500 edged up on 11 December after Broadcom gained nearly 9% on strong results, while the Dow slipped. US crude fell about 6% to around $77 a barrel, hitting energy shares but lifting airlines.",
-          "source": "The Motley Fool / Vista Partners",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
-          "date": "2026-12-11"
+          "title": "Zambia signs $9 billion in investment deals",
+          "summary": "Zambia's investment conference produced 23 agreements worth about $9.04 billion, well above its $5 billion goal, led by manufacturing ($3.54 billion) and energy ($3.12 billion, across 14 deals). Separately, the UK says a revised green growth compact should bring about £2.5 billion of British investment.",
+          "source": "Zambia Monitor (with Lusaka Times)",
+          "url": "https://www.zambiamonitor.com/zambia-reportedly-attracts-billions-in-investment-commitments-at-izic-event/",
+          "date": "2026-12-11",
+          "why": "Shows where investors are putting energy money in Africa, and what a country pitch looks like.",
+          "videoQuery": "Invest Zambia International Conference 2026"
         },
         {
-          "title": "Time names Anthropic's Dario Amodei Person of the Year",
-          "summary": "Time magazine picked the Anthropic chief executive as its 2026 Person of the Year, citing his role in developing a new form of intelligence. The same week, music publishers filed a new copyright lawsuit against the company.",
-          "source": "CNN Newsource via AZFamily / Democracy Now",
-          "url": "https://www.azfamily.com/2026/12/10/time-reveals-its-2026-person-year/",
-          "date": "2026-12-10",
-          "videoQuery": "Time Person of the Year 2026 Dario Amodei"
+          "title": "EU names Tanzania's Epanko graphite a strategic project",
+          "summary": "The European Commission gave EcoGraf's Epanko graphite project in Tanzania strategic status under its Critical Raw Materials Act, one of 19 new projects outside the EU chosen from 68 applications. The status helps the project find finance and buyers; phase one aims for 73,000 tonnes a year.",
+          "source": "AFREEQUE (citing TanzaniaInvest)",
+          "url": "https://afreeque.com/en/news/epanko-graphite-gains-eu-strategic-status",
+          "date": "2026-12-13",
+          "videoQuery": "Epanko graphite EcoGraf Tanzania"
         },
         {
-          "title": "Cedi firms against the dollar, pound and euro",
-          "summary": "Bank of Ghana figures put the average dollar rate at GH¢11.85 at close of business on 9 December, stronger than the previous day's GH¢11.95. The cedi also gained against the pound and the euro.",
-          "why": "A steadier cedi helps when pricing imported sensors and equipment.",
-          "source": "Pulse Ghana (Bank of Ghana data)",
-          "url": "https://www.pulse.com.gh/story/ghana-cedi-strengthens-dollar-pound-euro-bog-rates-2026121007520154001",
-          "date": "2026-12-10"
+          "title": "Study: hackers used AI tools to breach 81 US government servers",
+          "summary": "UK security firm Infrawatch says Chinese-speaking hackers, probably using an AI-driven hacking framework, broke into 81 US federal, state and local government servers in under 13 hours on 9-10 December. They exploited a Microsoft server flaw one day after a fix was released.",
+          "source": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/americas/chinese-speaking-hackers-breach-81-us-government-servers-using-ai-tools-study/4157154",
+          "date": "2026-12-12",
+          "why": "A reminder to patch quickly and secure any sensor or data platform you run."
         }
       ]
     },
@@ -150,109 +144,95 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Nipah virus outbreak kills five in southern India",
-          "summary": "Health officials in Telangana reported at least five deaths and nearly 700 people quarantined, with contaminated palm sap drunk at a gathering suspected as the source. Nipah has no approved vaccine and kills a large share of those infected.",
-          "source": "Al Jazeera / Reuters via Devdiscourse",
-          "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india",
-          "date": "2026-12-09",
-          "videoQuery": "Nipah virus Telangana outbreak"
+          "title": "Vera Rubin Observatory officially inaugurated in Chile",
+          "summary": "The US science and energy agencies formally opened the Vera C. Rubin Observatory on Cerro Pachón, Chile. Its 8.4-metre telescope and 3.2-gigapixel camera are running a 10-year sky survey that began in June and sends out millions of alerts a night.",
+          "source": "US National Science Foundation",
+          "url": "https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile",
+          "date": "2026-12-11",
+          "videoQuery": "Vera Rubin Observatory inauguration"
         },
         {
-          "title": "mRNA vaccine shrinks childhood-cancer tumours in mice",
-          "summary": "Researchers at RCSI in Ireland reported that an experimental mRNA vaccine targeting neuroblastoma cells cut tumour size by 70% in mice. It has not yet been tested in people.",
-          "source": "ScienceDaily (RCSI)",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "WHO pushes for a truce to fight Ebola",
-          "summary": "WHO says 119 attacks on health workers have been verified in eastern DR Congo, and that fighting, more than a lack of vaccines or money, is now slowing the response. Five of the eight affected provinces reported no new cases in the latest 24 hours.",
-          "source": "UN News / allAfrica",
-          "url": "https://news.un.org/en/story/2026/12/1168991",
-          "date": "2026-12-11"
+          "title": "Mounjaro linked to fewer heart events and serious infections",
+          "summary": "A study in the BMJ using US insurance records found people with type 2 diabetes and obesity taking tirzepatide (Mounjaro) had fewer heart attacks, strokes and deaths than those on sitagliptin, and a 36% lower risk of hospital stays for infection. The researchers say the reasons still need study.",
+          "source": "ScienceDaily (Technical University of Munich)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+          "date": "2026-12-12",
+          "videoQuery": "tirzepatide study heart infections"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Africa heads for a record solar year",
-      "summary": "Ember estimates Africa will install 17 GW of solar in 2026, up 45%, with 36 countries setting records, driven mostly by rooftop and small systems.",
-      "source": "Ember / Yale E360",
-      "url": "https://ember-energy.org/latest-insights/the-take-off-in-african-solar-that-official-statistics-cant-yet-see/",
-      "date": "2026-08-26",
-      "videoQuery": "Africa solar boom distributed solar 2026"
+      "title": "Sierra Leone cuts maternal deaths sharply",
+      "summary": "Sierra Leone's maternal death rate has fallen nearly 80% since 2000, from over 1,600 to 354 per 100,000 births, and the health ministry reports maternal deaths down 31% this year compared with 2025. Midwives are now trained locally in ultrasound.",
+      "source": "Associated Press via ABC News",
+      "url": "https://abcnews.com/Health/wireStory/sierra-leone-sees-steep-decline-maternal-mortality-barriers-138462430",
+      "date": "2026-11-26"
     },
     {
-      "title": "Zambia signs deal for a 250 MW solar plant",
-      "summary": "Zambia's utility ZESCO signed a power purchase agreement with an Orascom-led venture for the Mumbwa solar project, part of a push away from drought-hit hydropower.",
-      "source": "PV Tech / Billionaires.Africa",
-      "url": "https://www.pv-tech.org/ppa-250mw-zambian-pv-power-plant-mumbwa/",
-      "date": "2026-12-09"
+      "title": "Zimbabwe adds a record 309 MW of private power",
+      "summary": "Private investors added nearly 309 MW to Zimbabwe's grid this year, the biggest annual rise in independent power in the country's history, including rooftop solar and net-metering systems.",
+      "source": "The Herald (Zimbabwe)",
+      "url": "https://www.heraldonline.co.zw/private-investments-add-record-309mw-to-national-grid/",
+      "date": "2026-12-13",
+      "why": "Proof that private and rooftop solar can scale fast in African markets."
     },
     {
-      "title": "Ghana's amputee football team are world champions",
-      "summary": "The Black Challenge presented their Amputee World Cup trophy to President Mahama, who gave the team GH¢2 million and promised a training base at Borteyman.",
-      "source": "GBC / The Presidency via APO",
-      "url": "https://www.gbcghanaonline.com/general-news/mahama-black-challenge/2026/",
-      "date": "2026-12-05",
-      "videoQuery": "Ghana Black Challenge amputee World Cup champions"
+      "title": "Navi Pillay receives the Nobel Peace Prize",
+      "summary": "South African judge Navi Pillay, a former UN human rights chief who grew up under apartheid, accepted the 2026 Nobel Peace Prize in Oslo on Human Rights Day. She recalled teachers raising money door to door so she could go to university.",
+      "source": "ANI via Myanmar News",
+      "url": "https://www.myanmarnews.net/news/279495722/navanethem-navi-pillay-receives-2026-nobel-peace-prize-recalls-her-childhood-under-apartheid",
+      "date": "2026-12-10"
     },
     {
-      "title": "Fewest journalists killed in 20 years",
-      "summary": "RSF's annual count found 35 journalists killed for their work, down by about half on the previous year.",
-      "source": "Al Jazeera / Reuters",
-      "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Hope for a hard-to-treat childhood cancer",
-      "summary": "An Irish team's mRNA vaccine cut neuroblastoma tumours by 70% in mice, an early step towards new treatments for children.",
-      "source": "ScienceDaily (RCSI)",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-      "date": "2026-12-07"
+      "title": "Malaysia's east coast railway opens",
+      "summary": "The first 520 km phase of Malaysia's East Coast Rail Link opened with 16 stations, cutting the Gombak to Kota Bharu trip to about four hours from seven or eight by car. More than 100,000 tickets were sold before opening.",
+      "source": "Xinhua via Myanmar News",
+      "url": "https://www.myanmarnews.net/news/279500614/long-awaited-railway-opens-up-new-journeys-for-malaysians",
+      "date": "2026-12-12"
     }
   ],
   "watch": [
-    "Whether the EU ETS revision, and its limited role for international credits, is revived in 2027",
-    "Further US rate rises in 2027 and what they mean for the cedi and African borrowing",
-    "Africa's distributed-solar boom and the data gap around it",
-    "Ghana's push to process cocoa and minerals at home by 2030",
-    "The Ebola response in eastern DR Congo and calls for a truce"
+    "The European Parliament's full vote on ETS reform and its 140-million cap on international credits (15 December)",
+    "Record heat in 2027 from a very strong El Niño, and what it means for adaptation finance",
+    "The Ghana-Burkina Faso corridor: railway, Paga inland port and power exports",
+    "Ebola in eastern Congo as the UN peacekeeping mandate ends on 20 December",
+    "Private and rooftop solar growth across southern Africa"
   ],
   "quiz": [
     {
-      "q": "According to Copernicus, what record did November 2026 set?",
+      "q": "Under the EU ETS compromise backed by the Parliament's environment committee, how many international carbon credits would be allowed?",
       "options": [
-        "Wettest month on record",
-        "First month more than 2°C above pre-industrial levels",
-        "Coolest November since 2000",
-        "First month below 1.5°C in five years"
+        "Up to 14 million",
+        "Up to 140 million",
+        "Up to 260 million",
+        "Unlimited"
       ],
-      "a": "First month more than 2°C above pre-industrial levels",
-      "why": "Copernicus said November 2026 was the first month with global temperatures over 2°C above pre-industrial levels."
+      "a": "Up to 140 million",
+      "why": "The committee text cuts the Commission's roughly 260 million to 140 million international credits."
     },
     {
-      "q": "How much solar does Ember estimate Africa will install in 2026?",
+      "q": "What global temperature does the Met Office forecast for 2027?",
       "options": [
-        "5 GW",
-        "9 GW",
-        "17 GW",
-        "40 GW"
+        "About 1.2°C above pre-industrial",
+        "About 1.45°C above pre-industrial",
+        "About 1.70°C above pre-industrial",
+        "About 2.5°C above pre-industrial"
       ],
-      "a": "17 GW",
-      "why": "Ember's estimate is a record 17 GW, up 45% on the year before."
+      "a": "About 1.70°C above pre-industrial",
+      "why": "The central estimate is 1.70°C, within a range of 1.58-1.82°C."
     },
     {
-      "q": "What happened when EU environment ministers met on 11 December to revise the Emissions Trading System?",
+      "q": "How much new private generating capacity did Zimbabwe add this year, according to The Herald?",
       "options": [
-        "They agreed a full deal",
-        "They failed to reach a qualified majority",
-        "They abolished free allowances",
-        "They banned international credits"
+        "About 30 MW",
+        "About 309 MW",
+        "About 3,000 MW",
+        "About 9,357 MW"
       ],
-      "a": "They failed to reach a qualified majority",
-      "why": "After more than ten hours of talks, no qualified majority was reached and the file moves into 2027."
+      "a": "About 309 MW",
+      "why": "Private investment added nearly 309 MW, a record for independent power in Zimbabwe."
     }
   ],
   "future": [
