@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-14",
  "note": "Research conferences and calls for abstracts that fit SafeSmoke Carbon and Carbon Clarity: clean cooking and stoves, carbon markets and climate finance, fisheries and coastal communities, gender and just transitions. Checked on the official pages; dates can change, so confirm before submitting.",
  "items": [
   {
@@ -205,16 +205,16 @@
    "mode": "In person",
    "kind": "Attend and network",
    "deadline": null,
-   "deadlineNote": "The IEA says governments, institutions and companies have been invited; no public registration or call for proposals is published. Watch the IEA event page and ask partners (e.g. Clean Cooking Alliance, Ghana Energy Commission) about side events or livestream.",
+   "deadlineNote": "The IEA event page (27–28 Jan 2027, Nairobi) now has an 'expression of interest' form for individuals and organisations who want to take part; no deadline, fee or online option is stated. There is still no call for proposals. Submit the form early, as the summit is about six weeks away (Kenya eVisa needed).",
    "fee": "Not stated",
    "support": "Funding: Not fully funded as far as stated: no support published yet. Details: Not stated",
    "fit": "The top policy and finance meeting for clean cooking in Africa (over USD 900 million in new commitments already). Directly relevant to SafeSmoke's kiln, cookstove carbon credits and finance for women processors.",
    "angle": "Share a one-page brief: productive-use clean cooking (fish-smoking kilns) as a missing category in Africa's clean cooking finance, with sensor-verified wood savings.",
-   "link": "https://www.iea.org/news/leaders-at-cop31-seek-to-accelerate-clean-cooking-progress-in-africa-ahead-of-nairobi-summit",
+   "link": "https://www.iea.org/events/summit-on-clean-cooking-in-africa",
    "status": "Check",
    "priority": 2,
    "added": "2026-11-26",
-   "checked": "2026-12-07"
+   "checked": "2026-12-14"
   },
   {
    "id": "csae-2027",
@@ -365,7 +365,7 @@
    "remindOn": "2026-12-14",
    "priority": 2,
    "added": "2026-11-27",
-   "checked": "2026-12-07"
+   "checked": "2026-12-14"
   },
   {
    "id": "biee-2027",
@@ -409,7 +409,7 @@
    "remindOn": "2026-12-28",
    "priority": 1,
    "added": "2026-11-27",
-   "checked": "2026-12-07"
+   "checked": "2026-12-14"
   },
   {
    "id": "caacc-2027",
@@ -561,7 +561,7 @@
    "status": "Open",
    "priority": 1,
    "added": "2026-12-03",
-   "checked": "2026-12-07"
+   "checked": "2026-12-14"
   },
   {
    "id": "uu-migration-2027",
@@ -712,6 +712,27 @@
    "priority": 3,
    "added": "2026-12-07",
    "checked": "2026-12-07"
+  },
+  {
+   "id": "african-ecologies-dublin-2027",
+   "name": "African Ecologies: Knowledge and Creativity for Sustainable Planetary Futures (symposium)",
+   "organiser": "Kelsey McFaul (University College Dublin) and Sandrine Ndahiro (Maynooth University)",
+   "start": "2027-03-04",
+   "end": "2027-03-05",
+   "city": "Dublin, Ireland",
+   "mode": "Not stated (bursaries cover travel to Ireland, so in person is expected)",
+   "kind": "Call for papers",
+   "deadline": "2026-12-15",
+   "deadlineNote": "Abstract (max 350 words) and bio (max 100 words) by email to africanecologies@gmail.com by 15 December 2026. Creative presentations (film, poetry, visual art) also accepted. The call is published by the organisers on the UPenn Call for Papers list; no separate conference website was found.",
+   "fee": "No fee stated",
+   "support": "Funding: Partial. Details: a small number of needs-based travel and accommodation bursaries for travel to and from Ireland; early-career and African-based researchers especially encouraged",
+   "fit": "Africa-focused symposium whose themes include energy transitions, global climate justice, the uneven distribution of adaptation and mitigation support, and climate migration: a good match for SafeSmoke's women-first benefit sharing in displaced and host communities. Ireland is not in Schengen and needs its own visa for a South Sudanese passport; ask the organisers for an invitation letter as soon as you are accepted.",
+   "angle": "Smoke, wood and carbon: what women fish processors in Ghana know about fuel savings, and who should get the carbon value when a cleaner kiln cuts wood use.",
+   "link": "https://call-for-papers.sas.upenn.edu/node/108955",
+   "status": "Open",
+   "priority": 2,
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
   }
  ]
 }
