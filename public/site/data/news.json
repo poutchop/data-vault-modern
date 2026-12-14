@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "headline": "EU lawmakers move to cap international credits in Europe's carbon market, the Met Office says 2027 will very likely be the hottest year on record, a tanker blast kills two in Ghana's Bono East, and Canada and India finish a trade deal.",
+  "updated": "2026-12-14",
+  "headline": "EU countries fail to agree carbon market reform, a quake kills at least 39 in western China, G20 leaders meet in Miami without South Africa, and ECOWAS leaders recommit to the ECO in Abuja.",
   "sections": [
     {
       "id": "world",
@@ -8,28 +8,29 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Explosions at Serbian explosives factory kill 11",
-          "summary": "Overnight blasts at the Prva Iskra explosives plant in Barič, near Belgrade, killed at least 11 people, and around 1,700 more sought medical help. Officials evacuated the village and Serbia declared three days of national mourning; the defence minister said sabotage has not been ruled out.",
-          "source": "Anadolu Agency (with Xinhua, Al Jazeera)",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-13-december-2026-/4157159",
-          "date": "2026-12-12",
-          "videoQuery": "Serbia Baric explosives factory explosion"
+          "title": "Earthquake in China's Gansu province kills at least 39",
+          "summary": "A magnitude 5.8 quake struck Huining County near Baiyin early on 14 December at a shallow 10 km depth. By mid-morning 39 people had died (37 in Gansu, 2 in neighbouring Ningxia), 88 were injured and dozens were trapped; China launched a Level 3 emergency response.",
+          "source": "SBS News (with Al Jazeera)",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008891871",
+          "date": "2026-12-14",
+          "videoQuery": "Gansu earthquake Baiyin December 2026"
         },
         {
-          "title": "Belgium's government falls over the budget",
-          "summary": "Prime Minister Bart De Wever handed in his government's resignation after coalition talks on the 2027 budget broke down, and King Philippe accepted it this time, asking ministers to stay on as caretakers. De Wever said the savings needed had grown to about €13 billion because of higher interest rates and inflation.",
-          "source": "AFREEQUE (citing Le Monde, Reuters)",
-          "url": "https://afreeque.com/en/news/bart-de-wever-resigns-amid-belgian-budget-crisis",
-          "date": "2026-12-12",
-          "videoQuery": "Bart De Wever resignation Belgium budget"
+          "title": "G20 leaders meet in Miami, without South Africa",
+          "summary": "The 21st G20 summit runs 14-15 December at Trump National Doral in Florida under the theme of unleashing prosperity, with leaders including Modi, Xi, Merz and Kenya's Ruto for the African Union. The US left out South Africa, a founding member, and Russia is represented by Lavrov with Putin joining by video.",
+          "source": "Anadolu Agency (with CBS News, Africanews/AP)",
+          "url": "https://www.aa.com.tr/en/world/world-leaders-arrive-in-miami-for-21st-g20-summit-in-us/4157692",
+          "date": "2026-12-14",
+          "why": "Africa's voice at the G20 now runs through the African Union seat, with trade and energy on the agenda.",
+          "videoQuery": "G20 summit Miami Doral 2026"
         },
         {
-          "title": "US Congress avoids a government shutdown",
-          "summary": "The US Senate voted 82-14 for a stopgap bill, already passed by the House, that keeps most of the federal government funded until 19 March 2027, and President Trump signed it. The bill puts no limits on spending for the conflict with Iran.",
-          "source": "Xinhua via Myanmar News",
-          "url": "https://www.myanmarnews.net/news/279500638/daily-world-briefing-dec-13",
-          "date": "2026-12-12",
-          "videoQuery": "Senate stopgap funding bill shutdown averted"
+          "title": "About 40 miners feared trapped after Indian coal mine blast",
+          "summary": "An explosion on Sunday evening at the Chinakuri No 3 colliery near Asansol in West Bengal, run by a Coal India subsidiary, left around 40 workers believed underground. Local media report two dead; early reports point to a build-up of methane.",
+          "source": "Al Jazeera / AFP",
+          "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion",
+          "date": "2026-12-14",
+          "videoQuery": "Asansol coal mine explosion miners trapped"
         }
       ]
     },
@@ -39,30 +40,21 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "EU lawmakers back ETS reform that limits international credits",
-          "summary": "The European Parliament's environment committee approved a compromise on reforming the EU Emissions Trading System, backed by five political groups. It would allow up to 140 million international carbon credits, far fewer than the roughly 260 million the Commission proposed for 2036-2040; about 60 centre-right MEPs oppose the text ahead of a full vote set for 15 December.",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/07/eu-carbon-market-reform-survives-key-vote-but-still-faces-centre-right-rebellion",
-          "date": "2026-12-07",
-          "why": "Europe is one of the few big compliance markets that might buy Article 6 credits; a smaller quota means fewer, pickier buyers for African credits.",
-          "videoQuery": "EU ETS reform environment committee vote"
-        },
-        {
-          "title": "Met Office: 2027 very likely the hottest year on record",
-          "summary": "The UK Met Office forecasts global temperatures in 2027 of about 1.70°C above pre-industrial levels (range 1.58-1.82°C), driven partly by a very strong El Niño. Its chief scientist said the world will almost certainly reach 1.5°C by the end of the decade.",
-          "source": "Met Office",
-          "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
-          "date": "2026-12-10",
-          "why": "More heat means more pressure for adaptation and climate finance, and a stronger case for projects that cut emissions now.",
-          "videoQuery": "Met Office 2027 hottest year forecast"
-        },
-        {
-          "title": "Philippines opens its draft carbon market rules for comment",
-          "summary": "The Philippine environment department asked the public to comment by 14 December on a draft carbon market framework covering carbon rights, safeguards, benefit-sharing and a national carbon registry, with a consultation on 16 December.",
-          "source": "Manila Bulletin",
-          "url": "https://mb.com.ph/2026/12/12/denr-seeks-public-inputs-on-draft-ph-carbon-market-policy-framework",
+          "title": "EU ministers fail to agree on carbon market reform",
+          "summary": "After overnight talks ending on 12 December, EU environment ministers could not agree a common position on revising the Emissions Trading System to fit the 2040 goal of a 90% cut. A group led by Poland and Italy wanted delays, while Denmark and the Netherlands opposed weakening it; the file now passes to Lithuania's presidency and Parliament's vote has slipped to early 2027.",
+          "source": "Council of the EU (with Bloomberg, EUobserver)",
+          "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
           "date": "2026-12-12",
-          "why": "A useful comparison with Ghana's framework: another country building registries and benefit-sharing rules from scratch."
+          "why": "The reform decides how many international (Article 6-type) credits Europe will accept after 2035, a possible future buyer for African credits.",
+          "videoQuery": "EU ETS reform environment council December 2026"
+        },
+        {
+          "title": "IPCC avoids a funding cliff with a partial 2027 budget",
+          "summary": "In a last-minute online deal, governments agreed a partial IPCC budget for 2027, which chair Jim Skea called a severe compromise. Decisions on the rest of the budget and on the timeline for the next big assessment report were pushed to a plenary in Singapore in March.",
+          "source": "Carbon Brief",
+          "url": "https://www.carbonbrief.org/cited-8-december-2026-ipcc-avoids-budget-precipice-atolls-at-risk-climate-monitoring-at-cop31",
+          "date": "2026-12-08",
+          "videoQuery": "IPCC budget 2027 Jim Skea"
         }
       ]
     },
@@ -72,29 +64,30 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Tanker explosion at Jema kills two, injures about 200",
-          "summary": "A tanker that was leaking fuel exploded at Jema in Kintampo South, Bono East Region, on Saturday, killing a man and a woman and injuring about 200 people, according to the district fire commander. Vehicles, shops and a fuel station were destroyed; the Fire Service is investigating.",
-          "source": "Citi Newsroom (with GhanaWeb)",
-          "url": "https://www.citinewsroom.com/2026/12/gas-explosion-kills-two-injures-about-200-at-jema/",
-          "date": "2026-12-12",
-          "videoQuery": "Jema tanker explosion Ghana"
+          "title": "ECOWAS summit in Abuja focuses on Sahel dialogue and the ECO",
+          "summary": "West African leaders, including Ghana's President Mahama, met in Abuja on 13 December for the bloc's 70th summit. They put rebuilding ties with Mali, Burkina Faso and Niger at the centre, reaffirmed the aim of launching the ECO single currency in 2027, and installed Birame Diop as Commission president.",
+          "source": "Citi Newsroom (with AFREEQUE)",
+          "url": "https://www.citinewsroom.com/2026/12/mahama-joins-ecowas-leaders-in-abuja-for-talks-on-regional-cooperation/",
+          "date": "2026-12-13",
+          "why": "Regional trade and currency rules shape costs for any business selling across West Africa.",
+          "videoQuery": "ECOWAS 70th summit Abuja"
         },
         {
-          "title": "Ghana and Burkina Faso sign rail, port and power deals",
-          "summary": "During President Mahama's three-day state visit, the two countries signed agreements on a cross-border railway, an inland port at Paga, flights, electricity and gold, and Ghana plans to export 200 MW more power to Burkina Faso. Mahama said two-way trade has reached about $1 billion; no financing for the railway was announced.",
-          "source": "News Ghana (with GBC)",
-          "url": "https://newsghana.com.gh/ghana-burkina-faso-rail-paga-inland-port-power-gold-deals/",
+          "title": "Oil slump ahead of Ghana's 16 December fuel price window",
+          "summary": "Brent crude fell 6% on 11 December to about $84.77 a barrel, its lowest since August. Ghana's regulator had set a floor of GH¢12.36 a litre for petrol in the first half of December, and the next pricing window opens on 16 December.",
+          "source": "Ghanamma (citing Reuters)",
+          "url": "https://www.ghanamma.com/2026/12/12/brent-falls-6-ahead-of-ghana-fuel-price-review/",
           "date": "2026-12-12",
-          "why": "A Ghana-Sahel trade corridor could open markets for Ghanaian products, including smoked fish.",
-          "videoQuery": "Mahama Burkina Faso state visit Traore"
+          "why": "Fuel and LPG costs drive transport and fish-smoking costs for processors.",
+          "videoQuery": "Ghana fuel prices NPA December"
         },
         {
-          "title": "WHO asks for a six-month truce to fight Ebola in eastern Congo",
-          "summary": "WHO chief Tedros told the UN Security Council that insecurity is the main obstacle to ending the Bundibugyo Ebola outbreak, which has more than 12,700 confirmed cases and over 6,300 deaths and has no approved vaccine. He called for a truce of at least six months; the UN peacekeeping mandate there ends on 20 December.",
-          "source": "Associated Press via ABC News",
-          "url": "https://abcnews.com/US/wireStory/health-chief-urges-demand-truce-tackle-ebola-epidemic-138798437",
-          "date": "2026-12-09",
-          "videoQuery": "Tedros Security Council Ebola truce Congo"
+          "title": "Elephant poisonings raise alarm over Kenya's shrinking corridors",
+          "summary": "Eighteen elephants died of suspected poisoning in Kenya's Amboseli ecosystem, and early University of Nairobi tests point to cyanide; four suspects were arrested. Conservationists say farms and fences have narrowed one key migration corridor to about 45 metres.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats",
+          "date": "2026-12-14",
+          "videoQuery": "Amboseli elephants poisoning Kenya"
         }
       ]
     },
@@ -104,37 +97,21 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Canada and India conclude a free trade deal",
-          "summary": "Prime Minister Mark Carney, standing beside Narendra Modi in Ottawa, announced the end of talks on a trade pact that would cut or remove tariffs on more than 95% of trade between the two countries. They aim to sign in 2027 and reach C$70 billion in two-way trade by 2030.",
-          "source": "Anadolu Agency",
-          "url": "https://www.aa.com.tr/en/americas/canada-india-conclude-free-trade-talks-to-cut-tariffs-on-over-95-of-trade/4157155",
-          "date": "2026-12-12",
-          "videoQuery": "Carney Modi Canada India trade deal"
+          "title": "AI bubble fears ease but have not disappeared",
+          "summary": "The S&P 500's price-to-earnings ratio stood around 20 on 11 December, down from about 25.6 a year earlier, easing talk of a bubble. Still, AI-linked shares make up 40-45% of the index, and JP Morgan estimates big cloud firms need $2.8 trillion of new debt by 2030.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears",
+          "date": "2026-12-14",
+          "videoQuery": "AI bubble stock market 2027 outlook"
         },
         {
-          "title": "Zambia signs $9 billion in investment deals",
-          "summary": "Zambia's investment conference produced 23 agreements worth about $9.04 billion, well above its $5 billion goal, led by manufacturing ($3.54 billion) and energy ($3.12 billion, across 14 deals). Separately, the UK says a revised green growth compact should bring about £2.5 billion of British investment.",
-          "source": "Zambia Monitor (with Lusaka Times)",
-          "url": "https://www.zambiamonitor.com/zambia-reportedly-attracts-billions-in-investment-commitments-at-izic-event/",
-          "date": "2026-12-11",
-          "why": "Shows where investors are putting energy money in Africa, and what a country pitch looks like.",
-          "videoQuery": "Invest Zambia International Conference 2026"
-        },
-        {
-          "title": "EU names Tanzania's Epanko graphite a strategic project",
-          "summary": "The European Commission gave EcoGraf's Epanko graphite project in Tanzania strategic status under its Critical Raw Materials Act, one of 19 new projects outside the EU chosen from 68 applications. The status helps the project find finance and buyers; phase one aims for 73,000 tonnes a year.",
-          "source": "AFREEQUE (citing TanzaniaInvest)",
-          "url": "https://afreeque.com/en/news/epanko-graphite-gains-eu-strategic-status",
-          "date": "2026-12-13",
-          "videoQuery": "Epanko graphite EcoGraf Tanzania"
-        },
-        {
-          "title": "Study: hackers used AI tools to breach 81 US government servers",
-          "summary": "UK security firm Infrawatch says Chinese-speaking hackers, probably using an AI-driven hacking framework, broke into 81 US federal, state and local government servers in under 13 hours on 9-10 December. They exploited a Microsoft server flaw one day after a fix was released.",
-          "source": "Anadolu Agency",
-          "url": "https://www.aa.com.tr/en/americas/chinese-speaking-hackers-breach-81-us-government-servers-using-ai-tools-study/4157154",
-          "date": "2026-12-12",
-          "why": "A reminder to patch quickly and secure any sensor or data platform you run."
+          "title": "Australia's Albanese presses tech chiefs on AI and cyberattacks",
+          "summary": "At the G20 in Florida, Prime Minister Anthony Albanese raised human oversight of AI with the heads of OpenAI, Anthropic and Google. Australia has been hit by major breaches, including a near week-long Woolworths outage that cost about A$180 million in sales.",
+          "source": "Al Jazeera / Reuters",
+          "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate",
+          "date": "2026-12-14",
+          "why": "Digital tools like sensor and MRV platforms need strong cybersecurity as threats grow.",
+          "videoQuery": "Albanese AI oversight cyberattacks G20"
         }
       ]
     },
@@ -144,95 +121,98 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Vera Rubin Observatory officially inaugurated in Chile",
-          "summary": "The US science and energy agencies formally opened the Vera C. Rubin Observatory on Cerro Pachón, Chile. Its 8.4-metre telescope and 3.2-gigapixel camera are running a 10-year sky survey that began in June and sends out millions of alerts a night.",
-          "source": "US National Science Foundation",
-          "url": "https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile",
-          "date": "2026-12-11",
-          "videoQuery": "Vera Rubin Observatory inauguration"
+          "title": "CERN's ATLAS finds its strongest evidence of a rare Higgs decay",
+          "summary": "The ATLAS experiment reported 4.3-sigma evidence that the Higgs boson sometimes decays into two muons, which happens about once in every 5,000 decays. Physicists say the result helps test how the Higgs gives mass to lighter particles.",
+          "source": "ScienceDaily (with Interesting Engineering)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+          "date": "2026-12-12",
+          "videoQuery": "ATLAS Higgs boson muon decay"
         },
         {
-          "title": "Mounjaro linked to fewer heart events and serious infections",
-          "summary": "A study in the BMJ using US insurance records found people with type 2 diabetes and obesity taking tirzepatide (Mounjaro) had fewer heart attacks, strokes and deaths than those on sitagliptin, and a 36% lower risk of hospital stays for infection. The researchers say the reasons still need study.",
-          "source": "ScienceDaily (Technical University of Munich)",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
-          "date": "2026-12-12",
-          "videoQuery": "tirzepatide study heart infections"
+          "title": "Small study flags under-eating on weight-loss drugs",
+          "summary": "A study of 14 patients on drugs like Wegovy and Mounjaro at one English GP practice found they ate on average about 1,231 calories a day, under 60% of their estimated needs. The authors call it exploratory and say larger studies and nutrition support are needed.",
+          "source": "ScienceDaily (BMJ Nutrition, Prevention & Health)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
+          "date": "2026-12-13",
+          "videoQuery": "GLP-1 weight loss drugs nutrition study"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Sierra Leone cuts maternal deaths sharply",
-      "summary": "Sierra Leone's maternal death rate has fallen nearly 80% since 2000, from over 1,600 to 354 per 100,000 births, and the health ministry reports maternal deaths down 31% this year compared with 2025. Midwives are now trained locally in ultrasound.",
-      "source": "Associated Press via ABC News",
-      "url": "https://abcnews.com/Health/wireStory/sierra-leone-sees-steep-decline-maternal-mortality-barriers-138462430",
-      "date": "2026-11-26"
+      "title": "Two spacecraft now circle Mercury",
+      "summary": "The European-Japanese BepiColombo mission released its two orbiters, MPO and Mio, above Mercury on 9 December after an eight-year journey, making it the first two-spacecraft mission there. Full science work starts in April 2027.",
+      "source": "European Space Agency",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "date": "2026-12-10",
+      "videoQuery": "BepiColombo Mercury orbiters separation"
     },
     {
-      "title": "Zimbabwe adds a record 309 MW of private power",
-      "summary": "Private investors added nearly 309 MW to Zimbabwe's grid this year, the biggest annual rise in independent power in the country's history, including rooftop solar and net-metering systems.",
-      "source": "The Herald (Zimbabwe)",
-      "url": "https://www.heraldonline.co.zw/private-investments-add-record-309mw-to-national-grid/",
+      "title": "Cancer drug taxol made in plants for the first time",
+      "summary": "University of Copenhagen researchers put more than 20 yew-tree genes into a tobacco relative and got it to make paclitaxel (taxol) at levels similar to yew bark. It could one day ease supply of a key chemotherapy drug, though commercial production is not yet reached.",
+      "source": "ScienceDaily (Nature Chemical Biology)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "date": "2026-12-12",
+      "videoQuery": "taxol paclitaxel plant biosynthesis Copenhagen"
+    },
+    {
+      "title": "Ghana pushes to drop yellow fever card for ECOWAS travel",
+      "summary": "Ghana tabled a motion at the ECOWAS summit to scrap the yellow fever vaccination card requirement for travel within the region. President Mahama said it is in the final communique, and the Commission will consult health ministers next.",
+      "source": "MyJoyOnline",
+      "url": "https://www.myjoyonline.com/ghana-tables-motion-to-scrap-yellow-fever-vaccination-card-requirement-for-ecowas-travel-mahama/",
       "date": "2026-12-13",
-      "why": "Proof that private and rooftop solar can scale fast in African markets."
+      "why": "Easier travel within West Africa helps regional trade and sales trips."
     },
     {
-      "title": "Navi Pillay receives the Nobel Peace Prize",
-      "summary": "South African judge Navi Pillay, a former UN human rights chief who grew up under apartheid, accepted the 2026 Nobel Peace Prize in Oslo on Human Rights Day. She recalled teachers raising money door to door so she could go to university.",
-      "source": "ANI via Myanmar News",
-      "url": "https://www.myanmarnews.net/news/279495722/navanethem-navi-pillay-receives-2026-nobel-peace-prize-recalls-her-childhood-under-apartheid",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Malaysia's east coast railway opens",
-      "summary": "The first 520 km phase of Malaysia's East Coast Rail Link opened with 16 stations, cutting the Gombak to Kota Bharu trip to about four hours from seven or eight by car. More than 100,000 tickets were sold before opening.",
-      "source": "Xinhua via Myanmar News",
-      "url": "https://www.myanmarnews.net/news/279500614/long-awaited-railway-opens-up-new-journeys-for-malaysians",
-      "date": "2026-12-12"
+      "title": "Ghana plans early payment of January 2027 debts",
+      "summary": "The Bank of Ghana says the government intends to settle the US$590 million Eurobond due 2 January 2027 and a February domestic bond by 31 December 2026, an early redemption above GH¢36 billion. Bilateral debt deals are signed with 16 of 24 creditor countries.",
+      "source": "MyJoyOnline (Joy Business)",
+      "url": "https://www.myjoyonline.com/eurobond-repayments-of-us590m-us580m-due-on-january-2-and-july-2-2027/",
+      "date": "2026-12-13",
+      "why": "Steadier public finances support the cedi and investor confidence in Ghana."
     }
   ],
   "watch": [
-    "The European Parliament's full vote on ETS reform and its 140-million cap on international credits (15 December)",
-    "Record heat in 2027 from a very strong El Niño, and what it means for adaptation finance",
-    "The Ghana-Burkina Faso corridor: railway, Paga inland port and power exports",
-    "Ebola in eastern Congo as the UN peacekeeping mandate ends on 20 December",
-    "Private and rooftop solar growth across southern Africa"
+    "EU ETS reform under Lithuania's presidency from January, and Parliament's delayed vote on capping international credits",
+    "Ghana's 16 December fuel price window after the drop in crude prices",
+    "ECOWAS-Sahel dialogue and the 2027 ECO single-currency timetable",
+    "G20 Miami outcomes on trade, energy and Africa's place without South Africa",
+    "AI-driven cyberattacks and calls for human oversight of AI"
   ],
   "quiz": [
     {
-      "q": "Under the EU ETS compromise backed by the Parliament's environment committee, how many international carbon credits would be allowed?",
+      "q": "Who takes over the EU Council presidency, and with it the stalled ETS reform, in January?",
       "options": [
-        "Up to 14 million",
-        "Up to 140 million",
-        "Up to 260 million",
-        "Unlimited"
+        "Ireland",
+        "Lithuania",
+        "Poland",
+        "Denmark"
       ],
-      "a": "Up to 140 million",
-      "why": "The committee text cuts the Commission's roughly 260 million to 140 million international credits."
+      "a": "Lithuania",
+      "why": "Ministers failed to agree in December, so the file passes to Lithuania's six-month presidency."
     },
     {
-      "q": "What global temperature does the Met Office forecast for 2027?",
+      "q": "Which country did the US leave out of the G20 summit in Miami?",
       "options": [
-        "About 1.2°C above pre-industrial",
-        "About 1.45°C above pre-industrial",
-        "About 1.70°C above pre-industrial",
-        "About 2.5°C above pre-industrial"
+        "Nigeria",
+        "Kenya",
+        "South Africa",
+        "Brazil"
       ],
-      "a": "About 1.70°C above pre-industrial",
-      "why": "The central estimate is 1.70°C, within a range of 1.58-1.82°C."
+      "a": "South Africa",
+      "why": "South Africa, a founding member, was excluded; Kenya's Ruto attends for the African Union."
     },
     {
-      "q": "How much new private generating capacity did Zimbabwe add this year, according to The Herald?",
+      "q": "Which travel requirement did Ghana move to scrap within ECOWAS?",
       "options": [
-        "About 30 MW",
-        "About 309 MW",
-        "About 3,000 MW",
-        "About 9,357 MW"
+        "Passport stamps",
+        "Yellow fever vaccination card",
+        "Visa fees",
+        "COVID-19 tests"
       ],
-      "a": "About 309 MW",
-      "why": "Private investment added nearly 309 MW, a record for independent power in Zimbabwe."
+      "a": "Yellow fever vaccination card",
+      "why": "Ghana tabled the motion at the 70th ECOWAS summit in Abuja."
     }
   ],
   "future": [
