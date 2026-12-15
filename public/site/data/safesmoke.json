@@ -1,15 +1,26 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "suggestion": {
-    "date": "2026-12-14",
-    "part": "Sensors and data",
-    "title": "Write a one-page 'dMRV-ready by design' spec for the sensors, so logged batches can become quarterly payouts",
-    "why": "In March 2026 Gold Standard issued its first fully digital cookstove credits: IoT-SIMs on every ATEC stove, signed data on a public ledger reconciled to the registry, and the monitoring kit's own energy deducted. Digital MRV allows issuance every 90 days instead of cycles of up to two years, and 75% of verified volume can be released early. SafeSmoke already plans sensors, but it doesn't yet say how its data would meet that bar, or how faster issuance would shorten the wait between a woman's logged batches and her MoMo payment.",
-    "action": "Add a box to part (2) IoT sensors called 'dMRV-ready by design' with five lines: (a) every reading (chamber temperature, CO, kg wood, kg fish) is time-stamped, tied to a kiln ID and a smoker ID, and digitally signed on the device; (b) raw data goes to an open dashboard that the women's committee and a verifier can both read, matched to batch numbers in the carbon passbook; (c) the pilot reports in 90-day blocks, so it can later use 90-to-270-day monitoring periods; (d) the energy and the SIM/data costs of the sensors are counted and deducted, not hidden; (e) a note that faster issuance (Gold Standard's interim track releases 75% early) is how the 60% share reaches women each quarter, not once every two years. Cite Gold Standard/ATEC (Mar 2026) as the precedent and the Nature Sustainability over-crediting study already in your evidence as the reason.",
-    "source": "Gold Standard media release, 'First fully digital cookstove carbon credits issued by Gold Standard and ATEC Global' (25 Mar 2026)",
-    "url": "https://goldstandard.org/news/first-fully-digital-cookstove-carbon-credits-issued-publicly-traceable-on-hedera-guardian"
+    "date": "2026-12-15",
+    "part": "Carbon literacy",
+    "title": "Turn the 10-question quiz into a 'Can she explain her deal?' consent check, and make it a pilot result",
+    "why": "A June 2026 investigation of cookstove carbon projects in Karnataka, India, found households largely did not know their stoves earned carbon credits, got no share of revenue and often did not use the stoves; Carbon Pulse reported the same findings. That is the integrity risk buyers and the Carbon Market Office now look for, and SafeSmoke's literacy tools are its answer, but the plan does not yet say how it will prove a woman understood and agreed before her batches are logged.",
+    "action": "In part (3), rename the 10-question quiz as a 'Can she explain her deal?' check, asked by voice in Ga, Fante or Ewe at sign-up and again in week 17. Make five of the questions about her own deal: (1) who owns the carbon savings from her batches; (2) what her 60% share is and that it goes to her own MoMo; (3) what happens if she stops using the kiln or moves; (4) how to reach the independent grievance line; (5) that she can say no and still use the kiln. Rule: no batch is counted for carbon until she answers these five correctly (re-explain with picture cards and retry as often as needed, never exclude). Add to the 17-week results table: '% of enrolled women who pass the five deal questions at week 1 and week 17 (target: 90% by week 17), split by owners, renters and commission smokers.' Add one line citing the Karnataka findings as the failure this check prevents.",
+    "source": "The Quint, 'Cookstoves and Carbon Credits: Inside Bengaluru's Carbon Market Boom' (25 Jun 2026); Carbon Pulse (29 Jun 2026)",
+    "url": "https://www.thequint.com/climate-change/bengaluru-carbon-market-boom-farmers-forests-pay-price"
   },
   "evidence": [
+    {
+      "id": "quint-karnataka-cookstove-awareness-2026-06",
+      "date": "2026-06-25",
+      "added": "2026-12-15",
+      "part": "Carbon literacy",
+      "title": "Karnataka cookstove carbon projects: households didn't know they were in a carbon scheme and got no share",
+      "summary": "A June 2026 ground report by The Quint (with Internews' Earth Journalism Network), drawing on a Centre for Science and Environment / Down to Earth study, found rural households in Belagavi, Karnataka, were largely unaware their improved cookstoves earned carbon credits, received no revenue, were sometimes made to pay for the stoves, and often kept cooking on mud chulhas or LPG because single-burner stoves did not suit large families. Carbon Pulse (29 Jun 2026) reported the same investigation: poor adoption, limited awareness and no revenue share.",
+      "use": "Cite in the Carbon literacy section as the failure SafeSmoke is designed against: proof that women know, consent to and can explain their carbon deal is a measurable pilot output, not an extra.",
+      "source": "The Quint, 'Cookstoves and Carbon Credits: Inside Bengaluru's Carbon Market Boom' (Bhat and Gangadharan B, 25 Jun 2026); cross-checked with Carbon Pulse (29 Jun 2026)",
+      "url": "https://www.thequint.com/climate-change/bengaluru-carbon-market-boom-farmers-forests-pay-price"
+    },
     {
       "id": "gs-atec-dmrv-2026-03",
       "date": "2026-03-25",
@@ -438,17 +449,6 @@
       "use": "In part 1 (flexible fuel) and part 2 (scale log), record wood type and rough age for each batch, and cite this study when you explain why SafeSmoke tests PAH4 against the EU 12.0 µg/kg limit.",
       "source": "Boadu et al., Scientific African 31, e03217 (2026)",
       "url": "https://doi.org/10.1016/j.sciaf.2026.e03217"
-    },
-    {
-      "id": "unfccc-a64-grievance-2026",
-      "date": "2026-03-01",
-      "added": "2026-11-24",
-      "part": "Inclusion",
-      "title": "UN Article 6.4 market now has a free, independent grievance route for affected people",
-      "summary": "The Paris Agreement Crediting Mechanism (Article 6.4) runs two complaint routes. The grievance route lets people and organisations in a project's affected area report harmful social, economic or environmental effects at any time during the crediting period, with no fee. Each case goes to a panel of three experts drawn from a roster of 30 selected in 2025. A separate appeal route against Supervisory Body decisions costs USD 30,000, waivable for vulnerable groups, and must be filed within 28 days (14 for issuance). Filing is by form and email, which is hard for women who do not read or use email. Date is approximate: the guide carries no date, and its files were uploaded in March 2026.",
-      "use": "Inclusion / 'independent grievance line': name the A6.4 grievance process as the top rung of your grievance ladder and show how your local line (voice notes, own language) feeds it, so complaints can reach the UN level.",
-      "source": "UNFCCC, Appeals and Grievances: A Step-by-Step guide (Article 6.4 mechanism), 2026",
-      "url": "https://unfccc.int/node/655984"
     }
   ]
 }
