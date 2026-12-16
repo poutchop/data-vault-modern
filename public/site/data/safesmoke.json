@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "suggestion": {
-    "date": "2026-12-15",
-    "part": "Carbon literacy",
-    "title": "Turn the 10-question quiz into a 'Can she explain her deal?' consent check, and make it a pilot result",
-    "why": "A June 2026 investigation of cookstove carbon projects in Karnataka, India, found households largely did not know their stoves earned carbon credits, got no share of revenue and often did not use the stoves; Carbon Pulse reported the same findings. That is the integrity risk buyers and the Carbon Market Office now look for, and SafeSmoke's literacy tools are its answer, but the plan does not yet say how it will prove a woman understood and agreed before her batches are logged.",
-    "action": "In part (3), rename the 10-question quiz as a 'Can she explain her deal?' check, asked by voice in Ga, Fante or Ewe at sign-up and again in week 17. Make five of the questions about her own deal: (1) who owns the carbon savings from her batches; (2) what her 60% share is and that it goes to her own MoMo; (3) what happens if she stops using the kiln or moves; (4) how to reach the independent grievance line; (5) that she can say no and still use the kiln. Rule: no batch is counted for carbon until she answers these five correctly (re-explain with picture cards and retry as often as needed, never exclude). Add to the 17-week results table: '% of enrolled women who pass the five deal questions at week 1 and week 17 (target: 90% by week 17), split by owners, renters and commission smokers.' Add one line citing the Karnataka findings as the failure this check prevents.",
-    "source": "The Quint, 'Cookstoves and Carbon Credits: Inside Bengaluru's Carbon Market Boom' (25 Jun 2026); Carbon Pulse (29 Jun 2026)",
-    "url": "https://www.thequint.com/climate-change/bengaluru-carbon-market-boom-farmers-forests-pay-price"
+    "date": "2026-12-16",
+    "part": "Benefit sharing",
+    "title": "Add a 'Who pays for the kiln?' box: lease-to-own repaid from wood savings, never from her 60% carbon share",
+    "why": "FAO reports that fewer than 1% of Ghana's fish processors have upgraded to improved ovens, mainly because of cost, so a better kiln alone will not reach the 30,000+ women on mud ovens. CSIR-FRI's 2026 trials found the retrofitted Chorkor and modified Ahotor used less firewood than the traditional Chorkor, which means a woman saves cash on wood from her first batch. Judges and funders will ask who owns the kiln and how she pays, and the plan does not yet say.",
+    "action": "Under part (4), add a half-page box 'Who pays for the kiln?': (1) the kiln is leased to the woman (or her renter or commission group) at no upfront cost; (2) she repays a small fixed amount per logged batch by MoMo, set so it is less than the wood money the connected scale shows she saved on that batch (fill in from pilot baseline data, not estimates); (3) repayments stop when the kiln is paid off, and ownership passes to her in writing; (4) repayment never comes out of her 60% carbon share, which stays hers in full; (5) if she is displaced (erosion at Fuveme or Keta), the kiln is on wheels and the lease moves with her, matching the portable carbon wallet. Add one pilot metric: '% of kiln cost recovered from wood savings by week 17'. Add one line naming the Ghana School Feeding Programme as a possible buyer for low-PAH fish, as FAO already links processors to it. Cite the FAO figure.",
+    "source": "United Nations in Ghana / FAO, 'From Smoke to Safety: How FAO Is Transforming Fish Processing in Ghana' (7 Feb 2026)",
+    "url": "https://ghana.un.org/en/309659-smoke-safety-how-fao-transforming-fish-processing-ghana"
   },
   "evidence": [
+    {
+      "id": "fao-ghana-smoke-safety-2026-02",
+      "date": "2026-02-07",
+      "added": "2026-12-16",
+      "part": "Innovation",
+      "title": "FAO Ghana: fewer than 1% of fish processors have upgraded to improved ovens, mainly because of cost",
+      "summary": "A UN in Ghana story on FAO's work with the Fisheries Commission and the CSIR Food Research Institute. It says more than 30,000 women smoke fish on mud ovens in open spaces, exposing themselves and their children to smoke and heat, and that fewer than 1% of processors have moved to improved ovens because they are too expensive. It also states that over 80% of smoked fish carries harmful smoke residues, which blocks high-value and export markets. FAO supports more than 4,000 processors in 10 communities across six regions, has trained 45 fisheries officers, and links processors to the Ghana School Feeding Programme as an institutional buyer.",
+      "use": "Cite the under-1% uptake and cost barrier in the Problem Statement to justify the upfront-plus-results payment and a lease-to-own kiln, and name the School Feeding Programme as a target buyer for low-PAH fish.",
+      "source": "United Nations in Ghana / FAO (David Youngs), 7 Feb 2026",
+      "url": "https://ghana.un.org/en/309659-smoke-safety-how-fao-transforming-fish-processing-ghana"
+    },
+    {
+      "id": "fastmarkets-a64-amm004-005-2026-10",
+      "date": "2026-10-13",
+      "added": "2026-12-16",
+      "part": "Carbon method",
+      "title": "Fastmarkets: Article 6.4 body adopts two cooking methodologies (AMM-004 and AMM-005) plus a reversal-risk tool",
+      "summary": "At its 23rd meeting in Bonn (5-9 October 2026) the Article 6.4 Supervisory Body adopted A6.4-AMM-004 (cooking energy transitions) and A6.4-AMM-005 (energy efficiency measures in household cooking), and its first reversal-risk tool for activities that cut non-renewable biomass use. AMM-005 was exempted from the downward adjustment from the second calendar year; no such exemption was recorded for AMM-004. The body asked for more work to extend AMM-004 to institutional users. Developers warned that reversal deductions resting on thin evidence could sharply cut issuance in lower-income countries.",
+      "use": "In the Carbon method section, name A6.4-AMM-005 (efficiency) as the closest PACM route for an improved kiln, flag that it is written for household cooking so commercial fish smoking needs a scope check with the Carbon Market Office, and note that measured kg wood per kg fish is the evidence that limits reversal deductions.",
+      "source": "Fastmarkets (Veethika Jain), 13 Oct 2026",
+      "url": "https://www.fastmarkets.com/insights/un-article-6-body-approves-cookstove-methodologies-as-reversal-rules-weigh-on-supply-prospect/"
+    },
     {
       "id": "quint-karnataka-cookstove-awareness-2026-06",
       "date": "2026-06-25",
@@ -427,28 +449,6 @@
       "use": "Cite it in part 4 to show that SafeSmoke's 60% cash-to-mobile-money share goes beyond the sector norm, and to justify a guaranteed minimum benefit (floor) that does not depend on credit sales.",
       "source": "Climate Focus (Pradines, Conway, Kovács, Galt), Feb 2025",
       "url": "https://climatefocus.com/wp-content/uploads/2025/02/2025benefit-sharingguidanceforhouseholdenergycarbonprojectsoutput2.pdf"
-    },
-    {
-      "id": "qualisani-benin-2026",
-      "date": "2026-09-01",
-      "added": "2026-11-25",
-      "part": "Kiln",
-      "title": "Benin: QualiSani indirect-heat kiln brings PAH exposure from smoked fish to safe levels",
-      "summary": "A Benin–Belgium team measured 15 PAHs in 46 samples of grilled pork, smoked fish and smoked-dried fish, and modelled exposure for 300 pork and 186 fish consumers with 10,000-run Monte Carlo simulations. The abstract reports PAH levels reduced by about 99% for smoked fish with the QualiSani kiln compared with traditional smoking. Margins of exposure were well above the EFSA 'low concern' level of 10,000, except for about 2% of high-end consumers. Full text is embargoed until January 2027.",
-      "use": "In part 1, cite QualiSani as a West African indirect-heat design with peer-reviewed PAH results, and use its consumer-risk method (margin of exposure) as the model for SafeSmoke's food-safety claim.",
-      "source": "Iko Afé et al., Regulatory Toxicology and Pharmacology 172, 106233 (2026)",
-      "url": "https://orbi.uliege.be/handle/2268/348408"
-    },
-    {
-      "id": "knust-mangrove-age-2026-01",
-      "date": "2026-01-29",
-      "added": "2026-11-25",
-      "part": "Health and food safety",
-      "title": "KNUST: fish smoked with older Keta mangrove wood breaks the EU PAH4 limit",
-      "summary": "KNUST researchers smoked Atlantic chub mackerel with red mangrove wood aged 8, 11 and 14 years, bought at Salo market in Keta, and tested PAHs at the Ghana Standards Authority. PAH4 rose with wood age: 3.63, 6.06 and 12.5 µg/kg, so only the 14-year wood exceeded the EU limit of 12.0 µg/kg. Benzo[a]pyrene stayed below 1.00 µg/kg. Cadmium exceeded EU limits in all samples. The study is small (six fish per group, one traditional oven), and the paper has some unit and limit inconsistencies, so treat it as a signal, not proof. The authors recommend restricting older wood and adopting indirect, low-emission smoking.",
-      "use": "In part 1 (flexible fuel) and part 2 (scale log), record wood type and rough age for each batch, and cite this study when you explain why SafeSmoke tests PAH4 against the EU 12.0 µg/kg limit.",
-      "source": "Boadu et al., Scientific African 31, e03217 (2026)",
-      "url": "https://doi.org/10.1016/j.sciaf.2026.e03217"
     }
   ]
 }
