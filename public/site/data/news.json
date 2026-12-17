@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "headline": "The G20 in Miami closes with new US trade deals and a Trump–Xi dinner, EU countries fail to agree carbon-market reforms, Bangladesh adopts an Article 6 framework, and a former TOR boss is jailed in the US over Ghana power-plant bribes.",
+  "updated": "2026-12-17",
+  "headline": "Russia and Ukraine carry out their biggest prisoner swap of the war, tanker attacks lift oil prices, the UN prepares to vote on ending its Lebanon mission, and Uganda arrests a leading opposition figure.",
   "sections": [
     {
       "id": "world",
@@ -8,22 +8,29 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "G20 ends in Miami with trade deals and a Trump–Xi dinner",
-          "summary": "Donald Trump used the final day of the G20 at his Doral resort to sign an interim trade deal with India and announce a Boeing sale to Vietnam, then hosted Xi Jinping for a private dinner. Washington said it expected the US–China trade truce, due to expire on 10 January, to be extended but played down hopes of a major announcement.",
-          "source": "Al Jazeera / The National",
-          "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade",
+          "title": "Russia and Ukraine begin their biggest prisoner swap of the war",
+          "summary": "Each side freed 500 prisoners of war in Belarus on Tuesday, the first stage of a deal covering 3,404 people (1,702 each) that came out of US- and UAE-mediated talks in Abu Dhabi. Zelenskyy thanked the mediators, while hours later a Russian strike on Kyiv killed five people, according to city officials.",
+          "source": "AP via ABC News / Kyiv Post",
+          "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
           "date": "2026-12-15",
-          "why": "US–China trade terms affect the price of the solar panels, batteries and sensors Ghanaian climate projects import.",
-          "videoQuery": "G20 Miami Trump Xi dinner"
+          "videoQuery": "Russia Ukraine biggest prisoner swap December 2026"
         },
         {
-          "title": "Ukraine and South Africa's absence divide G20 leaders",
-          "summary": "Vladimir Putin did not attend but addressed the summit by video, denying that Russia had invaded Ukraine; EU Commission President Ursula von der Leyen answered that he chose to start the war. South Africa was barred from the summit, and the African Union chair said the bloc regretted its absence.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20",
+          "title": "Russia announces holiday ceasefires in Ukraine",
+          "summary": "After phone calls with Trump, Moscow said it would pause artillery, missile, air and drone fire over three short windows around Christmas, New Year and Orthodox Christmas (24–26 Dec, 31 Dec–2 Jan, 6–8 Jan). Kyiv says it is ready to observe a ceasefire; Russia warned it would respond to any violations, and Putin still demands all of Donbas before peace talks.",
+          "source": "Irish Times",
+          "url": "https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/",
           "date": "2026-12-15",
-          "why": "Africa's only G20 member was missing, which weakens the continent's voice on climate finance and debt.",
-          "videoQuery": "G20 Miami Putin video South Africa absence"
+          "videoQuery": "Russia holiday ceasefire Ukraine Christmas"
+        },
+        {
+          "title": "UN Security Council set to vote on ending its Lebanon peacekeeping mission",
+          "summary": "France has circulated a final draft resolution, with US, Russian and Chinese amendments, that confirms UNIFIL's mandate ends on 31 December and sets rules for an orderly withdrawal; a vote could come as soon as Thursday. Lebanon wanted an extension, while the US and Israel oppose one.",
+          "source": "Reuters via Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/france-circulates-final-lebanon-resolution-eyeing-thursday-un-vote",
+          "date": "2026-12-16",
+          "why": "Ghana has contributed troops to UNIFIL for decades, so its end affects Ghanaian peacekeepers.",
+          "videoQuery": "UNIFIL withdrawal Security Council vote"
         }
       ]
     },
@@ -33,22 +40,22 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "EU countries fail to agree reforms to their carbon market",
-          "summary": "After talks ran through the night, EU environment ministers could not agree a position on reforming the Emissions Trading System. Italy led the objections, saying the scheme must not drive de-industrialisation, while the Commission blamed politics; the work now moves into the new year.",
-          "source": "ESG Today / Euronews",
-          "url": "https://www.esgtoday.com/eu-countries-fail-to-reach-agreement-on-ets-carbon-market/",
-          "date": "2026-12-14",
-          "why": "The EU ETS sets the tone for carbon prices worldwide, including what buyers will pay for credits from Africa.",
-          "videoQuery": "EU ETS reform Italy ministers no agreement"
+          "title": "EU urged to finish carbon market reforms before its 2027 election year",
+          "summary": "A climate policy analyst told Clean Energy Wire that reforms to the EU Emissions Trading System risk stalling unless adopted by around March, because major elections in France, Italy, Poland and others follow. She expects the Commission's post-2030 package, due early 2027, to include rules on using Article 6 credits.",
+          "source": "Clean Energy Wire via Reccessary",
+          "url": "https://www.reccessary.com/en/news/eu-carbon-market-climate-reforms-2027-elections",
+          "date": "2026-12-16",
+          "why": "If the EU lets companies use Article 6 credits after 2030, it could become a big buyer for Ghanaian credits.",
+          "videoQuery": "EU ETS reform 2027 elections"
         },
         {
-          "title": "Bangladesh approves a carbon market framework for Article 6 trading",
-          "summary": "Bangladesh's cabinet, chaired by Prime Minister Tarique Rahman, approved a framework so the country can sell emission reductions abroad under Article 6 of the Paris Agreement. It creates a Designated National Authority board, a technical committee and rules to stop double counting.",
-          "source": "UNB / ESG News",
-          "url": "https://unb.com.bd/category/Bangladesh/cabinet-clears-carbon-market-framework-for-bangladeshs-global-participation/202255",
-          "date": "2026-12-08",
-          "why": "A useful comparison for your Article 6 research: how another developing country is setting up the same structures Ghana already has.",
-          "videoQuery": "Bangladesh carbon market framework Article 6"
+          "title": "Ghana offers its Article 6 playbook to other African countries",
+          "summary": "Environment Minister Dr Zanetor Agyeman-Rawlings told African environment ministers that Ghana was the first African country to complete the full Article 6 cycle (authorising, issuing, transferring and reporting credits), with 34,705 credits from a rural cookstove project sent to Switzerland. She offered to lead peer learning on registries and project approvals.",
+          "source": "Ghana Business News (GNA)",
+          "url": "https://www.ghanabusinessnews.com/2026/11/16/ghana-offers-carbon-market-roadmap-to-african-countries/",
+          "date": "2026-11-16",
+          "why": "A cookstove project is Ghana's Article 6 flagship, the same category as Carbon Clarity's ovens.",
+          "videoQuery": "Ghana Article 6 cookstove ITMO Switzerland"
         }
       ]
     },
@@ -58,30 +65,29 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Former TOR boss Asante Berko jailed 10 years in the US",
-          "summary": "A federal court in Brooklyn sentenced Asante Kwaku Berko, an ex-Goldman Sachs banker and former Tema Oil Refinery managing director, to 10 years in prison. US prosecutors said he helped pay more than $1 million in bribes to Ghanaian officials so a Turkish firm could win a Tema power-plant deal; he must also pay a fine and forfeit $2.5 million.",
-          "source": "Citi Newsroom / GhanaWeb",
-          "url": "https://www.citinewsroom.com/2026/12/aksa-bribery-scandal-ex-tor-md-asante-berko-jailed-10-years/",
+          "title": "Uganda arrests former army chief turned opposition leader",
+          "summary": "Soldiers detained Maj. Gen. Mugisha Muntu, head of the Alliance for National Transformation, over alleged subversion; the army says he will face a court martial, and army chief Muhoozi Kainerugaba said he ordered the arrest. Muntu's party rejects the allegations, and officials deny that critics are being targeted.",
+          "source": "Reuters via Citizen Digital",
+          "url": "https://citizen.digital/article/uganda-arrests-former-military-chief-turned-opposition-leader-for-subversion-n395693",
+          "date": "2026-12-15",
+          "videoQuery": "Uganda Mugisha Muntu arrested"
+        },
+        {
+          "title": "Accra to run an extreme-heat awareness campaign before Christmas",
+          "summary": "The Accra Metropolitan Assembly plans a public campaign on heat illness aimed at market women, kayayei, street vendors and transport workers in the busy shopping season, and is backing tree planting and heat monitoring.",
+          "source": "Ghanaian Times",
+          "url": "https://ghanaiantimes.com.gh/ama-to-sensitise-public-on-extreme-heat-ahead-of-christmas/",
           "date": "2026-12-16",
-          "why": "Energy contracts in Ghana are under scrutiny; clean, transparent records are a selling point for any energy project.",
-          "videoQuery": "Asante Berko sentenced bribery Ghana"
+          "why": "Women fish processors in James Town work beside hot ovens: heat safety is a selling point for cleaner, cooler ovens.",
+          "videoQuery": "Accra extreme heat"
         },
         {
-          "title": "Senegal's president enacts the 2027 budget by decree",
-          "summary": "President Bassirou Diomaye Faye put Senegal's 2027 budget into force without parliament's vote, a key step towards a new $2.2 billion IMF programme. The parliament's majority party, led by his rival Ousmane Sonko, has objected to the debt restructuring the deal requires.",
-          "source": "Al Jazeera / AFP",
-          "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout",
-          "date": "2026-12-15",
-          "why": "Another West African country working through debt with the IMF, as Ghana did.",
-          "videoQuery": "Senegal Faye budget decree IMF"
-        },
-        {
-          "title": "Sudan warns of escalation near the Ethiopian border",
-          "summary": "Sudan's foreign ministry said a build-up of RSF forces near Gedaref state risks serious military developments, and accuses Ethiopia of backing the RSF, which Ethiopia denies. Eight countries, including Egypt and Saudi Arabia, have called for restraint.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
-          "date": "2026-12-15",
-          "videoQuery": "Sudan Ethiopia border tensions RSF"
+          "title": "Printer apologises for spelling error on Ghana's new GH¢5 note",
+          "summary": "Germany's Giesecke+Devrient told the Bank of Ghana it misspelled educator Kwegyir Aggrey's name as 'Kwekyir' on the Heritage Series GH¢5 note and will fix it in the next print run. The Bank says existing notes keep their full value; critics have raised quality-control questions.",
+          "source": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/ghc5-banknote-error-bog-says-german-printer-has-apologised-over-misspelling-of-kwegyir-aggreys-name.html",
+          "date": "2026-12-03",
+          "videoQuery": "GH¢5 note Kwegyir Aggrey spelling error"
         }
       ]
     },
@@ -91,27 +97,21 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Tesla's driver-assist system wins an EU-wide approval vote",
-          "summary": "EU member states voted at a Commission technical committee to approve Tesla's supervised system, renamed Tesla Assisted Driving. Tesla agreed to tighter limits, including a smaller speed margin and stricter driver monitoring; rollout starts once the Commission publishes the approval.",
-          "source": "Electrek / Teslarati",
-          "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
-          "date": "2026-12-15",
-          "videoQuery": "Tesla Assisted Driving EU approval"
+          "title": "Wall Street bounces back, led by chip stocks",
+          "summary": "The S&P 500 rose 1.2% and the Nasdaq 1.5% on Wednesday, the biggest gain since late November, as Micron, Nvidia and other AI-linked stocks rallied. Airlines fell as oil prices rose, and the major indexes are still down for the week.",
+          "source": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html",
+          "date": "2026-12-16",
+          "videoQuery": "stock market today December 16 2026"
         },
         {
-          "title": "Wall Street falls again as Big Tech wobbles",
-          "summary": "US stocks extended their losses on Tuesday as investors kept worrying whether huge AI spending will pay off, keeping big technology shares unsteady.",
-          "source": "AP via Toledo Blade",
-          "url": "https://www.toledoblade.com/business/stock-market/2026/12/15/stocks-fall-again-wall-street-as-big-tech-remains-unsteady/stories/20261215109",
-          "date": "2026-12-15",
-          "videoQuery": "stock market today AI stocks fall"
-        },
-        {
-          "title": "State Housing and Fidelity Bank team up on mortgages in Ghana",
-          "summary": "State Housing Company and Fidelity Bank Ghana signed an agreement to finance homes bought from State Housing. The company's managing director said some blended mortgage products now cost around 10–11%, down from over 20%, and put Ghana's housing deficit above 1.8 million units.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/state-housing-partners-fidelity-bank-to-expand-mortgage-financing-for-homebuyers/",
-          "date": "2026-12-15"
+          "title": "Tanker attacks push oil prices up more than 3%",
+          "summary": "Brent crude rose to about $86 a barrel after Iran's Revolutionary Guards said four tankers caught fire in the Strait of Hormuz (a claim Reuters could not verify) and drones hit tankers near Basra, Iraq. A surprise drop in US crude stocks added to the rise.",
+          "source": "Reuters via Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks",
+          "date": "2026-12-16",
+          "why": "Higher crude prices can feed into Ghana's pump prices and transport costs.",
+          "videoQuery": "oil prices tanker attacks Hormuz"
         }
       ]
     },
@@ -121,99 +121,98 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Gene-engineered malaria vaccine protects 13 of 15 volunteers",
-          "summary": "In a small early trial at the University of Washington, a weakened, genetically engineered malaria parasite vaccine from Sanaria protected 13 of 15 people against a different malaria strain, while all placebo volunteers were infected. Larger trials are needed.",
-          "source": "EurekAlert (Sanaria) / Life Science Washington",
-          "url": "https://www.eurekalert.org/news-releases/1152776",
-          "date": "2026-11-19",
-          "why": "Malaria still kills hundreds of thousands a year, mostly African children.",
-          "videoQuery": "malaria vaccine engineered parasite trial 87%"
+          "title": "FDA approves the first multi-cancer blood test",
+          "summary": "US regulators approved GRAIL's Galleri test, which screens adults aged 50 and over for signals of many cancers from one blood draw; in the company's trial, about half of the cancers it found were at early stages. It does not replace standard screening, and the self-pay price was cut to $799.",
+          "source": "GRAIL press release (SEC filing)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001699031/000162828026079335/ex991december152026pressre.htm",
+          "date": "2026-12-15",
+          "videoQuery": "Galleri FDA approval multi-cancer blood test"
         },
         {
-          "title": "2026 likely to tie 2024 as the warmest year on record",
-          "summary": "Carbon Brief's analysis puts 2026 at about 1.5C above pre-industrial levels and gives 2027 a very high chance of setting a new record as a strong El Niño peaks.",
-          "source": "Carbon Brief",
-          "url": "https://www.carbonbrief.org/state-of-the-climate-2026-likely-to-tie-with-2024-as-the-warmest-year-on-record",
-          "date": "2026-11-11",
-          "why": "Hotter years raise demand for clean heat, cooling and climate finance across Africa.",
-          "videoQuery": "2026 warmest year record El Nino"
+          "title": "Four-drug combination slows a blood cancer",
+          "summary": "In a 288-patient trial published in JAMA Oncology, adding daratumumab to a standard three-drug treatment for newly diagnosed multiple myeloma cut the risk of the disease progressing or causing death by 65%, with no new safety concerns.",
+          "source": "University of Miami Sylvester via BrightSurf",
+          "url": "https://www.brightsurf.com/news/1GRY9J58/four-drug-treatment-reduces-risk-of-myeloma-progression-or-death-clinical-trial-finds.html",
+          "date": "2026-12-16",
+          "videoQuery": "multiple myeloma four drug trial daratumumab"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Clean cookstoves for 2,000 Ghanaian schools",
-      "summary": "Ghana launched a pilot, backed by a $2.5 million World Bank grant, to bring clean cooking to 2,000 schools in the school feeding programme, helping about 450,000 pupils and 6,000 cooks, most of them women.",
-      "source": "GhanaWeb",
-      "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/2-000-schools-to-benefit-from-2-5-million-clean-cooking-project-Gender-Minister-2065952",
+      "title": "Ukrainian soldiers home for Christmas",
+      "summary": "Among the first 500 Ukrainians freed in the swap were seriously ill and wounded people and some held since 2022; officials said they would spend Christmas and New Year with their families, as hundreds of Russians also returned home.",
+      "source": "Kyiv Post",
+      "url": "https://www.kyivpost.com/post/93015",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "1 GW of new solar power signed in South Africa",
+      "summary": "Infinity Power reached commercial close on five solar projects totalling about 1,040 MW, expected to supply hundreds of thousands of homes and avoid around 3 million tonnes of CO2 a year.",
+      "source": "Energy Global",
+      "url": "https://www.energyglobal.com/solar/14122026/infinity-power-achieves-commercial-close-on-1040-mw-solar-pv-in-south-africa/",
       "date": "2026-12-14",
-      "why": "A potential buyer and partner for clean cooking and measured fuel savings.",
-      "videoQuery": "Ghana school feeding clean cookstoves"
+      "why": "Shows how fast large-scale solar finance is moving in Africa.",
+      "videoQuery": "Infinity Power South Africa solar 1040 MW"
     },
     {
-      "title": "Mamelodi Sundowns reach a FIFA final",
-      "summary": "South Africa's Sundowns beat Palmeiras on penalties to reach the Intercontinental Cup final against PSG, the first African club in a FIFA cup final since 2013.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg",
+      "title": "South Africa's top court strengthens protection for rape survivors",
+      "summary": "The Constitutional Court ruled that an accused person cannot escape conviction by claiming they believed there was consent, and that not resisting is not consent; Parliament has two years to fix the law. Campaigners say it could lead to more convictions.",
+      "source": "BBC via Yahoo News",
+      "url": "https://www.yahoo.com/news/world/articles/south-africas-top-court-strikes-102719824.html",
       "date": "2026-12-15",
-      "videoQuery": "Mamelodi Sundowns Palmeiras penalties"
+      "videoQuery": "South Africa Constitutional Court consent ruling"
     },
     {
-      "title": "Home solar reaches millions in Nigeria",
-      "summary": "More than 830,000 home solar systems had been installed in Nigeria by April, reaching nearly 3.9 million people, and the government has agreed a deal for a local solar-panel factory.",
-      "source": "Dialogue Earth via Now.Solar",
-      "url": "https://now.solar/2026/12/02/africa-will-not-import-everything-forever-dialogue-earth/",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Zimbabwe honours a woman-led farm solar firm",
-      "summary": "Zimbabwe's Clean Energy Week awards recognised Purleigh Investments, led by Susan Mawonawani, for more than 300 commercial farm solar installations, alongside young engineers and on-time projects.",
-      "source": "SolarQuarter",
-      "url": "https://solarquarter.com/2026/12/14/zimbabwe-clean-energy-week-2026-honours-achievements-in-clean-energy-delivery-and-leadership/",
-      "date": "2026-12-14"
+      "title": "NASA's Roman telescope 'switches off' a star",
+      "summary": "The new Roman Space Telescope blocked more than 99.9999% of a bright star's light in a test, a key step towards photographing planets around other stars. Full science work starts by 1 January 2027.",
+      "source": "NASA via ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+      "date": "2026-12-15",
+      "videoQuery": "Roman Space Telescope coronagraph"
     }
   ],
   "watch": [
-    "Whether the US–China trade truce is extended before 10 January",
-    "More countries building Article 6 rules (Bangladesh this week) – competition for credit buyers",
-    "EU carbon market reform delayed into 2027",
-    "Investor doubts about AI spending hitting tech stocks",
-    "Record heat expected in 2027 as El Niño peaks"
+    "Whether Russia's holiday ceasefires (from 24 December) hold",
+    "UN Security Council vote and the end of UNIFIL in Lebanon on 31 December",
+    "Tanker attacks around the Gulf and their effect on fuel prices",
+    "EU decisions on its carbon market and Article 6 credits in early 2027",
+    "Uganda's court-martial of opposition leader Mugisha Muntu"
   ],
   "quiz": [
     {
-      "q": "How many Ghanaian schools are covered by the new World Bank–backed clean cookstove pilot?",
+      "q": "How many prisoners in total does the Russia–Ukraine swap deal cover?",
       "options": [
-        "200",
-        "2,000",
-        "20,000",
-        "450,000"
+        "500",
+        "1,000",
+        "1,702",
+        "3,404"
       ],
-      "a": "2,000",
-      "why": "The $2.5m pilot targets 2,000 schools in the school feeding programme (450,000 is the number of pupils)."
+      "a": "3,404",
+      "why": "The deal covers 3,404 people, 1,702 from each side; 500 each were freed on the first day."
     },
     {
-      "q": "Which country led the objections that blocked an EU deal on carbon-market reform?",
+      "q": "How much solar capacity did Infinity Power reach commercial close on in South Africa?",
       "options": [
-        "France",
-        "Germany",
-        "Italy",
-        "Poland"
+        "104 MW",
+        "410 MW",
+        "1,040 MW",
+        "17 GW"
       ],
-      "a": "Italy",
-      "why": "Italy said the ETS must not drive de-industrialisation and refused the compromise."
+      "a": "1,040 MW",
+      "why": "Five Bid Window 7 projects in two clusters (410 MW and 630 MW) add up to about 1,040 MW."
     },
     {
-      "q": "What body does Bangladesh's new carbon framework set up to authorise Article 6 trades?",
+      "q": "Ghana's first Article 6 credit transfers to Switzerland came from which kind of project?",
       "options": [
-        "A Designated National Authority",
-        "A central bank carbon desk",
-        "A national stock exchange",
-        "A UN supervisory panel"
+        "Solar farm",
+        "Rural cookstoves",
+        "Mangrove restoration",
+        "Cocoa agroforestry"
       ],
-      "a": "A Designated National Authority",
-      "why": "Countries trading under Article 6 name a DNA to approve and track transfers, as Ghana did."
+      "a": "Rural cookstoves",
+      "why": "Ghana transferred 34,705 credits to Switzerland from a rural cookstove project."
     }
   ],
   "future": [
