@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "suggestion": {
-    "date": "2026-12-16",
-    "part": "Benefit sharing",
-    "title": "Add a 'Who pays for the kiln?' box: lease-to-own repaid from wood savings, never from her 60% carbon share",
-    "why": "FAO reports that fewer than 1% of Ghana's fish processors have upgraded to improved ovens, mainly because of cost, so a better kiln alone will not reach the 30,000+ women on mud ovens. CSIR-FRI's 2026 trials found the retrofitted Chorkor and modified Ahotor used less firewood than the traditional Chorkor, which means a woman saves cash on wood from her first batch. Judges and funders will ask who owns the kiln and how she pays, and the plan does not yet say.",
-    "action": "Under part (4), add a half-page box 'Who pays for the kiln?': (1) the kiln is leased to the woman (or her renter or commission group) at no upfront cost; (2) she repays a small fixed amount per logged batch by MoMo, set so it is less than the wood money the connected scale shows she saved on that batch (fill in from pilot baseline data, not estimates); (3) repayments stop when the kiln is paid off, and ownership passes to her in writing; (4) repayment never comes out of her 60% carbon share, which stays hers in full; (5) if she is displaced (erosion at Fuveme or Keta), the kiln is on wheels and the lease moves with her, matching the portable carbon wallet. Add one pilot metric: '% of kiln cost recovered from wood savings by week 17'. Add one line naming the Ghana School Feeding Programme as a possible buyer for low-PAH fish, as FAO already links processors to it. Cite the FAO figure.",
-    "source": "United Nations in Ghana / FAO, 'From Smoke to Safety: How FAO Is Transforming Fish Processing in Ghana' (7 Feb 2026)",
-    "url": "https://ghana.un.org/en/309659-smoke-safety-how-fao-transforming-fish-processing-ghana"
+    "date": "2026-12-17",
+    "part": "Health and food safety",
+    "title": "Add a 'Fish that passes the EU test' line to the pilot: log wood type and age, and lab-test PAH4 before and after",
+    "why": "A 2026 KNUST study found that mackerel smoked with 14-year-old red mangrove wood from Keta reached 12.5 µg/kg of the four EU-regulated PAHs, above the EU limit of 12.0 µg/kg, while younger wood stayed lower and benzo[a]pyrene stayed under 1.0 µg/kg. That makes fuel choice, not just kiln design, a measurable food-safety lever at Keta. The document already claims SafeSmoke cuts PAHs, but no part of the plan measures it, so judges and buyers have to take it on trust.",
+    "action": "In part (2), add two fields to every logged batch on the connected scale: wood type (mangrove / other hardwood / briquette / mixed) and, for mangrove, a simple age band the seller states (young or old). In the 17-week plan, add one 'PAH4 check' in week 4 and week 15: send 3 fish samples from a traditional Chorkor using old mangrove and 3 from the SafeSmoke kiln (same fish, same day) to an accredited Ghana lab, and report PAH4 and benzo[a]pyrene against the EU limits of 12.0 and 1.0 µg/kg. Add one pilot output: 'share of SafeSmoke batches below the EU PAH4 limit'. Add one picture card to part (3): 'Old mangrove, more poison in the fish' with the KNUST finding. Cite the study and state that the lab costs are a pilot budget line.",
+    "source": "MyJoyOnline, 'Older mangrove woods for smoking fish contain high levels of cancer-causing agents – KNUST study' (17 Mar 2026)",
+    "url": "https://www.myjoyonline.com/older-mangrove-woods-for-smoking-fish-contain-high-levels-of-cancer-causing-agents-knust-study/"
   },
   "evidence": [
     {
-      "id": "fao-ghana-smoke-safety-2026-02",
-      "date": "2026-02-07",
-      "added": "2026-12-16",
-      "part": "Innovation",
-      "title": "FAO Ghana: fewer than 1% of fish processors have upgraded to improved ovens, mainly because of cost",
-      "summary": "A UN in Ghana story on FAO's work with the Fisheries Commission and the CSIR Food Research Institute. It says more than 30,000 women smoke fish on mud ovens in open spaces, exposing themselves and their children to smoke and heat, and that fewer than 1% of processors have moved to improved ovens because they are too expensive. It also states that over 80% of smoked fish carries harmful smoke residues, which blocks high-value and export markets. FAO supports more than 4,000 processors in 10 communities across six regions, has trained 45 fisheries officers, and links processors to the Ghana School Feeding Programme as an institutional buyer.",
-      "use": "Cite the under-1% uptake and cost barrier in the Problem Statement to justify the upfront-plus-results payment and a lease-to-own kiln, and name the School Feeding Programme as a target buyer for low-PAH fish.",
-      "source": "United Nations in Ghana / FAO (David Youngs), 7 Feb 2026",
-      "url": "https://ghana.un.org/en/309659-smoke-safety-how-fao-transforming-fish-processing-ghana"
+      "id": "knust-mangrove-age-pah-2026-03",
+      "date": "2026-03-17",
+      "added": "2026-12-17",
+      "part": "Health and food safety",
+      "title": "KNUST study: older red mangrove wood from Keta pushes smoked mackerel over the EU PAH4 limit",
+      "summary": "KNUST researchers (lead Dr Kwadwo Boakye Boadu, published in Scientific African) smoked Atlantic chub mackerel with red mangrove wood aged 8, 11 and 14 years, bought at Salo market in Keta. PAH levels rose with wood age: benzo[a]pyrene stayed within the EU limit of 1.0 µg/kg, but the four-PAH sum reached 12.5 µg/kg with 14-year-old wood, above the EU limit of 12.0 µg/kg. Cadmium exceeded EU limits in all samples and lead exceeded them with 11- and 14-year-old wood. Women keep using mangrove for its slow burn, flavour and availability; the authors recommend restricting older wood, indirect smoking and routine food-safety monitoring.",
+      "use": "In part (1) and the health section, cite this as Keta-specific proof that fuel choice drives PAH risk, and make the connected scale log wood type and age so SafeSmoke can show lower PAH4 per batch, not just less wood.",
+      "source": "MyJoyOnline, 'Older mangrove woods for smoking fish contain high levels of cancer-causing agents – KNUST study' (17 Mar 2026); KNUST CANR news (24 Feb 2026)",
+      "url": "https://www.myjoyonline.com/older-mangrove-woods-for-smoking-fish-contain-high-levels-of-cancer-causing-agents-knust-study/"
     },
     {
       "id": "fastmarkets-a64-amm004-005-2026-10",
@@ -31,6 +31,17 @@
       "use": "In the Carbon method section, name A6.4-AMM-005 (efficiency) as the closest PACM route for an improved kiln, flag that it is written for household cooking so commercial fish smoking needs a scope check with the Carbon Market Office, and note that measured kg wood per kg fish is the evidence that limits reversal deductions.",
       "source": "Fastmarkets (Veethika Jain), 13 Oct 2026",
       "url": "https://www.fastmarkets.com/insights/un-article-6-body-approves-cookstove-methodologies-as-reversal-rules-weigh-on-supply-prospect/"
+    },
+    {
+      "id": "fao-ghana-smoke-safety-2026-02",
+      "date": "2026-02-07",
+      "added": "2026-12-16",
+      "part": "Innovation",
+      "title": "FAO Ghana: fewer than 1% of fish processors have upgraded to improved ovens, mainly because of cost",
+      "summary": "A UN in Ghana story on FAO's work with the Fisheries Commission and the CSIR Food Research Institute. It says more than 30,000 women smoke fish on mud ovens in open spaces, exposing themselves and their children to smoke and heat, and that fewer than 1% of processors have moved to improved ovens because they are too expensive. It also states that over 80% of smoked fish carries harmful smoke residues, which blocks high-value and export markets. FAO supports more than 4,000 processors in 10 communities across six regions, has trained 45 fisheries officers, and links processors to the Ghana School Feeding Programme as an institutional buyer.",
+      "use": "Cite the under-1% uptake and cost barrier in the Problem Statement to justify the upfront-plus-results payment and a lease-to-own kiln, and name the School Feeding Programme as a target buyer for low-PAH fish.",
+      "source": "United Nations in Ghana / FAO (David Youngs), 7 Feb 2026",
+      "url": "https://ghana.un.org/en/309659-smoke-safety-how-fao-transforming-fish-processing-ghana"
     },
     {
       "id": "quint-karnataka-cookstove-awareness-2026-06",
@@ -438,17 +449,6 @@
       "use": "Use in the carbon literacy section to justify direct invitations, market-day timing and Carbon Mothers training, and in part 4 to add a safeguard against household conflict over mobile-money payouts.",
       "source": "GIZ Article 6 Capacity Building Programme / Climate Focus, Interlinkages between gender and carbon markets (October 2025)",
       "url": "https://giz.de/sites/default/files/media/pkb-document/2025-10/giz2025-en-interlinkages-between-gender-and-carbon-markets.pdf"
-    },
-    {
-      "id": "climatefocus-benefitsharing-2025-02",
-      "date": "2025-02-01",
-      "added": "2026-11-26",
-      "part": "Benefit sharing",
-      "title": "Climate Focus: benefit-sharing guidance for household energy carbon projects",
-      "summary": "Guidance funded by FMO for cookstove and household-energy carbon projects. Its minimum standard is that stove users get a guaranteed level of benefits (for example a subsidised stove or an interest-free loan) whatever the project earns. It notes that cash payments to users are rare and the exception, partly because of long lead times and high transaction costs, and asks projects to be open about how revenue is shared and to run a clear, accessible, culturally appropriate grievance mechanism. An Ethiopian case sells credits at a Fairtrade minimum price, with a premium funding local training.",
-      "use": "Cite it in part 4 to show that SafeSmoke's 60% cash-to-mobile-money share goes beyond the sector norm, and to justify a guaranteed minimum benefit (floor) that does not depend on credit sales.",
-      "source": "Climate Focus (Pradines, Conway, Kovács, Galt), Feb 2025",
-      "url": "https://climatefocus.com/wp-content/uploads/2025/02/2025benefit-sharingguidanceforhouseholdenergycarbonprojectsoutput2.pdf"
     }
   ]
 }
