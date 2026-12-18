@@ -1,15 +1,48 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "suggestion": {
-    "date": "2026-12-17",
-    "part": "Health and food safety",
-    "title": "Add a 'Fish that passes the EU test' line to the pilot: log wood type and age, and lab-test PAH4 before and after",
-    "why": "A 2026 KNUST study found that mackerel smoked with 14-year-old red mangrove wood from Keta reached 12.5 µg/kg of the four EU-regulated PAHs, above the EU limit of 12.0 µg/kg, while younger wood stayed lower and benzo[a]pyrene stayed under 1.0 µg/kg. That makes fuel choice, not just kiln design, a measurable food-safety lever at Keta. The document already claims SafeSmoke cuts PAHs, but no part of the plan measures it, so judges and buyers have to take it on trust.",
-    "action": "In part (2), add two fields to every logged batch on the connected scale: wood type (mangrove / other hardwood / briquette / mixed) and, for mangrove, a simple age band the seller states (young or old). In the 17-week plan, add one 'PAH4 check' in week 4 and week 15: send 3 fish samples from a traditional Chorkor using old mangrove and 3 from the SafeSmoke kiln (same fish, same day) to an accredited Ghana lab, and report PAH4 and benzo[a]pyrene against the EU limits of 12.0 and 1.0 µg/kg. Add one pilot output: 'share of SafeSmoke batches below the EU PAH4 limit'. Add one picture card to part (3): 'Old mangrove, more poison in the fish' with the KNUST finding. Cite the study and state that the lab costs are a pilot budget line.",
-    "source": "MyJoyOnline, 'Older mangrove woods for smoking fish contain high levels of cancer-causing agents – KNUST study' (17 Mar 2026)",
-    "url": "https://www.myjoyonline.com/older-mangrove-woods-for-smoking-fish-contain-high-levels-of-cancer-causing-agents-knust-study/"
+    "date": "2026-12-18",
+    "part": "Inclusion",
+    "title": "Write a one-page 'Two doors for a complaint' grievance rule: a local line first, the free UN route as backup",
+    "why": "His World-Class Ideas promise an independent grievance line, but the plan does not yet say who answers it, how fast, or where a woman goes if the committee itself is the problem. The UN Article 6.4 mechanism now lets people and organisations in an affected area file a grievance at any time in the crediting period, free of charge, reviewed by a three-expert panel. Pointing to that route makes SafeSmoke's own line credible to judges and safe for renters, commission smokers and newcomers who may fear speaking to local leaders.",
+    "action": "Add a one-page box under part (5) titled 'Two doors for a complaint'. Door 1 (local): a WhatsApp voice-note number and a monthly drop-in, answered by someone outside the women's committee (e.g. a partner NGO or CSIR-FRI officer); acknowledge within 7 days, decide within 30, log every case (anonymised) on the open-books board, and ban retaliation, including no cut to her 60% payout while a case is open. Door 2 (outside): if not solved, or if the complaint is about the committee or the developer, help her use the free UN Article 6.4 grievance process (or the chosen standard's grievance policy). Put both doors on the know-your-rights card in Ga, Fante and Ewe, and add one pilot result: 'number of complaints logged and share closed within 30 days'. Treat the 7- and 30-day times as proposals for the women's committee to sign off.",
+    "source": "UNFCCC, 'Appeals and Grievances: A Step-by-Step guide'",
+    "url": "https://unfccc.int/node/655984"
   },
   "evidence": [
+    {
+      "id": "unfccc-a64-grievance-guide-2025",
+      "date": "2025",
+      "added": "2026-12-18",
+      "part": "Inclusion",
+      "title": "UN Article 6.4 mechanism: a free grievance route for affected people, at any time in the crediting period",
+      "summary": "The UNFCCC step-by-step guide separates appeals (against Supervisory Body decisions, with a US$30,000 fee that vulnerable groups can ask to waive, filed within 28 days) from grievances. Grievances can be filed by people and organisations in the affected area, at any time during the crediting period, with no fee, using set forms sent to one email address. Each case goes to a panel of three experts drawn from a roster of 30 selected in 2025.",
+      "use": "Under 'independent grievance line', say SafeSmoke's local line is step one and the free Article 6.4 grievance process is the outside route, and print both on the know-your-rights card.",
+      "source": "UNFCCC, 'Appeals and Grievances: A Step-by-Step guide'",
+      "url": "https://unfccc.int/node/655984"
+    },
+    {
+      "id": "rsc-abidjan-fishsmoker-pm25-2026-06",
+      "date": "2026-06-04",
+      "added": "2026-12-18",
+      "part": "Health and food safety",
+      "title": "Abidjan: fish-smoking women breathe about 269 µg/m³ of PM2.5 over 24 hours, far above WHO's 15",
+      "summary": "Researchers fitted women in Yopougon, Abidjan, with calibrated personal PM2.5 sensors. Fish-smoking women had a 24-hour median of 269.2 µg/m³, against 224.7 for housewives and 251.6 for charcoal makers, all 15 to 18 times the WHO 24-hour guideline. Smoking fish (with rubber wood) made up between 18% and 71% of the fish smokers' daily exposure.",
+      "use": "In part (2), cite it to justify adding a low-cost wearable PM2.5 sensor next to the CO alarm, so the pilot can show an exposure drop, not just wood saved.",
+      "source": "Yapo et al., Royal Society of Chemistry (open access), June 2026",
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2026/ea/d6ea00027d"
+    },
+    {
+      "id": "newtimes-delagua-rwanda-2026-10",
+      "date": "2026-10-15",
+      "added": "2026-12-18",
+      "part": "Innovation",
+      "title": "Rwanda: DelAgua's carbon-financed free stoves raised over US$50m, and a satellite study links them to forest gains",
+      "summary": "DelAgua's Tubeho Neza programme gives stoves free in rural Rwanda and pays for them by selling carbon credits, quoted at US$8 to US$18 each, with Article 6 authorisations and corresponding adjustments. It reports over US$50m mobilised and more than 1.9 million households reached since 2014. A cited satellite study of 2014 to 2023 found areas with stoves gained 0.61 percentage points of forest cover.",
+      "use": "In the scaling section, cite it as proof that carbon revenue can fully fund equipment, and as a model for measuring forest (mangrove) impact with satellite data at Keta.",
+      "source": "The New Times (via AllAfrica), 15 October 2026",
+      "url": "https://allafrica.com/stories/202610160240.html"
+    },
     {
       "id": "knust-mangrove-age-pah-2026-03",
       "date": "2026-03-17",
@@ -416,39 +449,6 @@
       "use": "Use in the Displacement and benefit-distribution sections to show the gap SafeSmoke fills: the leading refugee carbon fund has no published split yet, while your 60/15/15/10 rule is written and signed in the pilot.",
       "source": "UNHCR, Refugee Environmental Protection Fund Annual Report 2025 (uploaded March 2026)",
       "url": "https://www.unhcr.org/sites/default/files/2026-03/UNHCR_REP%20Fund%20Annual%20Report%202025.pdf"
-    },
-    {
-      "id": "chap-gaspay-ghana-2026-01",
-      "date": "2026-01",
-      "added": "2026-11-28",
-      "part": "Benefit sharing",
-      "title": "Ghana: 95% of mostly female users own a phone and 90% have used mobile money, and a pay-as-you-go fuel app shows what women want",
-      "summary": "A CHAP policy brief (Kintampo Health Research Centre, Columbia and UC researchers) on GasPay, a mobile-money app for buying LPG in small amounts. Seven focus groups and a 100-household survey in Accra, then a test with about 1,000 users in Techiman; an impact evaluation with about 1,800 people is under way. In the mostly female sample, 95% owned a mobile phone and 90% had used mobile money; 10% of people who had never used LPG bought some through the app. Users preferred savings incentives, micro-credit for refills and delivery, and liked group features less. Digital purchase records were said to build trust in household money talks.",
-      "use": "Cite in part 4 and the challenge's 'fair access' area as Ghana evidence that paying the 60% share to each woman's own mobile money is realistic, and use the preference for individual savings over group features to shape the carbon wallet and passbook.",
-      "source": "CHAP project policy brief, Gill-Wiehl, Jack, Jack and Asante, 'Digital Financial Services for LPG Use and Women's Economic Empowerment in Ghana' (January 2026), hosted by BIGD",
-      "url": "https://bigd.bracu.ac.bd/wp-content/uploads/2026/02/GasPay-Policy-Brief-WEE-DiFine_V2.pdf"
-    },
-    {
-      "id": "edinburgh-mangrove-ovens-2026-06",
-      "date": "2026-06-10",
-      "added": "2026-11-27",
-      "part": "Kiln",
-      "title": "Sierra Leone and Guinea: improved fish-smoking ovens cut mangrove wood use 94% and give over half of a blue carbon project's reductions",
-      "summary": "An Edinburgh Business School MSc study, written by an author now working for the project developer West Africa Blue, traced real impacts of cookstoves, fish-smoking ovens and solar salt in mangrove areas of Sierra Leone and Guinea (field data May–June 2025). A traditional banda burned about 7,084 kg of mangrove wood per household per year against 420 kg for the improved oven, a stated 94% cut. Sierra Leone's ovens account for 8.4 MtCO2e over 30 years, over half of the total. Cookstoves underperformed because households kept using three-stone fires alongside them (adjusted usage 44.5% across 67 communities).",
-      "use": "Cite in part 1 and the Keta mangrove section as regional proof that fish-smoking ovens, not household stoves, drive the biggest wood savings, and use the 44.5% stacking finding to justify measuring whether women keep firing the old Chorkor.",
-      "source": "University of Edinburgh Business School (B-CCaS), Max Meyer, thought-leadership article (10 June 2026)",
-      "url": "https://bccas.business-school.ed.ac.uk/research/thought-leadership/blue-carbon-mangrove-conservation-carbon-markets-west-africa"
-    },
-    {
-      "id": "giz-gender-carbon-2025-10",
-      "date": "2025-10-01",
-      "added": "2026-11-27",
-      "part": "Carbon literacy",
-      "title": "GIZ/Climate Focus: carbon project outreach is often gender-blind, so invite women directly",
-      "summary": "A GIZ Article 6 Capacity Building study by Climate Focus finds no mandatory gender rules across the voluntary carbon market and notes that cookstove projects still lack gender indicators; only 44% of cookstove projects report SDG 5 (gender) contributions. It cites evidence that women know much less about local projects than men, partly because household heads are assumed to pass information on. It recommends inviting women directly, timing meetings around their work, transport and safety, and more training for women in carbon accounting. It also flags that changes in who controls money can trigger gender-based violence.",
-      "use": "Use in the carbon literacy section to justify direct invitations, market-day timing and Carbon Mothers training, and in part 4 to add a safeguard against household conflict over mobile-money payouts.",
-      "source": "GIZ Article 6 Capacity Building Programme / Climate Focus, Interlinkages between gender and carbon markets (October 2025)",
-      "url": "https://giz.de/sites/default/files/media/pkb-document/2025-10/giz2025-en-interlinkages-between-gender-and-carbon-markets.pdf"
     }
   ]
 }
