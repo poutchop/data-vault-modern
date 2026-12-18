@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "headline": "Russia and Ukraine carry out their biggest prisoner swap of the war, tanker attacks lift oil prices, the UN prepares to vote on ending its Lebanon mission, and Uganda arrests a leading opposition figure.",
+  "updated": "2026-12-18",
+  "headline": "US Congress overrides Trump's veto to make the Epstein files bill law, the EU hits TikTok with a record fine over addictive design, Japan lifts rates to a 31-year high, and Ghana tightens LPG tanker safety after the Jema blast.",
   "sections": [
     {
       "id": "world",
@@ -8,29 +8,21 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Russia and Ukraine begin their biggest prisoner swap of the war",
-          "summary": "Each side freed 500 prisoners of war in Belarus on Tuesday, the first stage of a deal covering 3,404 people (1,702 each) that came out of US- and UAE-mediated talks in Abu Dhabi. Zelenskyy thanked the mediators, while hours later a Russian strike on Kyiv killed five people, according to city officials.",
-          "source": "AP via ABC News / Kyiv Post",
-          "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
-          "date": "2026-12-15",
-          "videoQuery": "Russia Ukraine biggest prisoner swap December 2026"
+          "title": "Congress overrides Trump's veto of the Epstein files bill",
+          "summary": "The Senate voted 98-1 and the House 415-5 to override the president's veto, the first override of his second term, so the bill is now law. It lets survivors, state attorneys general and members of Congress sue to force the Justice Department to release more records; Trump called it unconstitutional and the attorney general says parts will be challenged in court.",
+          "source": "AP via PBS NewsHour; Al Jazeera",
+          "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
+          "date": "2026-12-17",
+          "videoQuery": "Congress overrides Trump veto Epstein files"
         },
         {
-          "title": "Russia announces holiday ceasefires in Ukraine",
-          "summary": "After phone calls with Trump, Moscow said it would pause artillery, missile, air and drone fire over three short windows around Christmas, New Year and Orthodox Christmas (24–26 Dec, 31 Dec–2 Jan, 6–8 Jan). Kyiv says it is ready to observe a ceasefire; Russia warned it would respond to any violations, and Putin still demands all of Donbas before peace talks.",
-          "source": "Irish Times",
-          "url": "https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/",
-          "date": "2026-12-15",
-          "videoQuery": "Russia holiday ceasefire Ukraine Christmas"
-        },
-        {
-          "title": "UN Security Council set to vote on ending its Lebanon peacekeeping mission",
-          "summary": "France has circulated a final draft resolution, with US, Russian and Chinese amendments, that confirms UNIFIL's mandate ends on 31 December and sets rules for an orderly withdrawal; a vote could come as soon as Thursday. Lebanon wanted an extension, while the US and Israel oppose one.",
-          "source": "Reuters via Al-Monitor",
-          "url": "https://www.al-monitor.com/originals/2026/12/france-circulates-final-lebanon-resolution-eyeing-thursday-un-vote",
-          "date": "2026-12-16",
-          "why": "Ghana has contributed troops to UNIFIL for decades, so its end affects Ghanaian peacekeepers.",
-          "videoQuery": "UNIFIL withdrawal Security Council vote"
+          "title": "UK Prime Minister Burnham plans to replace the House of Lords",
+          "summary": "Andy Burnham wants to swap the roughly 800-member unelected Lords for an indirectly elected senate of the nations and regions, chosen by proportional list from general election votes. The Conservatives call it constitutional vandalism, the Lords Speaker warned of gridlock, and Buckingham Palace said it is discussing the practicalities with government.",
+          "source": "Reuters via ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810",
+          "date": "2026-12-17",
+          "why": "Useful context if you apply to UK master's programmes: a big debate in British politics for the next few years.",
+          "videoQuery": "Burnham abolish House of Lords senate"
         }
       ]
     },
@@ -40,22 +32,22 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "EU urged to finish carbon market reforms before its 2027 election year",
-          "summary": "A climate policy analyst told Clean Energy Wire that reforms to the EU Emissions Trading System risk stalling unless adopted by around March, because major elections in France, Italy, Poland and others follow. She expects the Commission's post-2030 package, due early 2027, to include rules on using Article 6 credits.",
-          "source": "Clean Energy Wire via Reccessary",
-          "url": "https://www.reccessary.com/en/news/eu-carbon-market-climate-reforms-2027-elections",
-          "date": "2026-12-16",
-          "why": "If the EU lets companies use Article 6 credits after 2030, it could become a big buyer for Ghanaian credits.",
-          "videoQuery": "EU ETS reform 2027 elections"
+          "title": "EU carbon market reform stalls as Italy blocks a deal",
+          "summary": "Environment ministers failed to agree changes to the EU Emissions Trading System after Italy, backed by Central European countries, Greece and Romania, rejected the Irish presidency's compromise. Italy says the carbon price must not drive deindustrialisation; supporters of the reform warned the alternative is no deal, and talks pass to Lithuania's presidency in 2027.",
+          "source": "Euronews; Carbon Herald",
+          "url": "https://euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in",
+          "date": "2026-12-12",
+          "why": "Delay in EU rules also delays any decision on whether EU firms can buy Article 6 credits after 2030.",
+          "videoQuery": "EU ETS reform talks fail Italy"
         },
         {
-          "title": "Ghana offers its Article 6 playbook to other African countries",
-          "summary": "Environment Minister Dr Zanetor Agyeman-Rawlings told African environment ministers that Ghana was the first African country to complete the full Article 6 cycle (authorising, issuing, transferring and reporting credits), with 34,705 credits from a rural cookstove project sent to Switzerland. She offered to lead peer learning on registries and project approvals.",
-          "source": "Ghana Business News (GNA)",
-          "url": "https://www.ghanabusinessnews.com/2026/11/16/ghana-offers-carbon-market-roadmap-to-african-countries/",
-          "date": "2026-11-16",
-          "why": "A cookstove project is Ghana's Article 6 flagship, the same category as Carbon Clarity's ovens.",
-          "videoQuery": "Ghana Article 6 cookstove ITMO Switzerland"
+          "title": "UN expert panel looks at new ways to insure against credit reversals",
+          "summary": "At its Bonn meeting, the expert panel for the Paris Agreement Crediting Mechanism (Article 6.4) was asked to weigh alternatives to the current reversal buffer pool, including insurance, third-party guarantees and a monetary permanence reserve. The aim is to cover the risk that stored carbon is later released.",
+          "source": "ESG News",
+          "url": "https://esgnews.com/carbon-desk-daily-december-15-2026/",
+          "date": "2026-12-16",
+          "why": "Rules on reversal risk shape how removal projects such as biochar can sell credits under Article 6.4.",
+          "videoQuery": "Article 6.4 Paris Agreement Crediting Mechanism explained"
         }
       ]
     },
@@ -65,29 +57,21 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Uganda arrests former army chief turned opposition leader",
-          "summary": "Soldiers detained Maj. Gen. Mugisha Muntu, head of the Alliance for National Transformation, over alleged subversion; the army says he will face a court martial, and army chief Muhoozi Kainerugaba said he ordered the arrest. Muntu's party rejects the allegations, and officials deny that critics are being targeted.",
-          "source": "Reuters via Citizen Digital",
-          "url": "https://citizen.digital/article/uganda-arrests-former-military-chief-turned-opposition-leader-for-subversion-n395693",
-          "date": "2026-12-15",
-          "videoQuery": "Uganda Mugisha Muntu arrested"
+          "title": "Ghana orders six-monthly checks on LPG tankers after the Jema explosion",
+          "summary": "After a gas tanker blew up at Jema in the Bono East Region on 12 December, President Mahama told the National Petroleum Authority to enforce safety inspections every six months, and pledged GH¢1 million in relief. Authorities report at least two deaths (the fire service counted three) and about 100 or more injured; police say some victims were filming the leaking tanker before it exploded.",
+          "source": "Ghanaian Times; Adom Online; GNA",
+          "url": "https://ghanaiantimes.com.gh/jema-explosion-some-victims-were-taking-photos-videos-before-blast-police/",
+          "date": "2026-12-18",
+          "why": "A reminder that gas and fuel safety rules matter for any cooking-energy business, including LPG alternatives to wood.",
+          "videoQuery": "Jema gas tanker explosion Ghana"
         },
         {
-          "title": "Accra to run an extreme-heat awareness campaign before Christmas",
-          "summary": "The Accra Metropolitan Assembly plans a public campaign on heat illness aimed at market women, kayayei, street vendors and transport workers in the busy shopping season, and is backing tree planting and heat monitoring.",
+          "title": "NDC elects new national executives on Saturday",
+          "summary": "More than 9,000 delegates of Ghana's governing party are due to vote at 36 centres at the Accra Sports Stadium on 19 December. The party has banned proxy voting, and four candidates are contesting the national chairmanship.",
           "source": "Ghanaian Times",
-          "url": "https://ghanaiantimes.com.gh/ama-to-sensitise-public-on-extreme-heat-ahead-of-christmas/",
-          "date": "2026-12-16",
-          "why": "Women fish processors in James Town work beside hot ovens: heat safety is a selling point for cleaner, cooler ovens.",
-          "videoQuery": "Accra extreme heat"
-        },
-        {
-          "title": "Printer apologises for spelling error on Ghana's new GH¢5 note",
-          "summary": "Germany's Giesecke+Devrient told the Bank of Ghana it misspelled educator Kwegyir Aggrey's name as 'Kwekyir' on the Heritage Series GH¢5 note and will fix it in the next print run. The Bank says existing notes keep their full value; critics have raised quality-control questions.",
-          "source": "Graphic Online",
-          "url": "https://www.graphic.com.gh/news/general-news/ghc5-banknote-error-bog-says-german-printer-has-apologised-over-misspelling-of-kwegyir-aggreys-name.html",
-          "date": "2026-12-03",
-          "videoQuery": "GH¢5 note Kwegyir Aggrey spelling error"
+          "url": "https://ghanaiantimes.com.gh/ndc-tightens-voting-rules-ahead-of-tomorrows-congress-9000-delegates-to-vote-at-36-centres/",
+          "date": "2026-12-18",
+          "videoQuery": "NDC national delegates congress 2026"
         }
       ]
     },
@@ -97,21 +81,22 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Wall Street bounces back, led by chip stocks",
-          "summary": "The S&P 500 rose 1.2% and the Nasdaq 1.5% on Wednesday, the biggest gain since late November, as Micron, Nvidia and other AI-linked stocks rallied. Airlines fell as oil prices rose, and the major indexes are still down for the week.",
-          "source": "AP via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html",
-          "date": "2026-12-16",
-          "videoQuery": "stock market today December 16 2026"
+          "title": "EU fines TikTok a record €1.91 billion over addictive design",
+          "summary": "The European Commission says TikTok broke the Digital Services Act by not tackling the harm of features such as infinite scroll, autoplay and highly personalised feeds, especially for children. TikTok says it strongly disagrees and will appeal; it must pay within three months and submit a compliance plan by the end of May 2027.",
+          "source": "European Commission; Euronews",
+          "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+          "date": "2026-12-17",
+          "why": "If you market Yamale on social media, expect platform design and ad rules in Europe to keep tightening.",
+          "videoQuery": "EU fines TikTok 1.91 billion"
         },
         {
-          "title": "Tanker attacks push oil prices up more than 3%",
-          "summary": "Brent crude rose to about $86 a barrel after Iran's Revolutionary Guards said four tankers caught fire in the Strait of Hormuz (a claim Reuters could not verify) and drones hit tankers near Basra, Iraq. A surprise drop in US crude stocks added to the rise.",
-          "source": "Reuters via Korea Times",
-          "url": "https://www.koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks",
-          "date": "2026-12-16",
-          "why": "Higher crude prices can feed into Ghana's pump prices and transport costs.",
-          "videoQuery": "oil prices tanker attacks Hormuz"
+          "title": "Japan raises rates to a 31-year high as Europe's banks split",
+          "summary": "The Bank of Japan lifted its policy rate to 1.5%, the highest since 1995, in a 7-2 vote, its third hike this year. On Thursday the European Central Bank raised its deposit rate to 2.75%, while the Bank of England held at 4% in a close 5-4 vote.",
+          "source": "Reuters via The Star; World Today Journal",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/18/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes",
+          "date": "2026-12-18",
+          "why": "Higher global interest rates make borrowing dearer for emerging markets and climate projects, including in Ghana.",
+          "videoQuery": "Bank of Japan raises rates 1.5% December 2026"
         }
       ]
     },
@@ -121,98 +106,107 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "FDA approves the first multi-cancer blood test",
-          "summary": "US regulators approved GRAIL's Galleri test, which screens adults aged 50 and over for signals of many cancers from one blood draw; in the company's trial, about half of the cancers it found were at early stages. It does not replace standard screening, and the self-pay price was cut to $799.",
-          "source": "GRAIL press release (SEC filing)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001699031/000162828026079335/ex991december152026pressre.htm",
-          "date": "2026-12-15",
-          "videoQuery": "Galleri FDA approval multi-cancer blood test"
+          "title": "Personalised mRNA cancer vaccine shows promise in bladder cancer",
+          "summary": "Moderna and Merck said their individualised vaccine, given with the immunotherapy Keytruda, met an early efficacy threshold for keeping muscle-invasive bladder cancer from returning in a mid-stage trial. No detailed data were released yet; Moderna shares jumped more than 20%.",
+          "source": "Reuters via CP24; Benzinga",
+          "url": "https://www.cp24.com/news/money/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump/",
+          "date": "2026-12-17",
+          "videoQuery": "Moderna Merck bladder cancer vaccine intismeran"
         },
         {
-          "title": "Four-drug combination slows a blood cancer",
-          "summary": "In a 288-patient trial published in JAMA Oncology, adding daratumumab to a standard three-drug treatment for newly diagnosed multiple myeloma cut the risk of the disease progressing or causing death by 65%, with no new safety concerns.",
-          "source": "University of Miami Sylvester via BrightSurf",
-          "url": "https://www.brightsurf.com/news/1GRY9J58/four-drug-treatment-reduces-risk-of-myeloma-progression-or-death-clinical-trial-finds.html",
-          "date": "2026-12-16",
-          "videoQuery": "multiple myeloma four drug trial daratumumab"
+          "title": "Namibia eliminates trachoma as a public health problem",
+          "summary": "WHO validated Namibia as free of trachoma as a public health problem, making it the 12th country in the WHO African Region to reach that goal. It is Namibia's first neglected tropical disease eliminated, achieved by building surveillance into the regular health system.",
+          "source": "WHO Africa",
+          "url": "https://afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
+          "date": "2026-12-02",
+          "videoQuery": "Namibia eliminates trachoma WHO"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Ukrainian soldiers home for Christmas",
-      "summary": "Among the first 500 Ukrainians freed in the swap were seriously ill and wounded people and some held since 2022; officials said they would spend Christmas and New Year with their families, as hundreds of Russians also returned home.",
-      "source": "Kyiv Post",
-      "url": "https://www.kyivpost.com/post/93015",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "1 GW of new solar power signed in South Africa",
-      "summary": "Infinity Power reached commercial close on five solar projects totalling about 1,040 MW, expected to supply hundreds of thousands of homes and avoid around 3 million tonnes of CO2 a year.",
-      "source": "Energy Global",
-      "url": "https://www.energyglobal.com/solar/14122026/infinity-power-achieves-commercial-close-on-1040-mw-solar-pv-in-south-africa/",
+      "title": "Africa wins big at the World Travel Awards",
+      "summary": "At a gala held inside Tanzania's Serengeti on 12 December, Serengeti was named the World's Leading National Park, Mount Kilimanjaro the leading mountain destination and Cape Town the leading seaside city.",
+      "source": "Travel Extra; OkayAfrica",
+      "url": "https://www.travelextra.ie/awards-season-here-are-the-300-winners-of-world-travel-awards-2026-at-serengeti-gala/",
       "date": "2026-12-14",
-      "why": "Shows how fast large-scale solar finance is moving in Africa.",
-      "videoQuery": "Infinity Power South Africa solar 1040 MW"
+      "videoQuery": "Serengeti World Travel Awards 2026"
     },
     {
-      "title": "South Africa's top court strengthens protection for rape survivors",
-      "summary": "The Constitutional Court ruled that an accused person cannot escape conviction by claiming they believed there was consent, and that not resisting is not consent; Parliament has two years to fix the law. Campaigners say it could lead to more convictions.",
-      "source": "BBC via Yahoo News",
-      "url": "https://www.yahoo.com/news/world/articles/south-africas-top-court-strikes-102719824.html",
-      "date": "2026-12-15",
-      "videoQuery": "South Africa Constitutional Court consent ruling"
+      "title": "Kigali turns flood-prone wetlands into a $61 million eco-park",
+      "summary": "Rwanda has restored 491 hectares across five urban wetlands in Kigali; the park now has a management firm and the Gikondo wetland is opening to the public for free.",
+      "source": "The New Times; OkayAfrica",
+      "url": "https://www.newtimes.co.rw/article/41207/news/61million-kigali-eco-park-gets-management",
+      "date": "2026-12-14",
+      "why": "A model for how an African city can pay for nature restoration that also cuts flooding.",
+      "videoQuery": "Kigali wetlands eco park Gikondo"
     },
     {
-      "title": "NASA's Roman telescope 'switches off' a star",
-      "summary": "The new Roman Space Telescope blocked more than 99.9999% of a bright star's light in a test, a key step towards photographing planets around other stars. Full science work starts by 1 January 2027.",
-      "source": "NASA via ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-      "date": "2026-12-15",
-      "videoQuery": "Roman Space Telescope coronagraph"
+      "title": "Cookstove credits make the Americas' first Article 6 transfer",
+      "summary": "Peru moved more than 60,000 ITMOs from a clean cookstove project to Switzerland, the first Article 6.2 transfer by any country in the Americas.",
+      "source": "Carbon Pulse",
+      "url": "https://carbon-pulse.com/582186/",
+      "date": "2026-12-17",
+      "why": "Proof that cookstove projects can earn government-to-government Article 6 credits, the same route Ghana uses.",
+      "videoQuery": "Peru Switzerland ITMO cookstoves"
+    },
+    {
+      "title": "Namibia beats an ancient eye disease",
+      "summary": "WHO confirmed Namibia has eliminated trachoma, a leading infectious cause of blindness, as a public health problem.",
+      "source": "WHO Africa",
+      "url": "https://afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Ghana's standards body goes 24 hours",
+      "summary": "The Ghana Standards Authority launched round-the-clock testing, inspection and certification and commissioned 264 trading standards inspectors to cut delays for businesses.",
+      "source": "Ghanaian Times",
+      "url": "https://ghanaiantimes.com.gh/gsa-takes-measures-to-reduce-delays-in-product-testing-inspection-certification/",
+      "date": "2026-12-18",
+      "why": "Faster certification could help when you need product or oven standards checked."
     }
   ],
   "watch": [
-    "Whether Russia's holiday ceasefires (from 24 December) hold",
-    "UN Security Council vote and the end of UNIFIL in Lebanon on 31 December",
-    "Tanker attacks around the Gulf and their effect on fuel prices",
-    "EU decisions on its carbon market and Article 6 credits in early 2027",
-    "Uganda's court-martial of opposition leader Mugisha Muntu"
+    "Whether the Justice Department complies with the new Epstein files law or challenges it in court",
+    "Ghana's NDC congress results on 19 December and the new LPG tanker inspection rules",
+    "EU carbon market reform talks restarting under Lithuania's presidency in early 2027",
+    "TikTok's appeal and its compliance plan due by May 2027",
+    "More rate rises: the Bank of England says February is possible, and Japan signals further hikes"
   ],
   "quiz": [
     {
-      "q": "How many prisoners in total does the Russia–Ukraine swap deal cover?",
+      "q": "How much did the European Commission fine TikTok for addictive design?",
       "options": [
-        "500",
-        "1,000",
-        "1,702",
-        "3,404"
+        "€530 million",
+        "€1.91 billion",
+        "€4.2 billion",
+        "€190 million"
       ],
-      "a": "3,404",
-      "why": "The deal covers 3,404 people, 1,702 from each side; 500 each were freed on the first day."
+      "a": "€1.91 billion",
+      "why": "It is the largest fine yet under the EU's Digital Services Act."
     },
     {
-      "q": "How much solar capacity did Infinity Power reach commercial close on in South Africa?",
+      "q": "What did the Bank of Japan raise its policy rate to?",
       "options": [
-        "104 MW",
-        "410 MW",
-        "1,040 MW",
-        "17 GW"
+        "0.75%",
+        "1.0%",
+        "1.5%",
+        "2.75%"
       ],
-      "a": "1,040 MW",
-      "why": "Five Bid Window 7 projects in two clusters (410 MW and 630 MW) add up to about 1,040 MW."
+      "a": "1.5%",
+      "why": "1.5% is the highest since 1995; 2.75% is the ECB's new deposit rate."
     },
     {
-      "q": "Ghana's first Article 6 credit transfers to Switzerland came from which kind of project?",
+      "q": "Which country made the first Article 6.2 ITMO transfer in the Americas, from a cookstove project?",
       "options": [
-        "Solar farm",
-        "Rural cookstoves",
-        "Mangrove restoration",
-        "Cocoa agroforestry"
+        "Brazil",
+        "Chile",
+        "Peru",
+        "Mexico"
       ],
-      "a": "Rural cookstoves",
-      "why": "Ghana transferred 34,705 credits to Switzerland from a rural cookstove project."
+      "a": "Peru",
+      "why": "Peru transferred over 60,000 ITMOs to Switzerland."
     }
   ],
   "future": [
