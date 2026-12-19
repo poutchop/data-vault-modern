@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "suggestion": {
-    "date": "2026-12-18",
-    "part": "Inclusion",
-    "title": "Write a one-page 'Two doors for a complaint' grievance rule: a local line first, the free UN route as backup",
-    "why": "His World-Class Ideas promise an independent grievance line, but the plan does not yet say who answers it, how fast, or where a woman goes if the committee itself is the problem. The UN Article 6.4 mechanism now lets people and organisations in an affected area file a grievance at any time in the crediting period, free of charge, reviewed by a three-expert panel. Pointing to that route makes SafeSmoke's own line credible to judges and safe for renters, commission smokers and newcomers who may fear speaking to local leaders.",
-    "action": "Add a one-page box under part (5) titled 'Two doors for a complaint'. Door 1 (local): a WhatsApp voice-note number and a monthly drop-in, answered by someone outside the women's committee (e.g. a partner NGO or CSIR-FRI officer); acknowledge within 7 days, decide within 30, log every case (anonymised) on the open-books board, and ban retaliation, including no cut to her 60% payout while a case is open. Door 2 (outside): if not solved, or if the complaint is about the committee or the developer, help her use the free UN Article 6.4 grievance process (or the chosen standard's grievance policy). Put both doors on the know-your-rights card in Ga, Fante and Ewe, and add one pilot result: 'number of complaints logged and share closed within 30 days'. Treat the 7- and 30-day times as proposals for the women's committee to sign off.",
-    "source": "UNFCCC, 'Appeals and Grievances: A Step-by-Step guide'",
-    "url": "https://unfccc.int/node/655984"
+    "date": "2026-12-19",
+    "part": "Kiln",
+    "title": "Add a 'Would you buy this fish?' blind market test to the kiln trial, and make passing it a go/no-go rule",
+    "why": "Better ovens in Ghana have failed on fish quality as much as on price: a reporter visiting six coastal towns found only one woman using the Ahotor oven after more than seven years on sale, and women said it 'cannot smoke the fish well'. Chorkor fishmongers likewise rejected gas because it does not give smoked fish its colour, and FAO says fewer than 1% of processors have upgraded. Measuring wood and CO alone will not convince judges or women; showing that traders pay the same or more for SafeSmoke fish answers the biggest adoption risk.",
+    "action": "Under part (1), add a half-page 'Would you buy this fish?' protocol: in weeks 6 and 14, smoke the same batch of fish (same species, same day) on the SafeSmoke kiln and on a Chorkor; give 10–15 traders and buyers unlabelled samples; ask them to rank colour, smell, texture and dryness, and name the price they would pay. Record shelf life (days to first mould) for both. Set a go/no-go line, for example 'at least as many buyers prefer SafeSmoke fish, at an equal or higher price', for the women's committee to agree, and add 'buyer preference and price' to the pilot's measured results next to kg wood per kg fish. Ask the CSIR-FRI team which sensory method they used in their 2026 kiln study so the test matches theirs.",
+    "source": "Prince Owusu Asiedu, JoyOnline / New Narratives, June 2024; with FAO Ghana (Feb 2026) and JoyOnline Chorkor report (May 2026)",
+    "url": "https://newnarratives.org/featured/clean-cookstoves-offer-benefits-but-many-fishmongers-cannot-afford-them/"
   },
   "evidence": [
+    {
+      "id": "bigd-gaspay-ghana-2026-01",
+      "date": "2026-01",
+      "added": "2026-12-19",
+      "part": "Benefit sharing",
+      "title": "GasPay, Ghana: a mobile-money app for clean fuel, built for women who cook",
+      "summary": "A BIGD policy brief by Gill-Wiehl, Jack, Jack and Asante (Kintampo Health Research Centre and partners) tested GasPay, a mobile-money service that lets households save and pay for LPG in small amounts. In their mostly female Accra sample, 95% owned a phone and 90% had used mobile money. A prototype reached about 1,000 users in Techiman, and 10% of people who had never used LPG bought some through it; a 1,800-person impact evaluation is under way. Women valued time savings, convenience and predictability; savings incentives, micro-credit and delivery were preferred, while group refills were less popular.",
+      "use": "In part (4), cite the 90% mobile-money use among Ghanaian women to show payouts to her own wallet are realistic, and borrow the 'savings incentive' idea: let her lock part of her carbon share for kiln repairs or fuel.",
+      "source": "Gill-Wiehl, Jack, Jack and Asante, BIGD (BRAC University) Policy Brief, January 2026",
+      "url": "https://bigd.bracu.ac.bd/wp-content/uploads/2026/02/GasPay-Policy-Brief-WEE-DiFine_V2.pdf"
+    },
+    {
+      "id": "newnarratives-ahotor-afford-2024-06",
+      "date": "2024-06-03",
+      "added": "2026-12-19",
+      "part": "Kiln",
+      "title": "Reporter visits six coastal towns and finds just one fishmonger using the Ahotor oven",
+      "summary": "A JoyOnline / Adom TV report (Clean Air Reporting Project) looked for Ahotor oven users in Tema, Teshie-Nungua, James Town, Cape Coast, Elmina and Sekondi-Takoradi and found only one, in Sekondi-Takoradi, though the oven had been on sale for more than seven years. The oven sold for about GHS 10,000, while fishmongers said they earn under GHS 100 a day. Women also said it 'cannot smoke the fish well', so price and the look and taste of the fish both block uptake.",
+      "use": "In part (1), use it to argue that a better kiln fails unless buyers accept its fish and women can pay for it, and add a buyer taste-and-colour test as a pilot result.",
+      "source": "Prince Owusu Asiedu, JoyOnline / New Narratives, June 2024",
+      "url": "https://newnarratives.org/featured/clean-cookstoves-offer-benefits-but-many-fishmongers-cannot-afford-them/"
+    },
     {
       "id": "unfccc-a64-grievance-guide-2025",
       "date": "2025",
@@ -427,28 +449,6 @@
       "use": "Use in the carbon method section to justify dropping AMS-II.G and to show funders a conservative revenue case (fNRB sensitivity) rather than a best case.",
       "source": "Sylvera, Kerwin and Rattenbury (28 April 2026)",
       "url": "https://www.sylvera.com/blog/cookstoves-2026-controversy-quality-market-impact-corsia"
-    },
-    {
-      "id": "joy-ketusouth-erosion-2025-12",
-      "date": "2025-12-08",
-      "added": "2026-11-29",
-      "part": "Displacement",
-      "title": "Ketu South: over 300 people displaced by the sea in 2025, and the new Blekusu defence plans fish processing facilities",
-      "summary": "JoyNews reports that erosion along Ghana's south-east coast (Salakope, Agavedzi, Blekusu, Keta, Fuveme and others) displaced over 300 people in 2025 alone, destroyed 51 households and washed away 800 metres of land, with more than 10,000 structures at risk along the coast. The Blekusu Phase II sea defence is to include a fish market, cold storage and processing facilities, and a chief fisherman's business that employed 72 people, many of them women, was affected.",
-      "use": "Cite in the Displacement context and the host-and-newcomer fund: name these Ketu South communities as likely sites, and propose placing SafeSmoke kilns in the planned Blekusu processing facilities so displaced women keep their smoking activity rights.",
-      "source": "MyJoyOnline / JoyNews (8 December 2025)",
-      "url": "https://www.myjoyonline.com/ketu-souths-sinking-communities-look-to-new-sea-defence-to-halt-forced-migration/"
-    },
-    {
-      "id": "unhcr-repfund-ar-2025",
-      "date": "2026-03",
-      "added": "2026-11-28",
-      "part": "Displacement",
-      "title": "UNHCR REP Fund 2025 report: refugee and host clean-cooking pilots in Uganda and Rwanda, but benefit-sharing rules still to be set",
-      "summary": "UNHCR's Refugee Environmental Protection Fund, a USD 30 million blended-finance vehicle, launched pilots at COP30 in Uganda (Bidibidi, Kyangwali) and Rwanda (Kigeme), aiming to reach more than 41,000 refugee and host-community households with improved cooking (about 12,000 LPG stoves in Rwanda) and over 6,000 green jobs. No credits are issued yet; validation and registration are the 2026 priority, using TPDDTEC and the ICVCM Core Carbon Principles. Revenue is meant to fund maintenance, MRV and benefit sharing, but no split is given and the governance for sharing is still to be established. Its lessons: clear carbon rights, local ownership, and MRV built in from the start.",
-      "use": "Use in the Displacement and benefit-distribution sections to show the gap SafeSmoke fills: the leading refugee carbon fund has no published split yet, while your 60/15/15/10 rule is written and signed in the pilot.",
-      "source": "UNHCR, Refugee Environmental Protection Fund Annual Report 2025 (uploaded March 2026)",
-      "url": "https://www.unhcr.org/sites/default/files/2026-03/UNHCR_REP%20Fund%20Annual%20Report%202025.pdf"
     }
   ]
 }
