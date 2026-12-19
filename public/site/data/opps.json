@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "profile": "CGPA 2.3/4.0. On the University of Ghana scale 2.0\u20132.49 is a third-class degree; most UK master's ask for a 2:2 (second class lower, about 2.5+). So the best routes are: pre-master's or extended master's courses (UK), programmes that state no minimum grade or no NC (Germany), and graduate certificates or foundation routes (Canada). Your work experience (Carbon Clarity, research, Yamale marketing) strengthens every application. Fully funded scholarships are the hardest with a 2.3, because many set a 2:1 or 3.0+ minimum. The best fully funded routes are leadership fellowships (no grade needed), government awards that weigh experience, and Erasmus Mundus programmes with no stated minimum. Nationality: South Sudanese (South Sudan passport), living in Ghana. Check every opportunity accepts South Sudanese citizens and residents of Ghana, and that the host country issues visas to South Sudanese passport holders.",
  "items": [
   {
@@ -918,6 +918,15 @@
  ],
  "alerts": [
   {
+   "id": "a-2026-12-19-30days",
+   "date": "2026-12-19",
+   "level": "urgent",
+   "title": "Within 30 days: Green RISE West Africa (22 Dec, 3 days), Schiller MSc (1 Jan), GLOBE (4 Jan), GrEnFIn (7 Jan), JADS at APU (8 Jan), KAAD/Hertie/AYCF/M3EP (15 Jan)",
+   "body": "Green RISE West Africa closes 22 December 2026 (needs 5+ years' professional experience and 5 full-time employees). Schiller Heidelberg MSc Sustainability Management 1 January 2027; Erasmus Mundus GLOBE 4 January; GrEnFIn 7 January; AfDB JADS via Ritsumeikan APU 8 January; KAAD, Hertie School Climate Action Scholarship, Africa Youth Climate Fund and Erasmus Mundus M3EP all 15 January 2027. JJ/WBGSP reminder on 10 January. New today: Chinese Government Scholarship added to the funders directory (South Sudan 2027/28 round not yet announced); ME3-4S Erasmus Mundus checked and excluded (needs second-class honours in engineering).",
+   "link": "https://carbon-clarity.vercel.app/learning.html#tracker-alerts",
+   "opp": "green-rise-wa"
+  },
+  {
    "id": "a-2026-12-18-30days",
    "date": "2026-12-18",
    "level": "urgent",
@@ -1265,15 +1274,6 @@
    "body": "Fully funded US training for ages 18\u201326. Check your age eligibility and apply by 3 December.",
    "link": "#tracker-opps",
    "opp": "mcw-ylf-2027"
-  },
-  {
-   "id": "a-2026-11-27-greenrise",
-   "date": "2026-11-27",
-   "level": "urgent",
-   "title": "New: Green RISE West Africa Fellowship closes 22 December (25 days)",
-   "body": "Acumen Academy fellowship for green entrepreneurs in Ghana, Nigeria and nearby; no degree or grade rule. Needs 5+ years of experience and 5+ full-time employees, so check you qualify first.",
-   "link": "https://fellowship.acumenacademy.org/green-rise-west-africa-fellowship-2026",
-   "opp": "green-rise-wa"
   }
  ],
  "linkedin": {
@@ -1461,6 +1461,10 @@
   {
    "name": "EPOG-JM (Erasmus Mundus, Economic Policies for the Global Bifurcation)",
    "why": "Checked 14 Dec 2026 on epog.eu/admission-and-scholarships/admission: deadline 27 Jan 2027 (13:00 Paris), no nationality restriction, but selection scores academic records at 35% with a 'minimum Grade Point Average (GPA) for the Bachelors degree of at least 70% of the maximum scale' (2.3/4.0 is about 57%), needs 24 ECTS in economics plus 6 in statistics/econometrics, and English at C1 / IELTS 7.0. Unrealistic with a 2.3 CGPA."
+  },
+  {
+   "name": "ME3-4S (Erasmus Mundus, Management and Engineering of Environment and Energy for a Sustainable Future)",
+   "why": "Official IMT Atlantique apply page (checked 2026-12-19): applications for the first intake (September 2027) close 24 January 2027, but entry needs a 180-ECTS bachelor's 'with specialization in Mechanical Engineering, Chemical Engineering, Civil and Environmental engineering or equivalent, awarded with at least second-class honours (or equivalent standard)'. A third class (CGPA 2.3) in a non-engineering field does not meet this; experience counts only in selection (20%), not in lieu of the grade."
   }
  ],
  "funders": [
@@ -1679,6 +1683,15 @@
    "rule": "National of an AfDB member country, 35 or under, at least 1 year of paid work in Africa after the bachelor's within the past 3 years, 'excellent academic records'; no minimum GPA stated; must first apply to and be recommended by a partner university; must agree to return home",
    "when": "Each university sets its own dates: APU 5 Nov 2026 / 8 Jan 2027 for September 2027 entry; Hiroshima supervisor contact by 29 Jan 2027 for October 2027 entry; Sophia mid-March to early April",
    "link": "https://admissions.apu.ac.jp/graduate/how_to_apply/external_scholarship/AfDB_JADS/"
+  },
+  {
+   "name": "Chinese Government Scholarship (CGS, China Scholarship Council)",
+   "fit": "maybe",
+   "where": "Chinese universities (English-taught master's available at many)",
+   "what": "Full scholarship for master's (tuition, accommodation, monthly stipend and medical insurance under the general CSC rules; international travel not covered). Sub-schemes include the bilateral embassy programme and the Youth of Excellence Scheme of China (master's, Type A).",
+   "rule": "Bachelor's holder under 35 for master's; no minimum GPA stated in the embassy notices seen. A pre-admission letter from a Chinese university is required. For South Sudanese applicants the Chinese Embassy in Juba runs the bilateral round (CSC agency number 7371) and asked for a hard copy at the embassy on Independence Road, Juba, so applying from Ghana may be hard; ask the embassy whether postal submission is accepted.",
+   "when": "2027/28 South Sudan round not yet announced (checked 2026-12-19). Last round: online on campuschina.org by 31 January 2026; Youth of Excellence Scheme closed 31 March 2026. Other embassies' 2027/28 rounds close around mid-February 2027, so the South Sudan call is expected around January\u2013February 2027 (expected, not confirmed).",
+   "link": "https://www.campuschina.org"
   }
  ]
 }
