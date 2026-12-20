@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "profile": "CGPA 2.3/4.0. On the University of Ghana scale 2.0\u20132.49 is a third-class degree; most UK master's ask for a 2:2 (second class lower, about 2.5+). So the best routes are: pre-master's or extended master's courses (UK), programmes that state no minimum grade or no NC (Germany), and graduate certificates or foundation routes (Canada). Your work experience (Carbon Clarity, research, Yamale marketing) strengthens every application. Fully funded scholarships are the hardest with a 2.3, because many set a 2:1 or 3.0+ minimum. The best fully funded routes are leadership fellowships (no grade needed), government awards that weigh experience, and Erasmus Mundus programmes with no stated minimum. Nationality: South Sudanese (South Sudan passport), living in Ghana. Check every opportunity accepts South Sudanese citizens and residents of Ghana, and that the host country issues visas to South Sudanese passport holders.",
  "items": [
   {
@@ -914,9 +914,49 @@
    "added": "2026-12-18",
    "status": "Open",
    "priority": 2
+  },
+  {
+   "id": "rru-spcc",
+   "country": "Canada",
+   "region": "Online (Royal Roads University, Victoria, BC)",
+   "type": "Graduate certificate",
+   "title": "Graduate Certificate in Science and Policy of Climate Change (12 months, fully online)",
+   "provider": "Royal Roads University",
+   "city": "Online (university in Victoria, BC)",
+   "grade": "Official page: a four-year (or comparable) degree 'with a minimum GPA of \"B\" (3.00/4.33)'. Applicants below this are 'normally required to complete' Academic Writing and Critical Thinking 'with a minimum passing grade' before starting. A Flexible admission route also exists: 'Normally, six years of relevant work experience, or an equivalent combination of education and experience.'",
+   "req": "'At least two years of relevant work or volunteer experience'; personal statement (at least one page), detailed r\u00e9sum\u00e9, at least two reference letters, official transcripts, application fee. English requirement on Royal Roads' separate English-language page. Note: your degree may be treated as a three-year or non-comparable degree; ask admissions.",
+   "start": "January 2028 (the January 2027 intake's deadline has passed)",
+   "deadline": "2027-10-04",
+   "deadlineNote": "Official page: January 04, 2028 intake, application deadline October 04, 2027. The January 2027 intake closed 4 October 2026 (the page says late applications 'may' be accommodated if space allows).",
+   "cost": "Official page: $10,548 CAD (international estimate for the whole programme, 2027 intake; subject to annual increase)",
+   "funding": "None stated on the programme page.",
+   "fit": "A below-B GPA is not an automatic no: the page offers a bridging course route, and your Carbon Clarity and Yamale work counts toward the two-year experience rule. Fully online, so no Canadian study permit or travel is needed, which avoids visa issues for a South Sudanese passport. Topic (climate science and policy) fits carbon-market work. Lower priority because it is a certificate, not a master's.",
+   "link": "https://www.royalroads.ca/programs/graduate-certificate-science-and-policy-climate-change",
+   "checked": "2026-12-20",
+   "added": "2026-12-20",
+   "status": "Open",
+   "priority": 2
   }
  ],
  "alerts": [
+  {
+   "id": "a-2026-12-20-30days",
+   "date": "2026-12-20",
+   "level": "urgent",
+   "title": "Within 30 days: Green RISE West Africa (22 Dec, 2 days), Schiller MSc (1 Jan), GLOBE (4 Jan), GrEnFIn (7 Jan), JADS at APU (8 Jan), KAAD/Hertie/AYCF/M3EP (15 Jan)",
+   "body": "Green RISE West Africa closes 22 December 2026 (needs 5+ years' professional experience and 5 full-time employees). Schiller Heidelberg MSc Sustainability Management 1 January 2027; Erasmus Mundus GLOBE 4 January; GrEnFIn 7 January; AfDB JADS via Ritsumeikan APU 8 January; KAAD, Hertie School Climate Action Scholarship, Africa Youth Climate Fund and Erasmus Mundus M3EP all 15 January 2027. JJ/WBGSP reminder on 10 January.",
+   "link": "https://carbon-clarity.vercel.app/learning.html#tracker-alerts",
+   "opp": "green-rise-wa"
+  },
+  {
+   "id": "a-2026-12-20-rru",
+   "date": "2026-12-20",
+   "level": "new",
+   "title": "New: Royal Roads online Graduate Certificate in Climate Change Science and Policy (Canada)",
+   "body": "12-month, fully online (no study permit needed). Official minimum is a B (3.00/4.33), but applicants below it are 'normally required' to pass a bridging Academic Writing and Critical Thinking course; two years' relevant experience required. About $10,548 CAD. Next intake January 2028, deadline 4 October 2027.",
+   "link": "https://www.royalroads.ca/programs/graduate-certificate-science-and-policy-climate-change",
+   "opp": "rru-spcc"
+  },
   {
    "id": "a-2026-12-19-30days",
    "date": "2026-12-19",
@@ -1257,23 +1297,6 @@
    "body": "Free, fully online entrepreneurship fellowship from Queen's University. Fits Carbon Clarity and needs no visa.",
    "link": "#tracker-opps",
    "opp": "jim-leech"
-  },
-  {
-   "id": "a-2026-11-27-ssvisa",
-   "date": "2026-11-27",
-   "level": "info",
-   "title": "US opportunities: visa suspended for South Sudanese passports",
-   "body": "The US is not issuing visas to South Sudanese passport holders. US fellowships and conferences are marked; focus on UK, Canada, Germany, Europe and Africa.",
-   "link": "#tracker-opps"
-  },
-  {
-   "id": "a-2026-11-27-mcw",
-   "date": "2026-11-27",
-   "level": "urgent",
-   "title": "MCW Young Leaders Fellowship (USA) closes 3 December",
-   "body": "Fully funded US training for ages 18\u201326. Check your age eligibility and apply by 3 December.",
-   "link": "#tracker-opps",
-   "opp": "mcw-ylf-2027"
   }
  ],
  "linkedin": {
