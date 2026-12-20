@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "suggestion": {
-    "date": "2026-12-19",
-    "part": "Kiln",
-    "title": "Add a 'Would you buy this fish?' blind market test to the kiln trial, and make passing it a go/no-go rule",
-    "why": "Better ovens in Ghana have failed on fish quality as much as on price: a reporter visiting six coastal towns found only one woman using the Ahotor oven after more than seven years on sale, and women said it 'cannot smoke the fish well'. Chorkor fishmongers likewise rejected gas because it does not give smoked fish its colour, and FAO says fewer than 1% of processors have upgraded. Measuring wood and CO alone will not convince judges or women; showing that traders pay the same or more for SafeSmoke fish answers the biggest adoption risk.",
-    "action": "Under part (1), add a half-page 'Would you buy this fish?' protocol: in weeks 6 and 14, smoke the same batch of fish (same species, same day) on the SafeSmoke kiln and on a Chorkor; give 10–15 traders and buyers unlabelled samples; ask them to rank colour, smell, texture and dryness, and name the price they would pay. Record shelf life (days to first mould) for both. Set a go/no-go line, for example 'at least as many buyers prefer SafeSmoke fish, at an equal or higher price', for the women's committee to agree, and add 'buyer preference and price' to the pilot's measured results next to kg wood per kg fish. Ask the CSIR-FRI team which sensory method they used in their 2026 kiln study so the test matches theirs.",
-    "source": "Prince Owusu Asiedu, JoyOnline / New Narratives, June 2024; with FAO Ghana (Feb 2026) and JoyOnline Chorkor report (May 2026)",
-    "url": "https://newnarratives.org/featured/clean-cookstoves-offer-benefits-but-many-fishmongers-cannot-afford-them/"
+    "date": "2026-12-20",
+    "part": "Carbon method",
+    "title": "Replace the AMS-II.G citation with a 'Which method fits a fish smoker?' table, and name VM0050 v2 as the target",
+    "why": "The ICVCM rejected AMS-II.G for the CCP label in March 2025, so citing it signals an out-of-date carbon plan to judges and buyers. The newer methods do not all fit a commercial fish smoker: the Article 6.4 body's AMM-005 is written for household cooking and it asked for more work before AMM-004 covers institutional users, while Verra's VM0050 v2 draft explicitly covers SMEs including micro enterprises, and Gold Standard's revised RECH and SMEC apply to 2026 vintages. Showing which method actually covers a woman smoking 55 kg batches for sale is a credibility gain few competing entries will have.",
+    "action": "In the carbon section, delete 'AMS-II.G' as the basis and insert a 4-row table with columns Method | Covers micro-enterprise fish smoking? | Monitoring it demands | Status (Dec 2026): Verra VM0050 v2 (draft covers SMEs incl. micro enterprises; stove use monitors, 90/10 baseline; under review); A6.4-AMM-004/005 (household focus, institutional extension pending; reversal-risk deduction); Gold Standard RECH v5 / SMEC v4 (2026 vintages; D-SMART optional); AMS-II.G (rejected for CCP, March 2025, do not use). Add one line below: 'Target: VM0050 v2 once final; fallback: Gold Standard SMEC; Article 6 route only via Ghana CMO authorisation. The pilot's kg wood per kg fish baseline and sensor logs are designed to meet VM0050 v2's monitoring rules.' Cite the Verra consultation page and the Fastmarkets A6.4 report.",
+    "source": "Verra VM0050 v2 consultation (July 2026); Fastmarkets on A6.4 SB023 (Oct 2026); Gold Standard methods update (May 2026)",
+    "url": "https://verra.org/consultation-major-revision-to-cookstoves-methodology-vm0050/"
   },
   "evidence": [
+    {
+      "id": "unhcr-repfund-ar-2025",
+      "date": "2026-03",
+      "added": "2026-12-20",
+      "part": "Displacement",
+      "title": "UNHCR REP Fund Annual Report 2025: carbon finance for refugee and host households, but no fixed benefit split yet",
+      "summary": "UNHCR's Refugee Environmental Protection Fund, a blended carbon-finance vehicle aiming for USD 30 million, moved in 2025 from design to implementation readiness. Its pilots in Bidibidi and Kyangwali (Uganda) and Kigeme (Rwanda) expect to reach more than 41,000 refugee and host-community households with cleaner cooking (about 12,000 LPG stoves in Rwanda), restore or protect about 35,000 hectares and create over 6,000 green jobs; all are projections, and no credits have been issued. Revenue is meant to fund benefit sharing with refugee and host communities, but the report gives no percentage split and says those arrangements and their governance are still to be set up. It requires grievance mechanisms, inclusive participation of women and youth, and MRV mixing digital monitoring, field checks and remote sensing.",
+      "use": "In the Displacement and Benefit sharing sections, cite it as the flagship UN scheme that still lacks a written refugee/host split, then point to SafeSmoke's fixed 60/15/15/10 rule and host-and-newcomer fund as the concrete answer the challenge asks for.",
+      "source": "UNHCR, Refugee Environmental Protection Fund Annual Report 2025 (March 2026)",
+      "url": "https://www.unhcr.org/sites/default/files/2026-03/UNHCR_REP%20Fund%20Annual%20Report%202025.pdf"
+    },
+    {
+      "id": "au-carbon-training-2026-12",
+      "date": "2026-12-01",
+      "added": "2026-12-20",
+      "part": "Benefit sharing",
+      "title": "African Union training on carbon markets puts 'equitable benefit sharing' and the African Principles at the centre",
+      "summary": "From 1 to 3 December 2026 the African Union Commission, with UNECA, GIZ and others, ran a regional training and consultation in Addis Ababa to advance the Africa Action Plan on Carbon Markets (endorsed in 2025) and the African Principles for Integrity and Equity (launched February 2026). Its aims include equitable benefit sharing, integrity and safeguards, Article 6 finance pathways and national authorisation and registry systems, aimed at member states and climate commissions. The background notes that under the November 2026 COP31 decisions 5% of Article 6.4 proceeds go to the Adaptation Fund, and that Africa could produce about 300 million credits a year by 2030. COP32 will be held in Addis Ababa.",
+      "use": "Under 'one umbrella programme that scales across Africa', state that SafeSmoke's benefit-sharing and inclusion rules are written to match the AU's African Principles for Integrity and Equity, so the model can be replicated under any member state's Article 6 authorisation.",
+      "source": "African Union Commission, events page (Dec 2026)",
+      "url": "https://au.int/en/newsevents/20261201/africa-regional-training-and-consultation-carbon-markets"
+    },
     {
       "id": "bigd-gaspay-ghana-2026-01",
       "date": "2026-01",
@@ -427,28 +449,6 @@
       "use": "Carbon literacy: cite this to justify a buyer taste test and a colour/taste picture card, and in the kiln section to explain why flexible fuel (still wood, less of it) beats a gas-only switch.",
       "source": "JoyNews / myjoyonline (Emmanuel Dzivenu), with CDKN and University of Ghana CCCSS, 5 May 2026",
       "url": "https://www.myjoyonline.com/climate-evidence-chorkor-fishmongers-trapped-between-livelihood-and-harmful-smoke-exposure/"
-    },
-    {
-      "id": "gs-methods-update-2026-05",
-      "date": "2026-05-05",
-      "added": "2026-11-30",
-      "part": "Carbon method",
-      "title": "Gold Standard revises four clean-cooking methods for Paris alignment; applies to 2026 vintages onward",
-      "summary": "Gold Standard updated RECH v5.0 (formerly TPDDTEC), the metered MECD v2.0, the micro-scale SMEC v4.0 and the biogas AWMS v2.0, with D-SMART as an optional digital monitoring tool. RECH now handles stove stacking and behaviour effects, embodied emissions and downward adjustment factors. The revised rules apply to all credits from 2026 vintages, after an April consultation on 10 methods and tools.",
-      "use": "Carbon method section: list RECH v5.0 (+ D-SMART) beside VM0050 v2 and Article 6.4 as the candidate routes, noting the stacking rule fits your 'log the old Chorkor too' plan; AWMS v2.0 is a hook for a future fish-waste biogas add-on.",
-      "source": "Gold Standard media release, Geneva, 5 May 2026",
-      "url": "https://goldstandard.org/news/gold-standard-updates-four-clean-cooking-and-thermal-energy-methodologies-enabling-transition-to-paris-agreement-aligned-carbon-marketss"
-    },
-    {
-      "id": "sylvera-cookstoves-2026-04",
-      "date": "2026-04-28",
-      "added": "2026-11-29",
-      "part": "Carbon method",
-      "title": "Sylvera: only about 4.5% of recent cookstove credits sit under CCP-approved methods, and none are CORSIA-eligible yet",
-      "summary": "Sylvera's market analysis finds about 12 million vintage 2021+ cookstove credits, roughly 4.5% of the pool, come from methodologies the Integrity Council has approved. Cookstoves have no credits under ICAO-approved methodologies, so they are not yet CORSIA-eligible. It estimates that conservative fNRB values could cut credit volumes by 40–60%, and up to 70–80% in some cases.",
-      "use": "Use in the carbon method section to justify dropping AMS-II.G and to show funders a conservative revenue case (fNRB sensitivity) rather than a best case.",
-      "source": "Sylvera, Kerwin and Rattenbury (28 April 2026)",
-      "url": "https://www.sylvera.com/blog/cookstoves-2026-controversy-quality-market-impact-corsia"
     }
   ]
 }
