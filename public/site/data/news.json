@@ -1,306 +1,281 @@
 {
- "updated": "2026-12-19",
- "headline": "A US judge gives Luigi Mangione more than 35 years in prison, Lee and Trump agree to speed up shipbuilding ties, Gold Standard cookstove credits win the CCP integrity label, and Nigeria's grid collapses again.",
- "sections": [
-  {
-   "id": "world",
-   "title": "World",
-   "icon": "🌐",
-   "items": [
+  "updated": "2026-12-20",
+  "headline": "US Congress overrides Trump's veto on the Epstein records bill, the Philippine Senate removes Vice President Sara Duterte, Germany backs 13 industrial climate projects with nearly €5bn, and a truck crash on the Asitey mountain road kills 20 in Ghana.",
+  "sections": [
     {
-     "title": "Luigi Mangione sentenced to more than 35 years",
-     "summary": "A federal judge in Manhattan sentenced Mangione to 425 months for the December 2024 killing of UnitedHealthcare CEO Brian Thompson, after he pleaded guilty to two federal stalking charges in August. Prosecutors had asked for life and the defence for 25 years; the judge called the killing an assassination but rejected a terrorism label. A separate New York state murder trial is due to start with jury selection in February.",
-     "source": "Yahoo News / NBC News",
-     "url": "https://www.yahoo.com/news/us/article/luigi-mangione-set-to-be-sentenced-for-the-killing-of-unitedhealthcare-ceo-140622523.html",
-     "date": "2026-12-18",
-     "videoQuery": "Luigi Mangione sentenced federal court"
+      "id": "world",
+      "title": "World",
+      "icon": "🌐",
+      "items": [
+        {
+          "title": "Congress overrides Trump's veto of a second Epstein records bill",
+          "summary": "The House (415-5) and Senate (98-1) voted to override the president's veto, so the law now lets survivors, state attorneys general and lawmakers sue the Justice Department over unpublished Epstein records. Trump called the bill unconstitutional and said all permissible files were already out; Attorney General Todd Blanche said parts of it will be challenged in court, while sponsors from both parties backed the override.",
+          "source": "NPR via KPBS",
+          "url": "https://www.kpbs.org/news/politics/2026/12/17/congress-overwhelmingly-overrides-trump-veto-and-passes-second-epstein-bill-into-law",
+          "date": "2026-12-17",
+          "videoQuery": "Congress overrides Trump veto Epstein bill"
+        },
+        {
+          "title": "Philippine Senate removes Vice President Sara Duterte",
+          "summary": "Sitting as an impeachment court, 15 senators voted to convict Duterte of amassing about 817 million pesos ($12.7m) in unexplained wealth, removing her from office and barring her from public office for life; four voted to acquit. Duterte denies wrongdoing and her lawyers called the case built on assumptions, while President Marcos said democracy was working and he will name a replacement.",
+          "source": "AP via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
+          "date": "2026-12-17",
+          "videoQuery": "Sara Duterte removed from office Senate verdict"
+        }
+      ]
     },
     {
-     "title": "Lee and Trump meet at Mar-a-Lago",
-     "summary": "South Korea's President Lee Jae Myung and President Trump held a roughly two-hour summit in Florida, their fourth, and agreed to speed up shipbuilding cooperation, including warships. Lee urged Trump to pursue talks with North Korea and asked for progress on nuclear-powered submarines; Trump raised the trade deficit and the cost of US troops in Korea, and said he expects to meet Kim Jong Un next year.",
-     "source": "Seoul Economic Daily / Aju Press",
-     "url": "https://en.sedaily.com/politics/2026/12/19/lee-urges-trump-to-pursue-talks-with-north-korea",
-     "date": "2026-12-18",
-     "videoQuery": "Lee Jae Myung Trump Mar-a-Lago summit"
+      "id": "climate",
+      "title": "Climate and carbon markets",
+      "icon": "🌍",
+      "items": [
+        {
+          "title": "Germany awards up to €4.92bn in carbon contracts to 13 industrial projects",
+          "summary": "In its second round of 'carbon contracts for difference', Germany will pay 13 energy-intensive projects up to €4.92bn over 15 years to cover the extra cost of cutting emissions. Chemicals had the most winners and electrification was the main method, with two projects planning carbon capture and storage.",
+          "source": "Clean Energy Wire",
+          "url": "https://www.cleanenergywire.org/news/germany-fund-13-industry-decarbonisation-projects-eur492-bln",
+          "date": "2026-12-14",
+          "why": "It shows how governments pay for tonnes avoided through long contracts, a model close to results-based carbon finance for clean cooking.",
+          "videoQuery": "Germany carbon contracts for difference industry"
+        },
+        {
+          "title": "Holcim wins up to €1.98bn for carbon capture at a German cement plant",
+          "summary": "Holcim's Lägerdorf cement works will receive up to €1.978bn under a contract running from 2033 to 2047 to capture up to 1.2 million tonnes of CO2 a year. Cement projects took more than half of Germany's latest funding round.",
+          "source": "CemNet",
+          "url": "https://www.cemnet.com/News/story/182631/holcim-secures-up-to-eur1-98bn-for-l-gerdorf-carbon-capture.html",
+          "date": "2026-12-16",
+          "videoQuery": "Holcim Lagerdorf carbon capture cement"
+        },
+        {
+          "title": "Bangladesh approves a framework to trade carbon credits under Article 6",
+          "summary": "Bangladesh's cabinet approved a carbon market framework that sets up a national authority board, a technical committee and a secretariat, with rules against double counting and for measuring and verifying reductions. It lets the country take part in international trading under Article 6 of the Paris Agreement.",
+          "source": "UNB",
+          "url": "https://unb.com.bd/category/Bangladesh/cabinet-clears-carbon-market-framework-for-bangladeshs-global-participation/202255",
+          "date": "2026-12-07",
+          "why": "A useful comparison for Ghana's own Article 6 framework, which pioneered many of these structures.",
+          "videoQuery": "Bangladesh carbon market framework Article 6"
+        }
+      ]
     },
     {
-     "title": "US Senate passes a five-year farm bill",
-     "summary": "Senators voted 88-9 to send the farm bill to President Trump. It pushes back, from 2027 to October 2029, the start of rules making states share the cost of SNAP food benefits. Democrats welcomed the delay, while the House Freedom Caucus opposed it, saying it undoes a win from the 2025 tax-and-spending law.",
-     "source": "Yahoo News",
-     "url": "https://www.yahoo.com/news/us/article/the-farm-bill-will-delay-major-changes-to-snap-until-2029-experts-warn-the-hurdles-for-recipients-arent-going-away-155417324.html",
-     "date": "2026-12-18",
-     "videoQuery": "Senate passes farm bill SNAP December 2026"
+      "id": "africa",
+      "title": "Ghana and Africa",
+      "icon": "🇬🇭",
+      "items": [
+        {
+          "title": "Truck crash on the Asitey mountain road kills 20 livestock traders",
+          "summary": "A truck carrying about 36 people and cattle from Ashaiman plunged into a ditch on the Asitey section of Lower Manya Krobo in the Eastern Region on Wednesday night, killing 20 and injuring 13. A fire service official said the driver had told passengers the brakes were faulty before the trip.",
+          "source": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/20-people-confirmed-dead-in-asitey-road-crash-3-injured.html",
+          "date": "2026-12-17",
+          "videoQuery": "Asitey crash Eastern Region Ghana"
+        },
+        {
+          "title": "African countries may pay for Dangote fuel in local currencies",
+          "summary": "An Afreximbank-led facility, backed by its $10bn Gulf Crisis Response Programme, will let participating countries pay for the first year of fuel supplies in their own currencies, with Dangote Refinery supplying the first volumes. The bank says this could cut their immediate foreign-exchange needs for fuel imports by up to 75%.",
+          "source": "Nairametrics",
+          "url": "https://nairametrics.com/2026/12/16/dangote-refinery-to-supply-fuel-under-afreximbanks-10-billion-african-financing-deal/",
+          "date": "2026-12-16",
+          "why": "Less pressure on dollars for fuel could help steady the cedi and fuel and LPG prices.",
+          "videoQuery": "Afreximbank Dangote fuel local currency"
+        },
+        {
+          "title": "Five die in Kenya after eating meat from a suspected anthrax-infected hippo",
+          "summary": "At least five people, including a 12-year-old girl, died in Kilifi County after villagers ate meat from a dead hippo, and more than 20 were hospitalised. Officials traced more than 1,000 exposed people; lab confirmation of anthrax in humans was still pending.",
+          "source": "Africanews",
+          "url": "https://africanews.com/2026/12/17/five-people-die-after-eating-anthrax-infected-hippo-meat-in-kenya",
+          "date": "2026-12-17",
+          "videoQuery": "Kilifi anthrax hippo meat Kenya"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business and tech",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "EU fines TikTok a record €1.91bn over addictive design",
+          "summary": "The European Commission said TikTok broke the Digital Services Act by not properly assessing or reducing risks from features like infinite scroll and autoplay, and ordered changes such as screen-time breaks. TikTok said it strongly disagrees and will appeal.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
+          "date": "2026-12-17",
+          "why": "Platform rules are tightening, so marketing for Yamale should not rely on one app's reach.",
+          "videoQuery": "EU fines TikTok addictive design"
+        },
+        {
+          "title": "Pesa gets Bank of Ghana approval to handle remittances",
+          "summary": "Money-transfer platform Pesa says the Bank of Ghana has registered it as an international money transfer operator under rules introduced in December 2025. It lets Ghanaians abroad send money that is paid out in cedis.",
+          "source": "Ghanaian Times",
+          "url": "https://ghanaiantimes.com.gh/pesa-secures-bank-of-ghanas-approval-as-an-international-money-transfer-operator/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "Science and health",
+      "icon": "🔬",
+      "items": [
+        {
+          "title": "OpenAI Foundation commits $200m to fight TB and newborn deaths",
+          "summary": "The grants include $77.2m to the University of Cape Town for TB vaccines, some designed with AI, and $37.4m to Northwestern University for an AI early-warning system for at-risk newborns. Another $18.6m goes to Simprints to build a child growth dataset in countries including Ghana.",
+          "source": "Reuters via The Star",
+          "url": "https://www.thestar.com.my/news/world/2026/12/16/openai-foundation-commits-200-million-in-grants-to-fight-tb-newborn-deaths",
+          "date": "2026-12-16",
+          "why": "Funders are paying for digital data and AI in African health, a sign of demand for the same skills in digital MRV.",
+          "videoQuery": "OpenAI Foundation TB newborn grants"
+        },
+        {
+          "title": "Better water and sanitation saved 3.8 million lives since 2000, WHO says",
+          "summary": "A new WHO report finds improved water, sanitation and hygiene have prevented about 3.8 million deaths worldwide since 2000, including 2.5 million in India. It warns that progress has slowed since 2015.",
+          "source": "Down To Earth",
+          "url": "https://www.downtoearth.org.in/health/india-has-saved-25-million-lives-through-better-sanitation-but-remains-the-country-with-the-most-wash-related-deaths-who-report",
+          "date": "2026-12-09",
+          "videoQuery": "WHO water sanitation lives saved report"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "climate",
-   "title": "Climate and carbon markets",
-   "icon": "🌍",
-   "items": [
+  ],
+  "good": [
     {
-     "title": "Gold Standard clean-cooking methods win the CCP integrity label",
-     "summary": "The Integrity Council for the Voluntary Carbon Market approved five Gold Standard methodologies for its Core Carbon Principles label, including the RECH, MECD and SMEC clean-cooking methods and AWMS for biogas. The revisions drop the old 6:1 wood-to-charcoal default (now 5:1 in least developed countries, 4:1 elsewhere) and tighten additionality tests. ICVCM has now approved 50 methods for the label.",
-     "source": "Carbon Herald / CarbonCredits.com",
-     "url": "https://carbonherald.com/icvcm-clears-five-gold-standard-methodologies-for-core-carbon-principles-label/",
-     "date": "2026-12-16",
-     "why": "Clean-cooking credits under these versions can now carry the high-integrity CCP tag that many buyers ask for, so check which version Carbon Clarity's data would fit.",
-     "videoQuery": "ICVCM Core Carbon Principles cookstove credits"
+      "title": "Ghana's international tourist arrivals up 19%",
+      "summary": "The Ghana Tourism Authority reported 1,117,120 international arrivals from January to September 2026, up from 938,521 a year earlier. The tourism minister said a planned $1bn investment in tourism and the creative arts must create jobs in all 16 regions.",
+      "source": "The Herald Ghana",
+      "url": "https://theheraldghana.com/us1bn-tourism-investment-must-deliver-jobs-not-just-attract-visitors-tourism-minister/",
+      "date": "2026-12-19"
     },
     {
-     "title": "Electric cars pass a third of new sales in 19 European markets",
-     "summary": "Battery electric cars made up more than a third of new car sales across 19 European markets in November, a record, according to Clean Energy Wire's daily brief. Separately, Ember analysis shows EV sales jumped in countries such as New Zealand, Australia, Chile and India after this year's Hormuz oil crisis.",
-     "source": "Clean Energy Wire / Positive News",
-     "url": "https://www.cleanenergywire.org/news/brief-17-december-26",
-     "date": "2026-12-17",
-     "videoQuery": "Europe electric car sales record November 2026"
+      "title": "Kigali opens a restored wetland park to the public",
+      "summary": "Rwanda restored 491 hectares across five urban wetlands under the $61m Kigali Eco-Park project, cutting flood risk for about 220,500 people and creating more than 12,000 green jobs. The 162-hectare Gikondo wetland opened free to the public on 17 December.",
+      "source": "OkayAfrica",
+      "url": "https://www.okayafrica.com/today-in-africa-december-17-2026-africa-shines-at-2026-world-travel-awards/1443103",
+      "date": "2026-12-17"
     },
     {
-     "title": "World needs more carbon removal than thought, says IEA",
-     "summary": "The IEA's World Energy Outlook 2026 raises its estimate of carbon removal needed by 2050 by about 30%, to 2.7 billion tonnes a year. In the same week, UNIDROIT sent final principles on the legal nature of carbon credits to its governing council, and Norway opened a call for Article 6 credit proposals due 20 January 2027.",
-     "source": "Carbon Credit Markets",
-     "url": "https://www.carboncreditmarkets.com/en/single-post/50th-week-ccm-2026-clear-accounts-unidroit-and-legal-nature-of-credits-iea-and-carbon-removal-no",
-     "date": "2026-12-14",
-     "why": "Norway's Article 6 call and growing removal demand are both openings for Ghanaian projects with good data.",
-     "videoQuery": "IEA World Energy Outlook 2026 carbon removal"
+      "title": "African-led team gets $77m to move TB vaccines into human trials",
+      "summary": "A consortium co-led by the University of Cape Town and the Africa Health Research Institute will test three new TB vaccine candidates, including a South African mRNA vaccine, in a programme starting in January 2027.",
+      "source": "Reuters via The Star",
+      "url": "https://www.thestar.com.my/news/world/2026/12/16/openai-foundation-commits-200-million-in-grants-to-fight-tb-newborn-deaths",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Largest prisoner swap of the Ukraine war brings 2,000 people home",
+      "summary": "Russia and Ukraine exchanged 500 and then 502 prisoners each over two days in Belarus, with US and UAE mediation. Moscow also announced short holiday pauses in fighting.",
+      "source": "AP via Anchorage Daily News",
+      "url": "https://www.adn.com/nation-world/2026/12/16/russia-ukraine-conduct-their-biggest-prisoner-swap-as-us-envoys-watch/",
+      "date": "2026-12-16",
+      "videoQuery": "Russia Ukraine largest prisoner swap"
     }
-   ]
-  },
-  {
-   "id": "africa",
-   "title": "Ghana and Africa",
-   "icon": "🇬🇭",
-   "items": [
+  ],
+  "watch": [
+    "Carbon contracts for difference: governments paying per tonne avoided to make clean industry bankable",
+    "More countries (Bangladesh, Ghana and others) building Article 6 rulebooks to sell credits abroad",
+    "African trade finance in local currencies to ease dollar shortages",
+    "Regulators cracking down on addictive app design, starting in the EU",
+    "AI and digital data moving into African health and climate funding"
+  ],
+  "quiz": [
     {
-     "title": "Nigeria's national grid collapses again",
-     "summary": "Nigeria's grid operator NISO said several 330kV transmission lines in the Delta area tripped on 16 December, removing about 839MW and setting off a nationwide outage. Grid data showed all plants at zero output by mid-afternoon; restoration began from the control centre in Osogbo and the cause is under investigation.",
-     "source": "Sahara Reporters / TechEconomy",
-     "url": "https://saharareporters.com/2026/12/16/nigerias-national-grid-collapses-after-transmission-lines-trip-losing-8388mw",
-     "date": "2026-12-16",
-     "why": "Unreliable grids are why off-grid solar and efficient heat are such big markets in West Africa.",
-     "videoQuery": "Nigeria national grid collapse December 2026"
+      "q": "How much did the EU fine TikTok for addictive design?",
+      "options": [
+        "€190 million",
+        "€1.91 billion",
+        "€5 billion",
+        "€19 billion"
+      ],
+      "a": "€1.91 billion",
+      "why": "The European Commission set a record Digital Services Act fine of €1.91bn."
     },
     {
-     "title": "Ghana's inflation edges down to 5.4%",
-     "summary": "The Ghana Statistical Service put November inflation at 5.4%, down from 5.5% in October, with rent and trotro fares the biggest drivers. Prices have stayed below the Bank of Ghana's lower bound all year; meanwhile banks were selling the dollar at up to GH¢12.35 as the cedi has lost about 12.7% in 2026.",
-     "source": "3News / GhanaWeb",
-     "url": "https://3news.com/business/economy/inflation-prices-2026",
-     "date": "2026-12-15",
-     "videoQuery": "Ghana inflation November 2026"
+      "q": "Up to how much will Germany pay 13 industrial projects in its second carbon-contracts round?",
+      "options": [
+        "€492 million",
+        "€1.98 billion",
+        "€4.92 billion",
+        "€10 billion"
+      ],
+      "a": "€4.92 billion",
+      "why": "Up to €4.92bn over 15 years, with Holcim's Lägerdorf plant getting up to €1.98bn."
     },
     {
-     "title": "Ghana to require state bodies to buy made-in-Ghana goods",
-     "summary": "A Finance Ministry adviser, Dr Theo Acheampong, said the Public Procurement Act will be amended so public institutions must prioritise locally made goods, a pledge contained in the 2027 budget. No timeline was given.",
-     "source": "GBC Ghana",
-     "url": "https://www.gbcghanaonline.com/general-news/government-to-amend-procurement-act/2026/",
-     "date": "2026-12-16",
-     "why": "Locally built clean ovens could benefit if public buyers (schools, prisons, hospitals) must favour Ghanaian products."
+      "q": "By how much could the Afreximbank-Dangote facility cut countries' immediate foreign-exchange needs for fuel?",
+      "options": [
+        "Up to 25%",
+        "Up to 50%",
+        "Up to 75%",
+        "Up to 100%"
+      ],
+      "a": "Up to 75%",
+      "why": "First-year fuel can be paid for in local currencies, cutting FX needs by up to 75%."
     }
-   ]
-  },
-  {
-   "id": "business",
-   "title": "Business and tech",
-   "icon": "📈",
-   "items": [
+  ],
+  "future": [
     {
-     "title": "Lutnick grilled over Nvidia chip smuggling to China",
-     "summary": "Commerce Secretary Howard Lutnick spent over three hours before the Senate Banking Committee defending export controls after chips reached China via a company called Megaspeed. He said he expected indictments soon and called himself an implementer of policy led by Treasury; senators plan to call Treasury Secretary Bessent and Nvidia's board next.",
-     "source": "Yahoo News",
-     "url": "https://www.yahoo.com/news/politics/article/lutnick-deflects-responsibility-for-nvidia-chip-smuggling-to-china-key-takeaways-from-the-commerce-secretarys-hearing-on-export-controls-huang-affair-and-national-security-204727584.html",
-     "date": "2026-12-17",
-     "videoQuery": "Lutnick Senate hearing Nvidia export controls"
+      "title": "Clean cooking financed by carbon credits",
+      "why": "New government policies across Africa have helped secure about $900 million in new clean-cooking finance, with carbon credits as the main engine. The catch: it only lasts if buyers trust the credits.",
+      "fit": "This is Carbon Clarity's core. The winners will be projects with measured, audit-ready data.",
+      "step": "This month: map which Gold Standard metered-method requirements your pilot data already meets.",
+      "source": "AP via Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/09/carbon-credit-financing-emerges-as-africas-biggest-bet-for-expanding-clean-cooking/"
     },
     {
-     "title": "Ghana raises about GH¢8bn from re-opened bonds",
-     "summary": "The government accepted GH¢4.7bn on a re-opened 4-year bond at yields of 13.95–14.45% and fully accepted bids on a 7-year bond at 14.75–15.25%, settling on 21 December. Some market watchers called the yields high.",
-     "source": "MyJoyOnline",
-     "url": "https://www.myjoyonline.com/government-to-pay-14-45-15-25-interest-rate-on-re-opened-4-year-bond-7-year-bond/",
-     "date": "2026-12-18",
-     "why": "High government bond yields set the bar for any local lender financing climate projects in cedis."
+      "title": "Digital MRV and high-integrity credit data",
+      "why": "Credit buyers increasingly pay only for credits they can verify. Sensor-based monitoring and clean data trails are becoming the difference between credits that sell and credits that don't.",
+      "fit": "Your Data Vault idea could become a service for other cookstove and agriculture projects in Ghana.",
+      "step": "Write a one-page description of the Data Vault as a service: who pays, what it proves.",
+      "source": "AP via Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/09/carbon-credit-financing-emerges-as-africas-biggest-bet-for-expanding-clean-cooking/"
     },
     {
-     "title": "Petrol and LPG prices edge up in Ghana as the cedi slips",
-     "summary": "Oil marketers expect petrol and LPG to rise slightly in the second December pricing window while diesel falls over 6%, as a weaker cedi offsets lower global prices. LPG is projected at about GH¢18.96 per kg.",
-     "source": "GhanaWeb",
-     "url": "https://www.ghanaweb.com/GhanaHomePage/business/Cedi-depreciation-pushes-fuel-prices-up-despite-global-decline-2066246",
-     "date": "2026-12-16",
-     "why": "Fuel prices shape how attractive efficient ovens are compared with LPG and wood for fish processors."
+      "title": "Clean heat for small industries",
+      "why": "RMI lists clean industrial heat among Africa's six emerging climate-tech opportunities. Fish smoking is exactly this: small-scale process heat.",
+      "fit": "Improved ovens for fish processors are a clean-heat business with income for women, not just a stove programme.",
+      "step": "Estimate the market: how many processors in Greater Accra and coastal Ghana, and how much wood they burn.",
+      "source": "RMI",
+      "url": "https://rmi.org/resources/emergent-climate-tech-africa/"
+    },
+    {
+      "title": "Carbon removal from biomass: biochar",
+      "why": "RMI also highlights carbon dioxide removal that uses Africa's biomass and soils, a market where removal credits sell for far more than avoidance credits.",
+      "fit": "Waste biomass from smoking (husks, offcuts) could be turned into biochar: a second revenue stream.",
+      "step": "Read one biochar removal methodology and list what you'd need to measure.",
+      "source": "RMI",
+      "url": "https://rmi.org/resources/emergent-climate-tech-africa/"
+    },
+    {
+      "title": "Article 6 advisory for Ghanaian projects",
+      "why": "Ghana is among the first countries trading credits between governments under Article 6. The African Group of Negotiators, chaired by Ghana's Antwi-Boasiako Amoah, says Africa's carbon markets could earn up to $6 billion a year by 2030, and is urging countries not to sell their credits cheaply. Developers need people who understand authorisation, corresponding adjustments and pricing.",
+      "fit": "Your Ghana carbon market research makes you one of those people: it can become consulting work or a job.",
+      "step": "Turn your Step 3 agreement table into a two-page brief you can share on LinkedIn.",
+      "source": "MyJoyOnline",
+      "url": "https://www.myjoyonline.com/africa-demands-sovereign-control-and-fair-value-in-global-carbon-markets-ahead-of-cop32/"
+    },
+    {
+      "title": "Solar for productive use in Africa",
+      "why": "Ember and the African Tech Futures Lab estimate Africa will install a record 17 GW of solar in 2026, up 45% on last year, with 36 countries setting records. Most of the growth is rooftop and small distributed systems that official statistics miss, and Zambia's installs more than doubled.",
+      "fit": "Solar-powered fish drying, cold storage or sensor power for processors could sit alongside Carbon Clarity ovens.",
+      "step": "Price a small solar cold-storage or dryer unit for one James Town processing group.",
+      "source": "Ember",
+      "url": "https://ember-energy.org/latest-insights/the-take-off-in-african-solar-that-official-statistics-cant-yet-see/"
+    },
+    {
+      "title": "Benefit-sharing services for jurisdictional carbon credits",
+      "why": "Ghana's first ART TREES credits (6.5 million tonnes, about $68m) come with a promise that communities, farmers and traditional authorities share the proceeds. Tracking who gets paid is becoming its own job.",
+      "fit": "Your data and community skills could support transparent payment tracking for forest and cookstove programmes.",
+      "step": "Read how Ghana's REDD+ benefit-sharing plan works and note what data it needs.",
+      "source": "Graphic Online",
+      "url": "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-to-receive-68m-for-forest-carbon-credits-initial-43m-revenue-expected-in-jan.html"
+    },
+    {
+      "title": "Local-currency blended finance for distributed solar",
+      "why": "A UK-backed facility in Nigeria has unlocked nearly N27 billion in long-term naira loans for 10 solar developers since 2022, matching every naira with domestic money. Two projects already report over 3,000 jobs against about 740 projected.",
+      "fit": "Ghanaian lenders face the same currency risk. A similar cedi structure could fund ovens, solar dryers or cold rooms for processors.",
+      "step": "Look up whether InfraCredit-style guarantee or blending facilities operate in Ghana, and list who manages them.",
+      "source": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/03/uk-climate-finance-facility-mobilises-nearly-n27-billion-for-solar-projects-across-13-states-in-nigeria/"
     }
-   ]
-  },
-  {
-   "id": "science",
-   "title": "Science and health",
-   "icon": "🔬",
-   "items": [
-    {
-     "title": "WHO chief returns to Congo to push for an Ebola truce",
-     "summary": "Dr Tedros began his third visit to DR Congo since the Bundibugyo Ebola outbreak was declared in May. As of 14 December there were 13,346 confirmed cases and 6,678 deaths across eight provinces; WHO counts 138 attacks on health care and wants truces of at least six months so responders can work.",
-     "source": "WHO / AP",
-     "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
-     "date": "2026-12-17",
-     "videoQuery": "WHO Tedros Congo Ebola truce December 2026"
-    },
-    {
-     "title": "First new US land mammal in about 88 years: a tiny shrew",
-     "summary": "University of Colorado Boulder scientists described the Miipʉvʉchi shrew, found in the San Juan Mountains of Colorado and weighing just 1–3 grams. Only nine specimens are known; researchers say its small range makes it vulnerable to wildfire and warming.",
-     "source": "Axios / CU Boulder",
-     "url": "https://www.axios.com/local/boulder/2026/12/15/new-shrew-species-colorado-mammal-discovery",
-     "date": "2026-12-15",
-     "videoQuery": "new shrew species Colorado discovered"
-    }
-   ]
-  }
- ],
- "good": [
-  {
-   "title": "Accra gets a 'Water ATM' to cut plastic sachets",
-   "summary": "Ghana's environment ministry and Plastic Punch launched the Nsuo Pa Water ATM at Kwame Nkrumah Memorial Park, a card-based refill station for chilled or room-temperature water. Ghana makes about 1.1 million tonnes of plastic waste a year and recycles under 10%.",
-   "source": "GBC Ghana",
-   "url": "https://www.gbcghanaonline.com/general/plastic-pollution/2026/",
-   "date": "2026-12-16",
-   "videoQuery": "Nsuo Pa Water ATM Accra Plastic Punch"
-  },
-  {
-   "title": "Bhutan certified malaria-free",
-   "summary": "The WHO certified Bhutan free of malaria after cases fell from about 40,000 in 1994 to its last local case in 2021. It is the 48th country certified.",
-   "source": "News On AIR",
-   "url": "https://newsonair.gov.in/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-commitment/",
-   "date": "2026-12-16",
-   "videoQuery": "Bhutan malaria free WHO"
-  },
-  {
-   "title": "Brazil closes a gap in a giant jaguar corridor",
-   "summary": "A new jaguar refuge in the Pantanal links two parks, completing a protected corridor of about 3.5 million hectares with Bolivia, larger than Belgium, backed by $15 million in donor funding.",
-   "source": "Reuters via Devdiscourse",
-   "url": "https://www.devdiscourse.com/article/international/4019430-new-giant-reserve-unveiled-to-protect-jaguar-habitat-in-brazil",
-   "date": "2026-12-10",
-   "videoQuery": "Brazil Pantanal jaguar refuge corridor"
-  },
-  {
-   "title": "Old UK coal plants now host big batteries",
-   "summary": "Ember research found that a third of the grid connections from Britain's retired coal power stations now serve grid-scale battery storage.",
-   "source": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Clean-cooking credits get a stronger stamp of trust",
-   "summary": "The CCP approval of Gold Standard's cookstove and biogas methods gives African clean-cooking projects a clearer route to buyers who want high-integrity credits.",
-   "source": "Carbon Herald",
-   "url": "https://carbonherald.com/icvcm-clears-five-gold-standard-methodologies-for-core-carbon-principles-label/",
-   "date": "2026-12-16",
-   "why": "Directly relevant to Carbon Clarity's credit plans."
-  }
- ],
- "watch": [
-  "Whether Nigeria finds the cause of its latest grid collapse, and talk of sabotage",
-  "First CCP-labelled credits issued under the new Gold Standard cookstove versions",
-  "A possible Trump–Kim meeting in 2027 after the Lee summit",
-  "Ghana's cedi and fuel prices into the new year",
-  "Calls for truces to let Ebola responders work in eastern Congo"
- ],
- "quiz": [
-  {
-   "q": "Which body approved five Gold Standard methodologies for the Core Carbon Principles label this week?",
-   "options": [
-    "UNFCCC",
-    "ICVCM",
-    "Verra",
-    "World Bank"
-   ],
-   "a": "ICVCM",
-   "why": "The Integrity Council for the Voluntary Carbon Market (ICVCM) runs the CCP label."
-  },
-  {
-   "q": "What was Ghana's inflation rate for November 2026?",
-   "options": [
-    "3.2%",
-    "5.4%",
-    "8.0%",
-    "11.6%"
-   ],
-   "a": "5.4%",
-   "why": "GSS data put November inflation at 5.4%, down from 5.5% in October."
-  },
-  {
-   "q": "Which country did the WHO just certify as malaria-free?",
-   "options": [
-    "Ghana",
-    "Nepal",
-    "Bhutan",
-    "Sri Lanka"
-   ],
-   "a": "Bhutan",
-   "why": "Bhutan was certified after cases fell from about 40,000 in 1994 to none locally since 2021."
-  }
- ],
- "future": [
-  {
-   "title": "Clean cooking financed by carbon credits",
-   "why": "New government policies across Africa have helped secure about $900 million in new clean-cooking finance, with carbon credits as the main engine. The catch: it only lasts if buyers trust the credits.",
-   "fit": "This is Carbon Clarity's core. The winners will be projects with measured, audit-ready data.",
-   "step": "This month: map which Gold Standard metered-method requirements your pilot data already meets.",
-   "source": "AP via Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/09/carbon-credit-financing-emerges-as-africas-biggest-bet-for-expanding-clean-cooking/"
-  },
-  {
-   "title": "Digital MRV and high-integrity credit data",
-   "why": "Credit buyers increasingly pay only for credits they can verify. Sensor-based monitoring and clean data trails are becoming the difference between credits that sell and credits that don't.",
-   "fit": "Your Data Vault idea could become a service for other cookstove and agriculture projects in Ghana.",
-   "step": "Write a one-page description of the Data Vault as a service: who pays, what it proves.",
-   "source": "AP via Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/09/carbon-credit-financing-emerges-as-africas-biggest-bet-for-expanding-clean-cooking/"
-  },
-  {
-   "title": "Clean heat for small industries",
-   "why": "RMI lists clean industrial heat among Africa's six emerging climate-tech opportunities. Fish smoking is exactly this: small-scale process heat.",
-   "fit": "Improved ovens for fish processors are a clean-heat business with income for women, not just a stove programme.",
-   "step": "Estimate the market: how many processors in Greater Accra and coastal Ghana, and how much wood they burn.",
-   "source": "RMI",
-   "url": "https://rmi.org/resources/emergent-climate-tech-africa/"
-  },
-  {
-   "title": "Carbon removal from biomass: biochar",
-   "why": "RMI also highlights carbon dioxide removal that uses Africa's biomass and soils, a market where removal credits sell for far more than avoidance credits.",
-   "fit": "Waste biomass from smoking (husks, offcuts) could be turned into biochar: a second revenue stream.",
-   "step": "Read one biochar removal methodology and list what you'd need to measure.",
-   "source": "RMI",
-   "url": "https://rmi.org/resources/emergent-climate-tech-africa/"
-  },
-  {
-   "title": "Article 6 advisory for Ghanaian projects",
-   "why": "Ghana is among the first countries trading credits between governments under Article 6. The African Group of Negotiators, chaired by Ghana's Antwi-Boasiako Amoah, says Africa's carbon markets could earn up to $6 billion a year by 2030, and is urging countries not to sell their credits cheaply. Developers need people who understand authorisation, corresponding adjustments and pricing.",
-   "fit": "Your Ghana carbon market research makes you one of those people: it can become consulting work or a job.",
-   "step": "Turn your Step 3 agreement table into a two-page brief you can share on LinkedIn.",
-   "source": "MyJoyOnline",
-   "url": "https://www.myjoyonline.com/africa-demands-sovereign-control-and-fair-value-in-global-carbon-markets-ahead-of-cop32/"
-  },
-  {
-   "title": "Solar for productive use in Africa",
-   "why": "Ember and the African Tech Futures Lab estimate Africa will install a record 17 GW of solar in 2026, up 45% on last year, with 36 countries setting records. Most of the growth is rooftop and small distributed systems that official statistics miss, and Zambia's installs more than doubled.",
-   "fit": "Solar-powered fish drying, cold storage or sensor power for processors could sit alongside Carbon Clarity ovens.",
-   "step": "Price a small solar cold-storage or dryer unit for one James Town processing group.",
-   "source": "Ember",
-   "url": "https://ember-energy.org/latest-insights/the-take-off-in-african-solar-that-official-statistics-cant-yet-see/"
-  },
-  {
-   "title": "Benefit-sharing services for jurisdictional carbon credits",
-   "why": "Ghana's first ART TREES credits (6.5 million tonnes, about $68m) come with a promise that communities, farmers and traditional authorities share the proceeds. Tracking who gets paid is becoming its own job.",
-   "fit": "Your data and community skills could support transparent payment tracking for forest and cookstove programmes.",
-   "step": "Read how Ghana's REDD+ benefit-sharing plan works and note what data it needs.",
-   "source": "Graphic Online",
-   "url": "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-to-receive-68m-for-forest-carbon-credits-initial-43m-revenue-expected-in-jan.html"
-  },
-  {
-   "title": "Local-currency blended finance for distributed solar",
-   "why": "A UK-backed facility in Nigeria has unlocked nearly N27 billion in long-term naira loans for 10 solar developers since 2022, matching every naira with domestic money. Two projects already report over 3,000 jobs against about 740 projected.",
-   "fit": "Ghanaian lenders face the same currency risk. A similar cedi structure could fund ovens, solar dryers or cold rooms for processors.",
-   "step": "Look up whether InfraCredit-style guarantee or blending facilities operate in Ghana, and list who manages them.",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/03/uk-climate-finance-facility-mobilises-nearly-n27-billion-for-solar-projects-across-13-states-in-nigeria/"
-  }
- ],
- "futureUpdated": "2026-12-12"
+  ],
+  "futureUpdated": "2026-12-12"
 }
