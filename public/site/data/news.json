@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20",
-  "headline": "US Congress overrides Trump's veto on the Epstein records bill, the Philippine Senate removes Vice President Sara Duterte, Germany backs 13 industrial climate projects with nearly €5bn, and a truck crash on the Asitey mountain road kills 20 in Ghana.",
+  "updated": "2026-12-21",
+  "headline": "The UN heads for its first caretaker chief in decades, Peru delivers the Americas' first Article 6 credits to Switzerland, Ghana starts a live 5G test, and WHO's chief pleads for a truce to fight Ebola in Congo.",
   "sections": [
     {
       "id": "world",
@@ -8,20 +8,21 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Congress overrides Trump's veto of a second Epstein records bill",
-          "summary": "The House (415-5) and Senate (98-1) voted to override the president's veto, so the law now lets survivors, state attorneys general and lawmakers sue the Justice Department over unpublished Epstein records. Trump called the bill unconstitutional and said all permissible files were already out; Attorney General Todd Blanche said parts of it will be challenged in court, while sponsors from both parties backed the override.",
-          "source": "NPR via KPBS",
-          "url": "https://www.kpbs.org/news/politics/2026/12/17/congress-overwhelmingly-overrides-trump-veto-and-passes-second-epstein-bill-into-law",
-          "date": "2026-12-17",
-          "videoQuery": "Congress overrides Trump veto Epstein bill"
+          "title": "UN Security Council fails to choose Guterres's successor and turns to a caretaker",
+          "summary": "After 11 rounds of voting since July, Council members could not agree on a new secretary-general, so they plan to install a senior UN official as caretaker when António Guterres leaves on 31 December. Diplomats say the likely pick is Catherine Pollard of Guyana, for about two months; the Council meets again today.",
+          "source": "AP via La Nación; Reuters via The Star",
+          "url": "https://www.lanacion.com.ar/usa/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader-nid18122026/",
+          "date": "2026-12-18",
+          "why": "A weaker UN leadership period could slow climate diplomacy ahead of COP32.",
+          "videoQuery": "UN Security Council caretaker secretary-general Pollard"
         },
         {
-          "title": "Philippine Senate removes Vice President Sara Duterte",
-          "summary": "Sitting as an impeachment court, 15 senators voted to convict Duterte of amassing about 817 million pesos ($12.7m) in unexplained wealth, removing her from office and barring her from public office for life; four voted to acquit. Duterte denies wrongdoing and her lawyers called the case built on assumptions, while President Marcos said democracy was working and he will name a replacement.",
-          "source": "AP via PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
-          "date": "2026-12-17",
-          "videoQuery": "Sara Duterte removed from office Senate verdict"
+          "title": "Kerch Bridge to Crimea hit again; traffic halted",
+          "summary": "Russian officials said the bridge linking Russia to occupied Crimea was attacked and traffic stopped, and Russia's defence ministry reported intercepting 341 Ukrainian drones overnight. Kyiv did not claim the strike; three 48-hour holiday ceasefires are planned between 24 December and 8 January.",
+          "source": "Al Jazeera (with AFP and Reuters)",
+          "url": "https://aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea",
+          "date": "2026-12-18",
+          "videoQuery": "Crimean bridge attack traffic halted December 2026"
         }
       ]
     },
@@ -31,30 +32,29 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "Germany awards up to €4.92bn in carbon contracts to 13 industrial projects",
-          "summary": "In its second round of 'carbon contracts for difference', Germany will pay 13 energy-intensive projects up to €4.92bn over 15 years to cover the extra cost of cutting emissions. Chemicals had the most winners and electrification was the main method, with two projects planning carbon capture and storage.",
-          "source": "Clean Energy Wire",
-          "url": "https://www.cleanenergywire.org/news/germany-fund-13-industry-decarbonisation-projects-eur492-bln",
-          "date": "2026-12-14",
-          "why": "It shows how governments pay for tonnes avoided through long contracts, a model close to results-based carbon finance for clean cooking.",
-          "videoQuery": "Germany carbon contracts for difference industry"
-        },
-        {
-          "title": "Holcim wins up to €1.98bn for carbon capture at a German cement plant",
-          "summary": "Holcim's Lägerdorf cement works will receive up to €1.978bn under a contract running from 2033 to 2047 to capture up to 1.2 million tonnes of CO2 a year. Cement projects took more than half of Germany's latest funding round.",
-          "source": "CemNet",
-          "url": "https://www.cemnet.com/News/story/182631/holcim-secures-up-to-eur1-98bn-for-l-gerdorf-carbon-capture.html",
+          "title": "Peru sends the Americas' first Article 6 credits to Switzerland, from cookstoves",
+          "summary": "Peru transferred 64,538 credits (ITMOs) from its Tuki Wasi clean-cookstove programme into Switzerland's registry, the first Article 6.2 transfer by any country in the Americas. Switzerland now holds 208,203 delivered units, and under a fifth of them come from rural cookstoves in Ghana.",
+          "source": "Carbon Pulse; Quantum Commodity Intelligence",
+          "url": "https://carbon-pulse.com/582380/",
           "date": "2026-12-16",
-          "videoQuery": "Holcim Lagerdorf carbon capture cement"
+          "why": "Cookstove ITMOs from Ghana are already being delivered to Switzerland: proof the model Carbon Clarity is building on works.",
+          "videoQuery": "Article 6 ITMO transfer Switzerland cookstoves"
         },
         {
-          "title": "Bangladesh approves a framework to trade carbon credits under Article 6",
-          "summary": "Bangladesh's cabinet approved a carbon market framework that sets up a national authority board, a technical committee and a secretariat, with rules against double counting and for measuring and verifying reductions. It lets the country take part in international trading under Article 6 of the Paris Agreement.",
-          "source": "UNB",
-          "url": "https://unb.com.bd/category/Bangladesh/cabinet-clears-carbon-market-framework-for-bangladeshs-global-participation/202255",
-          "date": "2026-12-07",
-          "why": "A useful comparison for Ghana's own Article 6 framework, which pioneered many of these structures.",
-          "videoQuery": "Bangladesh carbon market framework Article 6"
+          "title": "Peru and South Korea finish the rules for their Article 6 partnership",
+          "summary": "The two countries concluded the rules that make their bilateral carbon-credit agreement operational, opening the way for future ITMO trades between them.",
+          "source": "Quantum Commodity Intelligence",
+          "url": "https://www.qcintel.com/carbon/article/peru-south-korea-conclude-article-6-bilateral-partnership-rules-79894.html",
+          "date": "2026-12-18",
+          "why": "South Korea is another big Article 6 buyer; Ghana's existing deals with Switzerland and Singapore could be joined by Asian buyers."
+        },
+        {
+          "title": "EU gives international flights another year off its carbon market",
+          "summary": "The EU extended its 'stop-the-clock' exemption by one year, so longer international flights still do not have to surrender EU carbon allowances.",
+          "source": "Quantum Commodity Intelligence; Carbon Pulse",
+          "url": "https://www.qcintel.com/carbon/article/eu-extends-stop-the-clock-eua-exemption-for-international-flights-79923.html",
+          "date": "2026-12-19",
+          "videoQuery": "EU ETS aviation stop the clock"
         }
       ]
     },
@@ -64,29 +64,36 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Truck crash on the Asitey mountain road kills 20 livestock traders",
-          "summary": "A truck carrying about 36 people and cattle from Ashaiman plunged into a ditch on the Asitey section of Lower Manya Krobo in the Eastern Region on Wednesday night, killing 20 and injuring 13. A fire service official said the driver had told passengers the brakes were faulty before the trip.",
-          "source": "Graphic Online",
-          "url": "https://www.graphic.com.gh/news/general-news/20-people-confirmed-dead-in-asitey-road-crash-3-injured.html",
+          "title": "Ghana begins a one-month live 5G test on all networks",
+          "summary": "Communications Minister Sam George told the National Communications Authority to run a live 5G test across all mobile networks before the full rollout next year, and asked users to report their experience. He told Parliament the revised 5G policy has raised $240 million from spectrum sales.",
+          "source": "Graphic Online; MyJoyOnline",
+          "url": "https://www.graphic.com.gh/news/general-news/ghanas-5g-rollout-begins-minister-directs-nca-to-start-live-test-ahead-of-full-launch.html",
+          "date": "2026-12-19",
+          "why": "Faster mobile data makes real-time sensor uploads from the ovens cheaper and more reliable.",
+          "videoQuery": "Ghana 5G live test NCA Sam George"
+        },
+        {
+          "title": "Ghana's producer inflation eases to 4.9%",
+          "summary": "The Ghana Statistical Service said factory-gate prices rose 4.9% in the year to November, down from 5.2% in October, though industrial prices are still rising faster than average.",
+          "source": "B&FT; Ghanaian Times",
+          "url": "https://thebftonline.com/article/producer-inflation-eases-to-4-9-as-industrial-prices-remain-sticky",
           "date": "2026-12-17",
-          "videoQuery": "Asitey crash Eastern Region Ghana"
+          "why": "Steadier input prices help when quoting oven and sensor costs to processors and buyers."
         },
         {
-          "title": "African countries may pay for Dangote fuel in local currencies",
-          "summary": "An Afreximbank-led facility, backed by its $10bn Gulf Crisis Response Programme, will let participating countries pay for the first year of fuel supplies in their own currencies, with Dangote Refinery supplying the first volumes. The bank says this could cut their immediate foreign-exchange needs for fuel imports by up to 75%.",
-          "source": "Nairametrics",
-          "url": "https://nairametrics.com/2026/12/16/dangote-refinery-to-supply-fuel-under-afreximbanks-10-billion-african-financing-deal/",
-          "date": "2026-12-16",
-          "why": "Less pressure on dollars for fuel could help steady the cedi and fuel and LPG prices.",
-          "videoQuery": "Afreximbank Dangote fuel local currency"
-        },
-        {
-          "title": "Five die in Kenya after eating meat from a suspected anthrax-infected hippo",
-          "summary": "At least five people, including a 12-year-old girl, died in Kilifi County after villagers ate meat from a dead hippo, and more than 20 were hospitalised. Officials traced more than 1,000 exposed people; lab confirmation of anthrax in humans was still pending.",
+          "title": "IMF releases about $755 million for DR Congo as Ebola spreads",
+          "summary": "After reviewing two lending programmes, the IMF unlocked roughly $755 million, including extra funds for the Ebola response. It also urged the government to control spending and raise more domestic revenue.",
           "source": "Africanews",
-          "url": "https://africanews.com/2026/12/17/five-people-die-after-eating-anthrax-infected-hippo-meat-in-kenya",
-          "date": "2026-12-17",
-          "videoQuery": "Kilifi anthrax hippo meat Kenya"
+          "url": "https://www.africanews.com/2026/12/19/imf-unlocks-755-million-dollars-for-dr-congo-amid-ebola-outbreak/",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Drone strike on a Darfur displacement camp kills 13, rights group says",
+          "summary": "Sudanese group Emergency Lawyers said a drone hit a football pitch in a camp in Nyala, killing 13 civilians including four children, and blamed the army, which has not commented. Separately, reinforcements reached Gedaref after a reported RSF drone attack on the city.",
+          "source": "Al Jazeera; Africanews (AFP)",
+          "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says",
+          "date": "2026-12-20",
+          "videoQuery": "Sudan Nyala drone attack displacement camp"
         }
       ]
     },
@@ -96,20 +103,21 @@
       "icon": "📈",
       "items": [
         {
-          "title": "EU fines TikTok a record €1.91bn over addictive design",
-          "summary": "The European Commission said TikTok broke the Digital Services Act by not properly assessing or reducing risks from features like infinite scroll and autoplay, and ordered changes such as screen-time breaks. TikTok said it strongly disagrees and will appeal.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
-          "date": "2026-12-17",
-          "why": "Platform rules are tightening, so marketing for Yamale should not rely on one app's reach.",
-          "videoQuery": "EU fines TikTok addictive design"
+          "title": "Anthropic joins the Nasdaq-100 today",
+          "summary": "The AI company, which listed only weeks ago, enters the tech-heavy index before Monday's open alongside General Motors and Hilton, while CoreWeave, DexCom and others leave. Index funds that track the Nasdaq-100 usually have to buy new members' shares.",
+          "source": "Business Today (Malaysia); CoinCentral",
+          "url": "https://www.businesstoday.com.my/2026/12/12/anthropic-to-join-tech-heavyweights-nasdaq-100-index-on-dec-21/",
+          "date": "2026-12-21",
+          "videoQuery": "Anthropic Nasdaq 100 inclusion"
         },
         {
-          "title": "Pesa gets Bank of Ghana approval to handle remittances",
-          "summary": "Money-transfer platform Pesa says the Bank of Ghana has registered it as an international money transfer operator under rules introduced in December 2025. It lets Ghanaians abroad send money that is paid out in cedis.",
-          "source": "Ghanaian Times",
-          "url": "https://ghanaiantimes.com.gh/pesa-secures-bank-of-ghanas-approval-as-an-international-money-transfer-operator/",
-          "date": "2026-12-18"
+          "title": "Wall Street waits on inflation data in a short Christmas week",
+          "summary": "The S&P 500 is about 8% below its October record and heading for a fourth monthly fall in a row. Investors are watching Wednesday's PCE inflation figure after the Fed raised rates by a quarter point in December.",
+          "source": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40454550",
+          "date": "2026-12-20",
+          "why": "Higher US rates tend to make dollar finance dearer for African projects.",
+          "videoQuery": "Wall Street week ahead PCE inflation Santa rally"
         }
       ]
     },
@@ -119,96 +127,103 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "OpenAI Foundation commits $200m to fight TB and newborn deaths",
-          "summary": "The grants include $77.2m to the University of Cape Town for TB vaccines, some designed with AI, and $37.4m to Northwestern University for an AI early-warning system for at-risk newborns. Another $18.6m goes to Simprints to build a child growth dataset in countries including Ghana.",
-          "source": "Reuters via The Star",
-          "url": "https://www.thestar.com.my/news/world/2026/12/16/openai-foundation-commits-200-million-in-grants-to-fight-tb-newborn-deaths",
-          "date": "2026-12-16",
-          "why": "Funders are paying for digital data and AI in African health, a sign of demand for the same skills in digital MRV.",
-          "videoQuery": "OpenAI Foundation TB newborn grants"
+          "title": "WHO chief visits Congo to push for a truce in the Ebola zone",
+          "summary": "Tedros Adhanom Ghebreyesus is on his third trip to Congo since the outbreak began in May; more than 13,000 people have been infected and about half have died. There is no approved vaccine or treatment for this Bundibugyo strain, and attacks on clinics, including arson at an MSF centre in Beni, are hampering the response.",
+          "source": "AP via La Nación; Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola",
+          "date": "2026-12-18",
+          "videoQuery": "WHO Tedros Congo Ebola ceasefire December 2026"
         },
         {
-          "title": "Better water and sanitation saved 3.8 million lives since 2000, WHO says",
-          "summary": "A new WHO report finds improved water, sanitation and hygiene have prevented about 3.8 million deaths worldwide since 2000, including 2.5 million in India. It warns that progress has slowed since 2015.",
-          "source": "Down To Earth",
-          "url": "https://www.downtoearth.org.in/health/india-has-saved-25-million-lives-through-better-sanitation-but-remains-the-country-with-the-most-wash-related-deaths-who-report",
-          "date": "2026-12-09",
-          "videoQuery": "WHO water sanitation lives saved report"
+          "title": "AI screens speech for early signs of Alzheimer's in under a minute",
+          "summary": "Penn State researchers built a tool that analyses transcripts of a person's speech for subtle signs of cognitive decline, replacing paper tests that take 10–15 minutes of staff time. They are now testing it in care homes and other settings.",
+          "source": "ScienceDaily (Penn State)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "A 'speech clock' estimates how fast your body is ageing",
+          "summary": "Using recordings from 2,928 people in five Latin American countries, scientists trained a model to guess age from the voice. When it guessed older than a person's real age, that gap matched older-looking brain scans and DNA markers; it is not yet a diagnostic tool.",
+          "source": "ScienceDaily (Trinity College Dublin; Science Advances)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+          "date": "2026-12-18"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Ghana's international tourist arrivals up 19%",
-      "summary": "The Ghana Tourism Authority reported 1,117,120 international arrivals from January to September 2026, up from 938,521 a year earlier. The tourism minister said a planned $1bn investment in tourism and the creative arts must create jobs in all 16 regions.",
-      "source": "The Herald Ghana",
-      "url": "https://theheraldghana.com/us1bn-tourism-investment-must-deliver-jobs-not-just-attract-visitors-tourism-minister/",
-      "date": "2026-12-19"
+      "title": "$400 million to bring solar mini-grid power to 7.5 million Nigerians",
+      "summary": "The African Development Bank approved a loan for the first phase of its Desert to Power programme in Nigeria, aiming at more than 1.5 million homes and 250,000 small businesses and an estimated 350,000 jobs.",
+      "source": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/17/afdb-approves-400-million-loan-for-nigerias-solar-mini-grid-expansion/",
+      "date": "2026-12-17",
+      "why": "Shows the scale of money flowing into productive-use energy in West Africa."
     },
     {
-      "title": "Kigali opens a restored wetland park to the public",
-      "summary": "Rwanda restored 491 hectares across five urban wetlands under the $61m Kigali Eco-Park project, cutting flood risk for about 220,500 people and creating more than 12,000 green jobs. The 162-hectare Gikondo wetland opened free to the public on 17 December.",
-      "source": "OkayAfrica",
-      "url": "https://www.okayafrica.com/today-in-africa-december-17-2026-africa-shines-at-2026-world-travel-awards/1443103",
+      "title": "Burundi starts a $1.4 billion grid build to connect 1.2 million homes and businesses",
+      "summary": "Weza Power began construction under a 25-year concession covering about half the country, where only 8% of people had grid power at the end of 2025. First customers are expected early in 2027.",
+      "source": "fundsforNGOs News (citing Ecofin)",
+      "url": "https://news.fundsforngos.org/2026/12/17/burundi-14-billion-grid-project-weza-power-connect-12-million-homes-businesses/",
       "date": "2026-12-17"
     },
     {
-      "title": "African-led team gets $77m to move TB vaccines into human trials",
-      "summary": "A consortium co-led by the University of Cape Town and the Africa Health Research Institute will test three new TB vaccine candidates, including a South African mRNA vaccine, in a programme starting in January 2027.",
-      "source": "Reuters via The Star",
-      "url": "https://www.thestar.com.my/news/world/2026/12/16/openai-foundation-commits-200-million-in-grants-to-fight-tb-newborn-deaths",
-      "date": "2026-12-16"
+      "title": "Somalia launches its first national clean-cooking strategy",
+      "summary": "With UNDP support, the government set out a plan to move households off charcoal and firewood, which nearly 90% of Somali families still cook with.",
+      "source": "Shabelle Media via AllAfrica",
+      "url": "https://allafrica.com/stories/202612140298.html",
+      "date": "2026-12-14",
+      "why": "Another African government making clean cooking official policy, which helps carbon-credit projects get authorised."
     },
     {
-      "title": "Largest prisoner swap of the Ukraine war brings 2,000 people home",
-      "summary": "Russia and Ukraine exchanged 500 and then 502 prisoners each over two days in Belarus, with US and UAE mediation. Moscow also announced short holiday pauses in fighting.",
-      "source": "AP via Anchorage Daily News",
-      "url": "https://www.adn.com/nation-world/2026/12/16/russia-ukraine-conduct-their-biggest-prisoner-swap-as-us-envoys-watch/",
-      "date": "2026-12-16",
-      "videoQuery": "Russia Ukraine largest prisoner swap"
+      "title": "Brazil closes the last gap in a giant jaguar corridor",
+      "summary": "A new 45,000-hectare Jaguar Wildlife Refuge in the northern Pantanal links two parks and completes a Brazil–Bolivia corridor that is home to about 1,000 jaguars on the Brazilian side.",
+      "source": "Discover Wildlife; Reuters",
+      "url": "https://www.discoverwildlife.com/mammals/jaguar-wildlife-refuge-brazil-pantanal",
+      "date": "2026-12-18",
+      "videoQuery": "Brazil jaguar wildlife refuge Pantanal corridor"
     }
   ],
   "watch": [
-    "Carbon contracts for difference: governments paying per tonne avoided to make clean industry bankable",
-    "More countries (Bangladesh, Ghana and others) building Article 6 rulebooks to sell credits abroad",
-    "African trade finance in local currencies to ease dollar shortages",
-    "Regulators cracking down on addictive app design, starting in the EU",
-    "AI and digital data moving into African health and climate funding"
+    "Article 6 credits actually changing hands: Peru, Ghana and Thailand projects now delivering to Switzerland",
+    "A UN run by a caretaker in early 2027 while the big powers deadlock",
+    "Ebola in conflict zones, and whether a truce lets health workers in",
+    "Big grid and mini-grid deals in Africa built on concessions and development-bank loans",
+    "5G arriving in Ghana and what it enables for sensors and mobile money"
   ],
   "quiz": [
     {
-      "q": "How much did the EU fine TikTok for addictive design?",
+      "q": "How many Article 6 credits (ITMOs) did Peru transfer to Switzerland from its cookstove programme?",
       "options": [
-        "€190 million",
-        "€1.91 billion",
-        "€5 billion",
-        "€19 billion"
+        "6,450",
+        "64,538",
+        "208,203",
+        "726,000"
       ],
-      "a": "€1.91 billion",
-      "why": "The European Commission set a record Digital Services Act fine of €1.91bn."
+      "a": "64,538",
+      "why": "Peru moved 64,538 ITMOs from Tuki Wasi; 208,203 is Switzerland's total from all deliveries."
     },
     {
-      "q": "Up to how much will Germany pay 13 industrial projects in its second carbon-contracts round?",
+      "q": "Who is the likely caretaker to lead the UN after António Guterres leaves on 31 December?",
       "options": [
-        "€492 million",
-        "€1.98 billion",
-        "€4.92 billion",
-        "€10 billion"
+        "Rebeca Grynspan",
+        "Catherine Pollard",
+        "Lana Nusseibeh",
+        "Eloy Alfaro de Alba"
       ],
-      "a": "€4.92 billion",
-      "why": "Up to €4.92bn over 15 years, with Holcim's Lägerdorf plant getting up to €1.98bn."
+      "a": "Catherine Pollard",
+      "why": "Diplomats named Pollard, a senior UN official from Guyana, for about two months."
     },
     {
-      "q": "By how much could the Afreximbank-Dangote facility cut countries' immediate foreign-exchange needs for fuel?",
+      "q": "What was Ghana's producer price inflation in November 2026?",
       "options": [
-        "Up to 25%",
-        "Up to 50%",
-        "Up to 75%",
-        "Up to 100%"
+        "1.3%",
+        "4.9%",
+        "5.2%",
+        "5.4%"
       ],
-      "a": "Up to 75%",
-      "why": "First-year fuel can be paid for in local currencies, cutting FX needs by up to 75%."
+      "a": "4.9%",
+      "why": "It eased to 4.9% from 5.2% in October, per the Ghana Statistical Service."
     }
   ],
   "future": [
@@ -269,13 +284,13 @@
       "url": "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-to-receive-68m-for-forest-carbon-credits-initial-43m-revenue-expected-in-jan.html"
     },
     {
-      "title": "Local-currency blended finance for distributed solar",
-      "why": "A UK-backed facility in Nigeria has unlocked nearly N27 billion in long-term naira loans for 10 solar developers since 2022, matching every naira with domestic money. Two projects already report over 3,000 jobs against about 740 projected.",
-      "fit": "Ghanaian lenders face the same currency risk. A similar cedi structure could fund ovens, solar dryers or cold rooms for processors.",
-      "step": "Look up whether InfraCredit-style guarantee or blending facilities operate in Ghana, and list who manages them.",
+      "title": "Solar mini-grids financed by development banks",
+      "why": "The African Development Bank approved a $400 million loan for the first phase of Desert to Power in Nigeria, aiming to power about 1.5 million households and 250,000 small businesses and to draw in roughly $450 million more in private and local-currency capital.",
+      "fit": "Fish processors are small businesses that need reliable power for cold storage and drying. Mini-grid programmes like this one could reach Ghana's coastal processing hubs too.",
+      "step": "Check whether AfDB or World Bank Mission 300 funds are open to productive-use projects in Ghana, and note the application route.",
       "source": "Nairametrics",
-      "url": "https://nairametrics.com/2026/12/03/uk-climate-finance-facility-mobilises-nearly-n27-billion-for-solar-projects-across-13-states-in-nigeria/"
+      "url": "https://nairametrics.com/2026/12/17/afdb-approves-400-million-loan-for-nigerias-solar-mini-grid-expansion/"
     }
   ],
-  "futureUpdated": "2026-12-12"
+  "futureUpdated": "2026-12-21"
 }
