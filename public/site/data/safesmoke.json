@@ -1,25 +1,47 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "suggestion": {
-    "date": "2026-12-20",
-    "part": "Carbon method",
-    "title": "Replace the AMS-II.G citation with a 'Which method fits a fish smoker?' table, and name VM0050 v2 as the target",
-    "why": "The ICVCM rejected AMS-II.G for the CCP label in March 2025, so citing it signals an out-of-date carbon plan to judges and buyers. The newer methods do not all fit a commercial fish smoker: the Article 6.4 body's AMM-005 is written for household cooking and it asked for more work before AMM-004 covers institutional users, while Verra's VM0050 v2 draft explicitly covers SMEs including micro enterprises, and Gold Standard's revised RECH and SMEC apply to 2026 vintages. Showing which method actually covers a woman smoking 55 kg batches for sale is a credibility gain few competing entries will have.",
-    "action": "In the carbon section, delete 'AMS-II.G' as the basis and insert a 4-row table with columns Method | Covers micro-enterprise fish smoking? | Monitoring it demands | Status (Dec 2026): Verra VM0050 v2 (draft covers SMEs incl. micro enterprises; stove use monitors, 90/10 baseline; under review); A6.4-AMM-004/005 (household focus, institutional extension pending; reversal-risk deduction); Gold Standard RECH v5 / SMEC v4 (2026 vintages; D-SMART optional); AMS-II.G (rejected for CCP, March 2025, do not use). Add one line below: 'Target: VM0050 v2 once final; fallback: Gold Standard SMEC; Article 6 route only via Ghana CMO authorisation. The pilot's kg wood per kg fish baseline and sensor logs are designed to meet VM0050 v2's monitoring rules.' Cite the Verra consultation page and the Fastmarkets A6.4 report.",
-    "source": "Verra VM0050 v2 consultation (July 2026); Fastmarkets on A6.4 SB023 (Oct 2026); Gold Standard methods update (May 2026)",
-    "url": "https://verra.org/consultation-major-revision-to-cookstoves-methodology-vm0050/"
+    "date": "2026-12-21",
+    "part": "Displacement",
+    "title": "Add an 'If the sea moves her' clause: her kiln, wallet and seat move with her, and the community fund splits host/newcomer by headcount",
+    "why": "A University of Freiburg study finds Keta's sea wall reduced local flooding but pushed erosion further east, displacing Volta Delta families, and relocation so far has had limited impact; the April 2026 Fuveme surge displaced hundreds more. A Vodza fishmonger already goes two months or more without trading as catches collapse, so women will move between landing sites. The challenge asks specifically for displaced and host communities, and a written portability rule turns 'activity rights, not land rights' from a slogan into something judges can check.",
+    "action": "Add a half-page box to the Inclusion/Benefit-sharing section titled 'If the sea moves her'. Write four rules: (1) her registration, carbon wallet and passbook are tied to her phone number and ID, not to a landing site, and batches logged at any registered site count toward her 60%; (2) the kiln on wheels stays assigned to her when she relocates; (3) the 10% community fund at each site is split each quarter between host and newcomer smokers in proportion to the registered women in each group that quarter; (4) at least one committee seat is reserved for a newcomer (renter, commission smoker or erosion-displaced). Add a 3-line worked example (a Fuveme smoker moves to Keta in week 9) and cite the Freiburg study and the Fuveme surge report.",
+    "source": "Ghanaian Times via AllAfrica, Freiburg Volta Delta study (Sep 2025); Ghanaian Times, Keta fisheries (May 2026)",
+    "url": "https://allafrica.com/stories/202509040525.html"
   },
   "evidence": [
     {
-      "id": "unhcr-repfund-ar-2025",
-      "date": "2026-03",
-      "added": "2026-12-20",
+      "id": "ghtimes-keta-fishmonger-2026-05",
+      "date": "2026-05-07",
+      "added": "2026-12-21",
       "part": "Displacement",
-      "title": "UNHCR REP Fund Annual Report 2025: carbon finance for refugee and host households, but no fixed benefit split yet",
-      "summary": "UNHCR's Refugee Environmental Protection Fund, a blended carbon-finance vehicle aiming for USD 30 million, moved in 2025 from design to implementation readiness. Its pilots in Bidibidi and Kyangwali (Uganda) and Kigeme (Rwanda) expect to reach more than 41,000 refugee and host-community households with cleaner cooking (about 12,000 LPG stoves in Rwanda), restore or protect about 35,000 hectares and create over 6,000 green jobs; all are projections, and no credits have been issued. Revenue is meant to fund benefit sharing with refugee and host communities, but the report gives no percentage split and says those arrangements and their governance are still to be set up. It requires grievance mechanisms, inclusive participation of women and youth, and MRV mixing digital monitoring, field checks and remote sensing.",
-      "use": "In the Displacement and Benefit sharing sections, cite it as the flagship UN scheme that still lacks a written refugee/host split, then point to SafeSmoke's fixed 60/15/15/10 rule and host-and-newcomer fund as the concrete answer the challenge asks for.",
-      "source": "UNHCR, Refugee Environmental Protection Fund Annual Report 2025 (March 2026)",
-      "url": "https://www.unhcr.org/sites/default/files/2026-03/UNHCR_REP%20Fund%20Annual%20Report%202025.pdf"
+      "title": "Keta: a fishmonger goes two months or more without trading as catches collapse",
+      "summary": "At Vodza, a 25-year fishmonger reports long gaps with no fish to process and now sells sachet water and sobolo to survive; a 60–80 kg container costs GH¢1,300, where the same money once bought three or four. A local deputy chief fisherman says he caught about 200 kg a decade ago but now struggles to land more than 10 kg, with boats going 18–30 km offshore. The Volta Region has 1,515 canoes (April 2026), and a US$1.3m three-year Fisheries Commission programme aims to operationalise the new fisheries law.",
+      "use": "Use in the pilot design to justify paying per logged batch plus a floor/upfront payment, since batch numbers swing with catches; and in benefit sharing as evidence that income shocks hit host-community women too.",
+      "source": "Ghanaian Times (E. Adjei Frimpong), 7 May 2026",
+      "url": "https://ghanaiantimes.com.gh/climate-change-threatens-fisheries-and-coastal-livelihoods-in-keta/"
+    },
+    {
+      "id": "ghtimes-freiburg-voltadelta-2025-09",
+      "date": "2025-09-03",
+      "added": "2026-12-21",
+      "part": "Displacement",
+      "title": "Freiburg study: Keta's sea wall cut local flooding but pushed erosion east, displacing Volta Delta families",
+      "summary": "A seven-year University of Freiburg study of the Volta Delta (presented in Accra, July 2025) finds only about 8% of the river's original sediment now reaches the coast, with the Akosombo and Kpong dams a major cause. The Keta sea defence reduced flooding locally but worsened erosion further east, displacing families; community relocation and traditional shoreline defences had limited impact, and many residents resist leaving ancestral land. It recommends community-driven, nature-based measures such as mangrove restoration and sediment management.",
+      "use": "Cite in the Displacement section to show erosion keeps moving processors along the Volta coast, so SafeSmoke's activity rights and carbon wallet must follow the woman, not the landing site.",
+      "source": "Ghanaian Times via AllAfrica (R. Appiah-Amponsah), 3 Sep 2025",
+      "url": "https://allafrica.com/stories/202509040525.html"
+    },
+    {
+      "id": "foohum-ahotor-adoption-2024",
+      "date": "2024-10-01",
+      "added": "2026-12-21",
+      "part": "Carbon literacy",
+      "title": "Why fishmongers adopt (or don't) the Ahotor oven: social influence and habit drive uptake",
+      "summary": "Salifu, Aheto and Vondolia (Food and Humanity, 2024) surveyed coastal fishmongers in Ghana using the UTAUT2 adoption model. Social influence, ease of use, support conditions, habit, enjoyment and expected performance all shape uptake of the improved Ahotor oven; strong social norms can even blunt good habits. The authors call for education, technical support and matching the oven's benefits to processors' practical needs.",
+      "use": "Cite under 'Carbon Mothers' peer champions and the drama/picture cards: adoption is social, so certified peers and visible group norms are the evidence-based lever, not information alone.",
+      "source": "Future Earth feature (Jan 2025) on Salifu, Aheto & Vondolia, Food and Humanity 2:100266 (2024), doi:10.1016/j.foohum.2024.100266",
+      "url": "https://futureearth.org/spotlight-on-lmics-smoking-out-innovation-unraveling-barriers-to-sustainable-fish-processing-in-ghana/"
     },
     {
       "id": "au-carbon-training-2026-12",
@@ -31,6 +53,17 @@
       "use": "Under 'one umbrella programme that scales across Africa', state that SafeSmoke's benefit-sharing and inclusion rules are written to match the AU's African Principles for Integrity and Equity, so the model can be replicated under any member state's Article 6 authorisation.",
       "source": "African Union Commission, events page (Dec 2026)",
       "url": "https://au.int/en/newsevents/20261201/africa-regional-training-and-consultation-carbon-markets"
+    },
+    {
+      "id": "unhcr-repfund-ar-2025",
+      "date": "2026-03",
+      "added": "2026-12-20",
+      "part": "Displacement",
+      "title": "UNHCR REP Fund Annual Report 2025: carbon finance for refugee and host households, but no fixed benefit split yet",
+      "summary": "UNHCR's Refugee Environmental Protection Fund, a blended carbon-finance vehicle aiming for USD 30 million, moved in 2025 from design to implementation readiness. Its pilots in Bidibidi and Kyangwali (Uganda) and Kigeme (Rwanda) expect to reach more than 41,000 refugee and host-community households with cleaner cooking (about 12,000 LPG stoves in Rwanda), restore or protect about 35,000 hectares and create over 6,000 green jobs; all are projections, and no credits have been issued. Revenue is meant to fund benefit sharing with refugee and host communities, but the report gives no percentage split and says those arrangements and their governance are still to be set up. It requires grievance mechanisms, inclusive participation of women and youth, and MRV mixing digital monitoring, field checks and remote sensing.",
+      "use": "In the Displacement and Benefit sharing sections, cite it as the flagship UN scheme that still lacks a written refugee/host split, then point to SafeSmoke's fixed 60/15/15/10 rule and host-and-newcomer fund as the concrete answer the challenge asks for.",
+      "source": "UNHCR, Refugee Environmental Protection Fund Annual Report 2025 (March 2026)",
+      "url": "https://www.unhcr.org/sites/default/files/2026-03/UNHCR_REP%20Fund%20Annual%20Report%202025.pdf"
     },
     {
       "id": "bigd-gaspay-ghana-2026-01",
@@ -55,15 +88,15 @@
       "url": "https://newnarratives.org/featured/clean-cookstoves-offer-benefits-but-many-fishmongers-cannot-afford-them/"
     },
     {
-      "id": "unfccc-a64-grievance-guide-2025",
-      "date": "2025",
+      "id": "newtimes-delagua-rwanda-2026-10",
+      "date": "2026-10-15",
       "added": "2026-12-18",
-      "part": "Inclusion",
-      "title": "UN Article 6.4 mechanism: a free grievance route for affected people, at any time in the crediting period",
-      "summary": "The UNFCCC step-by-step guide separates appeals (against Supervisory Body decisions, with a US$30,000 fee that vulnerable groups can ask to waive, filed within 28 days) from grievances. Grievances can be filed by people and organisations in the affected area, at any time during the crediting period, with no fee, using set forms sent to one email address. Each case goes to a panel of three experts drawn from a roster of 30 selected in 2025.",
-      "use": "Under 'independent grievance line', say SafeSmoke's local line is step one and the free Article 6.4 grievance process is the outside route, and print both on the know-your-rights card.",
-      "source": "UNFCCC, 'Appeals and Grievances: A Step-by-Step guide'",
-      "url": "https://unfccc.int/node/655984"
+      "part": "Innovation",
+      "title": "Rwanda: DelAgua's carbon-financed free stoves raised over US$50m, and a satellite study links them to forest gains",
+      "summary": "DelAgua's Tubeho Neza programme gives stoves free in rural Rwanda and pays for them by selling carbon credits, quoted at US$8 to US$18 each, with Article 6 authorisations and corresponding adjustments. It reports over US$50m mobilised and more than 1.9 million households reached since 2014. A cited satellite study of 2014 to 2023 found areas with stoves gained 0.61 percentage points of forest cover.",
+      "use": "In the scaling section, cite it as proof that carbon revenue can fully fund equipment, and as a model for measuring forest (mangrove) impact with satellite data at Keta.",
+      "source": "The New Times (via AllAfrica), 15 October 2026",
+      "url": "https://allafrica.com/stories/202610160240.html"
     },
     {
       "id": "rsc-abidjan-fishsmoker-pm25-2026-06",
@@ -77,15 +110,15 @@
       "url": "https://pubs.rsc.org/en/content/articlehtml/2026/ea/d6ea00027d"
     },
     {
-      "id": "newtimes-delagua-rwanda-2026-10",
-      "date": "2026-10-15",
+      "id": "unfccc-a64-grievance-guide-2025",
+      "date": "2025",
       "added": "2026-12-18",
-      "part": "Innovation",
-      "title": "Rwanda: DelAgua's carbon-financed free stoves raised over US$50m, and a satellite study links them to forest gains",
-      "summary": "DelAgua's Tubeho Neza programme gives stoves free in rural Rwanda and pays for them by selling carbon credits, quoted at US$8 to US$18 each, with Article 6 authorisations and corresponding adjustments. It reports over US$50m mobilised and more than 1.9 million households reached since 2014. A cited satellite study of 2014 to 2023 found areas with stoves gained 0.61 percentage points of forest cover.",
-      "use": "In the scaling section, cite it as proof that carbon revenue can fully fund equipment, and as a model for measuring forest (mangrove) impact with satellite data at Keta.",
-      "source": "The New Times (via AllAfrica), 15 October 2026",
-      "url": "https://allafrica.com/stories/202610160240.html"
+      "part": "Inclusion",
+      "title": "UN Article 6.4 mechanism: a free grievance route for affected people, at any time in the crediting period",
+      "summary": "The UNFCCC step-by-step guide separates appeals (against Supervisory Body decisions, with a US$30,000 fee that vulnerable groups can ask to waive, filed within 28 days) from grievances. Grievances can be filed by people and organisations in the affected area, at any time during the crediting period, with no fee, using set forms sent to one email address. Each case goes to a panel of three experts drawn from a roster of 30 selected in 2025.",
+      "use": "Under 'independent grievance line', say SafeSmoke's local line is step one and the free Article 6.4 grievance process is the outside route, and print both on the know-your-rights card.",
+      "source": "UNFCCC, 'Appeals and Grievances: A Step-by-Step guide'",
+      "url": "https://unfccc.int/node/655984"
     },
     {
       "id": "knust-mangrove-age-pah-2026-03",
@@ -416,39 +449,6 @@
       "use": "Under inclusion strategies, propose that the women's committee submit SafeSmoke's signed rules as input to the fisheries regulations, turning the pilot into a policy voice for post-harvest women.",
       "source": "The Independent (Nick Ferris), via AOL, 20 Dec 2025",
       "url": "https://www.aol.co.uk/articles/ghana-accused-overlooking-women-landmark-133448058.html"
-    },
-    {
-      "id": "cp-ghana-itmo-2026-11",
-      "date": "2026-11-06",
-      "added": "2026-12-01",
-      "part": "Ghana market",
-      "title": "Ghana makes a second Article 6.2 cookstove transfer to Switzerland",
-      "summary": "Carbon Pulse reports that Ghana transferred a further 22,972 tonnes of emission reductions to Switzerland under Article 6.2 from a rural cookstove project, bringing cumulative transfers from that project to 34,705 tonnes. This matches the first transfer of 11,733 ITMOs in July 2025 (Envirofit stoves, KliK Foundation offtake, ACT Commodities as project owner). Gas Outlook notes critics such as Alliance Sud question its transparency and claimed reductions.",
-      "use": "In the Ghana-context section, cite this as proof the CMO's Article 6 pipeline for cooking stoves is live and paying, and contrast its transparency critique with SafeSmoke's open books and 60% women's share.",
-      "source": "Carbon Pulse (6 Nov 2026, lede only, paywalled); cross-checked with Gas Outlook",
-      "url": "https://carbon-pulse.com/568502/"
-    },
-    {
-      "id": "verra-first-ccp-cooking-2026-02",
-      "date": "2026-02-24",
-      "added": "2026-12-01",
-      "part": "Carbon method",
-      "title": "Verra issues the first CCP-labelled clean cooking credits, in Nigeria",
-      "summary": "Verra issued its first credits carrying the ICVCM Core Carbon Principles label for clean cooking to UpEnergy's Nigeria programme (Verra project 2673), which makes and distributes stoves locally, under VM0050 v1.0. The project expects over 1.6 million tCO2e of reductions a year. Verra's August 2026 newsletter shows VM0050 v2.0 ('Cooking Devices') is under independent expert review.",
-      "use": "In the carbon-method box, use this to show a CCP-labelled route already works in West Africa under VM0050, replacing the rejected AMS-II.G, while v2.0 for cooking devices is being finalised.",
-      "source": "Verra (24 Feb 2026); Verra August 2026 newsletter",
-      "url": "https://verra.org/verra-issues-first-ccp-labeled-clean-cooking-credits/"
-    },
-    {
-      "id": "joy-chorkor-smoke-2026-05",
-      "date": "2026-05-05",
-      "added": "2026-11-30",
-      "part": "Health and food safety",
-      "title": "Chorkor fishmongers: gas was rejected because it cannot give smoked fish its colour and taste",
-      "summary": "JoyNews report with CDKN and the University of Ghana's climate centre. Chorkor women describe daily eye burning and tearing from smoke; a Korle Bu paediatrician likens a day at the kiln to two packs of cigarettes and flags risks to children and low birth weight. LPG offered earlier was not used because it does not dry the fish or give the reddish colour and taste buyers expect, and unsold fish stays on the tray. Women say they will switch if an alternative works like firewood.",
-      "use": "Carbon literacy: cite this to justify a buyer taste test and a colour/taste picture card, and in the kiln section to explain why flexible fuel (still wood, less of it) beats a gas-only switch.",
-      "source": "JoyNews / myjoyonline (Emmanuel Dzivenu), with CDKN and University of Ghana CCCSS, 5 May 2026",
-      "url": "https://www.myjoyonline.com/climate-evidence-chorkor-fishmongers-trapped-between-livelihood-and-harmful-smoke-exposure/"
     }
   ]
 }
