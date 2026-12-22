@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "suggestion": {
-    "date": "2026-12-21",
-    "part": "Displacement",
-    "title": "Add an 'If the sea moves her' clause: her kiln, wallet and seat move with her, and the community fund splits host/newcomer by headcount",
-    "why": "A University of Freiburg study finds Keta's sea wall reduced local flooding but pushed erosion further east, displacing Volta Delta families, and relocation so far has had limited impact; the April 2026 Fuveme surge displaced hundreds more. A Vodza fishmonger already goes two months or more without trading as catches collapse, so women will move between landing sites. The challenge asks specifically for displaced and host communities, and a written portability rule turns 'activity rights, not land rights' from a slogan into something judges can check.",
-    "action": "Add a half-page box to the Inclusion/Benefit-sharing section titled 'If the sea moves her'. Write four rules: (1) her registration, carbon wallet and passbook are tied to her phone number and ID, not to a landing site, and batches logged at any registered site count toward her 60%; (2) the kiln on wheels stays assigned to her when she relocates; (3) the 10% community fund at each site is split each quarter between host and newcomer smokers in proportion to the registered women in each group that quarter; (4) at least one committee seat is reserved for a newcomer (renter, commission smoker or erosion-displaced). Add a 3-line worked example (a Fuveme smoker moves to Keta in week 9) and cite the Freiburg study and the Fuveme surge report.",
-    "source": "Ghanaian Times via AllAfrica, Freiburg Volta Delta study (Sep 2025); Ghanaian Times, Keta fisheries (May 2026)",
-    "url": "https://allafrica.com/stories/202509040525.html"
+    "date": "2026-12-22",
+    "part": "Innovation",
+    "title": "Add a one-page 'Money timeline, month 0 to 24': grant first, upfront carbon payment next, results payments after first issuance",
+    "why": "An IDRC-funded investor playbook (Sep 2026) finds carbon-backed clean cooking models must pay for MRV, registration and verification for 6 to 18 months before any credits are issued, and that investors want carbon treated as upside, not the base of the business case. SafeSmoke's 'upfront plus results payment' idea answers this, but the document does not yet show who pays in which month, so a judge cannot tell whether the 60% share to women ever arrives. The same study files 'Carbon Integrated' as a recognised investor archetype with its own deal structure (forward purchase or prepayment, then debt after first issuance).",
+    "action": "Insert a timeline table in the Benefit-sharing/financing section with four rows: (1) Months 0–4, the 17-week pilot, paid by grant: measured kg wood per kg fish, literacy and signed rules, no credits; (2) Months 5–12, register under Verra VM0050 v2 and seek a buyer's forward purchase or prepayment, with part of it paid upfront to each woman's mobile money by logged pilot batches; (3) the first verified issuance, after which results payments start and the 60/15/15/10 split applies; (4) wood savings, not carbon, as the base case income. Add one sentence labelling SafeSmoke a 'Carbon Integrated' model, list three GO conditions a funder can check (baseline measured, women's committee signed, Ghana CMO authorisation applied for), and cite the playbook.",
+    "source": "Intellecap Advisory Services with IDRC, Financing Clean Cooking in Sub-Saharan Africa: An Archetype-Based Investor Playbook (Sep 2026)",
+    "url": "https://www.intellecap.com/wp-content/uploads/2026/10/FINANCING_CLEAN_COOKING_IN_SUB-SAHARAN_AFRICA_updated_compressed.pdf"
   },
   "evidence": [
+    {
+      "id": "intellecap-cleancooking-playbook-2026-09",
+      "date": "2026-09",
+      "added": "2026-12-22",
+      "part": "Innovation",
+      "title": "Intellecap/IDRC investor playbook: financing clean cooking in Sub-Saharan Africa",
+      "summary": "A 24-month IDRC-funded action research study sorts clean cooking enterprises into five revenue archetypes (Product Seller, Access Provider, Network Distributor, Carbon Integrated, Infrastructure Utility) and gives investors GO / HOLD AND STRUCTURE / NO-GO decisions for each. It warns that carbon-supported models must fund MRV, registration and verification for 6 to 18 months before the first credits are issued, that pay-as-you-go needs working capital for customer receivables, and that investors should treat carbon revenue as an upside rather than the foundation of the business case. Over 52% of the enterprises shortlisted for its carbon technical assistance were women-led, and 65 to 70% brought women into their sales networks.",
+      "use": "In the financing section, name SafeSmoke a 'Carbon Integrated' model and show how a grant and an upfront payment cover the 6–18 months before first issuance, so judges see the 'upfront plus results payment' idea is bankable.",
+      "source": "Intellecap Advisory Services with IDRC, Investor Playbook (Sep 2026)",
+      "url": "https://www.intellecap.com/wp-content/uploads/2026/10/FINANCING_CLEAN_COOKING_IN_SUB-SAHARAN_AFRICA_updated_compressed.pdf"
+    },
+    {
+      "id": "point-prorefish-thiaroye-2026-05",
+      "date": "2026-05-26",
+      "added": "2026-12-22",
+      "part": "Kiln",
+      "title": "Gambia: 75 rural women trained in the FAO-Thiaroye fish processing technique (PROREFISH)",
+      "summary": "Under the Green Climate Fund-financed PROREFISH project with the Gambian Ministry of Fisheries, 75 rural women fish processors from Kiang Kemoto, Tendaba and Barra completed a three-week training (27 April to 15 May 2026) on the FAO-Thiaroye technique. The aim is to cut post-harvest losses and raise product quality, with an explicit gender-equity focus.",
+      "use": "Cite as a regional precedent for a short, hands-on kiln training block in the 17-week pilot, and as proof that climate funds (GCF) already pay for improved smoking training for women.",
+      "source": "The Point (Banjul) via AllAfrica, Modou Kanteh (26 May 2026)",
+      "url": "https://allafrica.com/stories/202605270434.html"
+    },
     {
       "id": "ghtimes-keta-fishmonger-2026-05",
       "date": "2026-05-07",
@@ -427,28 +449,6 @@
       "use": "Add eye health to the problem statement's health losses and to the picture cards (step away from smoke, UV sunglasses), and cite 'no dedicated funding' as the gap SafeSmoke's carbon income fills.",
       "source": "3News (Wonder Ami Hagan), 22 Oct 2026",
       "url": "https://3news.com/news/blinded-by-the-smoke-the-price-ghanas-fish-smokers-are-paying"
-    },
-    {
-      "id": "chn-a64-buffer-2026-10",
-      "date": "2026-10-12",
-      "added": "2026-12-02",
-      "part": "Carbon method",
-      "title": "UN Article 6.4 cookstove rules: wood-saving credits must pay into a reversal buffer pool",
-      "summary": "With its two cookstove methodologies, the Article 6.4 body refused to exempt cookstoves from the buffer pool that covers the risk that saved trees are later lost. Human-caused risk is set at a flat 20%, cut by up to two-thirds if the host country has a forest plan, long-term strategy and REDD+ framework; an unnamed UN source told Climate Home the minimum set-aside is about 9% in the lowest-risk areas. Fastmarkets (13 Oct) confirms the first reversal-risk tool for non-renewable biomass was adopted at SBM 23.",
-      "use": "In the revenue model, deduct a buffer share (state 9–20%, to confirm) from gross credits before the 60/15/15/10 split, and note Ghana's REDD+ status as a lever to lower it.",
-      "source": "Climate Home News, 12 Oct 2026; cross-checked with Fastmarkets, 13 Oct 2026",
-      "url": "https://www.climatechangenews.com/2026/10/12/un-carbon-market-forces-cookstove-projects-protect-forest-loss-credits/"
-    },
-    {
-      "id": "indep-fisheries-law-women-2025-12",
-      "date": "2025-12-20",
-      "added": "2026-12-02",
-      "part": "Inclusion",
-      "title": "Ghana's new fisheries law accused of overlooking women in post-harvest processing",
-      "summary": "Ghana's 2025 Fisheries and Aquaculture law doubles the inshore exclusion zone to 12 nautical miles, but CERATH says it gives too little attention to women, who are about 60% of fishery workers and mostly process fish. The fisheries minister said implementing regulations, due about a year after signing, would address women's concerns if advocates gave input. A USD 17.8m USAID fisheries programme ended early after aid cuts.",
-      "use": "Under inclusion strategies, propose that the women's committee submit SafeSmoke's signed rules as input to the fisheries regulations, turning the pilot into a policy voice for post-harvest women.",
-      "source": "The Independent (Nick Ferris), via AOL, 20 Dec 2025",
-      "url": "https://www.aol.co.uk/articles/ghana-accused-overlooking-women-landmark-133448058.html"
     }
   ]
 }
