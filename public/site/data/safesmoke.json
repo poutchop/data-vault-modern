@@ -1,15 +1,26 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "suggestion": {
-    "date": "2026-12-22",
-    "part": "Innovation",
-    "title": "Add a one-page 'Money timeline, month 0 to 24': grant first, upfront carbon payment next, results payments after first issuance",
-    "why": "An IDRC-funded investor playbook (Sep 2026) finds carbon-backed clean cooking models must pay for MRV, registration and verification for 6 to 18 months before any credits are issued, and that investors want carbon treated as upside, not the base of the business case. SafeSmoke's 'upfront plus results payment' idea answers this, but the document does not yet show who pays in which month, so a judge cannot tell whether the 60% share to women ever arrives. The same study files 'Carbon Integrated' as a recognised investor archetype with its own deal structure (forward purchase or prepayment, then debt after first issuance).",
-    "action": "Insert a timeline table in the Benefit-sharing/financing section with four rows: (1) Months 0–4, the 17-week pilot, paid by grant: measured kg wood per kg fish, literacy and signed rules, no credits; (2) Months 5–12, register under Verra VM0050 v2 and seek a buyer's forward purchase or prepayment, with part of it paid upfront to each woman's mobile money by logged pilot batches; (3) the first verified issuance, after which results payments start and the 60/15/15/10 split applies; (4) wood savings, not carbon, as the base case income. Add one sentence labelling SafeSmoke a 'Carbon Integrated' model, list three GO conditions a funder can check (baseline measured, women's committee signed, Ghana CMO authorisation applied for), and cite the playbook.",
-    "source": "Intellecap Advisory Services with IDRC, Financing Clean Cooking in Sub-Saharan Africa: An Archetype-Based Investor Playbook (Sep 2026)",
-    "url": "https://www.intellecap.com/wp-content/uploads/2026/10/FINANCING_CLEAN_COOKING_IN_SUB-SAHARAN_AFRICA_updated_compressed.pdf"
+    "date": "2026-12-23",
+    "part": "Ghana market",
+    "title": "Add a 'Meets Ghana's cookstove rules' checklist: map the pilot to the CMO's six national requirements, line by line",
+    "why": "Ghana's Carbon Market Office now sets national requirements for every cookstove project: a 35% fNRB default, kitchen performance tests run with the two national cookstove laboratories on baseline and project stoves, quarterly KPTs in year one, sensors on 20% of KPT samples, a fuel-switch risk check including seasonal cooking, and a justified, mapped beneficiary profile (CMO progress report, Aug 2026, p. 75). SafeSmoke's sensors and measured traditional-kiln baseline already go beyond these rules, but the document does not say so, and it still leans on AMS-II.G. With 36 cookstove projects in Ghana's pipeline and verifiers scoring only 2.25 out of 5, showing CMO compliance from day one makes SafeSmoke credible to the CMO and to Article 6 buyers.",
+    "action": "Insert a six-row table titled 'Meets Ghana's national cookstove requirements' in the Carbon method / Ghana section, with columns CMO rule | What SafeSmoke does in the 17-week pilot | Evidence produced. Rows: (1) fNRB 35% default: use 0.35 in every savings estimate, and add a note to switch to Ghana's country value once the CMO publishes it; (2) national labs: invite one of Ghana's two cookstove laboratories to run the KPT on 5 Chorkor and 5 SafeSmoke kilns; (3) KPT timing: one baseline KPT in weeks 1-2 and one project KPT in weeks 15-17, then quarterly in year one; (4) sensors on 20% of samples: SafeSmoke logs 100% of batches (temperature, CO, scale); (5) fuel-switch and seasons: log whether the old kiln is still used, in a bumper week and a lean week; (6) beneficiary profile and map: list owners, renters and commission smokers by landing beach, with a GPS point per kiln. Replace the AMS-II.G line with 'designed to Ghana CMO national requirements (2026) and Verra VM0050 v2'. Cite the CMO report, p. 75.",
+    "source": "Carbon Market Office, EPA Ghana, Annual progress report on the implementation of carbon market in Ghana, 2025 to 2026 half-year report (Aug 2026), Section 16, p. 75",
+    "url": "https://cmo.epa.gov.gh/wp-content/uploads/2026/09/Ghana_Carbon-Market-Annual-Progress-Report_August_2026_.pdf"
   },
   "evidence": [
+    {
+      "id": "cmo-cookstove-rules-2026-08",
+      "date": "2026-08",
+      "added": "2026-12-23",
+      "part": "Ghana market",
+      "title": "Ghana's CMO sets national rules for cookstove projects: fNRB 35%, lab-run KPTs, sensors on 20% of samples, mapped beneficiaries",
+      "summary": "Section 16 of the Carbon Market Office's 2025 to mid-2026 progress report (p. 75) lists what every cookstove developer in Ghana must do. Biomass stove projects use an fNRB default of 35% until a country value is published (p. 68 records the revision from 0.30 to 0.35). Developers must involve Ghana's two national cookstove laboratories in kitchen performance tests (KPTs) of both baseline and project stoves, run KPTs quarterly in year one and yearly after, let the CMO pick random samples, and monitor 20% of KPT samples with sensors. They must also assess fuel-switch risk, including seasonal effects, justify who receives stoves (baseline stove, income, rural or urban) and map sampled households. Separately (pp. 45-47), the CMO graded validation and verification bodies at an average of 2.25 out of 5, with no 'A' grades, and will tighten rules from January 2027.",
+      "use": "Parts (2) Sensors and the Ghana-market section: show the 17-week pilot already meets the CMO rules (baseline and project kiln KPTs with a national lab, sensors on every kiln rather than 20%, fuel-switch log across bumper and lean seasons, a beneficiary profile that names renters and commission smokers).",
+      "source": "Carbon Market Office, EPA Ghana, 'Annual progress report on the implementation of carbon market in Ghana: 2025 to 2026 half-year report' (Aug 2026), Section 16, p. 75; p. 68; pp. 45-47",
+      "url": "https://cmo.epa.gov.gh/wp-content/uploads/2026/09/Ghana_Carbon-Market-Annual-Progress-Report_August_2026_.pdf"
+    },
     {
       "id": "intellecap-cleancooking-playbook-2026-09",
       "date": "2026-09",
@@ -438,17 +449,6 @@
       "use": "Use as the live Ghana displacement case in the challenge's inclusion and benefit-distribution sections: a mobile kiln and a wallet tied to the woman, not the site, keep income flowing when the sea takes the smoking yard.",
       "source": "Ghanaian Times via AllAfrica (Samuel Agbewode), 21 Apr 2026; News Ghana (Apr 2026)",
       "url": "https://allafrica.com/stories/202604220753.html"
-    },
-    {
-      "id": "3news-eyes-2026-10",
-      "date": "2026-10-22",
-      "added": "2026-12-02",
-      "part": "Health and food safety",
-      "title": "Ghana fish smokers losing their sight: eye doctors link years of kiln smoke and heat to cataracts and pterygium",
-      "summary": "A 3News report profiles a 70-year-old James Town smoker now seeing with one eye after two decades over open kilns. Optometrists cite smoke, heat and fish-treatment chemicals as causes of dry eye, cataracts, pterygium and, at worst, glaucoma. The Fisheries Commission counts over 30,000 fish processors across 340 coastal communities, says the Ahotor oven costs about GHS 10,000, and admits there is no dedicated funding for women's ovens; the EPA lacks money for awareness at scale.",
-      "use": "Add eye health to the problem statement's health losses and to the picture cards (step away from smoke, UV sunglasses), and cite 'no dedicated funding' as the gap SafeSmoke's carbon income fills.",
-      "source": "3News (Wonder Ami Hagan), 22 Oct 2026",
-      "url": "https://3news.com/news/blinded-by-the-smoke-the-price-ghanas-fish-smokers-are-paying"
     }
   ]
 }
