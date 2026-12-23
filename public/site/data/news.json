@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22",
-  "headline": "The Security Council picks Catherine Pollard as the UN's first caretaker chief, tech buyers sign a record $84 million carbon-removal deal, COCOBOD hands out 55 million free cocoa seedlings, and Congo's Ebola outbreak passes 13,000 cases.",
+  "updated": "2026-12-23",
+  "headline": "US lawmakers pass a 331-0 bill tightening AI chip exports to China and chip stocks slide, Peru makes the Americas' first Article 6 credit transfer from a cookstove project, and Fidelity Bank Ghana lists after an oversubscribed IPO.",
   "sections": [
     {
       "id": "world",
@@ -8,21 +8,28 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Security Council recommends Catherine Pollard as caretaker UN chief",
-          "summary": "After failing to agree on a permanent successor to António Guterres, the Council unanimously backed Pollard, a Guyanese UN manager since 1989, to run the UN from 1 January to 28 February 2027. The resolution bars her from the permanent job; the 193-member General Assembly must now approve, and she would be the first woman to lead the UN.",
-          "source": "UN News; Euronews; ABC News; Xinhua",
-          "url": "https://news.un.org/en/story/2026/12/1169042",
-          "date": "2026-12-21",
-          "why": "A short-term caretaker at the top could slow UN climate and development initiatives in early 2027.",
-          "videoQuery": "Catherine Pollard caretaker UN secretary-general"
+          "title": "Trump hosts Israel's new prime minister Gadi Eisenkot",
+          "summary": "President Trump was due to meet Eisenkot at Mar-a-Lago on 22 December, their first in-person talks since Eisenkot replaced Benjamin Netanyahu, with Iran, Gaza, Syria and Lebanon on the agenda. A day earlier the US-backed Board of Peace said there was a time-limited chance to demilitarise Gaza, while Eisenkot said Israel would keep up targeted strikes there.",
+          "source": "FDD Overnight Brief (citing Reuters, Jerusalem Post); Al Jazeera",
+          "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
+          "date": "2026-12-22",
+          "videoQuery": "Trump Eisenkot Mar-a-Lago meeting"
         },
         {
-          "title": "Lebanon's port-blast judge summons ex-PM Hassan Diab and 29 others",
-          "summary": "Judge Tarek Bitar called 30 previously questioned people, including former prime minister Hassan Diab and ex-ministers, to hear his decisions, which could include arrest warrants; an indictment is expected within weeks. Hezbollah accuses Bitar of bias; the 2020 explosion killed more than 220 people.",
-          "source": "Al Jazeera / AFP",
-          "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast",
-          "date": "2026-12-14",
-          "videoQuery": "Beirut port blast Judge Bitar indictment"
+          "title": "US approves a possible $12 billion missile-warning sale to Saudi Arabia",
+          "summary": "The State Department cleared a possible sale of a ballistic-missile early-warning and satellite communications system to Saudi Arabia, worth about $12 billion. It comes as fighting between Saudi Arabia and Yemen's Houthis has intensified.",
+          "source": "FDD Overnight Brief (citing Reuters)",
+          "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
+          "date": "2026-12-21",
+          "videoQuery": "US Saudi Arabia missile warning system sale"
+        },
+        {
+          "title": "Japan's defence budget set to top 10 trillion yen for the first time",
+          "summary": "A draft Defence Ministry outline reported by the Mainichi Shimbun puts fiscal 2027 defence spending above 10 trillion yen (about US$63 billion), a 15th straight record. Tokyo has been raising spending amid tensions in the region.",
+          "source": "The Standard (citing Mainichi Shimbun)",
+          "url": "https://www.thestandard.com.hk/news/article/352130/Morning-Recap-December-23-2026",
+          "date": "2026-12-22",
+          "videoQuery": "Japan record defense budget 2027"
         }
       ]
     },
@@ -32,30 +39,40 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "Record $84 million carbon-removal deal for a Québec mine-waste project",
-          "summary": "Frontier buyers including Stripe, Shopify and Anthropic will pay Canadian startup Arca about $490 a tonne for 170,771 tonnes of CO2 removal delivered between 2031 and 2039, with Google providing upfront funding. The plant at the former Bell Mine in Thetford Mines is designed to lock away 24,000 tonnes a year in mining waste.",
-          "source": "Axios; ESG Today",
-          "url": "https://www.axios.com/2026/12/17/frontier-carbon-removal-deal-arca",
-          "date": "2026-12-17",
-          "why": "Durable removal credits sell for many times more than cookstove credits; a sign of where premium demand is.",
-          "videoQuery": "Arca Frontier carbon removal Quebec"
-        },
-        {
-          "title": "Bangladesh builds out its Article 6 system and signs a deal with the Maldives",
-          "summary": "Bangladesh's cabinet approved a carbon market framework with a board and a designated national authority, covering corresponding adjustments, double counting and revenue sharing. It also signed a cooperation agreement with the Maldives that covers carbon markets alongside adaptation and plastic pollution.",
-          "source": "Carbon Pulse; ESG News",
-          "url": "https://carbon-pulse.com/582186/",
+          "title": "Peru transfers 60,000+ cookstove credits to Switzerland under Article 6",
+          "summary": "Peru moved more than 60,000 ITMOs from a clean-cookstove programme to Switzerland, described as the first Article 6.2 transfer by any country in the Americas. Switzerland now holds over 200,000 ITMOs in total.",
+          "source": "Carbon Pulse; UNEP-CCC",
+          "url": "https://carbon-pulse.com/582380/",
           "date": "2026-12-16",
-          "why": "A template close to what Ghana already has: compare Bangladesh's revenue-sharing rules with Ghana's framework.",
-          "videoQuery": "Bangladesh carbon market framework Article 6"
+          "why": "A working template for Ghana: cookstove-type projects can earn ITMOs sold to Switzerland, Ghana's main Article 6 buyer.",
+          "videoQuery": "Article 6 ITMO transfer cookstoves Switzerland"
         },
         {
-          "title": "One of the largest Antarctic ozone holes in nearly 50 years",
-          "summary": "ESA satellite data show the hole reached 27.3 million km² on 20 September, about 31% above the 20-year average for that date, because of an unusually strong polar vortex. Its depth was near average, and scientists say long-term recovery is still on track.",
-          "source": "ESA via ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+          "title": "Met Office expects 2027 to be the hottest year on record",
+          "summary": "The UK Met Office forecasts global temperatures of roughly 1.58 to 1.82°C above pre-industrial levels next year, helped by the strong El Niño. The 2026 Arctic Report Card, published for the first time without US government funding, logged record greening, more wildfires and worsening ocean acidification.",
+          "source": "Carbon Brief",
+          "url": "https://www.carbonbrief.org/cited-22-december-2026-arctic-report-card-record-heat-in-2027-science-highlights-of-2026",
+          "date": "2026-12-22",
+          "why": "More heat raises demand for adaptation and for credible climate finance in West Africa.",
+          "videoQuery": "Met Office 2027 hottest year forecast"
+        },
+        {
+          "title": "45 scientists warn Article 6.4 carbon-removal safeguards are weakening",
+          "summary": "An open letter from 45 scientists and climate experts says rules on what happens when stored carbon is lost are being watered down, partly through fossil-fuel lobbying. They want durable and temporary storage treated differently and losses replaced physically rather than covered by insurance or buffer funds.",
+          "source": "RenewEconomy",
+          "url": "https://reneweconomy.com.au/reductions-on-paper-scientists-says-fossil-fuel-lobbying-is-eroding-carbon-market-integrity/",
           "date": "2026-12-21",
-          "videoQuery": "Antarctic ozone hole 2026 ESA"
+          "why": "Integrity rules under Article 6.4 shape which credits buyers will trust and pay a premium for.",
+          "videoQuery": "Article 6.4 carbon removal permanence integrity"
+        },
+        {
+          "title": "Industry says EU removal targets need biochar",
+          "summary": "Carbon-removal companies warn that if biochar is left out, the EU will meet only a fraction of its planned 250 million tonnes of removal purchases linked to the EU ETS. Separately, the UK pushed key carbon-removal decisions into a delivery plan with no date.",
+          "source": "Carbon Pulse",
+          "url": "https://carbon-pulse.com/582338/",
+          "date": "2026-12-16",
+          "why": "Biochar from fish-smoking or farm waste could become a second revenue line if EU demand opens up.",
+          "videoQuery": "biochar carbon removal EU ETS"
         }
       ]
     },
@@ -65,37 +82,37 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "COCOBOD hands out 55 million free cocoa seedlings this season",
-          "summary": "CEO Randy Abbey said distribution rose by nine million from about 46 million last year, with extension officers in 72 districts and land checks by the Cocoa Research Institute. He spoke after meeting national best cocoa farmers at Cocoa House in Accra.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/cocobod-increases-free-cocoa-seedling-distribution-to-55m/",
-          "date": "2026-12-21",
-          "why": "Replanting cocoa is a live opportunity for agroforestry and soil-carbon projects in Ghana.",
-          "videoQuery": "COCOBOD cocoa seedlings Ghana"
+          "title": "Fidelity Bank Ghana lists on the GSE after an oversubscribed IPO",
+          "summary": "The bank raised GH¢1.65 billion against a GH¢1.6 billion target, and its shares are now trading on the Ghana Stock Exchange. Bank of Ghana Governor Johnson Pandit Asiama called it a step toward wider local ownership and deeper capital markets.",
+          "source": "Ghanaian Times; Graphic Online",
+          "url": "https://ghanaiantimes.com.gh/fidelity-bank-lists-on-gse-after-gh%c2%a21-65bn-oversubscribed-ipo/",
+          "date": "2026-12-22",
+          "why": "Strong local investor appetite is a good sign for raising capital for Ghanaian climate businesses.",
+          "videoQuery": "Fidelity Bank Ghana listing Ghana Stock Exchange"
         },
         {
-          "title": "Ghana makes Monday 28 December a public holiday",
-          "summary": "Because Boxing Day falls on a Saturday this year, President Mahama declared Monday 28 December an extra holiday by executive instrument, the Interior Ministry said. Christmas Day (Friday) and Boxing Day remain statutory holidays.",
-          "source": "Pulse Ghana",
-          "url": "https://www.pulse.com.gh/story/ghana-declares-monday-28-december-2026-public-holiday-2026122119252000451",
-          "date": "2026-12-21",
-          "why": "Plan Yamale sales pushes and fieldwork in James Town around the long weekend."
+          "title": "Health Minister promises quarterly postings for new doctors",
+          "summary": "Kwabena Mintah Akandoh said doctors will now be posted every quarter, with incentives for those who go to underserved areas, at the induction of 783 new medical and dental practitioners in Accra. He added that new health facilities will be built with staff housing.",
+          "source": "Ghanaian Times",
+          "url": "https://ghanaiantimes.com.gh/no-more-delays-in-posting-doctors-health-minister/",
+          "date": "2026-12-22",
+          "videoQuery": "Ghana Health Minister Akandoh doctors posting"
         },
         {
-          "title": "Korle Bu allied health workers shut down laboratories",
-          "summary": "Allied health professionals at Korle Bu Teaching Hospital stopped lab services and wore red bands, demanding their own directorate and the reinstatement of their lab head. Their leaders say a Health Ministry committee finished its work in May and they are waiting for the minister's directive.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/korle-bu-allied-health-professionals-shut-down-laboratories-over-unresolved-demands/",
-          "date": "2026-12-21",
-          "videoQuery": "Korle Bu laboratory shutdown allied health"
+          "title": "Ghana prepares its 2027 AU chairmanship with a push on looted heritage",
+          "summary": "Tourism Minister Abla Dzifa Gomashie opened a restitution and reparations workshop in Accra, calling for a united African position on returning looted artefacts. She set out five priorities for Ghana's 2027 African Union chairmanship under President Mahama, including heritage tourism and creative-economy jobs.",
+          "source": "GBC Ghana Online",
+          "url": "https://www.gbcghanaonline.com/general/ghana-readies/2026/",
+          "date": "2026-12-22",
+          "videoQuery": "Ghana AU chairmanship 2027 reparations restitution"
         },
         {
-          "title": "Ghana's Treasury bill auction falls short as yields edge up",
-          "summary": "Investors bid GH¢3.92 billion against a GH¢5.4 billion target, about 27% short, and the government accepted GH¢2.58 billion. The 364-day yield rose to 9.93% and the 91-day to 4.83%.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/treasury-bill-yields-increase-despite-drop-in-investor-demand/",
+          "title": "WHO urges countries to lift Ebola travel limits on Uganda",
+          "summary": "WHO chief Tedros Adhanom Ghebreyesus asked countries to drop Ebola-related travel restrictions on Uganda, which declared its outbreak over in August after 20 confirmed cases and two deaths. The US and Canada still keep restrictions in place, while Congo's much larger outbreak continues.",
+          "source": "Nile Post via AllAfrica",
+          "url": "https://allafrica.com/stories/202612220061.html",
           "date": "2026-12-21",
-          "why": "Borrowing costs shape what local lenders will charge small businesses like Carbon Clarity."
+          "videoQuery": "WHO Uganda Ebola travel restrictions Tedros"
         }
       ]
     },
@@ -105,20 +122,30 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Ghana's cyber authority warns of attacks on Microsoft web servers",
-          "summary": "The Cyber Security Authority flagged a critical flaw in Microsoft IIS servers running classic ASP.NET that attackers have exploited since a day after Microsoft's 8 December fix; it needs no password. Old Windows Server 2012 machines are affected but will not get a patch.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/csa-alerts-public-to-ongoing-microsoft-server-attacks/",
-          "date": "2026-12-21",
-          "why": "If any Data Vault or sensor dashboard runs on Windows servers, check patches now."
+          "title": "Congress passes tighter AI chip export controls; chip stocks fall",
+          "summary": "The House passed the Export Controls Modernization Act 331-0, sending it to President Trump; it would bar licences for the most powerful AI chips to China while still allowing some less advanced ones. The Nasdaq fell 1.1% on 22 December and semiconductor indexes dropped about 4.6%, while rare-earth miners rose on fears of Chinese retaliation.",
+          "source": "StockTitan; Eurasia Business News; The Motley Fool",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+          "date": "2026-12-22",
+          "why": "US–China tech rivalry affects the price and supply of chips used in sensors and digital MRV.",
+          "videoQuery": "House passes AI chip export controls China 331-0"
         },
         {
-          "title": "AfDB backs Egypt's 1.7 GW 'Energy Valley' solar-and-storage project",
-          "summary": "The African Development Bank approved up to $100 million for a $1.65 billion project pairing 1.7 GW of solar with 3,935 MWh of batteries, sold under a 25-year contract to Egypt's state grid company. The same week, Oikocredit lent $3.5 million to GRIPS Energy for about 10 MW of business solar across sub-Saharan Africa.",
-          "source": "TaiyangNews",
-          "url": "https://taiyangnews.info/markets/middle-east-africa-solar-pv-news-snippets-december-18-2026",
-          "date": "2026-12-18",
-          "videoQuery": "Egypt Energy Valley solar AfDB"
+          "title": "S&P cuts Nvidia's credit rating a notch",
+          "summary": "S&P Global lowered Nvidia's long-term rating to AA- from AA with a negative outlook, citing internal-control weaknesses and export-control investigations, though it said no violation has been established. Nvidia shares closed down 4.6%.",
+          "source": "StockTitan; The Standard",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+          "date": "2026-12-22",
+          "videoQuery": "S&P downgrades Nvidia rating"
+        },
+        {
+          "title": "Oil jumps more than 3% after tanker attacks",
+          "summary": "Brent crude settled near $93.90 a barrel and US crude near $84.34 after attacks on tankers, including one at Basra, and on ships near the Strait of Hormuz. US 10-year Treasury yields stayed around 5%.",
+          "source": "StockTitan; Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/",
+          "date": "2026-12-22",
+          "why": "Higher oil prices feed into Ghana's fuel costs and inflation.",
+          "videoQuery": "oil prices tanker attacks Strait of Hormuz"
         }
       ]
     },
@@ -128,109 +155,124 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Congo's Ebola outbreak passes 13,000 confirmed cases",
-          "summary": "Europe's disease agency counts 13,392 confirmed cases and 6,710 deaths in DR Congo across 69 health zones in eight provinces, with Ituri and North Kivu worst hit. Congo is now the only country with active spread; Kenya, which had nine cases, is expected to be declared free on 23 December.",
-          "source": "ECDC; Xinhua via China Daily",
-          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
-          "date": "2026-12-17",
-          "videoQuery": "Ebola DR Congo December 2026"
+          "title": "SpaceX recovers both stages of Starship for the first time",
+          "summary": "On its 16th flight, Starship's upper stage came back from orbit and was caught at the Texas launch tower, making it the first mission to recover both stages of an orbital rocket. On flight 15 the ship was caught but the booster was lost.",
+          "source": "The Standard; SBS News",
+          "url": "https://www.thestandard.com.hk/news/article/352130/Morning-Recap-December-23-2026",
+          "date": "2026-12-22",
+          "videoQuery": "Starship flight 16 full recovery"
         },
         {
-          "title": "Blocking one protein may slow the spread of Parkinson's in the brain",
-          "summary": "Penn researchers found that brain immune cells release a protein called GPNMB that helps toxic alpha-synuclein clumps move between neurons, and antibodies against it blocked the spread in lab cells. Gene variants raising GPNMB were linked to more buildup in 1,675 donated brains; no patient tests yet.",
-          "source": "University of Pennsylvania via ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
-          "date": "2026-12-20",
-          "videoQuery": "GPNMB Parkinson's study Penn"
+          "title": "Boosting one protein helps brain cells clear Alzheimer's plaques in mice",
+          "summary": "Baylor College of Medicine researchers raised levels of the protein Sox9 in astrocytes, which then removed existing amyloid plaques and preserved memory in mice over six months. The team stresses it has not yet been shown in people.",
+          "source": "ScienceDaily (Nature Neuroscience)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+          "date": "2026-12-21",
+          "videoQuery": "Sox9 astrocytes Alzheimer's plaques"
         },
         {
-          "title": "A hidden carbon film explains static electricity between identical materials",
-          "summary": "Researchers at ISTA in Austria showed in Nature that a thin layer of airborne carbon molecules on surfaces, not water, decides which way charge flows when identical particles touch. Removing it reversed the charging, a clue to how sparks in early dust clouds may have helped start life.",
-          "source": "ISTA via ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
-          "date": "2026-12-20",
-          "videoQuery": "contact electrification adventitious carbon ISTA"
+          "title": "'Junk' DNA found behind a rare childhood diabetes",
+          "summary": "University of Exeter scientists found mutations in two non-protein-coding RNA genes caused autoimmune diabetes in 19 babies, disrupting around 800 other genes. The finding could point to new drug targets for type 1 diabetes.",
+          "source": "ScienceDaily (American Journal of Human Genetics)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+          "date": "2026-12-21",
+          "videoQuery": "non-coding DNA neonatal diabetes Exeter"
+        },
+        {
+          "title": "A roundworm deletes 61% of its own genome",
+          "summary": "Warwick researchers found the worm Auanema rhodense discards about 61% of its DNA during development, keeping the full genome only in its reproductive cells. Understanding how it does this could help future large-scale genome editing.",
+          "source": "ScienceDaily (PNAS)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+          "date": "2026-12-21",
+          "videoQuery": "worm deletes genome Auanema"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Ghana gets its first female professor of entomology",
-      "summary": "Rosina Kyeremanten, the University of Ghana's dean of student affairs, was promoted to full professor of entomology, a first for a Ghanaian woman, among 16 new full professors.",
-      "source": "Citi Newsroom",
-      "url": "https://www.citinewsroom.com/2026/12/ugs-dean-of-student-affairs-becomes-ghanas-first-female-professor-of-entomology/",
+      "title": "Somalia launches a national clean-cooking strategy",
+      "summary": "With UNDP support, Somalia's government launched a plan to move households off charcoal and firewood, which nearly 90% still use, to protect health and forests.",
+      "source": "Shabelle Media via AllAfrica",
+      "url": "https://allafrica.com/stories/202612140298.html",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Uganda is Ebola-free and WHO wants travel bans lifted",
+      "summary": "Uganda ended its outbreak after 42 days with no new cases, and the WHO chief praised its support for Congo's response.",
+      "source": "Nile Post via AllAfrica",
+      "url": "https://allafrica.com/stories/202612220061.html",
       "date": "2026-12-21"
     },
     {
-      "title": "Nigeria declared Ebola-free; Kenya expected next",
-      "summary": "Nigeria was declared free of Ebola on 7 December, and Kenya is due to follow on 23 December, leaving DR Congo as the only country with active spread.",
-      "source": "ECDC; Xinhua via China Daily",
-      "url": "https://www.chinadailyhk.com/article/644503",
-      "date": "2026-12-19"
+      "title": "Ghana inducts 783 new doctors and dentists",
+      "summary": "The new practitioners were welcomed in Accra as the Health Ministry promised faster postings and incentives for rural service.",
+      "source": "Ghanaian Times",
+      "url": "https://ghanaiantimes.com.gh/no-more-delays-in-posting-doctors-health-minister/",
+      "date": "2026-12-22"
     },
     {
-      "title": "Record carbon-removal purchase funds a new Québec plant",
-      "summary": "An $84 million advance purchase by Frontier companies will help build Arca's first plant to store CO2 permanently in old mine waste.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/17/frontier-carbon-removal-deal-arca",
-      "date": "2026-12-17"
+      "title": "South Korea plans to close all 60 coal plants by 2040",
+      "summary": "Seoul's new roadmap widens an earlier plan that covered 39 plants by 2038.",
+      "source": "Carbon Pulse",
+      "url": "https://carbon-pulse.com/582580/",
+      "date": "2026-12-16"
     },
     {
-      "title": "Big solar-plus-storage finance for Egypt",
-      "summary": "AfDB approved up to $100 million for 1.7 GW of solar and nearly 4 GWh of batteries in Egypt's Energy Valley.",
-      "source": "TaiyangNews",
-      "url": "https://taiyangnews.info/markets/middle-east-africa-solar-pv-news-snippets-december-18-2026",
-      "date": "2026-12-18"
+      "title": "New CAR-T therapy approved for hard-to-treat myeloma",
+      "summary": "The US FDA gave accelerated approval to Gilead's anito-cel for patients with relapsed or refractory multiple myeloma.",
+      "source": "StockTitan",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+      "date": "2026-12-22"
     },
     {
-      "title": "A yeast-made 'superfood' helps struggling bee colonies",
-      "summary": "Oxford-led scientists engineered yeast to make the pollen sterols bees lack; fed colonies reared up to 15 times more young, and a 2026 follow-up found better winter survival.",
-      "source": "University of Oxford via ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "date": "2026-12-21"
+      "title": "Brazil's Amazon deforestation hits its lowest since 1988",
+      "summary": "Satellite data for August 2025 to July 2026 showed the lowest clearing rate on record, and Brazil approved a roadmap to halt forest loss by 2030.",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/cropped-2-december-2026-cop31-takeaways-brazils-deforestation-roadmap-us-deep-sea-mining-lease",
+      "date": "2026-12-02"
     }
   ],
   "watch": [
-    "A caretaker UN chief from January and whether the Council can agree a permanent pick",
-    "Premium carbon removal deals at ~$490/t versus low-cost avoidance credits",
-    "More countries (Bangladesh, Maldives) building Article 6 rules and bilateral deals",
-    "Ebola: Congo the last hotspot as neighbours are declared free",
-    "Development-bank money for big solar-plus-storage projects in Africa"
+    "US AI chip export law heading to President Trump, and whether China retaliates through rare-earth exports",
+    "Record El Niño lasting into early 2027 and its effect on West African rainfall and fish catches",
+    "Article 6 deals moving from paper to real ITMO transfers, and the debate over Article 6.4 permanence rules",
+    "Attacks on Gulf shipping pushing oil above $90 and what that means for Ghana's fuel prices",
+    "More Ghanaian companies raising money on the Ghana Stock Exchange"
   ],
   "quiz": [
     {
-      "q": "Who did the UN Security Council recommend as caretaker secretary-general?",
+      "q": "By what margin did the US House pass the AI chip export-control bill?",
       "options": [
-        "Rebeca Grynspan",
-        "Catherine Pollard",
-        "Amina Mohammed",
-        "Michelle Bachelet"
+        "218-210",
+        "331-0",
+        "290-130",
+        "Voice vote"
       ],
-      "a": "Catherine Pollard",
-      "why": "Pollard, a Guyanese UN manager, would serve from 1 January to 28 February 2027."
+      "a": "331-0",
+      "why": "The vote was unanimous and the bill now goes to President Trump."
     },
     {
-      "q": "How many free cocoa seedlings did COCOBOD distribute this season?",
+      "q": "What kind of project produced Peru's first Article 6 credit transfer to Switzerland?",
       "options": [
-        "46 million",
-        "55 million",
-        "60 million",
-        "72 million"
+        "Forest protection",
+        "Solar mini-grids",
+        "Clean cookstoves",
+        "Landfill gas"
       ],
-      "a": "55 million",
-      "why": "Up nine million from about 46 million last year."
+      "a": "Clean cookstoves",
+      "why": "Peru moved more than 60,000 ITMOs from a cookstove programme, the first Article 6.2 transfer in the Americas."
     },
     {
-      "q": "Roughly what price per tonne did Frontier agree to pay Arca for carbon removal?",
+      "q": "How much did Fidelity Bank Ghana raise in its IPO?",
       "options": [
-        "$15",
-        "$90",
-        "$490",
-        "$1,500"
+        "GH¢650 million",
+        "GH¢1.0 billion",
+        "GH¢1.65 billion",
+        "GH¢2.4 billion"
       ],
-      "a": "$490",
-      "why": "$84 million for 170,771 tonnes works out to about $490 a tonne."
+      "a": "GH¢1.65 billion",
+      "why": "It beat its GH¢1.6 billion target before listing on the Ghana Stock Exchange."
     }
   ],
   "future": [
