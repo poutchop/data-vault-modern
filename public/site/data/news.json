@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23",
-  "headline": "US lawmakers pass a 331-0 bill tightening AI chip exports to China and chip stocks slide, Peru makes the Americas' first Article 6 credit transfer from a cookstove project, and Fidelity Bank Ghana lists after an oversubscribed IPO.",
+  "updated": "2026-12-24",
+  "headline": "Catherine Pollard is set to become the UN's first woman leader on an interim basis, Ghana's power and water tariffs rise from 1 January, and the Dow tops 50,000 as oil falls.",
   "sections": [
     {
       "id": "world",
@@ -8,28 +8,29 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Trump hosts Israel's new prime minister Gadi Eisenkot",
-          "summary": "President Trump was due to meet Eisenkot at Mar-a-Lago on 22 December, their first in-person talks since Eisenkot replaced Benjamin Netanyahu, with Iran, Gaza, Syria and Lebanon on the agenda. A day earlier the US-backed Board of Peace said there was a time-limited chance to demilitarise Gaza, while Eisenkot said Israel would keep up targeted strikes there.",
-          "source": "FDD Overnight Brief (citing Reuters, Jerusalem Post); Al Jazeera",
-          "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
+          "title": "Catherine Pollard picked as the UN's first woman leader, on an interim basis",
+          "summary": "The Security Council agreed by acclamation on 21 December that Guyana's Catherine Pollard, the UN's management chief, should run the UN from 1 January to 28 February 2027, after months of deadlock over who succeeds António Guterres. The General Assembly still has to approve her, and the resolution bars her from becoming the permanent choice.",
+          "source": "Al Jazeera; AP via Times of Israel",
+          "url": "https://aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
           "date": "2026-12-22",
-          "videoQuery": "Trump Eisenkot Mar-a-Lago meeting"
+          "why": "A leadership gap at the UN can slow decisions on climate finance and development programmes Ghana relies on.",
+          "videoQuery": "Catherine Pollard interim UN secretary-general"
         },
         {
-          "title": "US approves a possible $12 billion missile-warning sale to Saudi Arabia",
-          "summary": "The State Department cleared a possible sale of a ballistic-missile early-warning and satellite communications system to Saudi Arabia, worth about $12 billion. It comes as fighting between Saudi Arabia and Yemen's Houthis has intensified.",
-          "source": "FDD Overnight Brief (citing Reuters)",
-          "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
-          "date": "2026-12-21",
-          "videoQuery": "US Saudi Arabia missile warning system sale"
+          "title": "UN raises its 2027 humanitarian appeal for Gaza and the West Bank to $4.6 billion",
+          "summary": "The UN is asking for 10% more money next year to help about 3 million people, as winter conditions worsen; a 12-day-old baby in Gaza City died of hypothermia on 21 December, his father told the Associated Press. Israel's new prime minister Gadi Eisenkot, who met President Trump on 22 December, has said strikes in Gaza will continue.",
+          "source": "Havana Times / Democracy Now (citing AP, UN)",
+          "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-23-2026/",
+          "date": "2026-12-23",
+          "videoQuery": "UN Gaza humanitarian appeal 2027"
         },
         {
-          "title": "Japan's defence budget set to top 10 trillion yen for the first time",
-          "summary": "A draft Defence Ministry outline reported by the Mainichi Shimbun puts fiscal 2027 defence spending above 10 trillion yen (about US$63 billion), a 15th straight record. Tokyo has been raising spending amid tensions in the region.",
-          "source": "The Standard (citing Mainichi Shimbun)",
-          "url": "https://www.thestandard.com.hk/news/article/352130/Morning-Recap-December-23-2026",
-          "date": "2026-12-22",
-          "videoQuery": "Japan record defense budget 2027"
+          "title": "Yemen: deadly strike on a camp near Sanaa, with each side blaming the other",
+          "summary": "The Houthi authorities say 19 people were killed and 35 wounded at a camp for poor families outside Sanaa and blame Saudi Arabia. Yemen's Saudi-backed government says a Houthi missile fell in the area.",
+          "source": "Havana Times / Democracy Now",
+          "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-23-2026/",
+          "date": "2026-12-23",
+          "videoQuery": "Yemen Sanaa camp strike"
         }
       ]
     },
@@ -39,40 +40,38 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "Peru transfers 60,000+ cookstove credits to Switzerland under Article 6",
-          "summary": "Peru moved more than 60,000 ITMOs from a clean-cookstove programme to Switzerland, described as the first Article 6.2 transfer by any country in the Americas. Switzerland now holds over 200,000 ITMOs in total.",
-          "source": "Carbon Pulse; UNEP-CCC",
-          "url": "https://carbon-pulse.com/582380/",
-          "date": "2026-12-16",
-          "why": "A working template for Ghana: cookstove-type projects can earn ITMOs sold to Switzerland, Ghana's main Article 6 buyer.",
-          "videoQuery": "Article 6 ITMO transfer cookstoves Switzerland"
-        },
-        {
-          "title": "Met Office expects 2027 to be the hottest year on record",
-          "summary": "The UK Met Office forecasts global temperatures of roughly 1.58 to 1.82°C above pre-industrial levels next year, helped by the strong El Niño. The 2026 Arctic Report Card, published for the first time without US government funding, logged record greening, more wildfires and worsening ocean acidification.",
-          "source": "Carbon Brief",
-          "url": "https://www.carbonbrief.org/cited-22-december-2026-arctic-report-card-record-heat-in-2027-science-highlights-of-2026",
+          "title": "ICVCM gives its high-integrity label to Equitable Earth's forest-protection method",
+          "summary": "The Integrity Council approved Equitable Earth's M002 forest conservation (REDD+) method as meeting its Core Carbon Principles. The standard, not the developer, sets baselines using satellite data, takes a default 10% leakage deduction, and requires benefit-sharing with local communities; the Council noted the baseline approach is not yet fully tested.",
+          "source": "OneStop ESG; ESG News",
+          "url": "https://onestopesg.com/esg-news/icvcm-equitable-earth-forest-conservation",
           "date": "2026-12-22",
-          "why": "More heat raises demand for adaptation and for credible climate finance in West Africa.",
-          "videoQuery": "Met Office 2027 hottest year forecast"
+          "why": "Shows where buyers are heading: credits where baselines and data are set independently, the same logic as your sensor-based MRV.",
+          "videoQuery": "ICVCM Core Carbon Principles approval"
         },
         {
-          "title": "45 scientists warn Article 6.4 carbon-removal safeguards are weakening",
-          "summary": "An open letter from 45 scientists and climate experts says rules on what happens when stored carbon is lost are being watered down, partly through fossil-fuel lobbying. They want durable and temporary storage treated differently and losses replaced physically rather than covered by insurance or buffer funds.",
-          "source": "RenewEconomy",
-          "url": "https://reneweconomy.com.au/reductions-on-paper-scientists-says-fossil-fuel-lobbying-is-eroding-carbon-market-integrity/",
-          "date": "2026-12-21",
-          "why": "Integrity rules under Article 6.4 shape which credits buyers will trust and pay a premium for.",
-          "videoQuery": "Article 6.4 carbon removal permanence integrity"
+          "title": "More Article 6 partnerships signed: Bangladesh–Maldives and Peru–South Korea",
+          "summary": "Bangladesh and the Maldives signed a five-year memorandum on Article 6 carbon-credit cooperation, including blue carbon. Peru and South Korea signed a memorandum on Article 6.2 rules in Lima; neither deal published project volumes.",
+          "source": "ESG News Carbon Desk; Carbon Pulse",
+          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
+          "date": "2026-12-23",
+          "why": "Ghana competes with these countries for buyers like Switzerland, Singapore and South Korea; each new deal changes the market.",
+          "videoQuery": "Article 6.2 bilateral agreement carbon credits"
         },
         {
-          "title": "Industry says EU removal targets need biochar",
-          "summary": "Carbon-removal companies warn that if biochar is left out, the EU will meet only a fraction of its planned 250 million tonnes of removal purchases linked to the EU ETS. Separately, the UK pushed key carbon-removal decisions into a delivery plan with no date.",
-          "source": "Carbon Pulse",
-          "url": "https://carbon-pulse.com/582338/",
-          "date": "2026-12-16",
-          "why": "Biochar from fish-smoking or farm waste could become a second revenue line if EU demand opens up.",
-          "videoQuery": "biochar carbon removal EU ETS"
+          "title": "California and Quebec cut allowances at their next carbon auction by about 14%",
+          "summary": "Their joint auction on 17 February 2027 will offer 42.7 million current allowances, down from 49.4 million in November, with reserve prices of about $30.38 in California. Tighter supply usually supports carbon prices.",
+          "source": "ESG News (citing California Air Resources Board)",
+          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
+          "date": "2026-12-23",
+          "videoQuery": "California cap and trade auction 2027"
+        },
+        {
+          "title": "Peruvian residents file a new climate-damage case against RWE",
+          "summary": "Four residents of Huaraz, Peru, are suing German utility RWE in Essen over flood-protection costs at a glacial lake, asking it to pay a share based on its roughly 0.24% of global man-made emissions. It builds on a 2025 German court ruling that such claims can be heard in principle.",
+          "source": "ESG News (citing Germanwatch)",
+          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
+          "date": "2026-12-23",
+          "videoQuery": "Huaraz RWE climate lawsuit"
         }
       ]
     },
@@ -82,37 +81,38 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Fidelity Bank Ghana lists on the GSE after an oversubscribed IPO",
-          "summary": "The bank raised GH¢1.65 billion against a GH¢1.6 billion target, and its shares are now trading on the Ghana Stock Exchange. Bank of Ghana Governor Johnson Pandit Asiama called it a step toward wider local ownership and deeper capital markets.",
-          "source": "Ghanaian Times; Graphic Online",
-          "url": "https://ghanaiantimes.com.gh/fidelity-bank-lists-on-gse-after-gh%c2%a21-65bn-oversubscribed-ipo/",
+          "title": "Electricity up 3.8% and water up 2.35% in Ghana from 1 January",
+          "summary": "PURC's quarterly review raises tariffs for the first quarter of 2027, citing the cedi's 3.56% slide to about GH¢11.98 per dollar and a higher inflation assumption, even though gas costs fell slightly.",
+          "source": "Graphic Online; MyJoyOnline",
+          "url": "https://www.myjoyonline.com/new-year-tariff-hikes-electricity-up-3-80-water-2-35-from-january-1/",
           "date": "2026-12-22",
-          "why": "Strong local investor appetite is a good sign for raising capital for Ghanaian climate businesses.",
-          "videoQuery": "Fidelity Bank Ghana listing Ghana Stock Exchange"
+          "why": "Rising power costs strengthen the case for efficient ovens and solar for fish processors.",
+          "videoQuery": "PURC tariff increase January 2027 Ghana"
         },
         {
-          "title": "Health Minister promises quarterly postings for new doctors",
-          "summary": "Kwabena Mintah Akandoh said doctors will now be posted every quarter, with incentives for those who go to underserved areas, at the induction of 783 new medical and dental practitioners in Accra. He added that new health facilities will be built with staff housing.",
-          "source": "Ghanaian Times",
-          "url": "https://ghanaiantimes.com.gh/no-more-delays-in-posting-doctors-health-minister/",
-          "date": "2026-12-22",
-          "videoQuery": "Ghana Health Minister Akandoh doctors posting"
+          "title": "Ghana must fund childhood vaccines itself, over $50m a year, as Gavi support ends",
+          "summary": "The National Vaccine Institute's CEO, Dr Sodzi Sodzi-Tettey, said Ghana will leave the Gavi platform around 2030 and pay the full cost, and urged investment in local vaccine manufacturing.",
+          "source": "Citi Newsroom",
+          "url": "https://www.citinewsroom.com/2026/12/ghana-to-spend-over-50m-annually-on-childhood-vaccines-from-2030/",
+          "date": "2026-12-23",
+          "videoQuery": "Ghana Gavi transition vaccines"
         },
         {
-          "title": "Ghana prepares its 2027 AU chairmanship with a push on looted heritage",
-          "summary": "Tourism Minister Abla Dzifa Gomashie opened a restitution and reparations workshop in Accra, calling for a united African position on returning looted artefacts. She set out five priorities for Ghana's 2027 African Union chairmanship under President Mahama, including heritage tourism and creative-economy jobs.",
-          "source": "GBC Ghana Online",
-          "url": "https://www.gbcghanaonline.com/general/ghana-readies/2026/",
-          "date": "2026-12-22",
-          "videoQuery": "Ghana AU chairmanship 2027 reparations restitution"
+          "title": "14 more Ghanaians freed from detention in Libya",
+          "summary": "Foreign Minister Samuel Okudzeto Ablakwa said diplomatic talks secured the release of 14 more nationals, bringing the total freed to 18 of the 73 Ghana had raised concern about. IOM has offered free repatriation.",
+          "source": "Ghana News Agency",
+          "url": "https://gna.org.gh/2026/12/ghana-secures-release-of-14-more-nationals-from-libya/",
+          "date": "2026-12-23",
+          "videoQuery": "Ghanaians released Libya detention"
         },
         {
-          "title": "WHO urges countries to lift Ebola travel limits on Uganda",
-          "summary": "WHO chief Tedros Adhanom Ghebreyesus asked countries to drop Ebola-related travel restrictions on Uganda, which declared its outbreak over in August after 20 confirmed cases and two deaths. The US and Canada still keep restrictions in place, while Congo's much larger outbreak continues.",
-          "source": "Nile Post via AllAfrica",
-          "url": "https://allafrica.com/stories/202612220061.html",
-          "date": "2026-12-21",
-          "videoQuery": "WHO Uganda Ebola travel restrictions Tedros"
+          "title": "IMF approves a $2 billion programme for Senegal",
+          "summary": "The IMF board approved a 36-month, roughly $2 billion arrangement on 21 December, with about $365.6 million available at once. A joint IMF–World Bank analysis says Senegal is in debt distress, with public debt near 112% of GDP at end-2025.",
+          "source": "Africa Growth Brief (citing Reuters, IMF); MyJoyOnline",
+          "url": "https://africagrowthintelligence.substack.com/p/africa-growth-brief-senegal-gets",
+          "date": "2026-12-22",
+          "why": "Ghana went through a similar IMF programme; Senegal is a useful comparison for your economics reading.",
+          "videoQuery": "IMF Senegal programme approved"
         }
       ]
     },
@@ -122,30 +122,39 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Congress passes tighter AI chip export controls; chip stocks fall",
-          "summary": "The House passed the Export Controls Modernization Act 331-0, sending it to President Trump; it would bar licences for the most powerful AI chips to China while still allowing some less advanced ones. The Nasdaq fell 1.1% on 22 December and semiconductor indexes dropped about 4.6%, while rare-earth miners rose on fears of Chinese retaliation.",
-          "source": "StockTitan; Eurasia Business News; The Motley Fool",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
-          "date": "2026-12-22",
-          "why": "US–China tech rivalry affects the price and supply of chips used in sensors and digital MRV.",
-          "videoQuery": "House passes AI chip export controls China 331-0"
+          "title": "Dow closes above 50,000 as oil prices fall",
+          "summary": "On 23 December the Dow rose 0.65% to about 50,106, the S&P 500 gained 0.82% and the Nasdaq about 1.15%. November data showed headline US inflation (PCE) easing to 3.8% but core inflation rising to 3.4%, and markets price a high chance of another Fed rate rise in January.",
+          "source": "The Motley Fool; JournalArta",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/",
+          "date": "2026-12-23",
+          "why": "Higher US rates make dollar borrowing dearer for African projects and can weigh on the cedi.",
+          "videoQuery": "Dow 50000 stock market December 23"
         },
         {
-          "title": "S&P cuts Nvidia's credit rating a notch",
-          "summary": "S&P Global lowered Nvidia's long-term rating to AA- from AA with a negative outlook, citing internal-control weaknesses and export-control investigations, though it said no violation has been established. Nvidia shares closed down 4.6%.",
-          "source": "StockTitan; The Standard",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
-          "date": "2026-12-22",
-          "videoQuery": "S&P downgrades Nvidia rating"
+          "title": "Oil drops about 3% after Trump says no immediate plan to act against Iran",
+          "summary": "Brent fell to around $91 a barrel and WTI to around $82, giving back Tuesday's gains after attacks on tankers and Saudi energy sites. A surprise rise in US crude stocks also weighed on prices.",
+          "source": "Admirals; StockInvest.us",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-today-23-december-2026",
+          "date": "2026-12-23",
+          "why": "Oil prices feed into Ghana's fuel costs and PURC tariff reviews.",
+          "videoQuery": "oil prices fall Iran Trump"
         },
         {
-          "title": "Oil jumps more than 3% after tanker attacks",
-          "summary": "Brent crude settled near $93.90 a barrel and US crude near $84.34 after attacks on tankers, including one at Basra, and on ships near the Strait of Hormuz. US 10-year Treasury yields stayed around 5%.",
-          "source": "StockTitan; Eurasia Business News",
-          "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/",
-          "date": "2026-12-22",
-          "why": "Higher oil prices feed into Ghana's fuel costs and inflation.",
-          "videoQuery": "oil prices tanker attacks Strait of Hormuz"
+          "title": "AI chip export bill still awaits Trump's signature",
+          "summary": "Congress passed the Export Controls Modernization Act unanimously, but Trump has not said whether he will sign it and warned it could hit chip stocks and trigger a trade war. Lam Research fell almost 6% on its China exposure.",
+          "source": "StockInvest.us; JournalArta",
+          "url": "https://stockinvest.us/digest/digest-us-premarket-2026-12-23",
+          "date": "2026-12-23",
+          "videoQuery": "Export Controls Modernization Act chips"
+        },
+        {
+          "title": "Norway boosts Norfund by $240m, with Ghana among expected beneficiaries",
+          "summary": "Norway's parliament approved a 75% increase for its development investment fund, taking its 2027 allocation to a record $560 million. Norfund invests from $5m (typically $20–40m) in areas including renewable energy, agriculture and green infrastructure.",
+          "source": "Citi Newsroom",
+          "url": "https://www.citinewsroom.com/2026/12/ghana-businesses-to-benefit-from-norways-240m-norfund-funding-boost/",
+          "date": "2026-12-23",
+          "why": "A potential investor once Carbon Clarity scales; note its $5m minimum ticket.",
+          "videoQuery": "Norfund investment Africa renewable energy"
         }
       ]
     },
@@ -155,124 +164,110 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "SpaceX recovers both stages of Starship for the first time",
-          "summary": "On its 16th flight, Starship's upper stage came back from orbit and was caught at the Texas launch tower, making it the first mission to recover both stages of an orbital rocket. On flight 15 the ship was caught but the booster was lost.",
-          "source": "The Standard; SBS News",
-          "url": "https://www.thestandard.com.hk/news/article/352130/Morning-Recap-December-23-2026",
-          "date": "2026-12-22",
-          "videoQuery": "Starship flight 16 full recovery"
+          "title": "Statins before 40 linked to fewer heart attacks and strokes in high-risk adults",
+          "summary": "A University of Hong Kong study of nearly 20,000 high-risk adults aged 18–39, published in Annals of Internal Medicine, found steady statin users had fewer major cardiovascular events over five years, with a modest rise in muscle problems. It was observational, so it cannot prove cause.",
+          "source": "ScienceDaily (American College of Physicians)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+          "date": "2026-12-23",
+          "videoQuery": "statins young adults study"
         },
         {
-          "title": "Boosting one protein helps brain cells clear Alzheimer's plaques in mice",
-          "summary": "Baylor College of Medicine researchers raised levels of the protein Sox9 in astrocytes, which then removed existing amyloid plaques and preserved memory in mice over six months. The team stresses it has not yet been shown in people.",
-          "source": "ScienceDaily (Nature Neuroscience)",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-          "date": "2026-12-21",
-          "videoQuery": "Sox9 astrocytes Alzheimer's plaques"
+          "title": "Over 128,000 fake AI-generated citations found in 2025 research papers",
+          "summary": "Cornell researchers writing in Nature found a sharp jump in made-up references after AI chatbots spread, and the invented citations mostly credited prominent male scholars.",
+          "source": "BrightSurf (Cornell University)",
+          "url": "https://www.brightsurf.com/news/L3R6WVY8/ai-sometimes-gives-credit-where-its-not-due-in-research-citations.html",
+          "date": "2026-12-23",
+          "why": "For your master's applications: always check every reference an AI tool suggests.",
+          "videoQuery": "AI hallucinated citations research"
         },
         {
-          "title": "'Junk' DNA found behind a rare childhood diabetes",
-          "summary": "University of Exeter scientists found mutations in two non-protein-coding RNA genes caused autoimmune diabetes in 19 babies, disrupting around 800 other genes. The finding could point to new drug targets for type 1 diabetes.",
-          "source": "ScienceDaily (American Journal of Human Genetics)",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
-          "date": "2026-12-21",
-          "videoQuery": "non-coding DNA neonatal diabetes Exeter"
-        },
-        {
-          "title": "A roundworm deletes 61% of its own genome",
-          "summary": "Warwick researchers found the worm Auanema rhodense discards about 61% of its DNA during development, keeping the full genome only in its reproductive cells. Understanding how it does this could help future large-scale genome editing.",
-          "source": "ScienceDaily (PNAS)",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-          "date": "2026-12-21",
-          "videoQuery": "worm deletes genome Auanema"
+          "title": "Childhood adversity linked to rheumatoid arthritis later in life",
+          "summary": "A University of Toronto study of 44,000 Canadians found that people who experienced abuse in childhood had a higher risk of rheumatoid arthritis, with depression and obesity part of the link.",
+          "source": "BrightSurf (University of Toronto)",
+          "url": "https://www.brightsurf.com/news/L3R6W3Q8/childhood-adversity-linked-to-rheumatoid-arthritis-in-later-life-among-44000-canadians.html",
+          "date": "2026-12-23"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Somalia launches a national clean-cooking strategy",
-      "summary": "With UNDP support, Somalia's government launched a plan to move households off charcoal and firewood, which nearly 90% still use, to protect health and forests.",
-      "source": "Shabelle Media via AllAfrica",
-      "url": "https://allafrica.com/stories/202612140298.html",
-      "date": "2026-12-14"
+      "title": "Africa: $400m to bring solar power to about 7.5 million Nigerians",
+      "summary": "The African Development Bank approved a loan for the first phase of Desert to Power in Nigeria, targeting 1.5 million households, 250,000 small businesses and 350,000 jobs.",
+      "source": "TaiyangNews; Africa Growth Brief",
+      "url": "https://taiyangnews.info/markets/middle-east-africa-solar-pv-news-snippets-december-18-2026",
+      "date": "2026-12-18",
+      "videoQuery": "Desert to Power Nigeria AfDB"
     },
     {
-      "title": "Uganda is Ebola-free and WHO wants travel bans lifted",
-      "summary": "Uganda ended its outbreak after 42 days with no new cases, and the WHO chief praised its support for Congo's response.",
-      "source": "Nile Post via AllAfrica",
-      "url": "https://allafrica.com/stories/202612220061.html",
-      "date": "2026-12-21"
+      "title": "Egypt's 1.7 GW solar-plus-storage 'Energy Valley' gets AfDB backing",
+      "summary": "The African Development Bank will provide up to $100 million for a project combining large-scale solar with nearly 4,000 MWh of battery storage.",
+      "source": "TaiyangNews",
+      "url": "https://taiyangnews.info/markets/middle-east-africa-solar-pv-news-snippets-december-18-2026",
+      "date": "2026-12-18"
     },
     {
-      "title": "Ghana inducts 783 new doctors and dentists",
-      "summary": "The new practitioners were welcomed in Accra as the Health Ministry promised faster postings and incentives for rural service.",
-      "source": "Ghanaian Times",
-      "url": "https://ghanaiantimes.com.gh/no-more-delays-in-posting-doctors-health-minister/",
+      "title": "18 Ghanaians now freed from Libyan detention, with more expected",
+      "summary": "Diplomatic talks have brought a second batch home-bound, and the IOM is offering free flights back.",
+      "source": "Ghana News Agency",
+      "url": "https://gna.org.gh/2026/12/ghana-secures-release-of-14-more-nationals-from-libya/",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "A woman will lead the UN for the first time in its 81-year history",
+      "summary": "Catherine Pollard is set to take charge on 1 January as interim Secretary-General, pending General Assembly approval.",
+      "source": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next",
       "date": "2026-12-22"
     },
     {
-      "title": "South Korea plans to close all 60 coal plants by 2040",
-      "summary": "Seoul's new roadmap widens an earlier plan that covered 39 plants by 2038.",
-      "source": "Carbon Pulse",
-      "url": "https://carbon-pulse.com/582580/",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "New CAR-T therapy approved for hard-to-treat myeloma",
-      "summary": "The US FDA gave accelerated approval to Gilead's anito-cel for patients with relapsed or refractory multiple myeloma.",
-      "source": "StockTitan",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Brazil's Amazon deforestation hits its lowest since 1988",
-      "summary": "Satellite data for August 2025 to July 2026 showed the lowest clearing rate on record, and Brazil approved a roadmap to halt forest loss by 2030.",
-      "source": "Carbon Brief",
-      "url": "https://www.carbonbrief.org/cropped-2-december-2026-cop31-takeaways-brazils-deforestation-roadmap-us-deep-sea-mining-lease",
-      "date": "2026-12-02"
+      "title": "Clean energy finance flows to smaller African solar developers",
+      "summary": "Oikocredit is lending $3.5 million for about 10 MW of business rooftop solar across Senegal, Botswana, Zambia and Uganda, and an East African fund committed $50 million to AXIAN Energy.",
+      "source": "TaiyangNews",
+      "url": "https://taiyangnews.info/markets/middle-east-africa-solar-pv-news-snippets-december-18-2026",
+      "date": "2026-12-18"
     }
   ],
   "watch": [
-    "US AI chip export law heading to President Trump, and whether China retaliates through rare-earth exports",
-    "Record El Niño lasting into early 2027 and its effect on West African rainfall and fish catches",
-    "Article 6 deals moving from paper to real ITMO transfers, and the debate over Article 6.4 permanence rules",
-    "Attacks on Gulf shipping pushing oil above $90 and what that means for Ghana's fuel prices",
-    "More Ghanaian companies raising money on the Ghana Stock Exchange"
+    "Article 6 deals multiplying: Bangladesh, Maldives, Peru and South Korea join the queue for buyers",
+    "Integrity labels (ICVCM) favouring independently set baselines and satellite or sensor data",
+    "Ghana's quarterly utility tariffs tracking the cedi and inflation",
+    "US core inflation rising and a possible January Fed hike, which can pressure African currencies",
+    "Africa paying for its own health programmes as Gavi support winds down"
   ],
   "quiz": [
     {
-      "q": "By what margin did the US House pass the AI chip export-control bill?",
+      "q": "By how much will Ghana's electricity tariffs rise from 1 January 2027?",
       "options": [
-        "218-210",
-        "331-0",
-        "290-130",
-        "Voice vote"
+        "2.35%",
+        "3.8%",
+        "5.37%",
+        "9.86%"
       ],
-      "a": "331-0",
-      "why": "The vote was unanimous and the bill now goes to President Trump."
+      "a": "3.8%",
+      "why": "PURC set electricity up 3.80% and water up 2.35% for the first quarter of 2027."
     },
     {
-      "q": "What kind of project produced Peru's first Article 6 credit transfer to Switzerland?",
+      "q": "Which country is Catherine Pollard, the UN's interim chief-designate, from?",
       "options": [
-        "Forest protection",
-        "Solar mini-grids",
-        "Clean cookstoves",
-        "Landfill gas"
+        "Liberia",
+        "Jamaica",
+        "Guyana",
+        "Ghana"
       ],
-      "a": "Clean cookstoves",
-      "why": "Peru moved more than 60,000 ITMOs from a cookstove programme, the first Article 6.2 transfer in the Americas."
+      "a": "Guyana",
+      "why": "The Security Council recommended the Guyanese official to serve from 1 January to 28 February 2027."
     },
     {
-      "q": "How much did Fidelity Bank Ghana raise in its IPO?",
+      "q": "Which body approved Equitable Earth's forest-protection method as meeting the Core Carbon Principles?",
       "options": [
-        "GH¢650 million",
-        "GH¢1.0 billion",
-        "GH¢1.65 billion",
-        "GH¢2.4 billion"
+        "UNFCCC Supervisory Body",
+        "ICVCM",
+        "Gold Standard",
+        "Verra"
       ],
-      "a": "GH¢1.65 billion",
-      "why": "It beat its GH¢1.6 billion target before listing on the Ghana Stock Exchange."
+      "a": "ICVCM",
+      "why": "The Integrity Council for the Voluntary Carbon Market awards the CCP label to methods it judges high-integrity."
     }
   ],
   "future": [
