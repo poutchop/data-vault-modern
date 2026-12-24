@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "suggestion": {
-    "date": "2026-12-23",
-    "part": "Ghana market",
-    "title": "Add a 'Meets Ghana's cookstove rules' checklist: map the pilot to the CMO's six national requirements, line by line",
-    "why": "Ghana's Carbon Market Office now sets national requirements for every cookstove project: a 35% fNRB default, kitchen performance tests run with the two national cookstove laboratories on baseline and project stoves, quarterly KPTs in year one, sensors on 20% of KPT samples, a fuel-switch risk check including seasonal cooking, and a justified, mapped beneficiary profile (CMO progress report, Aug 2026, p. 75). SafeSmoke's sensors and measured traditional-kiln baseline already go beyond these rules, but the document does not say so, and it still leans on AMS-II.G. With 36 cookstove projects in Ghana's pipeline and verifiers scoring only 2.25 out of 5, showing CMO compliance from day one makes SafeSmoke credible to the CMO and to Article 6 buyers.",
-    "action": "Insert a six-row table titled 'Meets Ghana's national cookstove requirements' in the Carbon method / Ghana section, with columns CMO rule | What SafeSmoke does in the 17-week pilot | Evidence produced. Rows: (1) fNRB 35% default: use 0.35 in every savings estimate, and add a note to switch to Ghana's country value once the CMO publishes it; (2) national labs: invite one of Ghana's two cookstove laboratories to run the KPT on 5 Chorkor and 5 SafeSmoke kilns; (3) KPT timing: one baseline KPT in weeks 1-2 and one project KPT in weeks 15-17, then quarterly in year one; (4) sensors on 20% of samples: SafeSmoke logs 100% of batches (temperature, CO, scale); (5) fuel-switch and seasons: log whether the old kiln is still used, in a bumper week and a lean week; (6) beneficiary profile and map: list owners, renters and commission smokers by landing beach, with a GPS point per kiln. Replace the AMS-II.G line with 'designed to Ghana CMO national requirements (2026) and Verra VM0050 v2'. Cite the CMO report, p. 75.",
-    "source": "Carbon Market Office, EPA Ghana, Annual progress report on the implementation of carbon market in Ghana, 2025 to 2026 half-year report (Aug 2026), Section 16, p. 75",
-    "url": "https://cmo.epa.gov.gh/wp-content/uploads/2026/09/Ghana_Carbon-Market-Annual-Progress-Report_August_2026_.pdf"
+    "date": "2026-12-24",
+    "part": "Inclusion",
+    "title": "Add a 'Women's results' box: six gender indicators logged with every batch, and a Gold Standard W+ co-label as the target",
+    "why": "A 2025 GIZ study for the Article 6 programme finds cookstove projects are 44% of household-device projects claiming gender benefits, yet most still have no gender indicators at all. Efficient stoves can save women up to 40% of cooking and firewood time, about two hours a day, and Gold Standard's W+ label sends at least 20% of a W+ unit's price to women. SafeSmoke already logs every batch by woman, so it can measure what most projects only claim, which strengthens the challenge's inclusion and transparency area and gives buyers a premium product.",
+    "action": "In the Inclusion section, insert a six-row table titled 'Women's results we measure', with columns Indicator | How it is collected | Shown where. Rows: (1) hours at the kiln per batch: sensor start and stop times; (2) kg wood bought per kg fish: connected scale; (3) CO alarm events per week: CO sensor; (4) cedis paid to her own mobile money: payout log; (5) women's committee attendance and votes, with renters and commission smokers counted separately: meeting register; (6) quiz score before and after: 10-question quiz. Say all six are posted on the weekly 'wood bundles saved' board and in the open books. Add one line under Benefit sharing: 'Target: Gold Standard W+ co-label on top of VM0050 v2, so the women's premium is independently verified.' Cite GIZ 2025, pp. 11 and 14.",
+    "source": "GIZ for BMZ, Interlinkages between gender and carbon markets (Climate Focus, Sept 2025), pp. 8-14",
+    "url": "https://giz.de/sites/default/files/media/pkb-document/2025-10/giz2025-en-interlinkages-between-gender-and-carbon-markets.pdf"
   },
   "evidence": [
+    {
+      "id": "joy-chorkor-smoke-cdkn-2026-05",
+      "date": "2026-05-05",
+      "added": "2026-12-24",
+      "part": "Health and food safety",
+      "title": "Climate Evidence: Chorkor fishmongers trapped between livelihood and harmful smoke",
+      "summary": "A JoyNews feature produced with CDKN and the University of Ghana's climate centre. A Korle Bu paediatrician likens a smoker's daily exposure to two packs of cigarettes (a comparison, not a measurement). Women say gas failed because it cannot dry fish or give the colour and taste buyers want, but they would switch to an alternative that works like firewood. Experts say alternatives must be cheaper, accessible and designed around women's real routines.",
+      "use": "Use in the Problem Statement and Kiln sections as women's own voice: flavour, colour and drying are design requirements, which is why the SafeSmoke kiln keeps flexible wood fuel rather than switching to gas.",
+      "source": "MyJoyOnline (JoyNews), Emmanuel Dzivenu, with CDKN, UG Centre for Climate Change and Sustainability Studies and CLARE R4I, 5 May 2026",
+      "url": "https://www.myjoyonline.com/climate-evidence-chorkor-fishmongers-trapped-between-livelihood-and-harmful-smoke-exposure/"
+    },
+    {
+      "id": "giz-gender-carbon-2025-09",
+      "date": "2025-09-09",
+      "added": "2026-12-24",
+      "part": "Inclusion",
+      "title": "GIZ / Climate Focus: Interlinkages between gender and carbon markets",
+      "summary": "A GIZ Article 6 capacity-building study finds that cookstove projects make up 44% of household-device projects claiming SDG 5 gains (217 Mt of credits), yet most still have no gender indicators. Efficient stoves can cut cooking and firewood time by up to 40%, about two hours a day. Gold Standard is the only standard explicitly focused on women's benefits; its W+ label scales with the share of women beneficiaries, with at least 20% of a W+ unit's price going to women (pp. 8-14).",
+      "use": "Cite in the Inclusion and Benefit sharing sections to show SafeSmoke fills a named gap: gender indicators measured per batch, and a W+ co-label to back the 60% women's share.",
+      "source": "GIZ for BMZ, Article 6 Capacity Building Programme; M. Montaño Guerrero and A. Kovács (Climate Focus), Sept 2025",
+      "url": "https://giz.de/sites/default/files/media/pkb-document/2025-10/giz2025-en-interlinkages-between-gender-and-carbon-markets.pdf"
+    },
     {
       "id": "cmo-cookstove-rules-2026-08",
       "date": "2026-08",
@@ -427,28 +449,6 @@
       "use": "Benefit distribution: cite it as an African legal benchmark showing a majority share to the people who hold the resource, and argue that for kilns the 'resource owner' is the woman who does the smoking (activity rights, not land rights).",
       "source": "TanzaniaInvest (18 Oct 2026)",
       "url": "https://www.tanzaniainvest.com/economy/carbon-trading-revenue-sharing"
-    },
-    {
-      "id": "iea-cop31-cooking-2026-11",
-      "date": "2026-11-12",
-      "added": "2026-12-03",
-      "part": "Innovation",
-      "title": "IEA at COP31: USD 900m new clean-cooking pledges ahead of the Nairobi Summit (27–28 Jan 2027), with women-led enterprises on the agenda",
-      "summary": "At a COP31 leaders' roundtable in Antalya, the IEA, Türkiye and Tanzania said nearly 1 billion Africans still lack clean cooking, linked to around 850,000 premature deaths a year. Of the USD 2.2 billion pledged at Paris in 2024, more than a third has been deployed, and the second Summit in Nairobi has already secured USD 900 million in new commitments. Leaders discussed extending clean cooking to institutions and backing local and women-led enterprises; carbon credits were not discussed.",
-      "use": "Cite in the 'why now' and funding section, and pitch SafeSmoke as a women-led productive-use clean cooking case to Nairobi Summit funders before 27 Jan 2027.",
-      "source": "International Energy Agency, Nov 2026",
-      "url": "https://www.iea.org/news/leaders-at-cop31-seek-to-accelerate-clean-cooking-progress-in-africa-ahead-of-nairobi-summit"
-    },
-    {
-      "id": "ghtimes-fuveme-2026-04",
-      "date": "2026-04-21",
-      "added": "2026-12-03",
-      "part": "Displacement",
-      "title": "Fuveme tidal surge washes away Volta fishing villages; hundreds displaced, WACA sea defence still at design stage",
-      "summary": "On 16 April 2026 tidal waves destroyed homes, canoes and nets around Fuveme in Anloga District; Dzaflagbe, Atorkorkodzi and other settlements were reported completely washed away, and hundreds of displaced residents are sheltering in coconut groves at Atiteti, unable to earn. News Ghana adds that the President visited on 29 April and placed the area under the World Bank-backed WACA programme (described as US$150 million, still at design stage), and that women in fish processing and trade bear compounded hardship. No exact head count was published.",
-      "use": "Use as the live Ghana displacement case in the challenge's inclusion and benefit-distribution sections: a mobile kiln and a wallet tied to the woman, not the site, keep income flowing when the sea takes the smoking yard.",
-      "source": "Ghanaian Times via AllAfrica (Samuel Agbewode), 21 Apr 2026; News Ghana (Apr 2026)",
-      "url": "https://allafrica.com/stories/202604220753.html"
     }
   ]
 }
