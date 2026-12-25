@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24",
-  "headline": "Catherine Pollard is set to become the UN's first woman leader on an interim basis, Ghana's power and water tariffs rise from 1 January, and the Dow tops 50,000 as oil falls.",
+  "updated": "2026-12-25",
+  "headline": "A US-brokered Christmas truce pauses fighting in Ukraine, Ghana says it has won a 50% share of digital lottery revenue, and a Ghana project joins a new five-year carbon removal deal.",
   "sections": [
     {
       "id": "world",
@@ -8,29 +8,34 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Catherine Pollard picked as the UN's first woman leader, on an interim basis",
-          "summary": "The Security Council agreed by acclamation on 21 December that Guyana's Catherine Pollard, the UN's management chief, should run the UN from 1 January to 28 February 2027, after months of deadlock over who succeeds António Guterres. The General Assembly still has to approve her, and the resolution bars her from becoming the permanent choice.",
-          "source": "Al Jazeera; AP via Times of Israel",
-          "url": "https://aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
-          "date": "2026-12-22",
-          "why": "A leadership gap at the UN can slow decisions on climate finance and development programmes Ghana relies on.",
-          "videoQuery": "Catherine Pollard interim UN secretary-general"
+          "title": "Christmas truce begins between Russia and Ukraine",
+          "summary": "A 48-hour ceasefire brokered by the US started late on 23 December and runs to the end of Christmas Day, the first of three holiday pauses. It came after a day of heavy Russian missile and drone strikes; Moscow and Kyiv each warned they would respond to any breach, and Russia's defence ministry accused Ukraine of violations that AP could not verify.",
+          "source": "AP via ClickOrlando; AFP via Arab News",
+          "url": "https://www.clickorlando.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+          "date": "2026-12-24",
+          "videoQuery": "Russia Ukraine Christmas truce"
         },
         {
-          "title": "UN raises its 2027 humanitarian appeal for Gaza and the West Bank to $4.6 billion",
-          "summary": "The UN is asking for 10% more money next year to help about 3 million people, as winter conditions worsen; a 12-day-old baby in Gaza City died of hypothermia on 21 December, his father told the Associated Press. Israel's new prime minister Gadi Eisenkot, who met President Trump on 22 December, has said strikes in Gaza will continue.",
-          "source": "Havana Times / Democracy Now (citing AP, UN)",
-          "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-23-2026/",
-          "date": "2026-12-23",
-          "videoQuery": "UN Gaza humanitarian appeal 2027"
+          "title": "European leaders ask for a longer pause, to 8 January",
+          "summary": "The leaders of France, Germany, Italy, Poland, the UK and the EU called for the ceasefire to run from 24 December to 8 January. AFP reports no progress yet in US-led talks on a permanent end to the war.",
+          "source": "AFP via Arab News",
+          "url": "https://www.arabnews.com/world/ukraine-truce-starts-after-day-of-massive-russian-attacks-3017592",
+          "date": "2026-12-24"
         },
         {
-          "title": "Yemen: deadly strike on a camp near Sanaa, with each side blaming the other",
-          "summary": "The Houthi authorities say 19 people were killed and 35 wounded at a camp for poor families outside Sanaa and blame Saudi Arabia. Yemen's Saudi-backed government says a Houthi missile fell in the area.",
-          "source": "Havana Times / Democracy Now",
-          "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-23-2026/",
+          "title": "Clint Eastwood dies at 96",
+          "summary": "The actor and director died at his home in Carmel, California, his family's spokeswoman said. He directed about 40 films, and two of them, Unforgiven and Million Dollar Baby, won Oscars for Best Picture and Best Director.",
+          "source": "ABC7; The National News Desk",
+          "url": "https://abc7.com/story/clint-eastwood-oscar-winning-actor-director-dies-96/20189344/",
           "date": "2026-12-23",
-          "videoQuery": "Yemen Sanaa camp strike"
+          "videoQuery": "Clint Eastwood dies at 96"
+        },
+        {
+          "title": "Holiday storm disrupts travel across the US",
+          "summary": "A large storm system brought snow, wind, rain and thunderstorms to parts of 35 US states over Christmas Eve. Hundreds of flights were cancelled and thousands delayed, and New Jersey declared a state of emergency.",
+          "source": "Yahoo News",
+          "url": "https://www.yahoo.com/news/weather-news/article/christmas-week-storm-threatens-travel-across-most-of-the-us-what-to-expect-day-by-day-102649398.html",
+          "date": "2026-12-24"
         }
       ]
     },
@@ -40,38 +45,29 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "ICVCM gives its high-integrity label to Equitable Earth's forest-protection method",
-          "summary": "The Integrity Council approved Equitable Earth's M002 forest conservation (REDD+) method as meeting its Core Carbon Principles. The standard, not the developer, sets baselines using satellite data, takes a default 10% leakage deduction, and requires benefit-sharing with local communities; the Council noted the baseline approach is not yet fully tested.",
-          "source": "OneStop ESG; ESG News",
-          "url": "https://onestopesg.com/esg-news/icvcm-equitable-earth-forest-conservation",
+          "title": "Ghana project in a new five-year carbon removal deal",
+          "summary": "MS Reinsurance signed a five-year deal with Climeworks Solutions to cover its operational emissions to 2030 with a mix of removals: agroforestry, biochar, enhanced rock weathering and BECCS, from projects in India, Ghana, the US and Denmark. Climeworks says it vetted each project for accounting, durability, monitoring and risk; which technology is in Ghana was not disclosed.",
+          "source": "Insurance Business; chemXplore",
+          "url": "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/ms-reinsurance-signs-diversified-carbon-removal-deal-with-climeworks-solutions-601622.aspx",
+          "date": "2026-12-18",
+          "why": "Corporate buyers are paying for Ghana removals, and they check monitoring and durability: the same evidence Carbon Clarity's sensors produce.",
+          "videoQuery": "Climeworks carbon removal portfolio"
+        },
+        {
+          "title": "COPEC asks for LPG tax cuts to support clean cooking",
+          "summary": "The Chamber of Petroleum Consumers says LPG now costs over GH¢20 a kilogram and wants taxes and levies on it reviewed. It warns high prices threaten Ghana's goal of 30–50% LPG use by 2050; the article carried no government response.",
+          "source": "Citi Newsroom",
+          "url": "https://www.citinewsroom.com/2026/12/copec-proposes-lpg-tax-cuts-to-support-ghanas-clean-cooking-drive/",
+          "date": "2026-12-24",
+          "why": "LPG prices shape what fuel processors and households choose, and the baseline that clean-cooking credits are measured against."
+        },
+        {
+          "title": "India sets emission targets for 490 companies in its carbon market",
+          "summary": "India has notified emission-intensity targets for 490 obligated entities in seven sectors, from cement and aluminium to refineries and textiles, under its Carbon Credit Trading Scheme. A minister also told parliament India has Article 6 cooperation agreements with Japan and South Korea.",
+          "source": "Indian Masterminds; ThePrint (PTI)",
+          "url": "https://indianmasterminds.com/news/india-carbon-credit-trading-scheme-490-industrial-entities-260278/",
           "date": "2026-12-22",
-          "why": "Shows where buyers are heading: credits where baselines and data are set independently, the same logic as your sensor-based MRV.",
-          "videoQuery": "ICVCM Core Carbon Principles approval"
-        },
-        {
-          "title": "More Article 6 partnerships signed: Bangladesh–Maldives and Peru–South Korea",
-          "summary": "Bangladesh and the Maldives signed a five-year memorandum on Article 6 carbon-credit cooperation, including blue carbon. Peru and South Korea signed a memorandum on Article 6.2 rules in Lima; neither deal published project volumes.",
-          "source": "ESG News Carbon Desk; Carbon Pulse",
-          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
-          "date": "2026-12-23",
-          "why": "Ghana competes with these countries for buyers like Switzerland, Singapore and South Korea; each new deal changes the market.",
-          "videoQuery": "Article 6.2 bilateral agreement carbon credits"
-        },
-        {
-          "title": "California and Quebec cut allowances at their next carbon auction by about 14%",
-          "summary": "Their joint auction on 17 February 2027 will offer 42.7 million current allowances, down from 49.4 million in November, with reserve prices of about $30.38 in California. Tighter supply usually supports carbon prices.",
-          "source": "ESG News (citing California Air Resources Board)",
-          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
-          "date": "2026-12-23",
-          "videoQuery": "California cap and trade auction 2027"
-        },
-        {
-          "title": "Peruvian residents file a new climate-damage case against RWE",
-          "summary": "Four residents of Huaraz, Peru, are suing German utility RWE in Essen over flood-protection costs at a glacial lake, asking it to pay a share based on its roughly 0.24% of global man-made emissions. It builds on a 2025 German court ruling that such claims can be heard in principle.",
-          "source": "ESG News (citing Germanwatch)",
-          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
-          "date": "2026-12-23",
-          "videoQuery": "Huaraz RWE climate lawsuit"
+          "why": "Big compliance markets like India's show how domestic and Article 6 systems can grow side by side, a model for Ghana."
         }
       ]
     },
@@ -81,38 +77,25 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Electricity up 3.8% and water up 2.35% in Ghana from 1 January",
-          "summary": "PURC's quarterly review raises tariffs for the first quarter of 2027, citing the cedi's 3.56% slide to about GH¢11.98 per dollar and a higher inflation assumption, even though gas costs fell slightly.",
-          "source": "Graphic Online; MyJoyOnline",
-          "url": "https://www.myjoyonline.com/new-year-tariff-hikes-electricity-up-3-80-water-2-35-from-january-1/",
-          "date": "2026-12-22",
-          "why": "Rising power costs strengthen the case for efficient ovens and solar for fish processors.",
-          "videoQuery": "PURC tariff increase January 2027 Ghana"
-        },
-        {
-          "title": "Ghana must fund childhood vaccines itself, over $50m a year, as Gavi support ends",
-          "summary": "The National Vaccine Institute's CEO, Dr Sodzi Sodzi-Tettey, said Ghana will leave the Gavi platform around 2030 and pay the full cost, and urged investment in local vaccine manufacturing.",
+          "title": "Government says Ghana's share of KGL lottery revenue rises to 50%",
+          "summary": "The Attorney-General's office says a renegotiated NLA–KGL digital lottery deal for 2026–2030 lifts the state's share of gross gaming revenue from about 5.2% to 50%, with real-time monitoring and audit rights. KGL has said publicly that the renegotiation is not finished and no new agreement has been signed.",
           "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/ghana-to-spend-over-50m-annually-on-childhood-vaccines-from-2030/",
-          "date": "2026-12-23",
-          "videoQuery": "Ghana Gavi transition vaccines"
+          "url": "https://www.citinewsroom.com/2026/12/government-secures-50-of-gross-gaming-revenue-in-renegotiated-nla-kgl-deal/",
+          "date": "2026-12-24"
         },
         {
-          "title": "14 more Ghanaians freed from detention in Libya",
-          "summary": "Foreign Minister Samuel Okudzeto Ablakwa said diplomatic talks secured the release of 14 more nationals, bringing the total freed to 18 of the 73 Ghana had raised concern about. IOM has offered free repatriation.",
-          "source": "Ghana News Agency",
-          "url": "https://gna.org.gh/2026/12/ghana-secures-release-of-14-more-nationals-from-libya/",
-          "date": "2026-12-23",
-          "videoQuery": "Ghanaians released Libya detention"
+          "title": "Nigeria freezes assets of alleged terror financiers",
+          "summary": "Nigeria's sanctions committee blacklisted seven people and four companies it links to Ansaru, ISWAP and the banned IPOB, ordering their funds frozen. One named US-based campaigner denies the allegations, and a security analyst questioned how well financial sanctions work against groups that rely on cash and ransoms.",
+          "source": "The Guardian Nigeria; BBC via Graphic Online",
+          "url": "https://guardian.ng/news/fg-blacklists-seven-individuals-four-firms-over-terror-financing/",
+          "date": "2026-12-23"
         },
         {
-          "title": "IMF approves a $2 billion programme for Senegal",
-          "summary": "The IMF board approved a 36-month, roughly $2 billion arrangement on 21 December, with about $365.6 million available at once. A joint IMF–World Bank analysis says Senegal is in debt distress, with public debt near 112% of GDP at end-2025.",
-          "source": "Africa Growth Brief (citing Reuters, IMF); MyJoyOnline",
-          "url": "https://africagrowthintelligence.substack.com/p/africa-growth-brief-senegal-gets",
-          "date": "2026-12-22",
-          "why": "Ghana went through a similar IMF programme; Senegal is a useful comparison for your economics reading.",
-          "videoQuery": "IMF Senegal programme approved"
+          "title": "DVLA to issue RFID number plates from 1 February",
+          "summary": "Ghana's licensing authority will start fitting new vehicles with RFID-enabled plates from 1 February 2027 after a pilot. Existing vehicles will be switched in a later exercise due to finish by the end of 2028.",
+          "source": "Citi Newsroom",
+          "url": "https://www.citinewsroom.com/2026/12/dvla-to-begin-issuing-rfid-enabled-number-plates-on-february-1-2027/",
+          "date": "2026-12-24"
         }
       ]
     },
@@ -122,39 +105,26 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Dow closes above 50,000 as oil prices fall",
-          "summary": "On 23 December the Dow rose 0.65% to about 50,106, the S&P 500 gained 0.82% and the Nasdaq about 1.15%. November data showed headline US inflation (PCE) easing to 3.8% but core inflation rising to 3.4%, and markets price a high chance of another Fed rate rise in January.",
-          "source": "The Motley Fool; JournalArta",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/",
-          "date": "2026-12-23",
-          "why": "Higher US rates make dollar borrowing dearer for African projects and can weigh on the cedi.",
-          "videoQuery": "Dow 50000 stock market December 23"
+          "title": "US stocks rise again in a short Christmas Eve session",
+          "summary": "The Dow gained 0.86% to about 50,539 and the S&P 500 rose to about 7,433, helped by AI optimism and easing US–China trade tensions. Gold rose to around $3,647 an ounce.",
+          "source": "The Motley Fool; ABC News (Australia)",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally",
+          "date": "2026-12-24"
         },
         {
-          "title": "Oil drops about 3% after Trump says no immediate plan to act against Iran",
-          "summary": "Brent fell to around $91 a barrel and WTI to around $82, giving back Tuesday's gains after attacks on tankers and Saudi energy sites. A surprise rise in US crude stocks also weighed on prices.",
-          "source": "Admirals; StockInvest.us",
-          "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-today-23-december-2026",
-          "date": "2026-12-23",
-          "why": "Oil prices feed into Ghana's fuel costs and PURC tariff reviews.",
-          "videoQuery": "oil prices fall Iran Trump"
+          "title": "US and China extend their trade truce by six months",
+          "summary": "The two countries extended the Busan trade pact to 10 July 2027, according to market reports. Investors cited the extension as a reason for this week's gains.",
+          "source": "ABC News (Australia); The Motley Fool",
+          "url": "https://abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
+          "date": "2026-12-24",
+          "why": "Calmer US–China trade tends to steady commodity prices that matter for Ghana's cocoa, gold and oil earnings."
         },
         {
-          "title": "AI chip export bill still awaits Trump's signature",
-          "summary": "Congress passed the Export Controls Modernization Act unanimously, but Trump has not said whether he will sign it and warned it could hit chip stocks and trigger a trade war. Lam Research fell almost 6% on its China exposure.",
-          "source": "StockInvest.us; JournalArta",
-          "url": "https://stockinvest.us/digest/digest-us-premarket-2026-12-23",
-          "date": "2026-12-23",
-          "videoQuery": "Export Controls Modernization Act chips"
-        },
-        {
-          "title": "Norway boosts Norfund by $240m, with Ghana among expected beneficiaries",
-          "summary": "Norway's parliament approved a 75% increase for its development investment fund, taking its 2027 allocation to a record $560 million. Norfund invests from $5m (typically $20–40m) in areas including renewable energy, agriculture and green infrastructure.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/ghana-businesses-to-benefit-from-norways-240m-norfund-funding-boost/",
-          "date": "2026-12-23",
-          "why": "A potential investor once Carbon Clarity scales; note its $5m minimum ticket.",
-          "videoQuery": "Norfund investment Africa renewable energy"
+          "title": "Trump signs a five-year US farm bill",
+          "summary": "The president signed a five-year farm bill worth nearly $1.4 trillion, ABC News Australia reported.",
+          "source": "ABC News (Australia)",
+          "url": "https://abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
+          "date": "2026-12-24"
         }
       ]
     },
@@ -164,110 +134,115 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Statins before 40 linked to fewer heart attacks and strokes in high-risk adults",
-          "summary": "A University of Hong Kong study of nearly 20,000 high-risk adults aged 18–39, published in Annals of Internal Medicine, found steady statin users had fewer major cardiovascular events over five years, with a modest rise in muscle problems. It was observational, so it cannot prove cause.",
-          "source": "ScienceDaily (American College of Physicians)",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-          "date": "2026-12-23",
-          "videoQuery": "statins young adults study"
-        },
-        {
-          "title": "Over 128,000 fake AI-generated citations found in 2025 research papers",
-          "summary": "Cornell researchers writing in Nature found a sharp jump in made-up references after AI chatbots spread, and the invented citations mostly credited prominent male scholars.",
-          "source": "BrightSurf (Cornell University)",
-          "url": "https://www.brightsurf.com/news/L3R6WVY8/ai-sometimes-gives-credit-where-its-not-due-in-research-citations.html",
-          "date": "2026-12-23",
-          "why": "For your master's applications: always check every reference an AI tool suggests.",
-          "videoQuery": "AI hallucinated citations research"
-        },
-        {
-          "title": "Childhood adversity linked to rheumatoid arthritis later in life",
-          "summary": "A University of Toronto study of 44,000 Canadians found that people who experienced abuse in childhood had a higher risk of rheumatoid arthritis, with depression and obesity part of the link.",
-          "source": "BrightSurf (University of Toronto)",
-          "url": "https://www.brightsurf.com/news/L3R6W3Q8/childhood-adversity-linked-to-rheumatoid-arthritis-in-later-life-among-44000-canadians.html",
+          "title": "GLP-1 drugs linked to better outcomes in liver disease",
+          "summary": "A Penn State study in the European Journal of Internal Medicine found adults with fatty liver disease who started GLP-1 medicines had 28% fewer major heart events and were far less likely to be hospitalised or die. It is an observational study, so it shows a link, not proof.",
+          "source": "Penn State via BrightSurf",
+          "url": "https://www.brightsurf.com/news/80E0JP38/glp-1-use-linked-to-lower-cardiovascular-risk-among-adults-with-liver-disease.html",
           "date": "2026-12-23"
+        },
+        {
+          "title": "Vaccine prevents stomach cancer in mice",
+          "summary": "Umeå University researchers report in Science Translational Medicine a vaccine against H. pylori bacteria that stopped stomach cancer developing in mice by blocking the bacteria from attaching. Human trials would be needed next.",
+          "source": "Umeå University via BrightSurf",
+          "url": "https://www.brightsurf.com/news/8Y4G226L/new-vaccine-shows-promise-in-protecting-against-stomach-cancer.html",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Sachet alcohol bans in Malawi and Uganda did not last",
+          "summary": "A University of Stirling study found that banning small alcohol sachets did not keep availability down, as drinkers moved to small bottles of strong spirits and unrecorded local alcohol.",
+          "source": "University of Stirling via BrightSurf",
+          "url": "https://www.brightsurf.com/news/1WRD6Z2L/african-alcohol-sachet-bans-failed-to-sustain-reductions-in-availability.html",
+          "date": "2026-12-23",
+          "why": "A reminder that product bans can shift behaviour rather than stop it, useful thinking for any policy campaign."
+        },
+        {
+          "title": "Webb telescope finds the most distant 'little red dot'",
+          "summary": "Astronomers using the James Webb Space Telescope found the farthest known 'little red dot', a compact red object from 400–500 million years after the Big Bang.",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+          "date": "2026-12-23",
+          "videoQuery": "James Webb little red dots"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Africa: $400m to bring solar power to about 7.5 million Nigerians",
-      "summary": "The African Development Bank approved a loan for the first phase of Desert to Power in Nigeria, targeting 1.5 million households, 250,000 small businesses and 350,000 jobs.",
-      "source": "TaiyangNews; Africa Growth Brief",
-      "url": "https://taiyangnews.info/markets/middle-east-africa-solar-pv-news-snippets-december-18-2026",
-      "date": "2026-12-18",
-      "videoQuery": "Desert to Power Nigeria AfDB"
+      "title": "Uganda breaks ground on its first foot-and-mouth vaccine plant",
+      "summary": "Uganda started building a plant to make cattle vaccines with Egypt's help; ministers say it will take two to three years and could open export markets for beef and milk.",
+      "source": "Xinhua via Ghanamma",
+      "url": "https://www.ghanamma.com/2026/12/22/uganda-breaks-ground-on-its-first-foot-and-mouth-vaccine-plant/",
+      "date": "2026-12-21"
     },
     {
-      "title": "Egypt's 1.7 GW solar-plus-storage 'Energy Valley' gets AfDB backing",
-      "summary": "The African Development Bank will provide up to $100 million for a project combining large-scale solar with nearly 4,000 MWh of battery storage.",
-      "source": "TaiyangNews",
-      "url": "https://taiyangnews.info/markets/middle-east-africa-solar-pv-news-snippets-december-18-2026",
-      "date": "2026-12-18"
+      "title": "$2.1 billion for primary health care in Eastern and Southern Africa",
+      "summary": "The World Bank launched SPARK PHC Africa, aiming to give about 155 million people better health services by 2034 and to boost local medicine manufacturing, starting with Uganda.",
+      "source": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa",
+      "date": "2026-12-21"
     },
     {
-      "title": "18 Ghanaians now freed from Libyan detention, with more expected",
-      "summary": "Diplomatic talks have brought a second batch home-bound, and the IOM is offering free flights back.",
-      "source": "Ghana News Agency",
-      "url": "https://gna.org.gh/2026/12/ghana-secures-release-of-14-more-nationals-from-libya/",
+      "title": "Jesus' birthplace grotto gets its first restoration in 600 years",
+      "summary": "Conservation work under Bethlehem's Church of the Nativity is under way with agreement from all three churches that share it, and is due to finish by mid-2027.",
+      "source": "BBC via Citi Newsroom",
+      "url": "https://www.citinewsroom.com/2026/12/grotto-believed-to-be-birthplace-of-jesus-gets-first-makeover-for-600-years/",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "A pause in the guns for Christmas",
+      "summary": "Ukraine and Russia began the first of three 48-hour holiday ceasefires, a small window of calm for civilians.",
+      "source": "AP via ClickOrlando",
+      "url": "https://www.clickorlando.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Greening empty lots cut crime for a decade",
+      "summary": "A Rutgers study in PNAS found that cleaning and planting vacant lots in Philadelphia reduced nearby crime for 10 years.",
+      "source": "Rutgers via BrightSurf",
+      "url": "https://www.brightsurf.com/news/L3R6W0Y8/greening-vacant-lots-can-reduce-neighborhood-crime-long-term-study-finds.html",
       "date": "2026-12-23"
-    },
-    {
-      "title": "A woman will lead the UN for the first time in its 81-year history",
-      "summary": "Catherine Pollard is set to take charge on 1 January as interim Secretary-General, pending General Assembly approval.",
-      "source": "Al Jazeera",
-      "url": "https://aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Clean energy finance flows to smaller African solar developers",
-      "summary": "Oikocredit is lending $3.5 million for about 10 MW of business rooftop solar across Senegal, Botswana, Zambia and Uganda, and an East African fund committed $50 million to AXIAN Energy.",
-      "source": "TaiyangNews",
-      "url": "https://taiyangnews.info/markets/middle-east-africa-solar-pv-news-snippets-december-18-2026",
-      "date": "2026-12-18"
     }
   ],
   "watch": [
-    "Article 6 deals multiplying: Bangladesh, Maldives, Peru and South Korea join the queue for buyers",
-    "Integrity labels (ICVCM) favouring independently set baselines and satellite or sensor data",
-    "Ghana's quarterly utility tariffs tracking the cedi and inflation",
-    "US core inflation rising and a possible January Fed hike, which can pressure African currencies",
-    "Africa paying for its own health programmes as Gavi support winds down"
+    "Whether the holiday ceasefires in Ukraine hold and lead to a longer truce",
+    "Corporate carbon removal buyers choosing mixed portfolios that include African projects",
+    "LPG pricing and taxes in Ghana's clean-cooking strategy",
+    "India's compliance carbon market and its Article 6 deals with Japan and South Korea",
+    "Final status of Ghana's NLA–KGL lottery agreement"
   ],
   "quiz": [
     {
-      "q": "By how much will Ghana's electricity tariffs rise from 1 January 2027?",
+      "q": "Which four countries host projects in MS Reinsurance's new carbon removal deal with Climeworks?",
       "options": [
-        "2.35%",
-        "3.8%",
-        "5.37%",
-        "9.86%"
+        "India, Ghana, the US and Denmark",
+        "Kenya, Brazil, Norway and Japan",
+        "Ghana, Nigeria, Peru and Canada",
+        "India, Kenya, Iceland and the US"
       ],
-      "a": "3.8%",
-      "why": "PURC set electricity up 3.80% and water up 2.35% for the first quarter of 2027."
+      "a": "India, Ghana, the US and Denmark",
+      "why": "The five-year portfolio mixes agroforestry, biochar, rock weathering and BECCS in those four countries."
     },
     {
-      "q": "Which country is Catherine Pollard, the UN's interim chief-designate, from?",
+      "q": "According to Ghana's Attorney-General, what share of gross gaming revenue will the state get under the renegotiated NLA–KGL deal?",
       "options": [
-        "Liberia",
-        "Jamaica",
-        "Guyana",
-        "Ghana"
+        "5.2%",
+        "25%",
+        "50%",
+        "70%"
       ],
-      "a": "Guyana",
-      "why": "The Security Council recommended the Guyanese official to serve from 1 January to 28 February 2027."
+      "a": "50%",
+      "why": "Up from about 5.2%, though KGL says no new agreement has been signed."
     },
     {
-      "q": "Which body approved Equitable Earth's forest-protection method as meeting the Core Carbon Principles?",
+      "q": "How many obligated companies now have emission targets under India's Carbon Credit Trading Scheme?",
       "options": [
-        "UNFCCC Supervisory Body",
-        "ICVCM",
-        "Gold Standard",
-        "Verra"
+        "208",
+        "282",
+        "490",
+        "1,000"
       ],
-      "a": "ICVCM",
-      "why": "The Integrity Council for the Voluntary Carbon Market awards the CCP label to methods it judges high-integrity."
+      "a": "490",
+      "why": "282 were added in 2025 and 208 more in January 2026, making 490 across seven sectors."
     }
   ],
   "future": [
