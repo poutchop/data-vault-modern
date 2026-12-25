@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "suggestion": {
-    "date": "2026-12-24",
-    "part": "Inclusion",
-    "title": "Add a 'Women's results' box: six gender indicators logged with every batch, and a Gold Standard W+ co-label as the target",
-    "why": "A 2025 GIZ study for the Article 6 programme finds cookstove projects are 44% of household-device projects claiming gender benefits, yet most still have no gender indicators at all. Efficient stoves can save women up to 40% of cooking and firewood time, about two hours a day, and Gold Standard's W+ label sends at least 20% of a W+ unit's price to women. SafeSmoke already logs every batch by woman, so it can measure what most projects only claim, which strengthens the challenge's inclusion and transparency area and gives buyers a premium product.",
-    "action": "In the Inclusion section, insert a six-row table titled 'Women's results we measure', with columns Indicator | How it is collected | Shown where. Rows: (1) hours at the kiln per batch: sensor start and stop times; (2) kg wood bought per kg fish: connected scale; (3) CO alarm events per week: CO sensor; (4) cedis paid to her own mobile money: payout log; (5) women's committee attendance and votes, with renters and commission smokers counted separately: meeting register; (6) quiz score before and after: 10-question quiz. Say all six are posted on the weekly 'wood bundles saved' board and in the open books. Add one line under Benefit sharing: 'Target: Gold Standard W+ co-label on top of VM0050 v2, so the women's premium is independently verified.' Cite GIZ 2025, pp. 11 and 14.",
-    "source": "GIZ for BMZ, Interlinkages between gender and carbon markets (Climate Focus, Sept 2025), pp. 8-14",
-    "url": "https://giz.de/sites/default/files/media/pkb-document/2025-10/giz2025-en-interlinkages-between-gender-and-carbon-markets.pdf"
+    "date": "2026-12-25",
+    "part": "Carbon literacy",
+    "title": "Add a 'Clean fish' PAH card and two quiz questions, and offer CSIR-FRI a before/after PAH test",
+    "why": "CSIR-FRI's 2026 trainings in six Ghanaian fishing communities found most processors had little or no prior knowledge of PAHs, even though PAHs are the reason smoked fish fails EU limits. The same trainings showed the retrofitted Chorkor and modified Ahotor use less firewood and give a cleaner finish. SafeSmoke's literacy kit covers carbon and wood, but a health-and-market message ties the drip tray and lid to cleaner fish she can sell for more, which makes the literacy tools more persuasive and the pilot easier to fund.",
+    "action": "In the Carbon literacy section, add a new picture card, 'Clean fish sells': fat dripping onto fire makes smoke that gets into the fish; the drip tray and lid keep it out. Replace two of the 10 quiz questions with: (a) 'What happens when fish fat drips onto the fire?' and (b) 'Which part of the SafeSmoke kiln stops it?' Then add one row to the pilot plan: 'Week 4 and week 16: send 5 fish samples from traditional kilns and 5 from SafeSmoke kilns for PAH testing, with CSIR-FRI (Small Fish for Climate Change, with the University of Bergen) invited as lab partner.' Cite GNA, 11 Sept 2026.",
+    "source": "Ghana News Agency, 'Fish processors trained on safer smoking technologies to improve food safety', 11 Sept 2026",
+    "url": "https://gna.org.gh/2026/09/fish-processors-trained-on-safer-smoking-technologies-to-improve-food-safety/"
   },
   "evidence": [
+    {
+      "id": "graphic-ghana-cm-regs-2027-2026-12",
+      "date": "2026-12-10",
+      "added": "2026-12-25",
+      "part": "Ghana market",
+      "title": "EPA: Ghana to replace carbon market guidelines with regulations in 2027",
+      "summary": "EPA Deputy Director Juliana Bempah said Ghana is moving from carbon market guidelines to dedicated regulations, expected in 2027. She pointed to the Carbon Market Office, a national registry that tracks activities and outcomes, and cooperation agreements with Switzerland, Singapore, Sweden and South Korea. Article 6.2 projects remain subject to approved methods and MRV rules.",
+      "use": "Ghana market section: add a line that the pilot's signed benefit-sharing rules will be submitted to the CMO during the 2027 move to regulations, so SafeSmoke's rules can feed national rules rather than chase them.",
+      "source": "Graphic Online (Maclean Kwofi), 10 Dec 2026",
+      "url": "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-to-introduce-carbon-market-regulations-in-2027-epa.html"
+    },
+    {
+      "id": "gna-csirfri-pah-training-2026-09",
+      "date": "2026-09-11",
+      "added": "2026-12-25",
+      "part": "Carbon literacy",
+      "title": "CSIR-FRI trains fish processors in six communities on PAHs and safer ovens",
+      "summary": "CSIR-FRI ran trainings in Vodza, Saltpond-Ankaful, Ahwiam, Joma, Akosombo and Kpong, demonstrating the traditional Chorkor, retrofitted Chorkor and modified Ahotor ovens on sardinella and tilapia. The retrofitted Chorkor and modified Ahotor used less firewood and gave a cleaner finish. CSIR-FRI's Dr Amy Atter reported that most processors had little or no prior knowledge of PAHs. The work sits under the Small Fish for Climate Change initiative with the University of Bergen, funded by the Research Council of Norway.",
+      "use": "Carbon literacy area: cite it as proof that PAH awareness is near zero, and justify adding a PAH picture card and quiz questions; name CSIR-FRI/Bergen as a possible lab partner.",
+      "source": "Ghana News Agency (Albert Oppong-Ansah), 11 Sept 2026",
+      "url": "https://gna.org.gh/2026/09/fish-processors-trained-on-safer-smoking-technologies-to-improve-food-safety/"
+    },
     {
       "id": "joy-chorkor-smoke-cdkn-2026-05",
       "date": "2026-05-05",
@@ -427,28 +449,6 @@
       "use": "Sensors part: one sentence plus the 23.5x vs 1.5x figure shows why SafeSmoke measures kg wood per kg fish with a scale instead of surveys, and why it must drop AMS-II.G.",
       "source": "Gill-Wiehl, Kammen & Haya, Nature Sustainability (2024)",
       "url": "https://doi.org/10.1038/s41893-023-01259-6"
-    },
-    {
-      "id": "gna-ghana-arttrees-2026-11",
-      "date": "2026-11-24",
-      "added": "2026-12-04",
-      "part": "Benefit sharing",
-      "title": "Ghana's first ART TREES forest credits: about US$68m expected, with 46% of revenue earmarked for communities, farmers and chiefs",
-      "summary": "ART issued Ghana 6.5 million jurisdictional REDD+ credits for 2017–2021 reductions, declared at COP31 on 10 Nov 2026; Ghana is the first in Africa to receive them. Four million tonnes are committed to LEAF Coalition and other buyers at US$10–13 per tonne (about US$43m), with 2.5 million left to sell. The Lands Minister said the approved benefit-sharing plan sends 46% of revenue to communities, farmers and traditional authorities and 39% to government bodies; the article does not explain the remaining 15%, and Ghana had not yet received the proceeds.",
-      "use": "Benefit distribution: put Ghana's own 46% community share next to SafeSmoke's 60% to women, and note that SafeSmoke names the individual payee (her MoMo) where the REDD+ plan pays groups and chiefs.",
-      "source": "Ghana News Agency (24 Nov 2026)",
-      "url": "https://gna.org.gh/2026/11/ghana-set-to-earn-us68-million-from-landmark-forest-carbon-credits-achievement/"
-    },
-    {
-      "id": "tanzaniainvest-61pct-2026-10",
-      "date": "2026-10-18",
-      "added": "2026-12-04",
-      "part": "Benefit sharing",
-      "title": "Tanzania sets a carbon revenue split for forest projects: 61% to resource owners, 31% to the developer, 8% to government",
-      "summary": "Tanzania's minister announced at the Africa Carbon Markets Forum in Kigali that forest carbon projects split revenue 61% to resource owners, 31% to the project proponent and 8% to government, under the 2022 carbon trading regulations (GN 636) as amended in 2023. The report presents it as a transparency and dispute-reduction measure. It does not say whether shares are of gross or net, and gives no split for non-forest or household-energy projects.",
-      "use": "Benefit distribution: cite it as an African legal benchmark showing a majority share to the people who hold the resource, and argue that for kilns the 'resource owner' is the woman who does the smoking (activity rights, not land rights).",
-      "source": "TanzaniaInvest (18 Oct 2026)",
-      "url": "https://www.tanzaniainvest.com/economy/carbon-trading-revenue-sharing"
     }
   ]
 }
