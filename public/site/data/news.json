@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25",
-  "headline": "A US-brokered Christmas truce pauses fighting in Ukraine, Ghana says it has won a 50% share of digital lottery revenue, and a Ghana project joins a new five-year carbon removal deal.",
+  "updated": "2026-12-26",
+  "headline": "The Christmas truce in Ukraine ends with a strike on Kyiv, Rio hits record heat alerts, and Ghana mourns a deadly Christmas Day crash near Kintampo.",
   "sections": [
     {
       "id": "world",
@@ -8,34 +8,36 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Christmas truce begins between Russia and Ukraine",
-          "summary": "A 48-hour ceasefire brokered by the US started late on 23 December and runs to the end of Christmas Day, the first of three holiday pauses. It came after a day of heavy Russian missile and drone strikes; Moscow and Kyiv each warned they would respond to any breach, and Russia's defence ministry accused Ukraine of violations that AP could not verify.",
-          "source": "AP via ClickOrlando; AFP via Arab News",
-          "url": "https://www.clickorlando.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
-          "date": "2026-12-24",
-          "videoQuery": "Russia Ukraine Christmas truce"
+          "title": "Christmas truce ends and Kyiv is hit within the hour",
+          "summary": "The 48-hour Russia–Ukraine holiday ceasefire expired late on 25 December, and Kyiv's mayor reported a ballistic missile attack on the city about an hour later, with power and water cuts reported. During the pause each side accused the other of violations, and Moscow turned down Kyiv's request to extend the pause to 8 January.",
+          "source": "Al Jazeera; Xinhua",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "date": "2026-12-26",
+          "videoQuery": "Kyiv missile attack after Christmas truce"
         },
         {
-          "title": "European leaders ask for a longer pause, to 8 January",
-          "summary": "The leaders of France, Germany, Italy, Poland, the UK and the EU called for the ceasefire to run from 24 December to 8 January. AFP reports no progress yet in US-led talks on a permanent end to the war.",
-          "source": "AFP via Arab News",
-          "url": "https://www.arabnews.com/world/ukraine-truce-starts-after-day-of-massive-russian-attacks-3017592",
-          "date": "2026-12-24"
+          "title": "Finland says it likely shot down an armed Russian cruise missile",
+          "summary": "President Alexander Stubb said the object Finnish jets downed over central Finland on 23 December was very probably a Russian Kh-101 cruise missile; no one was hurt. Finland summoned Russia's ambassador but said it does not see a direct military threat, while the Kremlin said it would wait for an investigation.",
+          "source": "Al Jazeera; Kyiv Independent",
+          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+          "date": "2026-12-25",
+          "videoQuery": "Finland shoots down Russian cruise missile"
         },
         {
-          "title": "Clint Eastwood dies at 96",
-          "summary": "The actor and director died at his home in Carmel, California, his family's spokeswoman said. He directed about 40 films, and two of them, Unforgiven and Million Dollar Baby, won Oscars for Best Picture and Best Director.",
-          "source": "ABC7; The National News Desk",
-          "url": "https://abc7.com/story/clint-eastwood-oscar-winning-actor-director-dies-96/20189344/",
-          "date": "2026-12-23",
-          "videoQuery": "Clint Eastwood dies at 96"
+          "title": "Pope Leo's Christmas message focuses on Ukraine, Gaza and Sudan",
+          "summary": "In his Urbi et Orbi blessing before about 25,000 people, Pope Leo XIV spoke of children suffering from cold and darkness in Ukraine, too little aid in Gaza and hunger in Sudan. In an earlier sermon he warned that technology, including artificial intelligence, is good only when it puts people first.",
+          "source": "Al Jazeera; Reuters",
+          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+          "date": "2026-12-25",
+          "videoQuery": "Pope Leo Urbi et Orbi Christmas 2026"
         },
         {
-          "title": "Holiday storm disrupts travel across the US",
-          "summary": "A large storm system brought snow, wind, rain and thunderstorms to parts of 35 US states over Christmas Eve. Hundreds of flights were cancelled and thousands delayed, and New Jersey declared a state of emergency.",
-          "source": "Yahoo News",
-          "url": "https://www.yahoo.com/news/weather-news/article/christmas-week-storm-threatens-travel-across-most-of-the-us-what-to-expect-day-by-day-102649398.html",
-          "date": "2026-12-24"
+          "title": "Air strikes reported on Yemen's Ras Isa fuel port",
+          "summary": "Houthi-run media said Saudi air strikes hit the Ras Isa port north-west of Hodeidah on 25 December, killing one person and wounding ten. The strikes come amid wider tension in the Gulf, including reports of tankers striking mines near the Strait of Hormuz.",
+          "source": "Xinhua; Al Jazeera",
+          "url": "https://english.news.cn/20261226/0762c2cb8f7245f7827d08ff28ab12ea/c.html",
+          "date": "2026-12-26",
+          "videoQuery": "Ras Isa port Yemen air strike"
         }
       ]
     },
@@ -45,29 +47,36 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "Ghana project in a new five-year carbon removal deal",
-          "summary": "MS Reinsurance signed a five-year deal with Climeworks Solutions to cover its operational emissions to 2030 with a mix of removals: agroforestry, biochar, enhanced rock weathering and BECCS, from projects in India, Ghana, the US and Denmark. Climeworks says it vetted each project for accounting, durability, monitoring and risk; which technology is in Ghana was not disclosed.",
-          "source": "Insurance Business; chemXplore",
-          "url": "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/ms-reinsurance-signs-diversified-carbon-removal-deal-with-climeworks-solutions-601622.aspx",
-          "date": "2026-12-18",
-          "why": "Corporate buyers are paying for Ghana removals, and they check monitoring and durability: the same evidence Carbon Clarity's sensors produce.",
-          "videoQuery": "Climeworks carbon removal portfolio"
+          "title": "Rio de Janeiro hits its highest heat alert for the first time",
+          "summary": "Rio raised its heat alert to level 5, the top of a scale created in 2024, with forecast highs around 40–41°C and over 41,000 homes losing power on Christmas Eve. Health officials have treated thousands for heat illness, and a Brazilian scientist said 2026 will likely beat the country's 2024 heat record during a strong El Niño.",
+          "source": "Al Jazeera; Euronews",
+          "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert",
+          "date": "2026-12-25",
+          "why": "Ghana's dry season under El Niño can mean more heat stress for processors working beside hot ovens.",
+          "videoQuery": "Rio de Janeiro heat alert level 5"
         },
         {
-          "title": "COPEC asks for LPG tax cuts to support clean cooking",
-          "summary": "The Chamber of Petroleum Consumers says LPG now costs over GH¢20 a kilogram and wants taxes and levies on it reviewed. It warns high prices threaten Ghana's goal of 30–50% LPG use by 2050; the article carried no government response.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/copec-proposes-lpg-tax-cuts-to-support-ghanas-clean-cooking-drive/",
-          "date": "2026-12-24",
-          "why": "LPG prices shape what fuel processors and households choose, and the baseline that clean-cooking credits are measured against."
+          "title": "EU carbon market reform slips into 2027",
+          "summary": "Neither the European Parliament nor EU governments agreed their positions on revising the EU Emissions Trading System in December, so the work moves into next year. A think tank head warned the delay leaves investors without clarity.",
+          "source": "EU Perspectives",
+          "url": "https://euperspectives.eu/2026/12/eu-carbon-market-delay-investors/",
+          "date": "2026-12-23",
+          "why": "EU carbon prices and rules shape global demand for credits, including from Africa."
         },
         {
-          "title": "India sets emission targets for 490 companies in its carbon market",
-          "summary": "India has notified emission-intensity targets for 490 obligated entities in seven sectors, from cement and aluminium to refineries and textiles, under its Carbon Credit Trading Scheme. A minister also told parliament India has Article 6 cooperation agreements with Japan and South Korea.",
-          "source": "Indian Masterminds; ThePrint (PTI)",
-          "url": "https://indianmasterminds.com/news/india-carbon-credit-trading-scheme-490-industrial-entities-260278/",
-          "date": "2026-12-22",
-          "why": "Big compliance markets like India's show how domestic and Article 6 systems can grow side by side, a model for Ghana."
+          "title": "More countries sign Article 6 carbon trading deals",
+          "summary": "Peru and South Korea signed a memorandum on Article 6.2 cooperation during a presidential visit in Lima, and Bangladesh and the Maldives signed a five-year deal on generating and transferring credits. Neither agreement named projects or volumes yet.",
+          "source": "ESG News (citing El Peruano and BSS)",
+          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
+          "date": "2026-12-23",
+          "why": "These bilateral deals follow the same path as Ghana's Article 6 agreements, so they are useful comparisons for your research."
+        },
+        {
+          "title": "California and Quebec cut carbon auction supply by about 14%",
+          "summary": "The two linked markets will offer roughly 42.7 million current allowances at their February 2027 auction, down from about 49.4 million in November. Reserve prices for 2027 are set at $30.38 in California.",
+          "source": "ESG News (citing California Air Resources Board)",
+          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -77,25 +86,36 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Government says Ghana's share of KGL lottery revenue rises to 50%",
-          "summary": "The Attorney-General's office says a renegotiated NLA–KGL digital lottery deal for 2026–2030 lifts the state's share of gross gaming revenue from about 5.2% to 50%, with real-time monitoring and audit rights. KGL has said publicly that the renegotiation is not finished and no new agreement has been signed.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/government-secures-50-of-gross-gaming-revenue-in-renegotiated-nla-kgl-deal/",
-          "date": "2026-12-24"
+          "title": "Deadly Christmas Day crash near Kintampo",
+          "summary": "A Kumasi–Navrongo passenger bus collided with trucks near Krutakyi in Kintampo South on Christmas morning; reports put the dead at between 10 and 12, including a six-month-old baby, with about 50 injured. The district chief executive said the morgue was full, and eyewitnesses blamed reckless overtaking, though officials have not confirmed the cause.",
+          "source": "MyJoyOnline; Citi Newsroom",
+          "url": "https://www.myjoyonline.com/10-dead-about-50-injured-in-kintampo-south-crash-involving-three-vehicles/",
+          "date": "2026-12-25",
+          "videoQuery": "Kintampo accident Christmas Day"
         },
         {
-          "title": "Nigeria freezes assets of alleged terror financiers",
-          "summary": "Nigeria's sanctions committee blacklisted seven people and four companies it links to Ansaru, ISWAP and the banned IPOB, ordering their funds frozen. One named US-based campaigner denies the allegations, and a security analyst questioned how well financial sanctions work against groups that rely on cash and ransoms.",
-          "source": "The Guardian Nigeria; BBC via Graphic Online",
-          "url": "https://guardian.ng/news/fg-blacklists-seven-individuals-four-firms-over-terror-financing/",
-          "date": "2026-12-23"
+          "title": "Stampede at a Christmas rice handout kills 19 in Calabar, Nigeria",
+          "summary": "Police in Cross River State said 19 people died and 12 were injured as crowds gathered for an expected rice distribution. Amnesty International called for an investigation and said more than 180 people have died in such stampedes in Nigeria since May 2023.",
+          "source": "Al Jazeera; Vanguard",
+          "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19",
+          "date": "2026-12-25",
+          "videoQuery": "Calabar stampede rice"
         },
         {
-          "title": "DVLA to issue RFID number plates from 1 February",
-          "summary": "Ghana's licensing authority will start fitting new vehicles with RFID-enabled plates from 1 February 2027 after a pilot. Existing vehicles will be switched in a later exercise due to finish by the end of 2028.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/dvla-to-begin-issuing-rfid-enabled-number-plates-on-february-1-2027/",
-          "date": "2026-12-24"
+          "title": "Ghana launches a five-year decentralisation policy",
+          "summary": "Vice President Jane Naana Opoku-Agyemang launched the National Decentralisation Policy and Strategic Framework 2026–2030 on 22 December. It proposes electing MMDCEs and making funds follow the functions given to local assemblies.",
+          "source": "GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/business/Vice-President-launches-NDPS-2026-2030-to-accelerate-local-development-2067466",
+          "date": "2026-12-24",
+          "why": "Stronger district assemblies could become partners and funders for local clean-cooking projects like James Town's."
+        },
+        {
+          "title": "Ghana Standards Authority goes 24-hour",
+          "summary": "The GSA launched round-the-clock testing, inspection and certification and commissioned 264 trading standards inspectors, as part of the government's 24-hour economy plan.",
+          "source": "Ghanaian Times",
+          "url": "https://ghanaiantimes.com.gh/gsa-launches-24-hour-services-commissions-264-inspectors/",
+          "date": "2026-12-23",
+          "why": "Faster certification matters for perishable products such as smoked fish heading to market."
         }
       ]
     },
@@ -105,26 +125,27 @@
       "icon": "📈",
       "items": [
         {
-          "title": "US stocks rise again in a short Christmas Eve session",
-          "summary": "The Dow gained 0.86% to about 50,539 and the S&P 500 rose to about 7,433, helped by AI optimism and easing US–China trade tensions. Gold rose to around $3,647 an ounce.",
-          "source": "The Motley Fool; ABC News (Australia)",
-          "url": "https://fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally",
-          "date": "2026-12-24"
+          "title": "Bank of Ghana licenses 16 FX brokers and 4 cross-border payment firms for 2027",
+          "summary": "The central bank authorised the firms to trade on the interbank foreign exchange market for all of 2027, including Crown Agents Bank and Ghana International Bank among the payment providers. Brokers must report twice each trading day or risk being delisted.",
+          "source": "YEN.com.gh",
+          "url": "https://yen.com.gh/business-economy/318084-bank-ghana-authorises-16-fx-brokers-4-cross-border-payment-providers-2027/",
+          "date": "2026-12-25"
         },
         {
-          "title": "US and China extend their trade truce by six months",
-          "summary": "The two countries extended the Busan trade pact to 10 July 2027, according to market reports. Investors cited the extension as a reason for this week's gains.",
-          "source": "ABC News (Australia); The Motley Fool",
-          "url": "https://abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
-          "date": "2026-12-24",
-          "why": "Calmer US–China trade tends to steady commodity prices that matter for Ghana's cocoa, gold and oil earnings."
+          "title": "Cedi slips 1.35% against the dollar in a week",
+          "summary": "Bank of Ghana data show the dollar's selling rate rose from GH¢11.84 to GH¢12.00 between 14 and 21 December, while the cedi lost only about 0.3% against the pound and the euro. Livestock traders in Accra still said relative cedi stability helped their Christmas sales.",
+          "source": "Ghana News Agency; GhanaWeb",
+          "url": "https://gna.org.gh/2026/12/cedi-weakens-against-dollar-steady-against-pound-euro/",
+          "date": "2026-12-21",
+          "why": "Exchange rates set the cedi value of carbon credit income paid in dollars."
         },
         {
-          "title": "Trump signs a five-year US farm bill",
-          "summary": "The president signed a five-year farm bill worth nearly $1.4 trillion, ABC News Australia reported.",
-          "source": "ABC News (Australia)",
-          "url": "https://abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
-          "date": "2026-12-24"
+          "title": "South Africa signs $1.2 billion in solar and battery projects",
+          "summary": "Five solar farms totalling 1,040 MW and two battery projects of 200 MW reached commercial close, with the solar plants due to run by February 2029. The government says the solar projects bring about R19 billion of investment.",
+          "source": "Channel Africa; Engineering News",
+          "url": "https://www.channelafrica.co.za/channelafrica/news/sa-closes-1-2-billion-renewable-energy-battery-projects/",
+          "date": "2026-12-10",
+          "videoQuery": "South Africa renewable energy bid window 7"
         }
       ]
     },
@@ -134,115 +155,93 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "GLP-1 drugs linked to better outcomes in liver disease",
-          "summary": "A Penn State study in the European Journal of Internal Medicine found adults with fatty liver disease who started GLP-1 medicines had 28% fewer major heart events and were far less likely to be hospitalised or die. It is an observational study, so it shows a link, not proof.",
-          "source": "Penn State via BrightSurf",
-          "url": "https://www.brightsurf.com/news/80E0JP38/glp-1-use-linked-to-lower-cardiovascular-risk-among-adults-with-liver-disease.html",
-          "date": "2026-12-23"
+          "title": "Supervised exercise halves time spent in irregular heartbeat",
+          "summary": "A Norwegian trial of 295 patients, published in The BMJ, found a year-long supervised exercise programme cut time in atrial fibrillation from 7.1% to 3.9%, a 45% relative reduction. Patients also had fewer related hospital admissions.",
+          "source": "BMJ via ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+          "date": "2026-12-25",
+          "videoQuery": "exercise atrial fibrillation trial BMJ"
         },
         {
-          "title": "Vaccine prevents stomach cancer in mice",
-          "summary": "Umeå University researchers report in Science Translational Medicine a vaccine against H. pylori bacteria that stopped stomach cancer developing in mice by blocking the bacteria from attaching. Human trials would be needed next.",
-          "source": "Umeå University via BrightSurf",
-          "url": "https://www.brightsurf.com/news/8Y4G226L/new-vaccine-shows-promise-in-protecting-against-stomach-cancer.html",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Sachet alcohol bans in Malawi and Uganda did not last",
-          "summary": "A University of Stirling study found that banning small alcohol sachets did not keep availability down, as drinkers moved to small bottles of strong spirits and unrecorded local alcohol.",
-          "source": "University of Stirling via BrightSurf",
-          "url": "https://www.brightsurf.com/news/1WRD6Z2L/african-alcohol-sachet-bans-failed-to-sustain-reductions-in-availability.html",
-          "date": "2026-12-23",
-          "why": "A reminder that product bans can shift behaviour rather than stop it, useful thinking for any policy campaign."
-        },
-        {
-          "title": "Webb telescope finds the most distant 'little red dot'",
-          "summary": "Astronomers using the James Webb Space Telescope found the farthest known 'little red dot', a compact red object from 400–500 million years after the Big Bang.",
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
-          "date": "2026-12-23",
-          "videoQuery": "James Webb little red dots"
+          "title": "China reports its first MERS cases since 2015",
+          "summary": "China told the WHO of three confirmed MERS cases in Urumqi, including the death of a 79-year-old woman. The WHO said the source is unknown and no further cases had been found.",
+          "source": "AFP via Taipei Times",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/22/2003869909",
+          "date": "2026-12-22"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Uganda breaks ground on its first foot-and-mouth vaccine plant",
-      "summary": "Uganda started building a plant to make cattle vaccines with Egypt's help; ministers say it will take two to three years and could open export markets for beef and milk.",
-      "source": "Xinhua via Ghanamma",
-      "url": "https://www.ghanamma.com/2026/12/22/uganda-breaks-ground-on-its-first-foot-and-mouth-vaccine-plant/",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "$2.1 billion for primary health care in Eastern and Southern Africa",
-      "summary": "The World Bank launched SPARK PHC Africa, aiming to give about 155 million people better health services by 2034 and to boost local medicine manufacturing, starting with Uganda.",
-      "source": "World Bank",
-      "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Jesus' birthplace grotto gets its first restoration in 600 years",
-      "summary": "Conservation work under Bethlehem's Church of the Nativity is under way with agreement from all three churches that share it, and is due to finish by mid-2027.",
-      "source": "BBC via Citi Newsroom",
-      "url": "https://www.citinewsroom.com/2026/12/grotto-believed-to-be-birthplace-of-jesus-gets-first-makeover-for-600-years/",
+      "title": "Sudan vaccinates millions of children against polio despite war",
+      "summary": "Health officials with WHO and UNICEF ran a second polio round across 12 states, aiming to reach about 6.6 million children under five, and added measles and rubella shots in South Kordofan.",
+      "source": "UN News",
+      "url": "https://news.un.org/en/story/2026/12/1169070",
       "date": "2026-12-24"
     },
     {
-      "title": "A pause in the guns for Christmas",
-      "summary": "Ukraine and Russia began the first of three 48-hour holiday ceasefires, a small window of calm for civilians.",
-      "source": "AP via ClickOrlando",
-      "url": "https://www.clickorlando.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+      "title": "South Africa locks in 1,240 MW of new clean power",
+      "summary": "Seven solar and battery projects reached commercial close, expected to create thousands of job-years.",
+      "source": "Channel Africa",
+      "url": "https://www.channelafrica.co.za/channelafrica/news/sa-closes-1-2-billion-renewable-energy-battery-projects/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Accra livestock traders report a better Christmas",
+      "summary": "Sellers at Avenor said business beat previous years, crediting a steadier cedi and lower fuel and gas prices.",
+      "source": "GhanaWeb",
+      "url": "https://www.ghanaweb.com/GhanaHomePage/business/Avenor-livestock-traders-credit-cedi-stability-for-improved-Christmas-business-2067418",
       "date": "2026-12-24"
     },
     {
-      "title": "Greening empty lots cut crime for a decade",
-      "summary": "A Rutgers study in PNAS found that cleaning and planting vacant lots in Philadelphia reduced nearby crime for 10 years.",
-      "source": "Rutgers via BrightSurf",
-      "url": "https://www.brightsurf.com/news/L3R6W0Y8/greening-vacant-lots-can-reduce-neighborhood-crime-long-term-study-finds.html",
-      "date": "2026-12-23"
+      "title": "Quiet skies over Kramatorsk and Slovyansk",
+      "summary": "During the holiday truce, the two front-line Ukrainian cities went silent for the first time in months, even though violations were reported elsewhere.",
+      "source": "New York Times via GV Wire",
+      "url": "https://gvwire.com/2026/12/24/christmas-truce-in-ukraine-mostly-holds-so-far/",
+      "date": "2026-12-24"
     }
   ],
   "watch": [
-    "Whether the holiday ceasefires in Ukraine hold and lead to a longer truce",
-    "Corporate carbon removal buyers choosing mixed portfolios that include African projects",
-    "LPG pricing and taxes in Ghana's clean-cooking strategy",
-    "India's compliance carbon market and its Article 6 deals with Japan and South Korea",
-    "Final status of Ghana's NLA–KGL lottery agreement"
+    "Whether Russia and Ukraine agree to the remaining holiday pauses after the truce ended",
+    "El Niño heat extremes into early 2027",
+    "More bilateral Article 6 deals, and how they compare with Ghana's",
+    "EU carbon market reform now pushed into 2027",
+    "Ghana's move towards elected district chief executives"
   ],
   "quiz": [
     {
-      "q": "Which four countries host projects in MS Reinsurance's new carbon removal deal with Climeworks?",
+      "q": "What level did Rio de Janeiro's heat alert reach for the first time this week?",
       "options": [
-        "India, Ghana, the US and Denmark",
-        "Kenya, Brazil, Norway and Japan",
-        "Ghana, Nigeria, Peru and Canada",
-        "India, Kenya, Iceland and the US"
+        "Level 3",
+        "Level 4",
+        "Level 5",
+        "Level 6"
       ],
-      "a": "India, Ghana, the US and Denmark",
-      "why": "The five-year portfolio mixes agroforestry, biochar, rock weathering and BECCS in those four countries."
+      "a": "Level 5",
+      "why": "Level 5 is the top of the scale Rio created in 2024."
     },
     {
-      "q": "According to Ghana's Attorney-General, what share of gross gaming revenue will the state get under the renegotiated NLA–KGL deal?",
+      "q": "How many foreign exchange brokers did the Bank of Ghana authorise for 2027?",
       "options": [
-        "5.2%",
+        "6",
+        "10",
+        "16",
+        "26"
+      ],
+      "a": "16",
+      "why": "It also authorised four cross-border payment providers."
+    },
+    {
+      "q": "In the Norwegian trial, by how much did supervised exercise cut atrial fibrillation burden?",
+      "options": [
+        "15%",
         "25%",
-        "50%",
-        "70%"
+        "45%",
+        "75%"
       ],
-      "a": "50%",
-      "why": "Up from about 5.2%, though KGL says no new agreement has been signed."
-    },
-    {
-      "q": "How many obligated companies now have emission targets under India's Carbon Credit Trading Scheme?",
-      "options": [
-        "208",
-        "282",
-        "490",
-        "1,000"
-      ],
-      "a": "490",
-      "why": "282 were added in 2025 and 208 more in January 2026, making 490 across seven sectors."
+      "a": "45%",
+      "why": "Time in AF fell from 7.1% to 3.9% over a year."
     }
   ],
   "future": [
