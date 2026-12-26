@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "suggestion": {
-    "date": "2026-12-25",
-    "part": "Carbon literacy",
-    "title": "Add a 'Clean fish' PAH card and two quiz questions, and offer CSIR-FRI a before/after PAH test",
-    "why": "CSIR-FRI's 2026 trainings in six Ghanaian fishing communities found most processors had little or no prior knowledge of PAHs, even though PAHs are the reason smoked fish fails EU limits. The same trainings showed the retrofitted Chorkor and modified Ahotor use less firewood and give a cleaner finish. SafeSmoke's literacy kit covers carbon and wood, but a health-and-market message ties the drip tray and lid to cleaner fish she can sell for more, which makes the literacy tools more persuasive and the pilot easier to fund.",
-    "action": "In the Carbon literacy section, add a new picture card, 'Clean fish sells': fat dripping onto fire makes smoke that gets into the fish; the drip tray and lid keep it out. Replace two of the 10 quiz questions with: (a) 'What happens when fish fat drips onto the fire?' and (b) 'Which part of the SafeSmoke kiln stops it?' Then add one row to the pilot plan: 'Week 4 and week 16: send 5 fish samples from traditional kilns and 5 from SafeSmoke kilns for PAH testing, with CSIR-FRI (Small Fish for Climate Change, with the University of Bergen) invited as lab partner.' Cite GNA, 11 Sept 2026.",
-    "source": "Ghana News Agency, 'Fish processors trained on safer smoking technologies to improve food safety', 11 Sept 2026",
-    "url": "https://gna.org.gh/2026/09/fish-processors-trained-on-safer-smoking-technologies-to-improve-food-safety/"
+    "date": "2026-12-26",
+    "part": "Sensors and data",
+    "title": "Turn the sensor plan into a 'D-SMART-ready data rulebook' so pilot data can later earn credits",
+    "why": "Gold Standard's Tool 7 (D-SMART, May 2026) now sets out how stove-mounted temperature sensors and digital scales can replace hand-filled kitchen tests, which is exactly SafeSmoke's thermometer-plus-scale design, and it covers commercial users. It is strict: fuel should be logged at least every minute, each test needs at least 3 valid days, unmatched fuel readings cannot be quietly deleted, and credits stop if average use falls below 0.14 cooking events a day. If the pilot follows these rules from week 1, the 17 weeks of kg wood per kg fish data become a credible baseline instead of a one-off study, which is a strong point for funders.",
+    "action": "In Part 2 (IoT sensors), add a half-page table, 'Data rulebook (aligned to Gold Standard D-SMART v1.0)', with one row per rule: (1) the scale logs wood and fish at least once a minute, one scale per fuel type; (2) the chamber sensor records each firing as a cooking event, and the kiln's ID, owner and start date are kept in a register; (3) a batch counts only if the sensor event and the scale reading match, and mismatches are flagged, not deleted; (4) each traditional-kiln baseline test runs at least 3 valid days; (5) commercial fish smoking is its own baseline, separate from home cooking; (6) a sensor fault is logged and fixed within 7 days (set that as SafeSmoke's own target). Add one line under it: 'The 17-week pilot is not a credit study (D-SMART needs ≥50 users at 90/10 precision), but every data point is collected to that standard so a later phase can scale up without re-testing.' Cite Gold Standard Tool 7, 5 May 2026.",
+    "source": "Gold Standard, GS4GG Tool 7: Digital Stove Monitoring, Analysis and Reporting Tool (D-SMART) v1.0, 5 May 2026",
+    "url": "https://globalgoals.goldstandard.org/standards/407.6_V1.0_PAA_MT400-07_D-SMART.pdf"
   },
   "evidence": [
+    {
+      "id": "gs-dsmart-tool7-2026-05",
+      "date": "2026-05-05",
+      "added": "2026-12-26",
+      "part": "Sensors and data",
+      "title": "Gold Standard Tool 7 (D-SMART): rules for sensor-based stove monitoring and digital kitchen tests",
+      "summary": "Gold Standard's new optional tool (v1.0, 5 May 2026) lets projects replace hand-written kitchen performance tests with stove-mounted sensors (temperature, infrared or current) plus digital scales that log fuel at least every minute. Users can be household, institutional or commercial, and commercial cooking must be a separate baseline scenario. Key rules: at least 50 users in usage and field-test samples at 90/10 precision; field tests in year one then every other year; at least 3 valid measurement days per digital test; fuel weighed with no matching stove event may not simply be dropped; no credits if average use falls below 0.14 cooking events a day; and under the full digital approach the Hawthorne factor is 1.0.",
+      "use": "In Part 2 (IoT sensors), state that the chamber thermometer and connected scale are designed to D-SMART's spec (minute-level fuel logging, flagged data gaps, commercial-use baseline), so the pilot's kg wood per kg fish data can later count toward credits.",
+      "source": "Gold Standard, GS4GG PAA MT400-07 Tool 7: D-SMART v1.0, 5 May 2026",
+      "url": "https://globalgoals.goldstandard.org/standards/407.6_V1.0_PAA_MT400-07_D-SMART.pdf"
+    },
+    {
+      "id": "gs-four-cooking-methods-2026-05",
+      "date": "2026-05-05",
+      "added": "2026-12-26",
+      "part": "Carbon method",
+      "title": "Gold Standard updates four cooking and thermal-energy methodologies for Paris-aligned markets",
+      "summary": "Gold Standard released RECH v5.0 (replacing TPDDTEC, now with downward adjustment factors, embodied emissions and stove stacking), MECD v2.0 for fully metered devices, SMEC v4.0 for micro-scale projects with deemed additionality and default baselines, and AWMS v2.0 for biogas. The revised versions apply to all credit vintages from 2026, and D-SMART is offered as an optional sensor add-on. Gold Standard says 34% of its current portfolio now has Paris-aligned methods.",
+      "use": "In the methodology section, add SMEC v4.0 (micro-scale) and RECH v5.0 + D-SMART as Gold Standard options beside VM0050 v2, so the 'Which method fits' table covers both main standards.",
+      "source": "Gold Standard media release, 5 May 2026",
+      "url": "https://goldstandard.org/news/gold-standard-updates-four-clean-cooking-and-thermal-energy-methodologies-enabling-transition-to-paris-agreement-aligned-carbon-marketss"
+    },
     {
       "id": "graphic-ghana-cm-regs-2027-2026-12",
       "date": "2026-12-10",
@@ -427,28 +449,6 @@
       "use": "Benefit-sharing section: show that Africa's toughest cookstove rule sends 25% to a national fund, while SafeSmoke sends 60% of net income straight to each woman's own mobile money, and name the gaps (gender, grievance) SafeSmoke fills.",
       "source": "Econews Kenya (9 Jan 2026); cross-checked with ALN Kenya via Chambers (7 Jun 2024)",
       "url": "https://econews.co.ke/2026/01/09/kenya-enforces-40-benefit-sharing-rule-in-carbon-markets/"
-    },
-    {
-      "id": "lba-biolite-agg-2026-07",
-      "date": "2026-07-21",
-      "added": "2026-12-05",
-      "part": "Innovation",
-      "title": "Zambia: US$10.7m debt for 163,500 cookstoves, repaid from future Article 6 credit sales and insured against non-delivery",
-      "summary": "Africa Go Green, a KfW-backed debt fund run by Cygnum Capital, lent BioLite a US$10.7m senior facility to buy and distribute at least 163,500 improved cookstoves in Zambia. It is to be repaid from future carbon revenue: Switzerland's KliK Foundation signed a long-term purchase agreement (MOPA) for the ITMOs under the Zambia–Switzerland Article 6.2 deal, and Lloyd's-backed carbon delivery insurance covers the risk that credits are not generated or transferred as projected. The project sits under Verra VCS programme 4151. The article gives no share of revenue to users or women.",
-      "use": "Benefit distribution / financing: cite as the post-pilot finance ladder (offtake + delivery insurance + debt) that could pay for kilns upfront, and show SafeSmoke adds what this deal lacks: a named 60% share to each woman.",
-      "source": "Launch Base Africa (21 Jul 2026)",
-      "url": "https://launchbaseafrica.com/2026/07/21/africa-go-green-tests-a-new-debt-model-for-african-carbon-projects-with-biolite-financing/"
-    },
-    {
-      "id": "natsus-overcrediting-2024",
-      "date": "2024-01",
-      "added": "2026-12-05",
-      "part": "Sensors and data",
-      "title": "Nature Sustainability: cookstove credits over-issued about 9 times; AMS-II.G firewood projects worst, metered projects closest",
-      "summary": "Berkeley researchers re-estimated 51 cookstove offset projects in 25 countries and found them over-credited about 9.2 times on average (95% CI 7.0–11.5). AMS-II.G firewood projects scored 23.5 times, while the only metered method scored 1.5 times. Survey-based projects claimed 98% usage and 2% stacking, against literature values of 52% usage and 68% stacking; project fNRB values averaged 3 times independent estimates. The authors rank meters or fuel-purchase data as the best way to measure use and stacking, ahead of kitchen tests and surveys.",
-      "use": "Sensors part: one sentence plus the 23.5x vs 1.5x figure shows why SafeSmoke measures kg wood per kg fish with a scale instead of surveys, and why it must drop AMS-II.G.",
-      "source": "Gill-Wiehl, Kammen & Haya, Nature Sustainability (2024)",
-      "url": "https://doi.org/10.1038/s41893-023-01259-6"
     }
   ]
 }
