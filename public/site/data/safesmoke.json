@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "suggestion": {
-    "date": "2026-12-27",
-    "part": "Benefit sharing",
-    "title": "Add a one-page 'Before you join' benefit sheet that every woman hears and keeps before her first logged batch",
-    "why": "Climate Focus's 2025 benefit-sharing guidance for household energy carbon projects sets three minimums: consult users, be transparent about how revenue is distributed, and run a grievance mechanism. It also notes that cash payments to users are still rare and are most workable where users can reach mobile payments. SafeSmoke's 60/15/15/10 split and mobile-money payouts already go further than the norm, but the document never says how a woman learns these terms before she signs, which is exactly what the challenge's 'fair access' and 'transparency' areas test.",
-    "action": "In Part 4 (benefit sharing), add a boxed 'Before you join' sheet, written in plain words and recorded as a Ga/Fante/Ewe voice note: (1) what she gives: the right to count carbon from her logged batches, not her land or kiln site; (2) what she gets: 60% of net carbon income to her own mobile money, paid by logged batches, and when (upfront plus results); (3) where the other 40% goes (15% maintenance, 15% MRV/running, 10% community fund); (4) that no carbon money is paid during the 17-week pilot; (5) how to complain: the independent grievance line number; (6) how to leave, and that she keeps what she has already earned. Add one line: 'Read aloud and signed or thumb-printed before the first logged batch; a copy goes in her carbon passbook.' Cite Climate Focus (Feb 2025) as the benchmark.",
-    "source": "Climate Focus, Benefit-Sharing Guidance for Household Energy Carbon Projects, February 2025",
-    "url": "https://climatefocus.com/wp-content/uploads/2025/02/2025benefit-sharingguidanceforhouseholdenergycarbonprojectsoutput2.pdf"
+    "date": "2026-12-28",
+    "part": "Kiln",
+    "title": "Add a 'Fish the FDA will pass' box to the kiln design: each feature tied to a food-safety risk and a test",
+    "why": "In July 2026 Ghana's FDA confiscated smoked fish processed in unhygienic conditions at Tema and said it will engage processors in coastal districts, so unsafe smoking now costs women their stock, not only their health. CSIR-FRI's 2026 pilot of safer smoking ovens and its PAH training for processors show the national research body already links kiln design to food safety. SafeSmoke's drip tray, lid and enclosed firebox answer these risks, but the document lists them as engineering features rather than as protection a woman, a buyer or the FDA can check.",
+    "action": "In Part 1 (kiln), add a small table with three columns: feature, risk it removes, how we show it. Rows: (1) fat drip tray: fat burning on the fire, the main PAH source; before/after PAH test with CSIR-FRI; (2) lid and chimney: smoke and dust settling on fish; photo log each batch; (3) raised steel racks and washable surfaces: fish touching ground or dirty surfaces, the issue in the Tema case; hygiene checklist ticked by the women's committee; (4) enclosed firebox with air control: smoke and CO; CO sensor log. Under the table add one line: 'We will invite the FDA's coastal-district outreach team and CSIR-FRI to a week-10 open day to inspect the kiln and fish.' Cite Citi Newsroom (28 Jul 2026) and GNA on the CSIR-FRI pilot (Sep 2026).",
+    "source": "Citi Newsroom, FDA confiscates fish processed under unhygienic conditions, 28 Jul 2026",
+    "url": "https://www.citinewsroom.com/2026/07/fda-confiscates-fish-processed-under-unhygienic-conditions-after-viral-video/"
   },
   "evidence": [
+    {
+      "id": "citi-fda-fish-confiscation-2026-07",
+      "date": "2026-07-28",
+      "added": "2026-12-28",
+      "part": "Health and food safety",
+      "title": "Ghana FDA confiscates smoked and salted fish processed under unhygienic conditions at Tema",
+      "summary": "After a viral video showed smoked and salted fish being handled unsafely, Ghana's Food and Drugs Authority sent a rapid-response team on 27 July 2026, with the Tema Metropolitan Assembly and the police, and confiscated the fish. Processors were educated on the health risks. The FDA said similar incidents have happened before and that it will engage processors and fishmongers in identified coastal districts. No quantity of fish was given.",
+      "use": "In Part 1 (kiln) and the problem statement, cite this as proof that unsafe smoking is now a live enforcement risk in Ghana, so the lid, drip tray and raised racks protect a woman's stock from confiscation, not only her health.",
+      "source": "Citi Newsroom (Leticia Osei), 28 Jul 2026",
+      "url": "https://www.citinewsroom.com/2026/07/fda-confiscates-fish-processed-under-unhygienic-conditions-after-viral-video/"
+    },
+    {
+      "id": "chn-a64-cookstove-buffer-2026-10",
+      "date": "2026-10-12",
+      "added": "2026-12-28",
+      "part": "Carbon method",
+      "title": "Climate Home: UN carbon market makes cookstove projects hold a buffer against forest loss",
+      "summary": "The Article 6.4 Supervisory Body's first cookstove rulebooks require a share of credits to go into a buffer pool against reversal from fire, drought, logging or land clearing; an exemption sought by developers and NGOs was refused. Human-caused risk is set at a flat 20%, the bottom of the experts' 20-45% range, and can be cut by up to two-thirds if the host country has a forest emission-reduction plan, a long-term climate strategy and a REDD+ framework. A UN source put the floor at about 9% of wood-linked credits in the lowest-risk cases.",
+      "use": "In the carbon-income forecast, deduct a buffer of 9-20% of credits before applying the 60/15/15/10 split, and note that Ghana's REDD+ framework could put SafeSmoke near the lower end; confirm with the Carbon Market Office.",
+      "source": "Climate Home News, 12 Oct 2026",
+      "url": "https://www.climatechangenews.com/2026/10/12/un-carbon-market-forces-cookstove-projects-protect-forest-loss-credits/"
+    },
     {
       "id": "climatefocus-benefitsharing-household-2025-02",
       "date": "2025-02",
@@ -427,28 +449,6 @@
       "use": "Cite in the benefit-distribution section to back paying the 60% share into each woman's own MoMo wallet, and to scope a W+ label as a premium route.",
       "source": "CGAP (World Bank Group), Focus Note, July 2026",
       "url": "https://www.cgap.org/research/publication/financial-services-infrastructure-for-womens-empowerment-and-carbon-integrity"
-    },
-    {
-      "id": "undp-stakeholder-toolkit-2026-11",
-      "date": "2026-11",
-      "added": "2026-12-07",
-      "part": "Inclusion",
-      "title": "UNDP toolkit sets out what carbon standards demand on consultation, consent, grievances and benefit sharing",
-      "summary": "A new UNDP Climate Promise module (with UN-REDD) compares stakeholder rules across Article 6.4 (PACM), ICVCM, Verra VCS and Gold Standard. Gold Standard asks for at least two consultation rounds, one in-person meeting and a feedback period of at least one month. Verra wants the benefit-sharing plan signed jointly with rights holders before the project starts, plus a public grievance mechanism and targeted chances for women. PACM adds a no-retaliation rule for people who complain. It also notes Article 6.2 deals set no activity-level safeguards of their own.",
-      "use": "Inclusion strategy: map the 17-week pilot's committee meetings, consent and grievance line against these four rulebooks so the signed rules already pass any standard SafeSmoke later chooses.",
-      "source": "UNDP Climate Promise, Module 2 Part 1: Stakeholder Engagement (2026)",
-      "url": "https://climatepromise.undp.org/sites/default/files/2026-11/undp-hicm-toolkit-module-2-part-1.pdf"
-    },
-    {
-      "id": "burn-a64-letter-2026-09",
-      "date": "2026-09-28",
-      "added": "2026-12-07",
-      "part": "Carbon method",
-      "title": "Developer BURN asks the UN Article 6.4 body to rethink its draft clean-cooking rules on buffers, metering and defaults",
-      "summary": "In a letter to the Article 6.4 Supervisory Body, cookstove developer BURN asked it not to approve the draft clean-cooking methodologies as proposed. It estimates a 50% reversal buffer would cut credits per household from 0.39 to 0.23 tCO2e a year. It also objects to metering every device instead of sampling, a 25% Hawthorne-effect default, and collecting audio recordings and national IDs. It flags that stove-use monitoring becomes mandatory from 1 January 2029. It is an interested party, so read it as one side of the debate.",
-      "use": "Carbon method / Sensors: SafeSmoke already meters every kiln and logs batches, so cite this to show its IoT design is ready for strict A6.4 monitoring, and avoid collecting ID or audio beyond what consent covers.",
-      "source": "BURN letter to the A6.4 Supervisory Body (UNFCCC, 28 Sep 2026)",
-      "url": "https://unfccc.int/sites/default/files/resource/260928%20BURN%20Letter%20to%20A6.4%20SB023%20Clean%20Cooking.pdf"
     }
   ]
 }
