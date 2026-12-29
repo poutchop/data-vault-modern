@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "suggestion": {
-    "date": "2026-12-28",
-    "part": "Kiln",
-    "title": "Add a 'Fish the FDA will pass' box to the kiln design: each feature tied to a food-safety risk and a test",
-    "why": "In July 2026 Ghana's FDA confiscated smoked fish processed in unhygienic conditions at Tema and said it will engage processors in coastal districts, so unsafe smoking now costs women their stock, not only their health. CSIR-FRI's 2026 pilot of safer smoking ovens and its PAH training for processors show the national research body already links kiln design to food safety. SafeSmoke's drip tray, lid and enclosed firebox answer these risks, but the document lists them as engineering features rather than as protection a woman, a buyer or the FDA can check.",
-    "action": "In Part 1 (kiln), add a small table with three columns: feature, risk it removes, how we show it. Rows: (1) fat drip tray: fat burning on the fire, the main PAH source; before/after PAH test with CSIR-FRI; (2) lid and chimney: smoke and dust settling on fish; photo log each batch; (3) raised steel racks and washable surfaces: fish touching ground or dirty surfaces, the issue in the Tema case; hygiene checklist ticked by the women's committee; (4) enclosed firebox with air control: smoke and CO; CO sensor log. Under the table add one line: 'We will invite the FDA's coastal-district outreach team and CSIR-FRI to a week-10 open day to inspect the kiln and fish.' Cite Citi Newsroom (28 Jul 2026) and GNA on the CSIR-FRI pilot (Sep 2026).",
-    "source": "Citi Newsroom, FDA confiscates fish processed under unhygienic conditions, 28 Jul 2026",
-    "url": "https://www.citinewsroom.com/2026/07/fda-confiscates-fish-processed-under-unhygienic-conditions-after-viral-video/"
+    "date": "2026-12-29",
+    "part": "Displacement",
+    "title": "Add a 'Hosts and newcomers, one kiln line' rule for Keta and Fuveme, modelled on UNHCR's Kigeme joint governance",
+    "why": "UNHCR's REP Fund, launched in 2026 as the first large-scale carbon-finance facility for refugee and host communities, runs its Kigeme pilot under joint governance and says benefits must flow back to both refugees and hosts. SafeSmoke already plans a host and newcomer community fund and includes renters and commission smokers, but the document does not say who counts as a newcomer, how they join, or how the 10% community fund is shared when erosion moves women from Fuveme or Keta into a new landing site. Writing this down answers the challenge's displaced-and-host brief directly and borrows credibility from a UN precedent.",
+    "action": "In Part 5 (inclusion), add a half-page box titled 'Hosts and newcomers'. Include: (1) a definition: a newcomer is any woman smoking at the site after moving because of erosion, flooding or migration, with no land, residence or chief's-letter test (activity rights, not land rights); (2) sign-up: she joins with a phone number and one witness from the women's committee, and her carbon wallet and passbook move with her; (3) committee seats: at least one guaranteed newcomer seat beside the host seats; (4) community fund: the 10% share is spent on projects both groups vote on, such as shared drying racks or a first-aid kit, and the open book shows each spend; (5) disputes go to the independent grievance line. Add one sentence: 'This follows UNHCR's REP Fund, whose Kigeme pilot in Rwanda is run under joint governance with refugees and hosts.' Cite the UNHCR blog of 9 Apr 2026.",
+    "source": "UNHCR Blog, The REP Fund announces key partners for landmark carbon financing initiative in Uganda and Rwanda, 9 Apr 2026",
+    "url": "https://www.unhcr.org/blogs/rep-fund-announces-key-partners-uganda-rwanda/"
   },
   "evidence": [
+    {
+      "id": "unhcr-repfund-partners-uganda-rwanda-2026-04",
+      "date": "2026-04-09",
+      "added": "2026-12-29",
+      "part": "Displacement",
+      "title": "UNHCR's REP Fund picks two consortia for refugee-and-host carbon pilots in Uganda and Rwanda",
+      "summary": "UNHCR calls its Refugee Environmental Protection Fund the first large-scale carbon-finance facility for refugee and host communities. The pilot phase aims to restore about 7,000 ha, bring clean cooking to more than 50,000 households and start generating verified credits, at Bidibidi and Kyangwali (Uganda) and Kigeme camp (Rwanda). BB Energy–Hamerkop–Fairventures runs clean cooking (market-based, cutting fuelwood use) and Farm Africa–Tree Aid–ICRAF leads reforestation. Kigeme runs under joint governance, MRV follows voluntary standards with third-party validation, and benefits are meant to flow back to refugees and hosts. The ten-year goal is over one million people with clean cooking.",
+      "use": "Cite in the Displacement and Inclusion sections as the leading precedent for one carbon programme serving refugees and hosts together; use the Kigeme joint-governance model to justify SafeSmoke's host-and-newcomer fund and shared committee at Keta/Fuveme.",
+      "source": "UNHCR Blog, The REP Fund announces key partners for landmark carbon financing initiative in Uganda and Rwanda, 9 Apr 2026",
+      "url": "https://www.unhcr.org/blogs/rep-fund-announces-key-partners-uganda-rwanda/"
+    },
+    {
+      "id": "gs-fnrb-rule-update-faq-2026-02",
+      "date": "2026-02-12",
+      "added": "2026-12-29",
+      "part": "Carbon method",
+      "title": "Gold Standard fNRB rule update: old values expired end-2025; MoFuSS, Tool 33 v3 or Article 6.4 tools only",
+      "summary": "Gold Standard's help-centre FAQ says existing fNRB values stopped being valid for GS4GG monitoring periods after 31 December 2025, and CDM Tool 30 ended for new design certification on 30 June 2025. Projects must now use MoFuSS-derived values, updated Tool 33 defaults (v3, June 2025), or new methods approved under the Paris Agreement Crediting Mechanism. Retroactive re-verification is not allowed, community-level MoFuSS data may be weighted with approval, and government fNRB values in LDCs cannot be used for CCP labelling. MoFuSS is not mandatory.",
+      "use": "In the Carbon method section, state which fNRB source SafeSmoke will use for Ghana's coast (MoFuSS or Tool 33 v3) and note that the old Tool 30 route that AMS-II.G projects relied on is closed.",
+      "source": "Gold Standard Help Centre, Rule Update: fNRB application for GS4GG certification (last updated 12 Feb 2026)",
+      "url": "https://goldstandardhelp.freshdesk.com/support/solutions/articles/44002618491-rule-update-fnrb-application-for-gs4gg-certification"
+    },
     {
       "id": "citi-fda-fish-confiscation-2026-07",
       "date": "2026-07-28",
@@ -427,28 +449,6 @@
       "use": "Cite in the inclusion section to justify 'activity rights, not land rights' with Ghana's own evidence, and in the Ghana-market section to show SafeSmoke stands out among 36 cookstove projects and is ready for the 2026 Regulations.",
       "source": "Carbon Market Office, EPA Ghana / UNDP Ghana, 'Making the Carbon Market Work for All: Ghana's 2025-2026 Progress' (Aug/Sep 2026)",
       "url": "https://www.undp.org/ghana/publications/making-carbon-market-work-all-ghanas-2025-2026-progress"
-    },
-    {
-      "id": "climatefocus-sbm023-2026-10",
-      "date": "2026-10-16",
-      "added": "2026-12-08",
-      "part": "Carbon method",
-      "title": "Climate Focus: what the Article 6.4 body adopted for cooking at SBM 023 (Oct 2026)",
-      "summary": "At its 23rd meeting in Bonn (5–9 Oct 2026) the UN Article 6.4 Supervisory Body adopted two cooking methodologies: A6.4-AMM-004 'Cooking energy transitions' (from the 4C CLEAR method, fuel switching allowed) and A6.4-AMM-005 'Energy efficiency measures in household cooking', which replaces CDM AMS-II.G, is biomass-only and needs stove use monitors from January 2028. It also adopted a reversal-risk tool with a 20% default for human-induced risk (Climate Focus says cookstove volumes could fall by 6–60%) and a sampling and surveys tool requiring 95% confidence and ±10% precision.",
-      "use": "In the carbon-method section, name A6.4-AMM-005 as the PACM successor to AMS-II.G, and size the baseline/project kg-wood-per-kg-fish sample to the 95/10 rule.",
-      "source": "Climate Focus with Perspectives Climate Group, SBM 023 meeting summary (16 Oct 2026)",
-      "url": "https://climatefocus.com/sbm-023-summary/"
-    },
-    {
-      "id": "cgap-women-carbon-2026-07",
-      "date": "2026-07",
-      "added": "2026-12-08",
-      "part": "Benefit sharing",
-      "title": "CGAP Focus Note: financial services as infrastructure for women's empowerment and carbon integrity",
-      "summary": "CGAP argues that accounts, digital payments and credit in women's own names are what let carbon revenue actually reach women. Its lead case is SEWA's solar pumps for 1,292 women salt farmers in Gujarat, verified under the W+ Standard, where 90% of carbon revenue goes to the women pump users. It also cites clean-cooking examples that pay carbon-linked cashback straight into women's mobile money.",
-      "use": "Cite in the benefit-distribution section to back paying the 60% share into each woman's own MoMo wallet, and to scope a W+ label as a premium route.",
-      "source": "CGAP (World Bank Group), Focus Note, July 2026",
-      "url": "https://www.cgap.org/research/publication/financial-services-infrastructure-for-womens-empowerment-and-carbon-integrity"
     }
   ]
 }
