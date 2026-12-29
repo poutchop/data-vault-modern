@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28",
-  "headline": "US forces gather near Cuba as lawmakers from both parties warn against an attack, a crowd crush in Yaoundé kills at least 21, and a reinsurer's new carbon removal deal includes a project in Ghana.",
+  "updated": "2026-12-29",
+  "headline": "US warplanes strike military sites in Havana and Cuba cuts diplomatic ties, while Ghana condemns the attack, Europe's carbon market reserve rule changes and Ghana's fuel price floors fall for January.",
   "sections": [
     {
       "id": "world",
@@ -8,20 +8,37 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "US military buildup near Cuba draws warnings from both parties",
-          "summary": "At least 22 US Air Force refuelling tankers flew into Florida within about a day and a US warship was filmed off Cuba's eastern tip. Democratic and some Republican lawmakers say any attack would need Congress's approval, while other Republicans say all options should stay open; Cuba's president says the country is preparing for a possible attack.",
-          "source": "Yahoo News / NBC News",
-          "url": "https://www.yahoo.com/news/politics/article/lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-us-military-aircraft-mass-in-florida-183824576.html",
-          "date": "2026-12-27",
-          "videoQuery": "US military Cuba Florida tankers lawmakers"
+          "title": "US bombs military sites in Havana; Trump calls it a 'first phase'",
+          "summary": "On Monday the US struck a military facility and naval shipyard at the Port of Havana, which President Trump said were being used to build attack drones and missiles. He warned further action could follow if Cuba does not meet US demands and threatened a heavy response to any retaliation.",
+          "source": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/investing/market-outlook/2026/12/28/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba/",
+          "date": "2026-12-28",
+          "why": "A sudden new conflict near the US can move oil, flights and global attention away from climate finance.",
+          "videoQuery": "US strikes Havana Cuba Trump first phase"
         },
         {
-          "title": "Russia says it hit Ukrainian energy sites and a cargo ship near Odesa",
-          "summary": "Russia's Defence Ministry said its forces struck military-industrial and energy facilities in Ukraine overnight, as well as a cargo vessel in the Black Sea near Odesa. Separately, Vladimir Putin said Moscow is ready to restore full ties with European countries when they are willing.",
-          "source": "The Standard (Reuters)",
-          "url": "https://www.thestandard.com.hk/world/article/352435/Russia-says-it-struck-cargo-vessel-near-Ukraines-Odesa",
-          "date": "2026-12-27",
-          "videoQuery": "Russia strikes cargo ship Odesa"
+          "title": "Cuba cuts diplomatic ties with Washington",
+          "summary": "Havana denied having weapons meant to attack the US and announced it is severing diplomatic relations. Trump said Secretary of State Marco Rubio would talk with senior Cuban officials, but Cuba's foreign minister denied any talks had taken place.",
+          "source": "AFP and IANS via Gulf News",
+          "url": "https://gulfnews.com/world/americas/trump-says-us-action-against-cuba-is-not-over-warns-of-further-steps-1.500798780",
+          "date": "2026-12-28",
+          "videoQuery": "Cuba severs diplomatic relations United States"
+        },
+        {
+          "title": "UN chief and EU leaders urge restraint over Cuba",
+          "summary": "UN Secretary-General António Guterres said the strikes broke international law and called for de-escalation and dialogue; EU leaders also called for calm and respect for international law. US Democrats said the strikes bypassed Congress and plan to move to limit the president's war powers when they take control of Congress next week.",
+          "source": "The Standard (Hong Kong)",
+          "url": "https://www.thestandard.com.hk/news/article/352555/Morning-Recap-December-29-2026",
+          "date": "2026-12-29",
+          "videoQuery": "Guterres Cuba strikes reaction"
+        },
+        {
+          "title": "Russia and Ukraine head into a second holiday truce after heavy strikes",
+          "summary": "Russia says its next pause in long-range strikes runs from late on 30 December to late on 1 January (Kyiv time). The first truce ended on 25 December and was followed overnight by a large missile and drone attack on Kyiv that damaged water and power sites, according to the Institute for the Study of War.",
+          "source": "Institute for the Study of War",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-26-2026",
+          "date": "2026-12-26",
+          "videoQuery": "Kyiv missile attack December 2026 ceasefire"
         }
       ]
     },
@@ -31,22 +48,29 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "Reinsurer buys carbon removals from four countries, including Ghana",
-          "summary": "MS Reinsurance signed a five-year deal with Climeworks Solutions to remove carbon to cover its estimated operating emissions to 2030. The portfolio mixes agroforestry, biochar, enhanced rock weathering and bioenergy with carbon capture, with projects in India, Ghana, the US and Denmark.",
-          "source": "Insurance Business",
-          "url": "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/ms-reinsurance-signs-diversified-carbon-removal-deal-with-climeworks-solutions-601622.aspx",
-          "date": "2026-12-18",
-          "why": "Proof that corporate buyers want Ghanaian removal credits; biochar from smoking-oven waste could fit this market.",
-          "videoQuery": "Climeworks MS Reinsurance carbon removal portfolio"
+          "title": "EU raises its carbon reserve cancellation threshold to 700 million allowances",
+          "summary": "A new EU decision lets the Market Stability Reserve hold up to 700 million emission allowances before the extra ones are cancelled, up from 400 million, from 24 December. Lawmakers said the change guards against possible allowance shortages in the late 2030s and keeps the market predictable.",
+          "source": "Lovguiden (EU Official Journal summary)",
+          "url": "https://www.lovguiden.dk/en/det-offentlige/eur-lex-lovgivning/2026-12-21-eu-raises-threshold-for-invalidating-carbon-allowances-in-reserve-to-700-million",
+          "date": "2026-12-21",
+          "why": "The EU carbon price shapes how much buyers value carbon credits worldwide.",
+          "videoQuery": "EU ETS market stability reserve explained"
         },
         {
-          "title": "EU carbon market reform stalls until 2027",
-          "summary": "EU governments failed to agree on revising the EU Emissions Trading System in December, and the European Parliament postponed its vote, pushing both into 2027. The IEEP think tank warned the deadlock sends a poor signal to investors, while noting the ETS is the main reason the EU is nearly on track for its 2030 target.",
-          "source": "EU Perspectives",
-          "url": "https://euperspectives.eu/2026/12/eu-carbon-market-delay-investors/",
+          "title": "New Article 6.2 deals: Peru with South Korea, Bangladesh with the Maldives",
+          "summary": "Peru and South Korea signed a memorandum on cooperation under Article 6.2 during a presidential visit in Lima, and Bangladesh and the Maldives signed a five-year deal on generating and transferring carbon credits. Neither has named projects or volumes yet.",
+          "source": "ESG News",
+          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
           "date": "2026-12-23",
-          "why": "EU carbon prices shape global demand for credits, including any future link to Article 6 trades.",
-          "videoQuery": "EU ETS reform delay 2027"
+          "why": "More countries copying Ghana's Article 6 approach means more competition, and more buyers, for credits.",
+          "videoQuery": "Article 6.2 bilateral agreement explained"
+        },
+        {
+          "title": "California–Quebec carbon auction to offer fewer allowances in February",
+          "summary": "The joint auction on 17 February 2027 will offer about 42.7 million current allowances, down from about 49.4 million in November, according to a California Air Resources Board notice. The floor (reserve) price in California is $30.38.",
+          "source": "ESG News",
+          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -56,28 +80,35 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Crowd crush before a concert in Yaoundé kills at least 21",
-          "summary": "At least 21 people died and 31 were injured as thousands tried to enter the Ngoa-Ekelle Military Stadium in Cameroon's capital before a concert by French rapper Tiakola, according to the presidency. Organisers apologised and promised to review safety procedures.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon",
-          "date": "2026-12-27",
-          "videoQuery": "Yaounde stadium crush Tiakola concert"
-        },
-        {
-          "title": "Parliament to summon MTN and the NCA over outage compensation",
-          "summary": "The chair of Parliament's Communications Committee says MTN Ghana and the National Communications Authority will be invited after the holidays to explain how customers hit by the recent network disruption will be compensated. He said the NCA plans an independent process to identify affected customers.",
+          "title": "Ghana condemns US strikes on Cuba; students there are safe",
+          "summary": "Ghana's Foreign Ministry condemned the strikes, called for an urgent UN Security Council meeting and urged both sides to show restraint. The Ghana Scholarships Authority said all Ghanaian scholarship students in Cuba are safe and contingency plans are in place.",
           "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/mtn-outage-parliament-to-invite-telecom-operator-nca-over-compensation-bunkpurugu-mp/",
-          "date": "2026-12-27",
-          "why": "Sensor data from James Town ovens depends on reliable mobile networks.",
-          "videoQuery": "MTN Ghana outage compensation NCA"
+          "url": "https://www.citinewsroom.com/2026/12/all-ghanaian-students-in-cuba-safe-scholarships-authority/",
+          "date": "2026-12-28",
+          "videoQuery": "Ghana condemns US strikes Cuba"
         },
         {
-          "title": "Police arrest 300 suspects in Greater Accra Christmas operations",
-          "summary": "Police in Greater Accra arrested 300 people in festive-season swoops and traffic operations in areas such as Nungua, Osu and Teshie. Officers seized suspected drugs, laptops, phones and motorbikes.",
-          "source": "Ghanaian Times",
-          "url": "https://ghanaiantimes.com.gh/christmas-operations-police-arrest-300-suspects-in-accra-swoops/",
-          "date": "2026-12-27"
+          "title": "Fuel price floors fall for the first January pricing window",
+          "summary": "From 1 January the NPA's minimum price for petrol drops 20 pesewas to GH¢12.24 a litre and diesel drops 83 pesewas to GH¢15.14; LPG stays at GH¢13.07 a kg. These are floors, not pump prices.",
+          "source": "Citi Newsroom",
+          "url": "https://www.citinewsroom.com/2026/12/january-fuel-prices-petrol-floor-drops-20p-diesel-down-83p/",
+          "date": "2026-12-28",
+          "why": "Cheaper diesel lowers transport costs for fish traders and for moving ovens and sensors.",
+          "videoQuery": "Ghana fuel prices January 2027"
+        },
+        {
+          "title": "Korle Bu lab workers suspend strike",
+          "summary": "The laboratory workers' union at Korle Bu Teaching Hospital called off its strike after a National Labour Commission meeting, which voided the letter removing the lab department head. Two issues remain and talks resume on 13 January.",
+          "source": "Citi Newsroom",
+          "url": "https://www.citinewsroom.com/2026/12/korle-bu-melpwu-suspends-strike-after-nlc-meeting/",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Government lists six big projects for 2027",
+          "summary": "Minister Felix Kwakye Ofosu said work will begin in 2027 on an Accra–Kumasi expressway, a 1,450 MW thermal plant, the Pwalugu multipurpose dam, ten textile factories, a US$1 billion tourism investment and the Volivo Bridge.",
+          "source": "Citi Newsroom",
+          "url": "https://www.citinewsroom.com/2026/12/mahama-to-commence-six-mega-projects-in-2027-ofosu-kwakye/",
+          "date": "2026-12-28"
         }
       ]
     },
@@ -87,21 +118,29 @@
       "icon": "📈",
       "items": [
         {
-          "title": "US chip export bill set to become law despite Trump's doubts",
-          "summary": "Congress unanimously passed the Export Controls Modernisation Act, which tightens sales of advanced AI chips to China and other countries and pushes allies to limit chipmaking equipment sales. Trump warned it could cause trade problems but said he will not veto it; China promised countermeasures and the EU objected to its reach abroad.",
-          "source": "The Week",
-          "url": "https://www.theweek.in/news/world/2026/12/25/trump-decides-to-yield-to-congress-on-semiconductor-curbs.amp.html",
-          "date": "2026-12-25",
-          "videoQuery": "Export Controls Modernisation Act Trump chips China"
+          "title": "Markets wobble after the Cuba strikes",
+          "summary": "US stock futures slipped and Asian markets mostly fell on Monday, with South Korea's Kospi down 2.1%; AP linked the selling of AI shares mainly to new US chip-export rules. Oil barely moved, with Brent at about $88 a barrel.",
+          "source": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/investing/market-outlook/2026/12/28/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba/",
+          "date": "2026-12-28",
+          "videoQuery": "stock market Cuba strikes oil"
         },
         {
-          "title": "African countries can buy Dangote fuel in their own currencies",
-          "summary": "Under a $10 billion Afreximbank programme, African countries can pay for fuel from Nigeria's Dangote refinery in local currencies for the first year, cutting their immediate need for dollars. Ghana is already among the refinery's export customers.",
-          "source": "OkayAfrica / Business Insider Africa",
-          "url": "https://www.okayafrica.com/today-in-africa-december-17-2026-africa-shines-at-2026-world-travel-awards/1443103",
-          "date": "2026-12-17",
-          "why": "Paying in cedis could ease pressure on Ghana's foreign exchange and fuel prices.",
-          "videoQuery": "Dangote refinery local currency Afreximbank"
+          "title": "Samsung staff data exposed through a supplier's hacked systems",
+          "summary": "A hacker used a stolen certificate from a Samsung chip-division supplier to download 1,625 personal records of Samsung staff and others over 53 hours in early December. Korea's privacy regulator opened an investigation on 23 December.",
+          "source": "Kyunghyang Shinmun",
+          "url": "https://www.khan.co.kr/en/article/202612271759017",
+          "date": "2026-12-27",
+          "why": "A reminder for Data Vault: suppliers and access keys are often the weakest link.",
+          "videoQuery": "Samsung data breach supplier"
+        },
+        {
+          "title": "Ghana considers AI to find gold and police mining",
+          "summary": "The government is looking at using artificial intelligence to locate gold deposits and regulate small-scale mining as part of the fight against galamsey. The minister said it is a proposal from the President, not yet policy.",
+          "source": "Citi Newsroom",
+          "url": "https://www.citinewsroom.com/2026/12/ai-to-help-identify-gold-deposits-regulate-mining-kwakye-ofosu/",
+          "date": "2026-12-28",
+          "why": "Shows government appetite for data and AI tools in natural-resource monitoring."
         }
       ]
     },
@@ -111,108 +150,119 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "US life expectancy hits a record 79.3 years",
-          "summary": "A CDC report found Americans born in 2025 can expect to live just over 79 years and 3 months, a new high, as death rates fell for most leading causes. Only flu and pneumonia deaths rose; overdose deaths fell 13%.",
-          "source": "AP via ITV News",
-          "url": "https://www.itv.com/news/2026-12-17/what-was-us-life-expectancy-in-2025",
-          "date": "2026-12-17",
-          "videoQuery": "US life expectancy record 2025 CDC"
+          "title": "WHO lists reasons for hope in global health",
+          "summary": "New HIV infections fell 40% between 2010 and 2024, and TB deaths are down 35% since 2015, the WHO says. It also warns that progress on giving everyone access to health services has slowed.",
+          "source": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169075",
+          "date": "2026-12-28",
+          "videoQuery": "WHO reasons optimism global health"
         },
         {
-          "title": "Stool test spots 90% of colorectal cancers",
-          "summary": "Researchers used machine learning on gut bacteria in stool samples to detect 90% of colorectal cancer cases. It could one day offer a cheaper first check before a colonoscopy.",
+          "title": "Fixing vitamin D deficiency could cut cancer deaths",
+          "summary": "German Cancer Research Center modelling of UK Biobank data suggests correcting low vitamin D could reduce cancer deaths by about 13%, though it found no drop in new cancer cases.",
           "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-          "date": "2026-12-26"
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
+          "date": "2026-12-28"
         },
         {
-          "title": "Webb telescope finds the most distant quasar yet",
-          "summary": "The James Webb Space Telescope spotted a giant black hole shining about 630 million years after the Big Bang, the most distant quasar seen so far.",
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-          "date": "2026-12-26",
-          "videoQuery": "James Webb most distant quasar"
+          "title": "Some house paints release 'forever chemicals' as they dry",
+          "summary": "A small American Chemical Society study found five household paints gave off PFAS into the air while drying.",
+          "source": "BrightSurf (ACS release)",
+          "url": "https://www.brightsurf.com/news/1GRYWQJ8/some-house-paints-can-release-airborne-forever-chemicals-small-study-finds.html",
+          "date": "2026-12-28"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "$77 million for new TB vaccines led from South Africa",
-      "summary": "A consortium led by the University of Cape Town and the Africa Health Research Institute received $77.1 million to move three TB vaccine candidates, including a South African-made mRNA vaccine, into human trials from January.",
-      "source": "OkayAfrica / AHRI",
-      "url": "https://www.okayafrica.com/today-in-africa-december-17-2026-africa-shines-at-2026-world-travel-awards/1443103",
-      "date": "2026-12-17"
+      "title": "Malaria vaccine prevented about 1 in 8 child deaths in Ghana, Kenya and Malawi",
+      "summary": "A four-year study found roughly one in eight deaths was prevented among children eligible for the vaccine, and the first malaria drug for newborns has been confirmed.",
+      "source": "UN News",
+      "url": "https://news.un.org/en/story/2026/12/1169075",
+      "date": "2026-12-28",
+      "why": "Ghana was one of the first countries to roll out the vaccine.",
+      "videoQuery": "malaria vaccine Ghana Kenya Malawi"
     },
     {
-      "title": "Kigali opens restored wetlands as a city eco-park",
-      "summary": "Rwanda restored 491 hectares across five urban wetlands in a $61 million project, lowering flood risk for about 220,500 residents and creating thousands of green jobs.",
-      "source": "OkayAfrica / Rwanda Ministry of Environment",
-      "url": "https://www.okayafrica.com/today-in-africa-december-17-2026-africa-shines-at-2026-world-travel-awards/1443103",
-      "date": "2026-12-17"
+      "title": "Five African countries eliminate trachoma",
+      "summary": "Algeria, Eritrea, Libya, Namibia and Tunisia are among eight countries certified free of the blinding eye disease trachoma.",
+      "source": "UN News",
+      "url": "https://news.un.org/en/story/2026/12/1169075",
+      "date": "2026-12-28",
+      "videoQuery": "trachoma eliminated WHO"
     },
     {
-      "title": "Solar power reaches 1,700 clinics serving 140 million people",
-      "summary": "Gavi has helped put solar power into more than 1,700 primary health facilities in Nigeria, Ethiopia, Uganda, Zambia and Pakistan, keeping vaccines cold and lights on.",
-      "source": "Gavi",
-      "url": "https://www.gavi.org/news/media-room/health-facility-solarisation-drive-unlocks-benefits-over-140-million-people",
-      "date": "2026-11-11"
+      "title": "South Africa seals R20bn solar-and-battery package",
+      "summary": "Five solar plants totalling 1,040 MW in Limpopo and North West, plus two four-hour battery projects, reached commercial close and are due online by early 2029.",
+      "source": "Energy News Network",
+      "url": "https://energy-news-network.com/industry-news/south-africa-solar-battery-commercial-close-r20bn/",
+      "date": "2026-12-15",
+      "videoQuery": "South Africa solar battery commercial close"
     },
     {
-      "title": "Student builds a house from soil and plastic waste in under a month",
-      "summary": "A UCT master's student and his contractor father built a three-bedroom pilot home near Johannesburg from soil mixed with plastic and glass waste, and are seeking certification.",
-      "source": "OkayAfrica / UCT News",
-      "url": "https://www.okayafrica.com/today-in-africa-december-17-2026-africa-shines-at-2026-world-travel-awards/1443103",
-      "date": "2026-12-17"
+      "title": "Solar streetlights switched on in Ellembelle",
+      "summary": "Ghana Gas commissioned 10.5 km of solar street lighting on the road to its gas plant in the Western Region, aiming to cut night accidents and improve security.",
+      "source": "Citi Newsroom",
+      "url": "https://www.citinewsroom.com/2026/12/ghana-gas-commissions-10-5km-solar-streetlighting-project-in-ellembelle/",
+      "date": "2026-12-28"
     },
     {
-      "title": "Serengeti and Cape Town win world travel awards",
-      "summary": "Tanzania's Serengeti was named the world's leading national park for a second year, and Cape Town won top seaside city destination at the 2026 World Travel Awards.",
-      "source": "OkayAfrica",
-      "url": "https://www.okayafrica.com/today-in-africa-december-17-2026-africa-shines-at-2026-world-travel-awards/1443103",
-      "date": "2026-12-17"
+      "title": "Women's Development Bank plans its first branch in Nima",
+      "summary": "The new bank, which has a provisional licence, expects to open in Nima by March 2027 and reach all 16 regions by the end of 2027.",
+      "source": "Citi Newsroom",
+      "url": "https://www.citinewsroom.com/2026/12/womens-development-bank-targets-all-16-regions-by-2027-first-in-nima-kwakye-ofosu/",
+      "date": "2026-12-28",
+      "why": "A possible source of credit for women fish processors buying clean ovens."
+    },
+    {
+      "title": "Rwanda districts hit cervical cancer targets",
+      "summary": "Several districts in Rwanda are meeting WHO targets on cervical cancer, and global tobacco use is down 27% since 2010.",
+      "source": "UN News",
+      "url": "https://news.un.org/en/story/2026/12/1169075",
+      "date": "2026-12-28"
     }
   ],
   "watch": [
-    "Whether US-Cuba tensions lead to military action or talks",
-    "China's response once the US chip export law takes effect in early January",
-    "EU carbon market reform talks resuming in 2027",
-    "Corporate buyers adding African carbon removal projects to their portfolios",
-    "Uptake of local-currency fuel purchases from the Dangote refinery"
+    "Whether the US-Cuba crisis escalates or turns to talks, and how the UN Security Council responds",
+    "Russia's 30 December–1 January truce window and whether long-range strikes pause",
+    "Ghana's January pump prices after the lower NPA price floors",
+    "More countries signing Article 6.2 carbon credit deals",
+    "EU carbon prices after the new 700 million reserve threshold"
   ],
   "quiz": [
     {
-      "q": "Which removal method was NOT part of MS Reinsurance's new deal with Climeworks Solutions?",
+      "q": "What is the EU Market Stability Reserve's new cancellation threshold?",
       "options": [
-        "Biochar",
-        "Enhanced rock weathering",
-        "Direct ocean capture",
-        "Agroforestry"
+        "400 million allowances",
+        "650 million allowances",
+        "700 million allowances",
+        "800 million allowances"
       ],
-      "a": "Direct ocean capture",
-      "why": "The portfolio covers agroforestry, biochar, enhanced rock weathering and BECCS, with projects in India, Ghana, the US and Denmark."
+      "a": "700 million allowances",
+      "why": "From 24 December allowances above 700 million (up from 400 million) are cancelled."
     },
     {
-      "q": "Under the Afreximbank programme, how can African countries pay for Dangote refinery fuel in the first year?",
+      "q": "What is the NPA's new diesel price floor from 1 January?",
       "options": [
-        "Only in US dollars",
-        "In their own local currencies",
-        "In euros",
-        "With carbon credits"
+        "GH¢12.24 per litre",
+        "GH¢13.07 per litre",
+        "GH¢15.14 per litre",
+        "GH¢15.97 per litre"
       ],
-      "a": "In their own local currencies",
-      "why": "The $10 billion programme lets buyers pay in local currencies to cut their need for foreign exchange."
+      "a": "GH¢15.14 per litre",
+      "why": "Diesel's floor falls 83 pesewas from GH¢15.97 to GH¢15.14."
     },
     {
-      "q": "What record did the CDC report for US life expectancy in 2025?",
+      "q": "In the malaria vaccine study in Ghana, Kenya and Malawi, roughly what share of eligible children's deaths was prevented?",
       "options": [
-        "About 76.4 years",
-        "About 77.5 years",
-        "About 79.3 years",
-        "About 81.0 years"
+        "1 in 2",
+        "1 in 8",
+        "1 in 20",
+        "1 in 50"
       ],
-      "a": "About 79.3 years",
-      "why": "Just over 79 years and 3 months, a new high, as most leading causes of death fell."
+      "a": "1 in 8",
+      "why": "The four-year study found about one in eight deaths prevented."
     }
   ],
   "future": [
