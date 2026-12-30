@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "suggestion": {
-    "date": "2026-12-29",
-    "part": "Displacement",
-    "title": "Add a 'Hosts and newcomers, one kiln line' rule for Keta and Fuveme, modelled on UNHCR's Kigeme joint governance",
-    "why": "UNHCR's REP Fund, launched in 2026 as the first large-scale carbon-finance facility for refugee and host communities, runs its Kigeme pilot under joint governance and says benefits must flow back to both refugees and hosts. SafeSmoke already plans a host and newcomer community fund and includes renters and commission smokers, but the document does not say who counts as a newcomer, how they join, or how the 10% community fund is shared when erosion moves women from Fuveme or Keta into a new landing site. Writing this down answers the challenge's displaced-and-host brief directly and borrows credibility from a UN precedent.",
-    "action": "In Part 5 (inclusion), add a half-page box titled 'Hosts and newcomers'. Include: (1) a definition: a newcomer is any woman smoking at the site after moving because of erosion, flooding or migration, with no land, residence or chief's-letter test (activity rights, not land rights); (2) sign-up: she joins with a phone number and one witness from the women's committee, and her carbon wallet and passbook move with her; (3) committee seats: at least one guaranteed newcomer seat beside the host seats; (4) community fund: the 10% share is spent on projects both groups vote on, such as shared drying racks or a first-aid kit, and the open book shows each spend; (5) disputes go to the independent grievance line. Add one sentence: 'This follows UNHCR's REP Fund, whose Kigeme pilot in Rwanda is run under joint governance with refugees and hosts.' Cite the UNHCR blog of 9 Apr 2026.",
-    "source": "UNHCR Blog, The REP Fund announces key partners for landmark carbon financing initiative in Uganda and Rwanda, 9 Apr 2026",
-    "url": "https://www.unhcr.org/blogs/rep-fund-announces-key-partners-uganda-rwanda/"
+    "date": "2026-12-30",
+    "part": "Carbon method",
+    "title": "Write a one-page barrier analysis now, so SafeSmoke can follow a CCP-approved Gold Standard route",
+    "why": "On 15 December 2026 the Integrity Council approved Gold Standard's revised RECH v5.1 for cooking and heating devices without meters, which uses field measurements, and the revisions now require a barrier analysis to prove additionality. SafeSmoke already plans field measurement (the connected scale gives kg wood per kg fish against a traditional-kiln baseline), but the document has no barrier analysis, which is the part buyers and validators will ask for first. Evidence already in the tracker, such as fishmongers who cannot afford improved kilns, gives the material for it.",
+    "action": "In the carbon-method section, add a box 'Why this would not happen without carbon finance' with four barriers, each with one cited line: (1) cost: the kiln price against a smoker's income (cite the New Narratives Ahotor affordability story); (2) adoption: why women stay with Chorkor kilns (cite the Future Earth Ahotor adoption piece); (3) finance: no credit for renters and commission smokers; (4) knowledge: low carbon literacy and few women in Ghana's carbon technical roles (cite EfD Ghana, Feb 2026). Then change the method line to 'Target: Verra VM0050 v2 (draft) or Gold Standard RECH v5.1 (CCP-approved, Dec 2026), to be confirmed with the standard bodies once eligibility for fish-smoking kilns is checked.' Cite the 18 Dec 2026 Carbon Credits article.",
+    "source": "Carbon Credits, ICVCM Approves Five Gold Standard Methods as Carbon Credit Rules Tighten, 18 Dec 2026",
+    "url": "https://carboncredits.com/icvcm-approves-five-gold-standard-carbon-credit-methods-ccp-label/"
   },
   "evidence": [
+    {
+      "id": "cc-icvcm-gs-five-methods-2026-12",
+      "date": "2026-12-18",
+      "added": "2026-12-30",
+      "part": "Carbon method",
+      "title": "ICVCM approves five revised Gold Standard methods for the CCP label, including three clean-cooking methods",
+      "summary": "On 15 December 2026 the Integrity Council approved Gold Standard's RECH v5.1 (cooking and heating devices without meters, using field measurements), MECD v2.1 (metered devices), SMEC v4.1 (small cookstove projects), AWMS v2.1 (biogas for heat) and a generator method. The revisions tighten monitoring and calculation rules, require a barrier analysis to show additionality, and replace the old 6:1 charcoal ratio with 5:1 in least developed countries and 4:1 elsewhere. ICVCM had approved 50 methods in total by that date. Cross-checked with ESG News (16 Dec 2026).",
+      "use": "In the carbon-method section, list RECH v5.1 as a CCP-approved route beside VM0050 v2 draft, and note that a barrier analysis is now required for additionality.",
+      "source": "Carbon Credits, ICVCM Approves Five Gold Standard Methods as Carbon Credit Rules Tighten, 18 Dec 2026",
+      "url": "https://carboncredits.com/icvcm-approves-five-gold-standard-carbon-credit-methods-ccp-label/"
+    },
+    {
+      "id": "efd-ghana-vcm-engagement-2026-02",
+      "date": "2026-02-25",
+      "added": "2026-12-30",
+      "part": "Ghana market",
+      "title": "EfD Ghana study: Ghana's voluntary carbon market is growing, but few women hold technical roles",
+      "summary": "At a February 2026 stakeholder session in Accra, EfD Ghana researchers reported that Ghana's voluntary carbon market is active and building local technical capacity, but suffers from fragmented institutional roles, weak coordination across the project cycle, heavy reliance on foreign actors and limited female participation in technical and operational roles. A session covered Ghana's clean-cooking carbon market model, with GHACCO and clean-cooking firms taking part.",
+      "use": "Cite in the inclusion part to justify training local women as sensor operators and data clerks (Carbon Mothers), closing a gap named by Ghanaian researchers.",
+      "source": "EfD Initiative, Sustained engagement advances progress for Ghana's voluntary carbon market, 25 Feb 2026",
+      "url": "https://www.efdinitiative.org/news/sustained-engagement-advances-progress-ghanas-voluntary-carbon-market"
+    },
     {
       "id": "unhcr-repfund-partners-uganda-rwanda-2026-04",
       "date": "2026-04-09",
@@ -427,28 +449,6 @@
       "use": "Health and food safety section: cite the 50–85% range as the expected size of the PAH benefit, and the 'priority sampling target' point to justify lab-testing SafeSmoke fish against EU limits in week 17.",
       "source": "Ndebia EJ & Kamsu GT, Frontiers in Oncology 16:1749287 (30 Apr 2026)",
       "url": "https://doi.org/10.3389/fonc.2026.1749287"
-    },
-    {
-      "id": "verra-vm0050v2-draft-2026-07",
-      "date": "2026-07-09",
-      "added": "2026-12-10",
-      "part": "Carbon method",
-      "title": "Verra's VM0050 v2.0 draft: micro enterprises in scope, Hawthorne effect counted, stove use monitors required by rule",
-      "summary": "Verra put a major revision of its CCP-approved cookstove method (VM0050) out for consultation from 9 July to 10 August 2026; it would become version 2.0 and go back to the ICVCM once final. The draft covers households, institutions and SMEs, with a footnote that this includes micro enterprises. It adds MoFuSS-DS for fNRB (dropping CDM TOOL30), factors the Hawthorne effect into the emission reduction sums, and sets requirements for stove use monitors, kitchen performance tests and controlled cooking tests under the CLEAR approach. Baseline surveys need 90% confidence and 10% precision, and Verra suggests recruiting 150% of the control households needed.",
-      "use": "In the Carbon method section, replace AMS-II.G with 'VM0050 v2.0 (draft, July 2026)' and show that the kiln's temperature sensor and connected scale act as the stove use monitor and KPT data the draft asks for.",
-      "source": "Verra, 'Consultation: Major Revision to Cookstoves Methodology (VM0050)' and Draft Version 2.0 (9 July 2026)",
-      "url": "https://verra.org/consultation-major-revision-to-cookstoves-methodology-vm0050/"
-    },
-    {
-      "id": "cmo-progress-2026-08",
-      "date": "2026-09-10",
-      "added": "2026-12-09",
-      "part": "Ghana market",
-      "title": "Ghana's Carbon Market Office progress report: 36 cookstove projects, regulations still pending, and women left out where land is required",
-      "summary": "The CMO's 2025 to mid-2026 report (published by UNDP) counts 91 projects in Ghana's pipeline, 51 of them on the Ghana Carbon Registry, and 11 projects authorised for transfer (about 12.7 MtCO2e). Cookstoves dominate: 36 projects aim to distribute 5.1 million stoves by 2030. The draft Carbon Market Regulations, 2026 sit with the Attorney-General, and the Carbon Market Committee was still to be inaugurated in H2 2026. In the rice (AWD) pilot, women's participation was low because of land ownership barriers, and its Gender Action Plan is still forthcoming. Training covers MPs, local experts and rice farmers, but the report describes no community carbon literacy programme.",
-      "use": "Cite in the inclusion section to justify 'activity rights, not land rights' with Ghana's own evidence, and in the Ghana-market section to show SafeSmoke stands out among 36 cookstove projects and is ready for the 2026 Regulations.",
-      "source": "Carbon Market Office, EPA Ghana / UNDP Ghana, 'Making the Carbon Market Work for All: Ghana's 2025-2026 Progress' (Aug/Sep 2026)",
-      "url": "https://www.undp.org/ghana/publications/making-carbon-market-work-all-ghanas-2025-2026-progress"
     }
   ]
 }
