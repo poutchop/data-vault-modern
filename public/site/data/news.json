@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29",
-  "headline": "US warplanes strike military sites in Havana and Cuba cuts diplomatic ties, while Ghana condemns the attack, Europe's carbon market reserve rule changes and Ghana's fuel price floors fall for January.",
+  "updated": "2026-12-30",
+  "headline": "The UN Security Council holds an emergency meeting on the US strikes on Cuba, Google reveals stolen Gemini AI code, and Ghana raises National Service pay as its Styrofoam ban starts on 1 January.",
   "sections": [
     {
       "id": "world",
@@ -8,37 +8,21 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "US bombs military sites in Havana; Trump calls it a 'first phase'",
-          "summary": "On Monday the US struck a military facility and naval shipyard at the Port of Havana, which President Trump said were being used to build attack drones and missiles. He warned further action could follow if Cuba does not meet US demands and threatened a heavy response to any retaliation.",
-          "source": "AP via BNN Bloomberg",
-          "url": "https://www.bnnbloomberg.ca/investing/market-outlook/2026/12/28/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba/",
-          "date": "2026-12-28",
-          "why": "A sudden new conflict near the US can move oil, flights and global attention away from climate finance.",
-          "videoQuery": "US strikes Havana Cuba Trump first phase"
-        },
-        {
-          "title": "Cuba cuts diplomatic ties with Washington",
-          "summary": "Havana denied having weapons meant to attack the US and announced it is severing diplomatic relations. Trump said Secretary of State Marco Rubio would talk with senior Cuban officials, but Cuba's foreign minister denied any talks had taken place.",
-          "source": "AFP and IANS via Gulf News",
-          "url": "https://gulfnews.com/world/americas/trump-says-us-action-against-cuba-is-not-over-warns-of-further-steps-1.500798780",
-          "date": "2026-12-28",
-          "videoQuery": "Cuba severs diplomatic relations United States"
-        },
-        {
-          "title": "UN chief and EU leaders urge restraint over Cuba",
-          "summary": "UN Secretary-General António Guterres said the strikes broke international law and called for de-escalation and dialogue; EU leaders also called for calm and respect for international law. US Democrats said the strikes bypassed Congress and plan to move to limit the president's war powers when they take control of Congress next week.",
-          "source": "The Standard (Hong Kong)",
-          "url": "https://www.thestandard.com.hk/news/article/352555/Morning-Recap-December-29-2026",
+          "title": "UN Security Council meets in emergency session over US strikes on Cuba",
+          "summary": "At Tuesday's emergency meeting, UN chief António Guterres again urged restraint. US Ambassador Mike Waltz said the bombing was needed to defend the US, while Russia and China condemned the strikes.",
+          "source": "The Standard (HK) / SBS News",
+          "url": "https://www.thestandard.com.hk/news/article/352649/Morning-Recap-December-30-2026",
           "date": "2026-12-29",
-          "videoQuery": "Guterres Cuba strikes reaction"
+          "why": "How the big powers line up at the UN shapes global risk and attention for the year ahead.",
+          "videoQuery": "UN Security Council emergency meeting Cuba US strikes"
         },
         {
-          "title": "Russia and Ukraine head into a second holiday truce after heavy strikes",
-          "summary": "Russia says its next pause in long-range strikes runs from late on 30 December to late on 1 January (Kyiv time). The first truce ended on 25 December and was followed overnight by a large missile and drone attack on Kyiv that damaged water and power sites, according to the Institute for the Study of War.",
-          "source": "Institute for the Study of War",
-          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-26-2026",
-          "date": "2026-12-26",
-          "videoQuery": "Kyiv missile attack December 2026 ceasefire"
+          "title": "Cuba denies building weapons to attack the US; EU calls for diplomacy",
+          "summary": "Cuba's UN ambassador said his country has never planned to attack the United States and asked for emergency UN sessions. President Trump said Cuba was building drones and other weapons, and EU foreign policy chief Kaja Kallas questioned the legal basis for using force.",
+          "source": "Reuters via Jerusalem Post",
+          "url": "https://www.jpost.com/international/article-919611",
+          "date": "2026-12-28",
+          "videoQuery": "Cuba UN ambassador denies attack plans US strikes"
         }
       ]
     },
@@ -48,29 +32,30 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "EU raises its carbon reserve cancellation threshold to 700 million allowances",
-          "summary": "A new EU decision lets the Market Stability Reserve hold up to 700 million emission allowances before the extra ones are cancelled, up from 400 million, from 24 December. Lawmakers said the change guards against possible allowance shortages in the late 2030s and keeps the market predictable.",
-          "source": "Lovguiden (EU Official Journal summary)",
-          "url": "https://www.lovguiden.dk/en/det-offentlige/eur-lex-lovgivning/2026-12-21-eu-raises-threshold-for-invalidating-carbon-allowances-in-reserve-to-700-million",
-          "date": "2026-12-21",
-          "why": "The EU carbon price shapes how much buyers value carbon credits worldwide.",
-          "videoQuery": "EU ETS market stability reserve explained"
+          "title": "Climate change made at least 19 major weather disasters worse in 2026",
+          "summary": "World Weather Attribution looked closely at 24 extreme events this year and found a clear human fingerprint in 19 of them. It also says November was the first month on record more than 2°C warmer than pre-industrial times.",
+          "source": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
+          "date": "2026-12-29",
+          "why": "Attribution science is the evidence behind loss-and-damage and adaptation finance, including for West Africa.",
+          "videoQuery": "World Weather Attribution 2026 extreme weather climate change"
         },
         {
-          "title": "New Article 6.2 deals: Peru with South Korea, Bangladesh with the Maldives",
-          "summary": "Peru and South Korea signed a memorandum on cooperation under Article 6.2 during a presidential visit in Lima, and Bangladesh and the Maldives signed a five-year deal on generating and transferring carbon credits. Neither has named projects or volumes yet.",
-          "source": "ESG News",
-          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
-          "date": "2026-12-23",
-          "why": "More countries copying Ghana's Article 6 approach means more competition, and more buyers, for credits.",
-          "videoQuery": "Article 6.2 bilateral agreement explained"
+          "title": "Article 6 review: 65 deals, 48 countries, and many reporting gaps",
+          "summary": "Carbon Market Watch counts 65 government-to-government cooperative approaches involving 48 countries so far. Checking the first 16 Article 6.2 country reports, it found more than 500 inconsistencies, and says COP31 left the 6.2 rules largely unchanged.",
+          "source": "Carbon Market Watch",
+          "url": "https://carbonmarketwatch.org/2026/12/18/what-2026-told-us-about-the-future-of-article-6/",
+          "date": "2026-12-18",
+          "why": "Ghana is an early Article 6 seller, so clean and consistent reporting is what will keep its credits trusted.",
+          "videoQuery": "Article 6 Paris Agreement carbon markets explained"
         },
         {
-          "title": "California–Quebec carbon auction to offer fewer allowances in February",
-          "summary": "The joint auction on 17 February 2027 will offer about 42.7 million current allowances, down from about 49.4 million in November, according to a California Air Resources Board notice. The floor (reserve) price in California is $30.38.",
-          "source": "ESG News",
-          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
-          "date": "2026-12-23"
+          "title": "South Africa signals it will join Article 6 trading",
+          "summary": "In a report to the UNFCCC, South Africa said it intends to take part in Article 6 and build a national credit registry, though it gave no timeline. Bolivia and Argentina also passed new carbon trading laws in the same week.",
+          "source": "Carbon Pulse",
+          "url": "https://carbon-pulse.com/",
+          "date": "2026-12-24",
+          "why": "More African sellers means more competition, and more demand for people who know authorisation and registries."
         }
       ]
     },
@@ -80,35 +65,31 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Ghana condemns US strikes on Cuba; students there are safe",
-          "summary": "Ghana's Foreign Ministry condemned the strikes, called for an urgent UN Security Council meeting and urged both sides to show restraint. The Ghana Scholarships Authority said all Ghanaian scholarship students in Cuba are safe and contingency plans are in place.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/all-ghanaian-students-in-cuba-safe-scholarships-authority/",
-          "date": "2026-12-28",
-          "videoQuery": "Ghana condemns US strikes Cuba"
+          "title": "National Service pay rises to GH¢1,200 a month from 2027",
+          "summary": "President Mahama said National Service personnel will get GH¢1,200 a month from next year, up from GH¢750. The 2027 Budget sets aside GH¢1 billion for the allowances.",
+          "source": "3News",
+          "url": "https://3news.com/news/education/national-service-allowance-gh1200-2027",
+          "date": "2026-12-29",
+          "why": "More money in young graduates' pockets is a small boost for Accra consumer spending.",
+          "videoQuery": "Mahama National Service allowance GH¢1,200"
         },
         {
-          "title": "Fuel price floors fall for the first January pricing window",
-          "summary": "From 1 January the NPA's minimum price for petrol drops 20 pesewas to GH¢12.24 a litre and diesel drops 83 pesewas to GH¢15.14; LPG stays at GH¢13.07 a kg. These are floors, not pump prices.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/january-fuel-prices-petrol-floor-drops-20p-diesel-down-83p/",
-          "date": "2026-12-28",
-          "why": "Cheaper diesel lowers transport costs for fish traders and for moving ovens and sensors.",
-          "videoQuery": "Ghana fuel prices January 2027"
+          "title": "Styrofoam food packs banned from 1 January",
+          "summary": "Ghana's EPA ban on making, importing, selling and using polystyrene foam products such as takeaway packs takes full effect on 1 January 2027. Banned products arriving at ports after that date will be seized, and the EPA says alternatives cost more for now.",
+          "source": "Graphic Online / MyJoyOnline",
+          "url": "https://www.graphic.com.gh/news/general-news/ghana-to-phase-out-styrofoam-products-by-january-2027.html",
+          "date": "2026-05-25",
+          "why": "Fish and chop-bar sellers in James Town will need new packaging: a chance to offer or partner on alternatives.",
+          "videoQuery": "Ghana Styrofoam ban EPA January 2027"
         },
         {
-          "title": "Korle Bu lab workers suspend strike",
-          "summary": "The laboratory workers' union at Korle Bu Teaching Hospital called off its strike after a National Labour Commission meeting, which voided the letter removing the lab department head. Two issues remain and talks resume on 13 January.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/korle-bu-melpwu-suspends-strike-after-nlc-meeting/",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Government lists six big projects for 2027",
-          "summary": "Minister Felix Kwakye Ofosu said work will begin in 2027 on an Accra–Kumasi expressway, a 1,450 MW thermal plant, the Pwalugu multipurpose dam, ten textile factories, a US$1 billion tourism investment and the Volivo Bridge.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/mahama-to-commence-six-mega-projects-in-2027-ofosu-kwakye/",
-          "date": "2026-12-28"
+          "title": "Big 1,450 MW power plant: GE turbines bought, sod-cutting early 2027",
+          "summary": "The state-owned plant at Kafodzidzi-Abrobeano in the Central Region is buying turbines directly from General Electric, and the construction tender is in its final stage. The plan is 600 MW by December 2028 and the rest by December 2030.",
+          "source": "News Ghana / 3News",
+          "url": "https://newsghana.com.gh/1450mw-power-plant-central-region/",
+          "date": "2026-12-29",
+          "why": "Grid reliability and power prices affect every business in Ghana, including sensor-based MRV.",
+          "videoQuery": "Ghana 1450MW power plant Central Region"
         }
       ]
     },
@@ -118,29 +99,29 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Markets wobble after the Cuba strikes",
-          "summary": "US stock futures slipped and Asian markets mostly fell on Monday, with South Korea's Kospi down 2.1%; AP linked the selling of AI shares mainly to new US chip-export rules. Oil barely moved, with Brent at about $88 a barrel.",
-          "source": "AP via BNN Bloomberg",
-          "url": "https://www.bnnbloomberg.ca/investing/market-outlook/2026/12/28/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba/",
-          "date": "2026-12-28",
-          "videoQuery": "stock market Cuba strikes oil"
+          "title": "Google says a hacker stole code from two Gemini AI models",
+          "summary": "Google said an attacker used a weakness involving an employee credential to copy code from two new Gemini 4 models over Christmas. It reported no sign of customer or training data being accessed, and Alphabet shares fell nearly 2% during the day.",
+          "source": "Reuters via The Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2026/dec/29/google-says-hacker-stole-code-of-two-gemini-ai-mod/",
+          "date": "2026-12-29",
+          "why": "Even the biggest tech firms get breached: protect access to your own sensor and credit data.",
+          "videoQuery": "Google Gemini code stolen hacker"
         },
         {
-          "title": "Samsung staff data exposed through a supplier's hacked systems",
-          "summary": "A hacker used a stolen certificate from a Samsung chip-division supplier to download 1,625 personal records of Samsung staff and others over 53 hours in early December. Korea's privacy regulator opened an investigation on 23 December.",
-          "source": "Kyunghyang Shinmun",
-          "url": "https://www.khan.co.kr/en/article/202612271759017",
-          "date": "2026-12-27",
-          "why": "A reminder for Data Vault: suppliers and access keys are often the weakest link.",
-          "videoQuery": "Samsung data breach supplier"
+          "title": "North Korea's crypto theft hits a record in 2026",
+          "summary": "South Korea's spy agency says North Korea stole about US$7 billion in crypto this year, mostly from October's Binance hack. Analysts at TRM Labs say North Korea was behind about 83% of all crypto stolen worldwide in 2026.",
+          "source": "Taipei Times / Korea Times",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343",
+          "date": "2026-12-29",
+          "videoQuery": "North Korea record crypto theft 2026"
         },
         {
-          "title": "Ghana considers AI to find gold and police mining",
-          "summary": "The government is looking at using artificial intelligence to locate gold deposits and regulate small-scale mining as part of the fight against galamsey. The minister said it is a proposal from the President, not yet policy.",
-          "source": "Citi Newsroom",
-          "url": "https://www.citinewsroom.com/2026/12/ai-to-help-identify-gold-deposits-regulate-mining-kwakye-ofosu/",
-          "date": "2026-12-28",
-          "why": "Shows government appetite for data and AI tools in natural-resource monitoring."
+          "title": "US stocks slip and bond yields stay high",
+          "summary": "The S&P 500 fell 0.34% on Tuesday and the Nasdaq dropped 0.61%, with Alphabet weighing on markets after the Gemini breach. The 10-year US Treasury yield reached about 5.1%.",
+          "source": "The Standard (HK)",
+          "url": "https://www.thestandard.com.hk/news/article/352649/Morning-Recap-December-30-2026",
+          "date": "2026-12-29",
+          "why": "High US yields make borrowing dearer for emerging markets like Ghana."
         }
       ]
     },
@@ -150,119 +131,109 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "WHO lists reasons for hope in global health",
-          "summary": "New HIV infections fell 40% between 2010 and 2024, and TB deaths are down 35% since 2015, the WHO says. It also warns that progress on giving everyone access to health services has slowed.",
-          "source": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1169075",
-          "date": "2026-12-28",
-          "videoQuery": "WHO reasons optimism global health"
+          "title": "Bird migration data helps predict bird flu outbreaks",
+          "summary": "Researchers combined bird migration patterns with machine learning to forecast where and when H5N1 outbreaks are more likely. The model flagged high-risk zones in China.",
+          "source": "Virologica Sinica via Brightsurf",
+          "url": "https://www.brightsurf.com/news/1EOM64QL/bird-migration-predicts-where-and-when-h5n1-outbreaks-are-more-likely-to-strike.html",
+          "date": "2026-12-29",
+          "videoQuery": "bird migration H5N1 prediction"
         },
         {
-          "title": "Fixing vitamin D deficiency could cut cancer deaths",
-          "summary": "German Cancer Research Center modelling of UK Biobank data suggests correcting low vitamin D could reduce cancer deaths by about 13%, though it found no drop in new cancer cases.",
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
-          "date": "2026-12-28"
+          "title": "Cancer drug cuts bleeding in an inherited blood-vessel disorder",
+          "summary": "A phase 2 trial at Houston Methodist found the cancer drug bevacizumab reduced bleeding and anaemia in people with hereditary haemorrhagic telangiectasia (HHT).",
+          "source": "Houston Methodist via Brightsurf",
+          "url": "https://www.brightsurf.com/news/1WRD0WML/repurposed-cancer-drug-reduces-bleeding-and-anemia-in-patients-with-inherited-blood-vessel-disorder.html",
+          "date": "2026-12-29"
         },
         {
-          "title": "Some house paints release 'forever chemicals' as they dry",
-          "summary": "A small American Chemical Society study found five household paints gave off PFAS into the air while drying.",
-          "source": "BrightSurf (ACS release)",
-          "url": "https://www.brightsurf.com/news/1GRYWQJ8/some-house-paints-can-release-airborne-forever-chemicals-small-study-finds.html",
-          "date": "2026-12-28"
+          "title": "Heat exposure in fast-growing cities could soar by 2100",
+          "summary": "A Frontiers study projects that urban exposure to extreme heat could reach 166 billion person-days a year by 2100 as cities grow and the climate warms.",
+          "source": "Frontiers via Brightsurf",
+          "url": "https://www.brightsurf.com/news/L3R6MKE8/exposure-to-climate-extremes-could-soar-in-fast-growing-cities-as-climate-change-and-urban-growth-collide.html",
+          "date": "2026-12-29",
+          "why": "Fast-growing cities like Accra face this directly; cooling and clean heat are growth markets."
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Malaria vaccine prevented about 1 in 8 child deaths in Ghana, Kenya and Malawi",
-      "summary": "A four-year study found roughly one in eight deaths was prevented among children eligible for the vaccine, and the first malaria drug for newborns has been confirmed.",
-      "source": "UN News",
-      "url": "https://news.un.org/en/story/2026/12/1169075",
-      "date": "2026-12-28",
-      "why": "Ghana was one of the first countries to roll out the vaccine.",
-      "videoQuery": "malaria vaccine Ghana Kenya Malawi"
+      "title": "Solar-powered clinics now serve over 140 million people",
+      "summary": "Gavi has spent more than US$30 million putting solar power on primary health clinics in Ethiopia, Nigeria, Uganda, Zambia and Pakistan, benefiting more than 140 million people. Nigeria alone has 371 solarised facilities.",
+      "source": "Gavi",
+      "url": "https://www.gavi.org/news/media-room/health-facility-solarisation-drive-unlocks-benefits-over-140-million-people",
+      "date": "2026-11-11",
+      "why": "Solar for productive use in health is proven and scaling in Africa."
     },
     {
-      "title": "Five African countries eliminate trachoma",
-      "summary": "Algeria, Eritrea, Libya, Namibia and Tunisia are among eight countries certified free of the blinding eye disease trachoma.",
-      "source": "UN News",
-      "url": "https://news.un.org/en/story/2026/12/1169075",
-      "date": "2026-12-28",
-      "videoQuery": "trachoma eliminated WHO"
+      "title": "Africa heads for a record year of solar",
+      "summary": "Ember estimates Africa will install a record 17 GW of solar in 2026, up 45% on 2025, with 36 countries setting their own records.",
+      "source": "Empower Africa (Ember data)",
+      "url": "https://empowerafrica.com/africa-on-track-to-install-record-17-gw-of-solar-capacity-in-2026/",
+      "date": "2026-09-12"
     },
     {
-      "title": "South Africa seals R20bn solar-and-battery package",
-      "summary": "Five solar plants totalling 1,040 MW in Limpopo and North West, plus two four-hour battery projects, reached commercial close and are due online by early 2029.",
-      "source": "Energy News Network",
-      "url": "https://energy-news-network.com/industry-news/south-africa-solar-battery-commercial-close-r20bn/",
-      "date": "2026-12-15",
-      "videoQuery": "South Africa solar battery commercial close"
-    },
-    {
-      "title": "Solar streetlights switched on in Ellembelle",
-      "summary": "Ghana Gas commissioned 10.5 km of solar street lighting on the road to its gas plant in the Western Region, aiming to cut night accidents and improve security.",
-      "source": "Citi Newsroom",
-      "url": "https://www.citinewsroom.com/2026/12/ghana-gas-commissions-10-5km-solar-streetlighting-project-in-ellembelle/",
+      "title": "158 young giant tortoises return to a Galápagos island",
+      "summary": "Conservationists released 158 juvenile giant tortoises on Floreana Island in February, part of efforts to restore its lost species.",
+      "source": "Euronews",
+      "url": "https://euronews.com/2026/12/28/from-record-renewable-energy-to-wildlife-recoveries-the-environmental-wins-of-2026",
       "date": "2026-12-28"
     },
     {
-      "title": "Women's Development Bank plans its first branch in Nima",
-      "summary": "The new bank, which has a provisional licence, expects to open in Nima by March 2027 and reach all 16 regions by the end of 2027.",
-      "source": "Citi Newsroom",
-      "url": "https://www.citinewsroom.com/2026/12/womens-development-bank-targets-all-16-regions-by-2027-first-in-nima-kwakye-ofosu/",
-      "date": "2026-12-28",
-      "why": "A possible source of credit for women fish processors buying clean ovens."
+      "title": "Sardinia's vultures bounce back",
+      "summary": "Griffon vultures on the Italian island of Sardinia have grown from about 60 birds to more than 500.",
+      "source": "Euronews",
+      "url": "https://euronews.com/2026/12/28/from-record-renewable-energy-to-wildlife-recoveries-the-environmental-wins-of-2026",
+      "date": "2026-12-28"
     },
     {
-      "title": "Rwanda districts hit cervical cancer targets",
-      "summary": "Several districts in Rwanda are meeting WHO targets on cervical cancer, and global tobacco use is down 27% since 2010.",
-      "source": "UN News",
-      "url": "https://news.un.org/en/story/2026/12/1169075",
+      "title": "Wind and solar overtook fossil fuels in EU power",
+      "summary": "Wind and solar produced a record 30% of the EU's electricity in 2025, more than fossil fuels for the first time, and the IEA expects renewables to supply over half in 2026.",
+      "source": "Euronews",
+      "url": "https://euronews.com/2026/12/28/from-record-renewable-energy-to-wildlife-recoveries-the-environmental-wins-of-2026",
       "date": "2026-12-28"
     }
   ],
   "watch": [
-    "Whether the US-Cuba crisis escalates or turns to talks, and how the UN Security Council responds",
-    "Russia's 30 December–1 January truce window and whether long-range strikes pause",
-    "Ghana's January pump prices after the lower NPA price floors",
-    "More countries signing Article 6.2 carbon credit deals",
-    "EU carbon prices after the new 700 million reserve threshold"
+    "Next steps at the UN on Cuba, including a possible General Assembly session",
+    "How strictly Ghana's EPA enforces the Styrofoam ban from 1 January",
+    "Who wins the construction contract for Ghana's 1,450 MW power plant",
+    "Security of AI models after the Gemini code theft",
+    "South Africa and other new sellers entering Article 6 carbon trading"
   ],
   "quiz": [
     {
-      "q": "What is the EU Market Stability Reserve's new cancellation threshold?",
+      "q": "According to World Weather Attribution, in how many of the 24 extreme weather events it studied closely in 2026 did it find a clear human-caused signal?",
       "options": [
-        "400 million allowances",
-        "650 million allowances",
-        "700 million allowances",
-        "800 million allowances"
+        "5",
+        "12",
+        "19",
+        "24"
       ],
-      "a": "700 million allowances",
-      "why": "From 24 December allowances above 700 million (up from 400 million) are cancelled."
+      "a": "19",
+      "why": "WWA found climate change clearly intensified 19 of the 24 events it studied in detail."
     },
     {
-      "q": "What is the NPA's new diesel price floor from 1 January?",
+      "q": "What will Ghana's National Service personnel be paid per month from 2027?",
       "options": [
-        "GH¢12.24 per litre",
-        "GH¢13.07 per litre",
-        "GH¢15.14 per litre",
-        "GH¢15.97 per litre"
+        "GH¢750",
+        "GH¢900",
+        "GH¢1,200",
+        "GH¢1,500"
       ],
-      "a": "GH¢15.14 per litre",
-      "why": "Diesel's floor falls 83 pesewas from GH¢15.97 to GH¢15.14."
+      "a": "GH¢1,200",
+      "why": "President Mahama announced a rise from GH¢750 to GH¢1,200 a month."
     },
     {
-      "q": "In the malaria vaccine study in Ghana, Kenya and Malawi, roughly what share of eligible children's deaths was prevented?",
+      "q": "Carbon Market Watch counted how many Article 6 cooperative approaches so far?",
       "options": [
-        "1 in 2",
-        "1 in 8",
-        "1 in 20",
-        "1 in 50"
+        "16",
+        "43",
+        "65",
+        "500"
       ],
-      "a": "1 in 8",
-      "why": "The four-year study found about one in eight deaths prevented."
+      "a": "65",
+      "why": "65 cooperative approaches involving 48 countries; 16 is the number of country reports it reviewed."
     }
   ],
   "future": [
