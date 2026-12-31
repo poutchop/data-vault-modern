@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "suggestion": {
-    "date": "2026-12-30",
-    "part": "Carbon method",
-    "title": "Write a one-page barrier analysis now, so SafeSmoke can follow a CCP-approved Gold Standard route",
-    "why": "On 15 December 2026 the Integrity Council approved Gold Standard's revised RECH v5.1 for cooking and heating devices without meters, which uses field measurements, and the revisions now require a barrier analysis to prove additionality. SafeSmoke already plans field measurement (the connected scale gives kg wood per kg fish against a traditional-kiln baseline), but the document has no barrier analysis, which is the part buyers and validators will ask for first. Evidence already in the tracker, such as fishmongers who cannot afford improved kilns, gives the material for it.",
-    "action": "In the carbon-method section, add a box 'Why this would not happen without carbon finance' with four barriers, each with one cited line: (1) cost: the kiln price against a smoker's income (cite the New Narratives Ahotor affordability story); (2) adoption: why women stay with Chorkor kilns (cite the Future Earth Ahotor adoption piece); (3) finance: no credit for renters and commission smokers; (4) knowledge: low carbon literacy and few women in Ghana's carbon technical roles (cite EfD Ghana, Feb 2026). Then change the method line to 'Target: Verra VM0050 v2 (draft) or Gold Standard RECH v5.1 (CCP-approved, Dec 2026), to be confirmed with the standard bodies once eligibility for fish-smoking kilns is checked.' Cite the 18 Dec 2026 Carbon Credits article.",
-    "source": "Carbon Credits, ICVCM Approves Five Gold Standard Methods as Carbon Credit Rules Tighten, 18 Dec 2026",
-    "url": "https://carboncredits.com/icvcm-approves-five-gold-standard-carbon-credit-methods-ccp-label/"
+    "date": "2026-12-31",
+    "part": "Benefit sharing",
+    "title": "Put the kiln in her name: a 'carbon-to-own' rule where carbon income pays off the kiln and the title passes to the woman",
+    "why": "CGAP's July 2026 Focus Note finds that carbon projects deliver more for women, and face less delivery and permanence risk, when loans and assets are registered in women's names and payments go to them directly. SafeSmoke already pays 60% of net carbon income to the woman's own mobile money, but the document does not say who owns the kiln, so renters and commission smokers could do the work while a kiln owner holds the asset. CGAP also shows that payment records can prove participation, which SafeSmoke's batch logs and mobile-money payouts already generate.",
+    "action": "In the benefit-sharing section, add a box 'Carbon-to-own': (1) each kiln is leased to a named woman or a susu group of women, never to a husband or landlord; (2) a fixed small part of her 60% share, set by the women's committee, is a lease repayment recorded in her carbon passbook; (3) when it is repaid, the kiln title passes to her and the kiln on wheels moves with her if she is displaced; (4) if she stops smoking, the kiln goes to the next woman on the committee's list, not back to an owner. Add one line: 'Mobile-money payout records serve as participation evidence (CGAP 2026); outcome claims will be checked with W+.' Cite the CGAP note.",
+    "source": "CGAP, Financial Services as Infrastructure for Women's Empowerment and Carbon Integrity, Focus Note, July 2026",
+    "url": "https://www.cgap.org/research/publication/financial-services-infrastructure-for-womens-empowerment-and-carbon-integrity"
   },
   "evidence": [
+    {
+      "id": "cgap-fs-women-carbon-integrity-2026-07",
+      "date": "2026-07",
+      "added": "2026-12-31",
+      "part": "Benefit sharing",
+      "title": "CGAP: Financial services as infrastructure for women's empowerment and carbon integrity",
+      "summary": "CGAP's July 2026 Focus Note argues that women do much of the work carbon projects rely on but are left out of ownership, income and decisions, and treats closing that gap as a carbon integrity issue, not only an equity one. Its lead case is SEWA's solar pump project with women salt farmers in Gujarat, India, where loans and assets were put in women's names and a guarantee covered 200 borrowers. It proposes a measurement ladder: payment and transaction records can back participation claims, while empowerment claims need stronger checks such as W+, which issues credits only for outcome changes above 10 percent and sends at least 20 percent of W+ revenue to the women. Carboneers in Ghana is one of its further examples.",
+      "use": "In the benefit-sharing section, cite it to justify paying the 60% to the woman's own mobile money and putting the kiln in her name, and use its ladder to say mobile-money logs prove participation while a W+ check proves empowerment.",
+      "source": "CGAP (Kiamba and Singh), Focus Note, July 2026",
+      "url": "https://www.cgap.org/research/publication/financial-services-infrastructure-for-womens-empowerment-and-carbon-integrity"
+    },
+    {
+      "id": "rtp-qualisani-benin-pah-2026",
+      "date": "2026-09",
+      "added": "2026-12-31",
+      "part": "Health and food safety",
+      "title": "Benin's QualiSani indirect-heat kiln brings PAH exposure from smoked fish to safe levels",
+      "summary": "A peer-reviewed study (Regulatory Toxicology and Pharmacology, vol. 172, 2026) by the University of Abomey-Calavi, Liège and UCLouvain measured 15 PAHs in 46 samples of smoked fish, smoked-dried fish and grilled pork from traditional methods and the improved indirect-heat QualiSani kiln. Using EFSA's margin-of-exposure test (10,000 or more means low concern) and Monte Carlo risk modelling for 186 fish consumers and 300 pork consumers, the authors found the kiln cut PAH levels sharply and nearly all consumers were well above the safe threshold, except about 2% of high-end consumers. Full text is embargoed until 1 January 2027, so exact reduction figures should be checked before quoting.",
+      "use": "In the kiln and health sections, cite it as West African peer-reviewed proof that keeping smoke and fat off the fire (indirect heat, drip tray) makes smoked fish safe, and adopt EFSA's margin-of-exposure test as SafeSmoke's food-safety indicator.",
+      "source": "Iko Afé et al., Regulatory Toxicology and Pharmacology 172:106233, 2026 (ORBi, University of Liège)",
+      "url": "https://orbi.uliege.be/handle/2268/348408"
+    },
     {
       "id": "cc-icvcm-gs-five-methods-2026-12",
       "date": "2026-12-18",
@@ -427,28 +449,6 @@
       "use": "In the host and newcomer community fund section, cite the Pakistan Power Committee as a working precedent for a written host–newcomer split overseen by a mixed committee, and the REP Fund's missing split as the gap SafeSmoke fills.",
       "source": "UNHCR, Annual Report 2025 on Sustainable Energy (2026)",
       "url": "https://www.unhcr.org/sites/default/files/2026-05/2025-annual-report-on-sustainable-energy.pdf"
-    },
-    {
-      "id": "joy-volta-fishmonger-2026-05",
-      "date": "2026-05-05",
-      "added": "2026-12-11",
-      "part": "Kiln",
-      "title": "Volta coast fishmonger: firewood is scarce and dear, improved ovens sell better fish, but women can't pay upfront",
-      "summary": "A MyJoyOnline feature (with CDKN Ghana and the University of Ghana climate centre, funded by CLARE R4I) follows a Volta Region fishmonger. Firewood for smoking is described as dwindling and expensive, and kiln smoke is tied to heart disease, lung cancer, cataracts, anaemia and miscarriage for women and children. Women's cooperatives promote Chorkor and FASO ovens, which cut smoke and wood use, and fish from improved ovens often fetch higher prices. The main barrier is cash: many women cannot cover the upfront cost of building ovens, trays or labour. No prices or incomes are given; it is journalism, not a measured study.",
-      "use": "Kiln and Benefit sharing sections: cite it next to the Ahotor price-to-income gap to justify kilns owned by the women's group and paid per logged batch, plus a pilot price test on SafeSmoke fish.",
-      "source": "Seth Nyasorgbo, MyJoyOnline Features with CDKN Ghana and UG-CCCSS, 5 May 2026",
-      "url": "https://www.myjoyonline.com/a-coastal-fishmongers-honest-view-on-climate-change-and-the-search-for-sustainable-alternatives/"
-    },
-    {
-      "id": "frontonc-africa-exposome-2026-04",
-      "date": "2026-04-30",
-      "added": "2026-12-11",
-      "part": "Health and food safety",
-      "title": "Frontiers in Oncology review: smoked fish is a priority cancer-exposure target in Africa; improved kilns and clean fuels cut carcinogens",
-      "summary": "A 2026 review by Ndebia and Kamsu (Walter Sisulu University) maps how traditional smoking, grilling and dirty fuels such as tyres, waste plastic and used motor oil load African meat and fish with PAHs and other carcinogens. It names traditionally smoked fish as a priority for national sampling, and reports that clean fuels and improved kilns can cut cancer-causing contaminants by 50 to 85%. It is a review drawing on other studies, so the range is the authors' synthesis, not a new measurement; Ghana-specific figures in the paper should be checked against the full text before quoting.",
-      "use": "Health and food safety section: cite the 50–85% range as the expected size of the PAH benefit, and the 'priority sampling target' point to justify lab-testing SafeSmoke fish against EU limits in week 17.",
-      "source": "Ndebia EJ & Kamsu GT, Frontiers in Oncology 16:1749287 (30 Apr 2026)",
-      "url": "https://doi.org/10.3389/fonc.2026.1749287"
     }
   ]
 }
