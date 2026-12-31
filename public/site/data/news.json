@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30",
-  "headline": "The UN Security Council holds an emergency meeting on the US strikes on Cuba, Google reveals stolen Gemini AI code, and Ghana raises National Service pay as its Styrofoam ban starts on 1 January.",
+  "updated": "2026-12-31",
+  "headline": "Russia and Ukraine swap 700 prisoners as a New Year truce begins, Fed minutes point to more US rate hikes, and Ghana enters 2027 with cheaper fuel, a phased Styrofoam ban and MTN's first 5G trials.",
   "sections": [
     {
       "id": "world",
@@ -8,21 +8,20 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "UN Security Council meets in emergency session over US strikes on Cuba",
-          "summary": "At Tuesday's emergency meeting, UN chief António Guterres again urged restraint. US Ambassador Mike Waltz said the bombing was needed to defend the US, while Russia and China condemned the strikes.",
-          "source": "The Standard (HK) / SBS News",
-          "url": "https://www.thestandard.com.hk/news/article/352649/Morning-Recap-December-30-2026",
-          "date": "2026-12-29",
-          "why": "How the big powers line up at the UN shapes global risk and attention for the year ahead.",
-          "videoQuery": "UN Security Council emergency meeting Cuba US strikes"
+          "title": "Russia and Ukraine swap 350 prisoners each before a New Year truce",
+          "summary": "On 30 December each side returned 350 prisoners of war in Belarus, with more due on 31 December, in exchanges brokered by the US and UAE. A 48-hour holiday truce was set to begin that night, though both sides accused each other of deadly strikes hours earlier.",
+          "source": "PBS NewsHour (AP); Euronews",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+          "date": "2026-12-30",
+          "videoQuery": "Russia Ukraine prisoner swap New Year truce"
         },
         {
-          "title": "Cuba denies building weapons to attack the US; EU calls for diplomacy",
-          "summary": "Cuba's UN ambassador said his country has never planned to attack the United States and asked for emergency UN sessions. President Trump said Cuba was building drones and other weapons, and EU foreign policy chief Kaja Kallas questioned the legal basis for using force.",
-          "source": "Reuters via Jerusalem Post",
-          "url": "https://www.jpost.com/international/article-919611",
-          "date": "2026-12-28",
-          "videoQuery": "Cuba UN ambassador denies attack plans US strikes"
+          "title": "Deadly East Coast storm, and California braces for days of rain",
+          "summary": "A nor'easter killed six people in Virginia, West Virginia and New York and cut power to up to 600,000 customers. Forecasters warn California faces a long storm with up to 12 inches of rain in places, and Los Angeles cancelled its New Year's Eve event.",
+          "source": "BBC via MyJoyOnline",
+          "url": "https://www.myjoyonline.com/six-dead-during-us-east-coast-storm-as-west-coast-braces-for-own-disruption/",
+          "date": "2026-12-30",
+          "videoQuery": "California storm New Year flooding"
         }
       ]
     },
@@ -32,30 +31,35 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "Climate change made at least 19 major weather disasters worse in 2026",
-          "summary": "World Weather Attribution looked closely at 24 extreme events this year and found a clear human fingerprint in 19 of them. It also says November was the first month on record more than 2°C warmer than pre-industrial times.",
-          "source": "Mongabay",
-          "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
-          "date": "2026-12-29",
-          "why": "Attribution science is the evidence behind loss-and-damage and adaptation finance, including for West Africa.",
-          "videoQuery": "World Weather Attribution 2026 extreme weather climate change"
+          "title": "New Article 6 deals: Peru with South Korea, Bangladesh with the Maldives",
+          "summary": "Peru and South Korea signed an Article 6.2 memorandum, and Bangladesh and the Maldives signed a five-year carbon credit memorandum on 14 December. Neither deal named projects or volumes yet.",
+          "source": "ESG News",
+          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
+          "date": "2026-12-23",
+          "why": "More countries are lining up as Article 6 buyers and sellers, which widens the market Ghana competes in."
         },
         {
-          "title": "Article 6 review: 65 deals, 48 countries, and many reporting gaps",
-          "summary": "Carbon Market Watch counts 65 government-to-government cooperative approaches involving 48 countries so far. Checking the first 16 Article 6.2 country reports, it found more than 500 inconsistencies, and says COP31 left the 6.2 rules largely unchanged.",
-          "source": "Carbon Market Watch",
-          "url": "https://carbonmarketwatch.org/2026/12/18/what-2026-told-us-about-the-future-of-article-6/",
-          "date": "2026-12-18",
-          "why": "Ghana is an early Article 6 seller, so clean and consistent reporting is what will keep its credits trusted.",
-          "videoQuery": "Article 6 Paris Agreement carbon markets explained"
+          "title": "California and Quebec cut carbon permit supply by 14%",
+          "summary": "The two linked carbon markets will offer about 42.7 million allowances at their February 2027 auction, roughly 14% fewer than in November. Minimum prices for 2027 are $30.38 in California.",
+          "source": "ESG News",
+          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
+          "date": "2026-12-23",
+          "why": "Tighter compliance markets show how scarcity props up carbon prices, a useful contrast for voluntary credits."
         },
         {
-          "title": "South Africa signals it will join Article 6 trading",
-          "summary": "In a report to the UNFCCC, South Africa said it intends to take part in Article 6 and build a national credit registry, though it gave no timeline. Bolivia and Argentina also passed new carbon trading laws in the same week.",
-          "source": "Carbon Pulse",
-          "url": "https://carbon-pulse.com/",
-          "date": "2026-12-24",
-          "why": "More African sellers means more competition, and more demand for people who know authorisation and registries."
+          "title": "Tropical clouds are shifting to night-time, adding to warming",
+          "summary": "University of Hamburg researchers using satellite data from 2000 to 2024 found thick high clouds in the tropics now form more at night and less in the day. They estimate this adds about 0.11 W/m² of warming for each 1°C of global warming.",
+          "source": "SciTechDaily (Nature Geoscience)",
+          "url": "https://scitechdaily.com/earths-tropical-clouds-are-changing-their-daily-rhythm-and-making-global-warming-worse/",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Peruvian residents sue German utility RWE again over glacier flood risk",
+          "summary": "Four people from Huaraz have filed a new case in Essen asking RWE to share flood-protection costs at Lake Palcacocha, based on its estimated 0.24% share of global man-made emissions.",
+          "source": "ESG News",
+          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
+          "date": "2026-12-23",
+          "videoQuery": "RWE Peru climate lawsuit Huaraz"
         }
       ]
     },
@@ -65,31 +69,37 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "National Service pay rises to GH¢1,200 a month from 2027",
-          "summary": "President Mahama said National Service personnel will get GH¢1,200 a month from next year, up from GH¢750. The 2027 Budget sets aside GH¢1 billion for the allowances.",
-          "source": "3News",
-          "url": "https://3news.com/news/education/national-service-allowance-gh1200-2027",
-          "date": "2026-12-29",
-          "why": "More money in young graduates' pockets is a small boost for Accra consumer spending.",
-          "videoQuery": "Mahama National Service allowance GH¢1,200"
+          "title": "Styrofoam ban starts 1 January, with a 3–6 month grace period",
+          "summary": "The EPA says businesses must stop using Styrofoam food packs from 1 January, but enforcement will be phased: voluntary compliance first, then seizures, and only later arrests. It is also discussing tax incentives and standards for alternative packaging.",
+          "source": "MyJoyOnline; 3News",
+          "url": "https://www.myjoyonline.com/epa-to-allow-3-6-month-transition-for-styrofoam-ban-before-arrests/",
+          "date": "2026-12-30",
+          "why": "Demand for alternative packaging creates openings for local suppliers and for your fish processors' packaging choices.",
+          "videoQuery": "Ghana Styrofoam ban EPA"
         },
         {
-          "title": "Styrofoam food packs banned from 1 January",
-          "summary": "Ghana's EPA ban on making, importing, selling and using polystyrene foam products such as takeaway packs takes full effect on 1 January 2027. Banned products arriving at ports after that date will be seized, and the EPA says alternatives cost more for now.",
-          "source": "Graphic Online / MyJoyOnline",
-          "url": "https://www.graphic.com.gh/news/general-news/ghana-to-phase-out-styrofoam-products-by-january-2027.html",
-          "date": "2026-05-25",
-          "why": "Fish and chop-bar sellers in James Town will need new packaging: a chance to offer or partner on alternatives.",
-          "videoQuery": "Ghana Styrofoam ban EPA January 2027"
+          "title": "Fuel prices set to fall from 1 January",
+          "summary": "The NPA cut its price floor for 1–15 January to GH¢12.24 a litre for petrol and GH¢15.14 for diesel, while LPG stays at GH¢13.07 per kg. COMAC projects pump prices dropping by up to 3.58% for petrol and 4.78% for diesel.",
+          "source": "MyJoyOnline; 3News",
+          "url": "https://www.myjoyonline.com/npa-reduces-price-floor-from-january-1-petrol-to-sell-at-gh%c2%a212-24-diesel-at-gh%c2%a215-14/",
+          "date": "2026-12-28",
+          "why": "Unchanged LPG prices matter for clean-cooking comparisons with wood and charcoal."
         },
         {
-          "title": "Big 1,450 MW power plant: GE turbines bought, sod-cutting early 2027",
-          "summary": "The state-owned plant at Kafodzidzi-Abrobeano in the Central Region is buying turbines directly from General Electric, and the construction tender is in its final stage. The plan is 600 MW by December 2028 and the rest by December 2030.",
-          "source": "News Ghana / 3News",
-          "url": "https://newsghana.com.gh/1450mw-power-plant-central-region/",
-          "date": "2026-12-29",
-          "why": "Grid reliability and power prices affect every business in Ghana, including sensor-based MRV.",
-          "videoQuery": "Ghana 1450MW power plant Central Region"
+          "title": "MTN Ghana starts the country's first nationwide 5G trials",
+          "summary": "MTN is the first operator approved by the NCA to test 5G across Ghana. It stresses this is a trial, not a commercial launch, and existing data bundles still apply.",
+          "source": "MyJoyOnline",
+          "url": "https://www.myjoyonline.com/mtn-ghana-becomes-first-approved-operator-to-begin-nationwide-5g-trials/",
+          "date": "2026-12-30",
+          "why": "Faster networks help real-time sensor data from ovens reach your Data Vault.",
+          "videoQuery": "MTN Ghana 5G trial"
+        },
+        {
+          "title": "Cameroon earmarks about $250 million for emergency solar",
+          "summary": "Cameroon set aside CFA154.5 billion for an Emergency Solar Programme aiming at 480 MW across five sites, to avoid power shortfalls from 2027. Financing talks continue and no deal is confirmed yet.",
+          "source": "fundsforNGOs News (Business in Cameroon)",
+          "url": "https://news.fundsforngos.org/2026/12/30/cameroon-allocates-cfa154-5-billion-emergency-solar-programme-480-mw",
+          "date": "2026-12-30"
         }
       ]
     },
@@ -99,29 +109,28 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Google says a hacker stole code from two Gemini AI models",
-          "summary": "Google said an attacker used a weakness involving an employee credential to copy code from two new Gemini 4 models over Christmas. It reported no sign of customer or training data being accessed, and Alphabet shares fell nearly 2% during the day.",
-          "source": "Reuters via The Spokesman-Review",
-          "url": "https://www.spokesman.com/stories/2026/dec/29/google-says-hacker-stole-code-of-two-gemini-ai-mod/",
-          "date": "2026-12-29",
-          "why": "Even the biggest tech firms get breached: protect access to your own sensor and credit data.",
-          "videoQuery": "Google Gemini code stolen hacker"
+          "title": "Fed minutes: almost all US officials expect more rate hikes",
+          "summary": "Minutes of the Fed's 8–9 December meeting, where it raised rates to 4–4.25%, show almost all officials think further hikes are likely as inflation reached 3.8% in November. President Trump wants cuts instead and has attacked the Fed publicly.",
+          "source": "The National; The Standard",
+          "url": "https://www.thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes/",
+          "date": "2026-12-30",
+          "why": "Higher US rates tend to pressure the cedi and make borrowing costlier for African projects.",
+          "videoQuery": "Fed minutes December 2026 rate hikes"
         },
         {
-          "title": "North Korea's crypto theft hits a record in 2026",
-          "summary": "South Korea's spy agency says North Korea stole about US$7 billion in crypto this year, mostly from October's Binance hack. Analysts at TRM Labs say North Korea was behind about 83% of all crypto stolen worldwide in 2026.",
-          "source": "Taipei Times / Korea Times",
-          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343",
-          "date": "2026-12-29",
-          "videoQuery": "North Korea record crypto theft 2026"
+          "title": "Fidelity Bank Ghana caps a record year for African IPOs",
+          "summary": "Fidelity Bank listed on the Ghana Stock Exchange on 21 December after raising $138 million. Citing Renaissance Capital, the article says 12 Africa-focused firms raised at least $100 million each in 2026, totalling $5.8 billion.",
+          "source": "MyJoyOnline",
+          "url": "https://www.myjoyonline.com/fidelity-bank-ghana-concludes-record-ipo-year-in-africa/",
+          "date": "2026-12-30"
         },
         {
-          "title": "US stocks slip and bond yields stay high",
-          "summary": "The S&P 500 fell 0.34% on Tuesday and the Nasdaq dropped 0.61%, with Alphabet weighing on markets after the Gemini breach. The 10-year US Treasury yield reached about 5.1%.",
-          "source": "The Standard (HK)",
-          "url": "https://www.thestandard.com.hk/news/article/352649/Morning-Recap-December-30-2026",
-          "date": "2026-12-29",
-          "why": "High US yields make borrowing dearer for emerging markets like Ghana."
+          "title": "Ghana's banks report fewer bad loans",
+          "summary": "The Bank of Ghana's investor bulletin shows non-performing loans fell to 13.1% from 19.5% a year earlier, while average lending rates eased to about 15.8% in October. It also flags a $590 million Eurobond payment due in January.",
+          "source": "MyJoyOnline (Joy Business)",
+          "url": "https://www.myjoyonline.com/banks-stronger-as-bad-loans-fall-to-13-1-bog-investor-bulletin-report/",
+          "date": "2026-12-28",
+          "why": "Falling lending rates could make local loans for ovens and equipment more affordable."
         }
       ]
     },
@@ -131,109 +140,108 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Bird migration data helps predict bird flu outbreaks",
-          "summary": "Researchers combined bird migration patterns with machine learning to forecast where and when H5N1 outbreaks are more likely. The model flagged high-risk zones in China.",
-          "source": "Virologica Sinica via Brightsurf",
-          "url": "https://www.brightsurf.com/news/1EOM64QL/bird-migration-predicts-where-and-when-h5n1-outbreaks-are-more-likely-to-strike.html",
-          "date": "2026-12-29",
-          "videoQuery": "bird migration H5N1 prediction"
+          "title": "Blood test catches three in four Alzheimer's misdiagnoses",
+          "summary": "In a JAMA Neurology study, doctors' assessments were wrong about Alzheimer's in about 26% of 1,194 Swedish patients, and a blood test corrected about 75% of those errors. It is meant for people already showing symptoms, not for screening.",
+          "source": "ScienceDaily (WashU Medicine)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+          "date": "2026-12-30",
+          "videoQuery": "Alzheimer's blood test study"
         },
         {
-          "title": "Cancer drug cuts bleeding in an inherited blood-vessel disorder",
-          "summary": "A phase 2 trial at Houston Methodist found the cancer drug bevacizumab reduced bleeding and anaemia in people with hereditary haemorrhagic telangiectasia (HHT).",
-          "source": "Houston Methodist via Brightsurf",
-          "url": "https://www.brightsurf.com/news/1WRD0WML/repurposed-cancer-drug-reduces-bleeding-and-anemia-in-patients-with-inherited-blood-vessel-disorder.html",
+          "title": "Martian microbes could survive just millimetres under salt crusts",
+          "summary": "Two scientists propose in PNAS Nexus that microbes could live 1–2 mm beneath salt crusts on Mars by soaking up water vapour. They name salt deposits, lava tubes and the deep subsurface as targets for future missions.",
+          "source": "ScienceDaily (PNAS Nexus)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Apollo Moon rocks suggest meteorites did not bring Earth's oceans",
+          "summary": "Oxygen isotopes in Apollo samples indicate meteorites over 4 billion years could have delivered only a few percent of one ocean's water. Earth's water most likely came from elsewhere, the PNAS study concludes.",
+          "source": "ScienceDaily (University of New Mexico)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
           "date": "2026-12-29"
-        },
-        {
-          "title": "Heat exposure in fast-growing cities could soar by 2100",
-          "summary": "A Frontiers study projects that urban exposure to extreme heat could reach 166 billion person-days a year by 2100 as cities grow and the climate warms.",
-          "source": "Frontiers via Brightsurf",
-          "url": "https://www.brightsurf.com/news/L3R6MKE8/exposure-to-climate-extremes-could-soar-in-fast-growing-cities-as-climate-change-and-urban-growth-collide.html",
-          "date": "2026-12-29",
-          "why": "Fast-growing cities like Accra face this directly; cooling and clean heat are growth markets."
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Solar-powered clinics now serve over 140 million people",
-      "summary": "Gavi has spent more than US$30 million putting solar power on primary health clinics in Ethiopia, Nigeria, Uganda, Zambia and Pakistan, benefiting more than 140 million people. Nigeria alone has 371 solarised facilities.",
-      "source": "Gavi",
-      "url": "https://www.gavi.org/news/media-room/health-facility-solarisation-drive-unlocks-benefits-over-140-million-people",
-      "date": "2026-11-11",
-      "why": "Solar for productive use in health is proven and scaling in Africa."
+      "title": "Africa sets a solar record",
+      "summary": "Ember estimates Africa installed about 17 GW of solar in 2026, up 45% on the year, with 36 of 54 countries setting national records, driven largely by off-grid demand.",
+      "source": "pv magazine via Now.Solar",
+      "url": "https://now.solar/2026/12/30/solar-yearbook-2026-off-grid-demand-drives-growth-in-sub-saharan-africas-pv-markets-pv-magazine-global",
+      "date": "2026-12-30",
+      "why": "Solar for productive use is booming: a possible power source for clean smoking ovens and sensors."
     },
     {
-      "title": "Africa heads for a record year of solar",
-      "summary": "Ember estimates Africa will install a record 17 GW of solar in 2026, up 45% on 2025, with 36 countries setting their own records.",
-      "source": "Empower Africa (Ember data)",
-      "url": "https://empowerafrica.com/africa-on-track-to-install-record-17-gw-of-solar-capacity-in-2026/",
-      "date": "2026-09-12"
+      "title": "$400 million for solar power in northern Nigeria",
+      "summary": "The African Development Bank approved a $400 million loan for the first phase of its Desert to Power programme in Nigeria, aiming to bring electricity to about 7.5 million people through mini-grids and standalone systems.",
+      "source": "TaiyangNews",
+      "url": "https://taiyangnews.info/markets/middle-east-africa-solar-pv-news-snippets-december-18-2026",
+      "date": "2026-12-18"
     },
     {
-      "title": "158 young giant tortoises return to a Galápagos island",
-      "summary": "Conservationists released 158 juvenile giant tortoises on Floreana Island in February, part of efforts to restore its lost species.",
+      "title": "Hundreds of soldiers home for the New Year",
+      "summary": "Hundreds of Ukrainian and Russian prisoners of war were reunited with their families in a two-day exchange, part of a series totalling more than 3,400 prisoners.",
       "source": "Euronews",
-      "url": "https://euronews.com/2026/12/28/from-record-renewable-energy-to-wildlife-recoveries-the-environmental-wins-of-2026",
-      "date": "2026-12-28"
+      "url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce",
+      "date": "2026-12-30"
     },
     {
-      "title": "Sardinia's vultures bounce back",
-      "summary": "Griffon vultures on the Italian island of Sardinia have grown from about 60 birds to more than 500.",
-      "source": "Euronews",
-      "url": "https://euronews.com/2026/12/28/from-record-renewable-energy-to-wildlife-recoveries-the-environmental-wins-of-2026",
-      "date": "2026-12-28"
+      "title": "Two rhinos rescued from mud in Limpopo",
+      "summary": "A wildlife vet and his team worked for 48 hours to free two rhinos stuck in mud in South Africa; both came out uninjured.",
+      "source": "Good Things Guy",
+      "url": "https://www.goodthingsguy.com/south-africas-good-news-wrap-up-its-dezemba-and-theres-plenty-to-celebrate/",
+      "date": "2026-12-12"
     },
     {
-      "title": "Wind and solar overtook fossil fuels in EU power",
-      "summary": "Wind and solar produced a record 30% of the EU's electricity in 2025, more than fossil fuels for the first time, and the IEA expects renewables to supply over half in 2026.",
-      "source": "Euronews",
-      "url": "https://euronews.com/2026/12/28/from-record-renewable-energy-to-wildlife-recoveries-the-environmental-wins-of-2026",
+      "title": "Cheaper borrowing in Ghana",
+      "summary": "Average bank lending rates in Ghana fell to about 15.8% in October and bad loans dropped sharply, a sign the banking system is getting healthier.",
+      "source": "MyJoyOnline (Joy Business)",
+      "url": "https://www.myjoyonline.com/banks-stronger-as-bad-loans-fall-to-13-1-bog-investor-bulletin-report/",
       "date": "2026-12-28"
     }
   ],
   "watch": [
-    "Next steps at the UN on Cuba, including a possible General Assembly session",
-    "How strictly Ghana's EPA enforces the Styrofoam ban from 1 January",
-    "Who wins the construction contract for Ghana's 1,450 MW power plant",
-    "Security of AI models after the Gemini code theft",
-    "South Africa and other new sellers entering Article 6 carbon trading"
+    "Whether the New Year truce in Ukraine holds, and the planned final prisoner swap around 7 January",
+    "The Fed's 26–27 January meeting and what more US rate hikes mean for the cedi",
+    "How Ghana's EPA moves through the Styrofoam ban's enforcement phases",
+    "New Article 6 deals as more countries sign carbon trading memoranda",
+    "When MTN's 5G trial turns into a commercial launch in Ghana"
   ],
   "quiz": [
     {
-      "q": "According to World Weather Attribution, in how many of the 24 extreme weather events it studied closely in 2026 did it find a clear human-caused signal?",
+      "q": "How many prisoners of war did each side return in the first stage of the Russia–Ukraine swap on 30 December?",
       "options": [
-        "5",
-        "12",
-        "19",
-        "24"
+        "150",
+        "350",
+        "1,000",
+        "3,404"
       ],
-      "a": "19",
-      "why": "WWA found climate change clearly intensified 19 of the 24 events it studied in detail."
+      "a": "350",
+      "why": "Each side returned 350 prisoners in Belarus, with a second stage due on 31 December."
     },
     {
-      "q": "What will Ghana's National Service personnel be paid per month from 2027?",
+      "q": "From 1 January, what is the NPA's price floor for a litre of petrol in Ghana?",
       "options": [
-        "GH¢750",
-        "GH¢900",
-        "GH¢1,200",
-        "GH¢1,500"
+        "GH¢12.24",
+        "GH¢12.44",
+        "GH¢15.14",
+        "GH¢13.07"
       ],
-      "a": "GH¢1,200",
-      "why": "President Mahama announced a rise from GH¢750 to GH¢1,200 a month."
+      "a": "GH¢12.24",
+      "why": "The petrol floor fell from GH¢12.44 to GH¢12.24; GH¢15.14 is diesel and GH¢13.07 is LPG per kg."
     },
     {
-      "q": "Carbon Market Watch counted how many Article 6 cooperative approaches so far?",
+      "q": "Which pair of countries signed a five-year Article 6 carbon credit memorandum on 14 December?",
       "options": [
-        "16",
-        "43",
-        "65",
-        "500"
+        "Ghana and Switzerland",
+        "Peru and South Korea",
+        "Bangladesh and the Maldives",
+        "Malawi and Nepal"
       ],
-      "a": "65",
-      "why": "65 cooperative approaches involving 48 countries; 16 is the number of country reports it reviewed."
+      "a": "Bangladesh and the Maldives",
+      "why": "Bangladesh and the Maldives signed a five-year deal; Peru and South Korea signed a separate Article 6.2 memorandum."
     }
   ],
   "future": [
