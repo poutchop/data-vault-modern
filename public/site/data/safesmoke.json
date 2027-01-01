@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "suggestion": {
-    "date": "2026-12-31",
-    "part": "Benefit sharing",
-    "title": "Put the kiln in her name: a 'carbon-to-own' rule where carbon income pays off the kiln and the title passes to the woman",
-    "why": "CGAP's July 2026 Focus Note finds that carbon projects deliver more for women, and face less delivery and permanence risk, when loans and assets are registered in women's names and payments go to them directly. SafeSmoke already pays 60% of net carbon income to the woman's own mobile money, but the document does not say who owns the kiln, so renters and commission smokers could do the work while a kiln owner holds the asset. CGAP also shows that payment records can prove participation, which SafeSmoke's batch logs and mobile-money payouts already generate.",
-    "action": "In the benefit-sharing section, add a box 'Carbon-to-own': (1) each kiln is leased to a named woman or a susu group of women, never to a husband or landlord; (2) a fixed small part of her 60% share, set by the women's committee, is a lease repayment recorded in her carbon passbook; (3) when it is repaid, the kiln title passes to her and the kiln on wheels moves with her if she is displaced; (4) if she stops smoking, the kiln goes to the next woman on the committee's list, not back to an owner. Add one line: 'Mobile-money payout records serve as participation evidence (CGAP 2026); outcome claims will be checked with W+.' Cite the CGAP note.",
-    "source": "CGAP, Financial Services as Infrastructure for Women's Empowerment and Carbon Integrity, Focus Note, July 2026",
-    "url": "https://www.cgap.org/research/publication/financial-services-infrastructure-for-womens-empowerment-and-carbon-integrity"
+    "date": "2027-01-01",
+    "part": "Sensors and data",
+    "title": "Add a 'watched week vs quiet week' test to the 17-week pilot so the wood savings survive an auditor's Hawthorne question",
+    "why": "Verra's draft VM0050 v2.0, now in independent expert review, adds the Hawthorne effect to how cookstove savings are calculated and sets new rules for stove use monitors and kitchen performance tests (Verra, Nov 2026). Evidence is mixed: Berkeley Air found no clear change in stove use when homes were intensively watched, but an earlier study it cites found use rose about 53% during visits, and it warns watched tests can inflate savings. SafeSmoke's connected scale and temperature sensor log every batch, so it can test this directly at almost no extra cost.",
+    "action": "In the sensors and MRV section, add a box 'Watched vs quiet weeks': (1) in the baseline and kiln phases, mark 2 'watched weeks' where staff stay at the site and weigh wood and fish by hand, and at least 4 'quiet weeks' with sensor and scale logging only; (2) report kg wood per kg fish and batches per week for each type of week, per woman and for the group; (3) if quiet-week savings are lower, use the quiet-week figure in every claim; (4) store both sets under the D-SMART data rulebook. In the carbon-method section, change the VM0050 line to 'v1.0 CCP-approved; v2.0 in expert review (Verra, Nov 2026), which adds Hawthorne-effect and SUM/KPT rules'. Cite both sources.",
+    "source": "Verra, Revision to VM0050 (M0387), Nov 2026; Berkeley Air, Hawthorne Effect Investigation, March 2025",
+    "url": "https://verra.org/methodologies/revision-to-vm0050-energy-efficiency-and-fuel-switch-measures-in-cookstoves"
   },
   "evidence": [
+    {
+      "id": "verra-vm0050-v2-review-2026-11",
+      "date": "2026-11-25",
+      "added": "2027-01-01",
+      "part": "Carbon method",
+      "title": "Verra's VM0050 v2.0 cookstove revision is in independent expert review, not yet approved",
+      "summary": "Verra's page for the major VM0050 revision (ID M0387) shows it at Step 5, independent expert review, after a public consultation from 9 July to 10 August 2026. The draft v2.0 adds MoFuSS for fNRB and may drop CDM Tool 30, brings the Hawthorne effect into the calculation, sets rules for stove use monitors, kitchen performance tests and controlled cooking tests in line with CLEAR, and adds heat-retention devices. Scope still covers households, institutions and micro, small and medium enterprises. Verra will send v2.0 to the ICVCM once final; v1.0 is already CCP-approved.",
+      "use": "In the carbon-method section, describe VM0050 as 'v1.0 CCP-approved; v2.0 in expert review (Verra, Nov 2026)', and design the pilot's SUM and KPT data so it meets the draft v2.0 rules.",
+      "source": "Verra, Revision to VM0050 Energy Efficiency and Fuel-Switch Measures in Cookstoves (M0387), page updated 25 Nov 2026",
+      "url": "https://verra.org/methodologies/revision-to-vm0050-energy-efficiency-and-fuel-switch-measures-in-cookstoves"
+    },
+    {
+      "id": "berkeleyair-hawthorne-beia-2025-03",
+      "date": "2025-03",
+      "added": "2027-01-01",
+      "part": "Sensors and data",
+      "title": "Berkeley Air: does being watched change stove use? Evidence from World Bank stove projects in Uganda and South Africa",
+      "summary": "Berkeley Air compared weeks of intensive monitoring (kitchen performance tests, air-pollution measurement, surveys) with sensor-only weeks, using temperature loggers in about two dozen baseline homes per country. It found no clear difference in stove use between the two; if anything new stoves were used slightly less during intensive visits. An earlier study it cites found use rose about 53% during in-person visits, so the brief warns that watched tests can inflate fuel savings and calls for tests inside carbon projects.",
+      "use": "Cite it in the sensor plan to justify comparing kg wood per kg fish in staffed test weeks against sensor-only weeks, so the pilot can show its savings are not a 'being watched' effect.",
+      "source": "Berkeley Air Monitoring Group for the World Bank Biomass Energy Initiative for Africa, research brief, Clean Cooking Alliance, March 2025",
+      "url": "https://cleancooking.org/wp-content/uploads/2025/03/Berkeley-Air-Research-Frief_Hawthorne-Effect-Investigation.pdf"
+    },
     {
       "id": "cgap-fs-women-carbon-integrity-2026-07",
       "date": "2026-07",
@@ -427,28 +449,6 @@
       "use": "In the umbrella-programme and MRV pitch, note that the biggest displacement carbon fund is investing in independent verification but publishes no benefit split, so SafeSmoke's 60/15/15/10 rule plus sensor logs offers what it lacks.",
       "source": "UNHCR Blog (17 Nov 2026)",
       "url": "https://www.unhcr.org/blogs/unhcr-rep-fund-and-wfp-aims-partner-at-cop31-to-strengthen-evidence-for-climate-finance-in-displacement-settings/"
-    },
-    {
-      "id": "gna-csirfri-pilot-2026-09",
-      "date": "2026-09-11",
-      "added": "2026-12-12",
-      "part": "Kiln",
-      "title": "CSIR-FRI pilot tests safer fish smoking ovens for food safety and climate resilience",
-      "summary": "GNA reports a CSIR-FRI and University of Bergen study, funded by the Research Council of Norway, comparing the traditional Chorkor, a modified Ahotor and a Chorkor retrofitted with a fat-collecting tray across six communities (Akosombo, Kpong, Ahwiam, Joma, Vodza, Saltpond-Ankaful). Researchers say original Ahotor ovens were expensive and hard to operate, so uptake stayed low, and that evidence is still needed on how far the ovens cut PAHs. The article gives no measured figures yet.",
-      "use": "In the Kiln section, cite this as the live Ghana comparison SafeSmoke's kiln should be tested against, and offer CSIR-FRI the pilot's batch logs and PAH samples as a matched fourth design.",
-      "source": "Ghana News Agency (11 Sep 2026)",
-      "url": "https://gna.org.gh/2026/09/csir-fri-pilot-tests-safer-fish-smoking-ovens-for-food-safety-climate-resilience/"
-    },
-    {
-      "id": "unhcr-energy-ar-2025",
-      "date": "2026-05",
-      "added": "2026-12-12",
-      "part": "Displacement",
-      "title": "UNHCR Annual Report 2025 on Sustainable Energy",
-      "summary": "UNHCR's review of its 2019–2025 energy strategy. Clean cooking use worsened in a third of reporting countries in 2025, and 15% of surveyed households spent cash aid on firewood. The REP Fund pilots in Bidibidi, Kyangwali and Kigeme aim at about 90,000 refugee and host households and an estimated USD 95 million in lifetime carbon revenue, but the report gives no revenue split. A Pakistan solar minigrid shows a written host–refugee rule: 35% of power free to refugee-run shops, 65% billed to host shops, surplus to community projects, overseen by a mixed refugee–host Power Committee.",
-      "use": "In the host and newcomer community fund section, cite the Pakistan Power Committee as a working precedent for a written host–newcomer split overseen by a mixed committee, and the REP Fund's missing split as the gap SafeSmoke fills.",
-      "source": "UNHCR, Annual Report 2025 on Sustainable Energy (2026)",
-      "url": "https://www.unhcr.org/sites/default/files/2026-05/2025-annual-report-on-sustainable-energy.pdf"
     }
   ]
 }
