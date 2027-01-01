@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31",
-  "headline": "Russia and Ukraine swap 700 prisoners as a New Year truce begins, Fed minutes point to more US rate hikes, and Ghana enters 2027 with cheaper fuel, a phased Styrofoam ban and MTN's first 5G trials.",
+  "updated": "2027-01-01",
+  "headline": "The world enters 2027 with a Russia–Ukraine truce and the war's largest prisoner swap, the US weighing new Iran strikes after hitting Cuba, and Ghana naming the builder of the Accra–Kumasi expressway as South Africa and Rwanda lose AGOA access.",
   "sections": [
     {
       "id": "world",
@@ -8,20 +8,29 @@
       "icon": "🌐",
       "items": [
         {
-          "title": "Russia and Ukraine swap 350 prisoners each before a New Year truce",
-          "summary": "On 30 December each side returned 350 prisoners of war in Belarus, with more due on 31 December, in exchanges brokered by the US and UAE. A 48-hour holiday truce was set to begin that night, though both sides accused each other of deadly strikes hours earlier.",
-          "source": "PBS NewsHour (AP); Euronews",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
-          "date": "2026-12-30",
-          "videoQuery": "Russia Ukraine prisoner swap New Year truce"
+          "title": "Russia and Ukraine begin a 48-hour New Year truce after their biggest prisoner swap",
+          "summary": "A two-day ceasefire started at midnight Moscow time on 31 December, after each side freed another 350 prisoners of war in Belarus, which AP calls the largest exchange since 2022. More than 3,400 prisoners have come home since early December; another 500-for-500 swap is planned around 7 January and a third truce runs 6–8 January.",
+          "source": "PBS NewsHour (AP); OPB (AP/NPR)",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+          "date": "2026-12-31",
+          "videoQuery": "Russia Ukraine New Year ceasefire prisoner exchange"
         },
         {
-          "title": "Deadly East Coast storm, and California braces for days of rain",
-          "summary": "A nor'easter killed six people in Virginia, West Virginia and New York and cut power to up to 600,000 customers. Forecasters warn California faces a long storm with up to 12 inches of rain in places, and Los Angeles cancelled its New Year's Eve event.",
-          "source": "BBC via MyJoyOnline",
-          "url": "https://www.myjoyonline.com/six-dead-during-us-east-coast-storm-as-west-coast-braces-for-own-disruption/",
-          "date": "2026-12-30",
-          "videoQuery": "California storm New Year flooding"
+          "title": "UN Security Council meets over US strike on Cuba, but takes no action",
+          "summary": "US jets hit a military site and shipyard in Havana on 28 December. At an emergency UN meeting, Secretary-General Guterres urged restraint, the US said the president acted to protect the homeland, Cuba said it poses no threat to the US, and China and Russia condemned the strike.",
+          "source": "UN News; Euronews",
+          "url": "https://news.un.org/en/story/2026/12/1169085",
+          "date": "2026-12-29",
+          "videoQuery": "UN Security Council emergency meeting US strike Cuba"
+        },
+        {
+          "title": "Trump weighs new strikes on Iran but says nothing is 'imminent'",
+          "summary": "US media reported that Trump met his security team on 30 December about restarting major strikes, after months of pause in a war that began on 28 February. On New Year's Eve he said no attack was imminent; Iran's foreign minister warned any attack would get a swift response, and US commanders denied reports of overnight blasts near Bandar Abbas.",
+          "source": "Euronews; The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/31/trump-says-no-new-iran-strike-is-imminent/",
+          "date": "2026-12-31",
+          "why": "Tension around the Strait of Hormuz moves oil prices, which feed into Ghana's fuel prices and the cedi.",
+          "videoQuery": "Trump Iran strikes Mar-a-Lago New Year"
         }
       ]
     },
@@ -31,35 +40,30 @@
       "icon": "🌍",
       "items": [
         {
-          "title": "New Article 6 deals: Peru with South Korea, Bangladesh with the Maldives",
-          "summary": "Peru and South Korea signed an Article 6.2 memorandum, and Bangladesh and the Maldives signed a five-year carbon credit memorandum on 14 December. Neither deal named projects or volumes yet.",
-          "source": "ESG News",
-          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
-          "date": "2026-12-23",
-          "why": "More countries are lining up as Article 6 buyers and sellers, which widens the market Ghana competes in."
+          "title": "2026 ends near record heat, and forecasters expect 2027 to be the hottest year yet",
+          "summary": "Copernicus says 2026 is almost certain to pass 1.5°C above pre-industrial levels and will most likely rank second-warmest after 2024. The UK Met Office predicts 2027 will set a new global record at 1.58–1.82°C, and Carbon Brief makes the same call.",
+          "source": "Carbon Brief; Copernicus",
+          "url": "https://www.carbonbrief.org/cited-22-december-2026-arctic-report-card-record-heat-in-2027-science-highlights-of-2026",
+          "date": "2026-12-22",
+          "why": "Hotter years strengthen the case buyers make for high-integrity credits and adaptation finance.",
+          "videoQuery": "2027 hottest year forecast Met Office"
         },
         {
-          "title": "California and Quebec cut carbon permit supply by 14%",
-          "summary": "The two linked carbon markets will offer about 42.7 million allowances at their February 2027 auction, roughly 14% fewer than in November. Minimum prices for 2027 are $30.38 in California.",
-          "source": "ESG News",
-          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
-          "date": "2026-12-23",
-          "why": "Tighter compliance markets show how scarcity props up carbon prices, a useful contrast for voluntary credits."
+          "title": "Loss and damage fund makes its first payouts, including to Ivory Coast",
+          "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are the first countries to receive money from the UN Fund for Responding to Loss and Damage, set up to help places hit by climate disasters.",
+          "source": "Carbon Brief (citing BBC)",
+          "url": "https://www.carbonbrief.org/debriefed-18-december-2026-targets-scrapped-guterres-departs-useless-g20-meeting",
+          "date": "2026-12-18",
+          "why": "Two African countries are among the first recipients, a sign of where this new climate money is starting to flow.",
+          "videoQuery": "loss and damage fund first payouts"
         },
         {
-          "title": "Tropical clouds are shifting to night-time, adding to warming",
-          "summary": "University of Hamburg researchers using satellite data from 2000 to 2024 found thick high clouds in the tropics now form more at night and less in the day. They estimate this adds about 0.11 W/m² of warming for each 1°C of global warming.",
-          "source": "SciTechDaily (Nature Geoscience)",
-          "url": "https://scitechdaily.com/earths-tropical-clouds-are-changing-their-daily-rhythm-and-making-global-warming-worse/",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Peruvian residents sue German utility RWE again over glacier flood risk",
-          "summary": "Four people from Huaraz have filed a new case in Essen asking RWE to share flood-protection costs at Lake Palcacocha, based on its estimated 0.24% share of global man-made emissions.",
-          "source": "ESG News",
-          "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
-          "date": "2026-12-23",
-          "videoQuery": "RWE Peru climate lawsuit Huaraz"
+          "title": "G20 Miami declaration leaves out climate change for the first time in 18 years",
+          "summary": "The G20 leaders' document agreed at Doral made no mention of climate change. Brazil and South Africa refused to sign, so there was no statement from the whole group; the UK hosts the 2027 G20.",
+          "source": "Carbon Brief",
+          "url": "https://www.carbonbrief.org/debriefed-18-december-2026-targets-scrapped-guterres-departs-useless-g20-meeting",
+          "date": "2026-12-18",
+          "videoQuery": "G20 Miami Doral declaration climate"
         }
       ]
     },
@@ -69,37 +73,38 @@
       "icon": "🇬🇭",
       "items": [
         {
-          "title": "Styrofoam ban starts 1 January, with a 3–6 month grace period",
-          "summary": "The EPA says businesses must stop using Styrofoam food packs from 1 January, but enforcement will be phased: voluntary compliance first, then seizures, and only later arrests. It is also discussing tax incentives and standards for alternative packaging.",
-          "source": "MyJoyOnline; 3News",
-          "url": "https://www.myjoyonline.com/epa-to-allow-3-6-month-transition-for-styrofoam-ban-before-arrests/",
+          "title": "Chinese firm picked to build the Accra–Kumasi expressway; Ghanaian firm gets pavement works",
+          "summary": "China Railway No. 5 will build both lots of the 199 km, six-lane toll expressway, while Ghanaian-owned Rolider Ghana handles pavement works worth about 40% of the roadworks cost. Construction is due to start in January, with travel time expected to fall to about two hours.",
+          "source": "Citi Newsroom; CrispNG (citing MyJoyOnline)",
+          "url": "https://www.citinewsroom.com/2026/12/chinese-firm-to-construct-accra-kumasi-expressway-ghanaian-firm-to-handle-pavement-works/",
+          "date": "2026-12-31",
+          "why": "Faster Accra–Kumasi freight could open inland markets for smoked fish.",
+          "videoQuery": "Accra Kumasi expressway contract"
+        },
+        {
+          "title": "US removes South Africa and Rwanda from AGOA from 1 January",
+          "summary": "A proclamation signed on 30 December ends both countries' duty-free access to the US under AGOA, which remains in force for other eligible African countries until the end of 2028. Washington cites trade barriers and security concerns; South Africa rejects US allegations about the treatment of Afrikaners, and the US also accuses Rwanda of backing M23 rebels.",
+          "source": "IOL/Cape Times (AFP); TRT World (AA)",
+          "url": "https://iol.co.za/capetimes/world/2026-12-31-trump-removes-south-africa-rwanda-from-agoa-trade-programme-from-january-1/",
+          "date": "2026-12-31",
+          "why": "Ghana keeps its AGOA access, but the reviews are yearly, so eligibility can change.",
+          "videoQuery": "AGOA South Africa Rwanda removed"
+        },
+        {
+          "title": "Northern Ghana health workers threaten to stop work over unpaid 13th-month pay",
+          "summary": "Health workers in the Northern, North East and Savannah regions marched in Tamale and said they would stop work from 1 January unless the allowance agreed in 2024 was paid. The regional minister's office took their petition and urged them to keep talking.",
+          "source": "3News",
+          "url": "https://3news.com/news/health/health-workers-north-13th-month-allowance-1-january",
+          "date": "2026-12-31",
+          "videoQuery": "Tamale health workers 13th month allowance"
+        },
+        {
+          "title": "Uganda to start exporting crude oil on 22 January",
+          "summary": "President Museveni says he will switch on the first export flow from a western field producing up to 40,000 barrels a day, with a second field due in April. The oil will travel by heated pipeline to Tanzania's port of Tanga; environmental groups continue to oppose the project.",
+          "source": "ABC News (AP); CrispNG",
+          "url": "https://abcnews.com/International/wireStory/uganda-begin-pumping-crude-oil-exports-january-president-139268629",
           "date": "2026-12-30",
-          "why": "Demand for alternative packaging creates openings for local suppliers and for your fish processors' packaging choices.",
-          "videoQuery": "Ghana Styrofoam ban EPA"
-        },
-        {
-          "title": "Fuel prices set to fall from 1 January",
-          "summary": "The NPA cut its price floor for 1–15 January to GH¢12.24 a litre for petrol and GH¢15.14 for diesel, while LPG stays at GH¢13.07 per kg. COMAC projects pump prices dropping by up to 3.58% for petrol and 4.78% for diesel.",
-          "source": "MyJoyOnline; 3News",
-          "url": "https://www.myjoyonline.com/npa-reduces-price-floor-from-january-1-petrol-to-sell-at-gh%c2%a212-24-diesel-at-gh%c2%a215-14/",
-          "date": "2026-12-28",
-          "why": "Unchanged LPG prices matter for clean-cooking comparisons with wood and charcoal."
-        },
-        {
-          "title": "MTN Ghana starts the country's first nationwide 5G trials",
-          "summary": "MTN is the first operator approved by the NCA to test 5G across Ghana. It stresses this is a trial, not a commercial launch, and existing data bundles still apply.",
-          "source": "MyJoyOnline",
-          "url": "https://www.myjoyonline.com/mtn-ghana-becomes-first-approved-operator-to-begin-nationwide-5g-trials/",
-          "date": "2026-12-30",
-          "why": "Faster networks help real-time sensor data from ovens reach your Data Vault.",
-          "videoQuery": "MTN Ghana 5G trial"
-        },
-        {
-          "title": "Cameroon earmarks about $250 million for emergency solar",
-          "summary": "Cameroon set aside CFA154.5 billion for an Emergency Solar Programme aiming at 480 MW across five sites, to avoid power shortfalls from 2027. Financing talks continue and no deal is confirmed yet.",
-          "source": "fundsforNGOs News (Business in Cameroon)",
-          "url": "https://news.fundsforngos.org/2026/12/30/cameroon-allocates-cfa154-5-billion-emergency-solar-programme-480-mw",
-          "date": "2026-12-30"
+          "videoQuery": "Uganda first oil export Museveni January 22"
         }
       ]
     },
@@ -109,28 +114,30 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Fed minutes: almost all US officials expect more rate hikes",
-          "summary": "Minutes of the Fed's 8–9 December meeting, where it raised rates to 4–4.25%, show almost all officials think further hikes are likely as inflation reached 3.8% in November. President Trump wants cuts instead and has attacked the Fed publicly.",
-          "source": "The National; The Standard",
-          "url": "https://www.thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes/",
+          "title": "Cedi ends 2026 at about GH¢12.03 to the dollar as fuel prices fall",
+          "summary": "Year-end import and travel demand weakened the cedi to about GH¢12.03 per dollar on the interbank market, with the Bank of Ghana stepping in. Petrol and diesel are still projected to fall about 3.6% and 4.8% from 1 January because world fuel prices dropped.",
+          "source": "Citi Newsroom; GBC",
+          "url": "https://www.citinewsroom.com/2026/12/cedi-ends-2026-at-gh%c2%a212-03-to-dollar-on-interbank-market-as-seasonal-demand-persists/",
+          "date": "2026-12-31",
+          "why": "A weaker cedi raises the local cost of imported sensors and oven parts; price them early.",
+          "videoQuery": "cedi dollar rate end of year Ghana"
+        },
+        {
+          "title": "Ghana's SEC and Bank of Ghana ban 'guaranteed returns' in crypto ads",
+          "summary": "New rules for virtual asset firms require clear risk warnings and the share of customers who lose money, ban promises of risk-free profit, and make custodians keep at least 70% of customer assets in cold storage.",
+          "source": "Citi Newsroom",
+          "url": "https://www.citinewsroom.com/2026/12/sec-bog-tighten-rules-on-crypto-ads-ban-guaranteed-returns-and-misleading-profit-claims/",
+          "date": "2026-12-31",
+          "why": "A useful model for the honest claims rules that carbon-credit marketing will face too.",
+          "videoQuery": "Ghana SEC Bank of Ghana crypto rules"
+        },
+        {
+          "title": "Wall Street slips in the final days of 2026 but keeps a yearly gain",
+          "summary": "US stocks fell for a third day on 30 December, led by tech shares such as Nvidia. Even so, the S&P 500 was up about 7% for the year and the Dow about 4%.",
+          "source": "ABC News (AP)",
+          "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383",
           "date": "2026-12-30",
-          "why": "Higher US rates tend to pressure the cedi and make borrowing costlier for African projects.",
-          "videoQuery": "Fed minutes December 2026 rate hikes"
-        },
-        {
-          "title": "Fidelity Bank Ghana caps a record year for African IPOs",
-          "summary": "Fidelity Bank listed on the Ghana Stock Exchange on 21 December after raising $138 million. Citing Renaissance Capital, the article says 12 Africa-focused firms raised at least $100 million each in 2026, totalling $5.8 billion.",
-          "source": "MyJoyOnline",
-          "url": "https://www.myjoyonline.com/fidelity-bank-ghana-concludes-record-ipo-year-in-africa/",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Ghana's banks report fewer bad loans",
-          "summary": "The Bank of Ghana's investor bulletin shows non-performing loans fell to 13.1% from 19.5% a year earlier, while average lending rates eased to about 15.8% in October. It also flags a $590 million Eurobond payment due in January.",
-          "source": "MyJoyOnline (Joy Business)",
-          "url": "https://www.myjoyonline.com/banks-stronger-as-bad-loans-fall-to-13-1-bog-investor-bulletin-report/",
-          "date": "2026-12-28",
-          "why": "Falling lending rates could make local loans for ovens and equipment more affordable."
+          "videoQuery": "Wall Street end of 2026 stocks"
         }
       ]
     },
@@ -140,108 +147,111 @@
       "icon": "🔬",
       "items": [
         {
-          "title": "Blood test catches three in four Alzheimer's misdiagnoses",
-          "summary": "In a JAMA Neurology study, doctors' assessments were wrong about Alzheimer's in about 26% of 1,194 Swedish patients, and a blood test corrected about 75% of those errors. It is meant for people already showing symptoms, not for screening.",
-          "source": "ScienceDaily (WashU Medicine)",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+          "title": "FDA approves a record 61 new drugs in 2026",
+          "summary": "The US drug regulator approved more novel medicines than in any previous year, including treatments for high blood pressure, Parkinson's disease and cancer.",
+          "source": "NPR via WFAE",
+          "url": "https://www.wfae.org/health/2026-12-30/with-61-novel-drug-approvals-2026-was-a-record-year-for-the-fda",
           "date": "2026-12-30",
-          "videoQuery": "Alzheimer's blood test study"
+          "videoQuery": "FDA record 61 novel drug approvals 2026"
         },
         {
-          "title": "Martian microbes could survive just millimetres under salt crusts",
-          "summary": "Two scientists propose in PNAS Nexus that microbes could live 1–2 mm beneath salt crusts on Mars by soaking up water vapour. They name salt deposits, lava tubes and the deep subsurface as targets for future missions.",
-          "source": "ScienceDaily (PNAS Nexus)",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
-          "date": "2026-12-30"
+          "title": "Arctic Report Card published without US government funding for the first time",
+          "summary": "After NOAA withdrew support, the American Geophysical Union coordinated 94 experts from 11 countries. They report record greening, fiercer wildfires, and a Pacific Arctic basin acidifying two to four times faster than the global average.",
+          "source": "Carbon Brief",
+          "url": "https://www.carbonbrief.org/cited-22-december-2026-arctic-report-card-record-heat-in-2027-science-highlights-of-2026",
+          "date": "2026-12-22",
+          "videoQuery": "Arctic Report Card 2026"
         },
         {
-          "title": "Apollo Moon rocks suggest meteorites did not bring Earth's oceans",
-          "summary": "Oxygen isotopes in Apollo samples indicate meteorites over 4 billion years could have delivered only a few percent of one ocean's water. Earth's water most likely came from elsewhere, the PNAS study concludes.",
-          "source": "ScienceDaily (University of New Mexico)",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
-          "date": "2026-12-29"
+          "title": "Tiny 'tumour-on-a-chip' reveals a weak point in a rare kidney cancer",
+          "summary": "Kyoto University researchers grew a rare kidney cancer on a microfluidic chip and found it needs support cells called pericytes to build its blood supply, unlike a genetically similar sarcoma. The method could help study rare cancers when patient samples are scarce.",
+          "source": "ScienceDaily (Kyoto University)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+          "date": "2026-12-31",
+          "videoQuery": "tumor on a chip kidney cancer Kyoto"
         }
       ]
     }
   ],
   "good": [
     {
-      "title": "Africa sets a solar record",
-      "summary": "Ember estimates Africa installed about 17 GW of solar in 2026, up 45% on the year, with 36 of 54 countries setting national records, driven largely by off-grid demand.",
-      "source": "pv magazine via Now.Solar",
-      "url": "https://now.solar/2026/12/30/solar-yearbook-2026-off-grid-demand-drives-growth-in-sub-saharan-africas-pv-markets-pv-magazine-global",
-      "date": "2026-12-30",
-      "why": "Solar for productive use is booming: a possible power source for clean smoking ovens and sensors."
+      "title": "New private nature reserves in South Africa's 'Flower Kingdom'",
+      "summary": "Landowners in the Western Cape volunteered their land as new protected reserves during 2026, working with CapeNature. The region holds about 9,500 plant species, 70% found nowhere else on Earth.",
+      "source": "Good News Network (citing CapeNature)",
+      "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "date": "2026-12-31"
     },
     {
-      "title": "$400 million for solar power in northern Nigeria",
-      "summary": "The African Development Bank approved a $400 million loan for the first phase of its Desert to Power programme in Nigeria, aiming to bring electricity to about 7.5 million people through mini-grids and standalone systems.",
-      "source": "TaiyangNews",
-      "url": "https://taiyangnews.info/markets/middle-east-africa-solar-pv-news-snippets-december-18-2026",
-      "date": "2026-12-18"
+      "title": "Fewer Africans without electricity, thanks partly to home solar",
+      "summary": "The number of people in sub-Saharan Africa without power fell by 8 million in 2025, the biggest yearly drop since IEA records began in 2000, and a record 9 million got power through home solar systems.",
+      "source": "Human Progress (citing IEA)",
+      "url": "https://humanprogress.org/1049-good-news-stories-from-2026/",
+      "date": "2026-12-27",
+      "why": "Home and productive-use solar is a growing market right next to clean cooking."
     },
     {
-      "title": "Hundreds of soldiers home for the New Year",
-      "summary": "Hundreds of Ukrainian and Russian prisoners of war were reunited with their families in a two-day exchange, part of a series totalling more than 3,400 prisoners.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce",
-      "date": "2026-12-30"
+      "title": "Ghana is first in Africa to earn forest finance from the LEAF Coalition",
+      "summary": "Verified cuts in deforestation across about 2.5 million hectares of Ghana's cocoa-forest zone are expected to earn about $43 million, with at least two-thirds of net proceeds going to farmers and communities. WWF notes deforestation is still high.",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/",
+      "date": "2026-12-10",
+      "why": "Proof that Ghanaian carbon credits can reach buyers at scale."
     },
     {
-      "title": "Two rhinos rescued from mud in Limpopo",
-      "summary": "A wildlife vet and his team worked for 48 hours to free two rhinos stuck in mud in South Africa; both came out uninjured.",
-      "source": "Good Things Guy",
-      "url": "https://www.goodthingsguy.com/south-africas-good-news-wrap-up-its-dezemba-and-theres-plenty-to-celebrate/",
-      "date": "2026-12-12"
+      "title": "Trees are taking in 25% more carbon than a century ago",
+      "summary": "An Oregon State study of tree rings from 144 species in 500 forests found that photosynthesis has risen markedly since 1901, though the authors say that does not always mean faster growth.",
+      "source": "Good News Network (citing Oregon State University)",
+      "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+      "date": "2026-12-31"
     },
     {
-      "title": "Cheaper borrowing in Ghana",
-      "summary": "Average bank lending rates in Ghana fell to about 15.8% in October and bad loans dropped sharply, a sign the banking system is getting healthier.",
-      "source": "MyJoyOnline (Joy Business)",
-      "url": "https://www.myjoyonline.com/banks-stronger-as-bad-loans-fall-to-13-1-bog-investor-bulletin-report/",
-      "date": "2026-12-28"
+      "title": "Hundreds more prisoners of war home for the New Year",
+      "summary": "Another 350 Ukrainians and 350 Russians were reunited with their families on 31 December, bringing the total since early December to more than 3,400.",
+      "source": "PBS NewsHour (AP)",
+      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+      "date": "2026-12-31"
     }
   ],
   "watch": [
-    "Whether the New Year truce in Ukraine holds, and the planned final prisoner swap around 7 January",
-    "The Fed's 26–27 January meeting and what more US rate hikes mean for the cedi",
-    "How Ghana's EPA moves through the Styrofoam ban's enforcement phases",
-    "New Article 6 deals as more countries sign carbon trading memoranda",
-    "When MTN's 5G trial turns into a commercial launch in Ghana"
+    "Whether the Ukraine truces hold, and the planned 500-for-500 prisoner swap around 7 January",
+    "A US decision on resuming strikes on Iran, and what it does to oil prices",
+    "Sod-cutting and first works on the Accra–Kumasi expressway in January",
+    "Uganda's first crude exports on 22 January",
+    "How South African and Rwandan exporters adjust after losing AGOA"
   ],
   "quiz": [
     {
-      "q": "How many prisoners of war did each side return in the first stage of the Russia–Ukraine swap on 30 December?",
+      "q": "Roughly how long is the planned Accra–Kumasi expressway?",
       "options": [
-        "150",
-        "350",
-        "1,000",
-        "3,404"
+        "About 99 km",
+        "About 150 km",
+        "About 199 km",
+        "About 250 km"
       ],
-      "a": "350",
-      "why": "Each side returned 350 prisoners in Belarus, with a second stage due on 31 December."
+      "a": "About 199 km",
+      "why": "The six-lane toll road is about 199 km long, built in two lots by China Railway No. 5."
     },
     {
-      "q": "From 1 January, what is the NPA's price floor for a litre of petrol in Ghana?",
+      "q": "Which two countries lost AGOA duty-free access to the US from 1 January 2027?",
       "options": [
-        "GH¢12.24",
-        "GH¢12.44",
-        "GH¢15.14",
-        "GH¢13.07"
+        "Ghana and Nigeria",
+        "South Africa and Rwanda",
+        "Kenya and Ethiopia",
+        "Uganda and Tanzania"
       ],
-      "a": "GH¢12.24",
-      "why": "The petrol floor fell from GH¢12.44 to GH¢12.24; GH¢15.14 is diesel and GH¢13.07 is LPG per kg."
+      "a": "South Africa and Rwanda",
+      "why": "A US proclamation of 30 December ended their eligibility; other countries keep AGOA to end-2028."
     },
     {
-      "q": "Which pair of countries signed a five-year Article 6 carbon credit memorandum on 14 December?",
+      "q": "On what date does Uganda plan to start pumping crude oil for export?",
       "options": [
-        "Ghana and Switzerland",
-        "Peru and South Korea",
-        "Bangladesh and the Maldives",
-        "Malawi and Nepal"
+        "1 January",
+        "7 January",
+        "22 January",
+        "1 April"
       ],
-      "a": "Bangladesh and the Maldives",
-      "why": "Bangladesh and the Maldives signed a five-year deal; Peru and South Korea signed a separate Article 6.2 memorandum."
+      "a": "22 January",
+      "why": "Museveni says he will switch on the flow himself on 22 January; a second field follows in April."
     }
   ],
   "future": [
