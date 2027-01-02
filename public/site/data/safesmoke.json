@@ -1,15 +1,37 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "suggestion": {
-    "date": "2027-01-01",
-    "part": "Sensors and data",
-    "title": "Add a 'watched week vs quiet week' test to the 17-week pilot so the wood savings survive an auditor's Hawthorne question",
-    "why": "Verra's draft VM0050 v2.0, now in independent expert review, adds the Hawthorne effect to how cookstove savings are calculated and sets new rules for stove use monitors and kitchen performance tests (Verra, Nov 2026). Evidence is mixed: Berkeley Air found no clear change in stove use when homes were intensively watched, but an earlier study it cites found use rose about 53% during visits, and it warns watched tests can inflate savings. SafeSmoke's connected scale and temperature sensor log every batch, so it can test this directly at almost no extra cost.",
-    "action": "In the sensors and MRV section, add a box 'Watched vs quiet weeks': (1) in the baseline and kiln phases, mark 2 'watched weeks' where staff stay at the site and weigh wood and fish by hand, and at least 4 'quiet weeks' with sensor and scale logging only; (2) report kg wood per kg fish and batches per week for each type of week, per woman and for the group; (3) if quiet-week savings are lower, use the quiet-week figure in every claim; (4) store both sets under the D-SMART data rulebook. In the carbon-method section, change the VM0050 line to 'v1.0 CCP-approved; v2.0 in expert review (Verra, Nov 2026), which adds Hawthorne-effect and SUM/KPT rules'. Cite both sources.",
-    "source": "Verra, Revision to VM0050 (M0387), Nov 2026; Berkeley Air, Hawthorne Effect Investigation, March 2025",
-    "url": "https://verra.org/methodologies/revision-to-vm0050-energy-efficiency-and-fuel-switch-measures-in-cookstoves"
+    "date": "2027-01-02",
+    "part": "Inclusion",
+    "title": "Add a 'Say it back' consent step: no woman is enrolled until she can explain her carbon deal in her own words",
+    "why": "Climate Focus's stakeholder guidelines for household energy carbon projects (FMO, 2025) say consent must be free and given in advance. Each user should get a one-to-one explanation from a trained agent, with visual aids she can keep, and should repeat back in her own words what she understood. The guidelines say users must be told plainly that their use generates the credits and that they transfer their rights. Reporting from Karnataka found cookstove households who did not know they were in a carbon project at all, and SafeSmoke's light-touch sign-up needs a check that it is informed as well as quick.",
+    "action": "In the inclusion section, under light-touch sign-up, add a box 'Say it back consent': (1) a Carbon Mother explains one-to-one in Ga, Fante or Ewe, using 4 picture cards the woman keeps; (2) before she signs or thumbprints, she answers 3 teach-back questions in her own words: who owns the carbon from my batches and what I give up, how my 60% reaches my mobile money, and how I leave or complain; (3) if she misses one, the Carbon Mother explains again on another day, with no same-day pressure; (4) a non-reader names a trusted person to read the form to her; (5) the Carbon Mother logs 'consent date + teach-back passed' next to her wallet ID, so consent is auditable. Add one line: 'No promise of income before credits are issued.' Cite Climate Focus 2025.",
+    "source": "Climate Focus / FMO, Stakeholder Engagement Guidelines for Household Energy Carbon Projects, Feb 2025",
+    "url": "https://climatefocus.com/wp-content/uploads/2025/02/2025-Stakeholder-Engagement-Guidelines-For-Household-Energy-Carbon-Projects-Output-1.pdf"
   },
   "evidence": [
+    {
+      "id": "carbonpulse-cgap-women-integrity-2026-06",
+      "date": "2026-06-10",
+      "added": "2027-01-02",
+      "part": "Benefit sharing",
+      "title": "Carbon Pulse comment (CGAP): carbon markets cannot claim integrity while excluding women",
+      "summary": "Two CGAP specialists urge the ICVCM to go beyond gender safeguards towards active empowerment. They cite a VNV/SEWA solar-pump project under the W+ Standard, where assets were registered in women's names: 97% of women became technically proficient, incomes rose 240%, and there were no loan defaults. They also note that the Carboneers biochar project in Ghana uses data on payments into women's mobile-money wallets to prove participation and pay.",
+      "use": "Benefit-sharing model: cite the Carboneers Ghana example as local proof that paying 60% into her own mobile-money wallet can also serve as MRV evidence of who took part and got paid.",
+      "source": "Max Mattern and Elizabeth Kiamba (CGAP), Carbon Pulse, 10 June 2026",
+      "url": "https://carbon-pulse.com/520177/"
+    },
+    {
+      "id": "climatefocus-stakeholder-engagement-2025-02",
+      "date": "2025-02",
+      "added": "2027-01-02",
+      "part": "Inclusion",
+      "title": "Climate Focus / FMO: stakeholder engagement guidelines for household energy carbon projects",
+      "summary": "Companion to the Climate Focus benefit-sharing guidance. It sets out how to get informed consent from stove users: a trained agent explains one-to-one before any agreement, uses visual aids with little text, leaves users at least one aid to keep, and gives them time to decide without pressure. Users should repeat back in their own words what they understood, and non-readers can ask a trusted family or community member to read the contract. Users must be told plainly that their use generates the credits and that they are transferring their rights, and no one should promise benefits that can't be guaranteed. The guide has no gender-specific guidance.",
+      "use": "Inclusion strategy: base SafeSmoke's light-touch sign-up and consent step on it (one-to-one explanation, picture aid she keeps, teach-back, trusted reader), and note that SafeSmoke adds the women-first layer the guide lacks.",
+      "source": "Climate Focus (Pradines, Conway, Kovács, Galt), funded by FMO, Feb 2025",
+      "url": "https://climatefocus.com/wp-content/uploads/2025/02/2025-Stakeholder-Engagement-Guidelines-For-Household-Energy-Carbon-Projects-Output-1.pdf"
+    },
     {
       "id": "verra-vm0050-v2-review-2026-11",
       "date": "2026-11-25",
@@ -33,17 +55,6 @@
       "url": "https://cleancooking.org/wp-content/uploads/2025/03/Berkeley-Air-Research-Frief_Hawthorne-Effect-Investigation.pdf"
     },
     {
-      "id": "cgap-fs-women-carbon-integrity-2026-07",
-      "date": "2026-07",
-      "added": "2026-12-31",
-      "part": "Benefit sharing",
-      "title": "CGAP: Financial services as infrastructure for women's empowerment and carbon integrity",
-      "summary": "CGAP's July 2026 Focus Note argues that women do much of the work carbon projects rely on but are left out of ownership, income and decisions, and treats closing that gap as a carbon integrity issue, not only an equity one. Its lead case is SEWA's solar pump project with women salt farmers in Gujarat, India, where loans and assets were put in women's names and a guarantee covered 200 borrowers. It proposes a measurement ladder: payment and transaction records can back participation claims, while empowerment claims need stronger checks such as W+, which issues credits only for outcome changes above 10 percent and sends at least 20 percent of W+ revenue to the women. Carboneers in Ghana is one of its further examples.",
-      "use": "In the benefit-sharing section, cite it to justify paying the 60% to the woman's own mobile money and putting the kiln in her name, and use its ladder to say mobile-money logs prove participation while a W+ check proves empowerment.",
-      "source": "CGAP (Kiamba and Singh), Focus Note, July 2026",
-      "url": "https://www.cgap.org/research/publication/financial-services-infrastructure-for-womens-empowerment-and-carbon-integrity"
-    },
-    {
       "id": "rtp-qualisani-benin-pah-2026",
       "date": "2026-09",
       "added": "2026-12-31",
@@ -53,6 +64,17 @@
       "use": "In the kiln and health sections, cite it as West African peer-reviewed proof that keeping smoke and fat off the fire (indirect heat, drip tray) makes smoked fish safe, and adopt EFSA's margin-of-exposure test as SafeSmoke's food-safety indicator.",
       "source": "Iko Afé et al., Regulatory Toxicology and Pharmacology 172:106233, 2026 (ORBi, University of Liège)",
       "url": "https://orbi.uliege.be/handle/2268/348408"
+    },
+    {
+      "id": "cgap-fs-women-carbon-integrity-2026-07",
+      "date": "2026-07",
+      "added": "2026-12-31",
+      "part": "Benefit sharing",
+      "title": "CGAP: Financial services as infrastructure for women's empowerment and carbon integrity",
+      "summary": "CGAP's July 2026 Focus Note argues that women do much of the work carbon projects rely on but are left out of ownership, income and decisions, and treats closing that gap as a carbon integrity issue, not only an equity one. Its lead case is SEWA's solar pump project with women salt farmers in Gujarat, India, where loans and assets were put in women's names and a guarantee covered 200 borrowers. It proposes a measurement ladder: payment and transaction records can back participation claims, while empowerment claims need stronger checks such as W+, which issues credits only for outcome changes above 10 percent and sends at least 20 percent of W+ revenue to the women. Carboneers in Ghana is one of its further examples.",
+      "use": "In the benefit-sharing section, cite it to justify paying the 60% to the woman's own mobile money and putting the kiln in her name, and use its ladder to say mobile-money logs prove participation while a W+ check proves empowerment.",
+      "source": "CGAP (Kiamba and Singh), Focus Note, July 2026",
+      "url": "https://www.cgap.org/research/publication/financial-services-infrastructure-for-womens-empowerment-and-carbon-integrity"
     },
     {
       "id": "cc-icvcm-gs-five-methods-2026-12",
@@ -99,17 +121,6 @@
       "url": "https://goldstandardhelp.freshdesk.com/support/solutions/articles/44002618491-rule-update-fnrb-application-for-gs4gg-certification"
     },
     {
-      "id": "citi-fda-fish-confiscation-2026-07",
-      "date": "2026-07-28",
-      "added": "2026-12-28",
-      "part": "Health and food safety",
-      "title": "Ghana FDA confiscates smoked and salted fish processed under unhygienic conditions at Tema",
-      "summary": "After a viral video showed smoked and salted fish being handled unsafely, Ghana's Food and Drugs Authority sent a rapid-response team on 27 July 2026, with the Tema Metropolitan Assembly and the police, and confiscated the fish. Processors were educated on the health risks. The FDA said similar incidents have happened before and that it will engage processors and fishmongers in identified coastal districts. No quantity of fish was given.",
-      "use": "In Part 1 (kiln) and the problem statement, cite this as proof that unsafe smoking is now a live enforcement risk in Ghana, so the lid, drip tray and raised racks protect a woman's stock from confiscation, not only her health.",
-      "source": "Citi Newsroom (Leticia Osei), 28 Jul 2026",
-      "url": "https://www.citinewsroom.com/2026/07/fda-confiscates-fish-processed-under-unhygienic-conditions-after-viral-video/"
-    },
-    {
       "id": "chn-a64-cookstove-buffer-2026-10",
       "date": "2026-10-12",
       "added": "2026-12-28",
@@ -121,15 +132,15 @@
       "url": "https://www.climatechangenews.com/2026/10/12/un-carbon-market-forces-cookstove-projects-protect-forest-loss-credits/"
     },
     {
-      "id": "climatefocus-benefitsharing-household-2025-02",
-      "date": "2025-02",
-      "added": "2026-12-27",
-      "part": "Benefit sharing",
-      "title": "Climate Focus / FMO: benefit-sharing guidance for household energy carbon projects",
-      "summary": "A practical guide (Pradines, Conway, Kovács, Galt; funded by FMO for the Dutch Government) on who should benefit from cookstove-type carbon projects, in what form, how much and how it is delivered. Its minimum rule is that everyone who contributes gets direct, tangible benefits in proportion to their role and risk, and that users who hand over carbon rights should get something real back. It notes cash payments to users are still rare, and that payments for use are most workable where users can reach mobile payments. As a floor, projects should consult users, be open about how revenue is split, and run a grievance mechanism, and should add more benefits when finances allow.",
-      "use": "Cite it in Part 4 as the outside benchmark that SafeSmoke's 60% mobile-money share goes beyond the norm, and use its three minimums (consult, disclose the split, grievance) as the checklist for the challenge's 'fair access' area.",
-      "source": "Climate Focus, Benefit-Sharing Guidance for Household Energy Carbon Projects, February 2025",
-      "url": "https://climatefocus.com/wp-content/uploads/2025/02/2025benefit-sharingguidanceforhouseholdenergycarbonprojectsoutput2.pdf"
+      "id": "citi-fda-fish-confiscation-2026-07",
+      "date": "2026-07-28",
+      "added": "2026-12-28",
+      "part": "Health and food safety",
+      "title": "Ghana FDA confiscates smoked and salted fish processed under unhygienic conditions at Tema",
+      "summary": "After a viral video showed smoked and salted fish being handled unsafely, Ghana's Food and Drugs Authority sent a rapid-response team on 27 July 2026, with the Tema Metropolitan Assembly and the police, and confiscated the fish. Processors were educated on the health risks. The FDA said similar incidents have happened before and that it will engage processors and fishmongers in identified coastal districts. No quantity of fish was given.",
+      "use": "In Part 1 (kiln) and the problem statement, cite this as proof that unsafe smoking is now a live enforcement risk in Ghana, so the lid, drip tray and raised racks protect a woman's stock from confiscation, not only her health.",
+      "source": "Citi Newsroom (Leticia Osei), 28 Jul 2026",
+      "url": "https://www.citinewsroom.com/2026/07/fda-confiscates-fish-processed-under-unhygienic-conditions-after-viral-video/"
     },
     {
       "id": "gbn-ghana-itmo-roadmap-2026-11",
@@ -141,6 +152,17 @@
       "use": "Add to the Ghana context section: Ghana has already moved cookstove ITMOs to Switzerland, so a fish-smoking thermal-energy project has a working national route; also supports the 'one umbrella programme across Africa' idea.",
       "source": "Ghana Business News (GNA), 16 November 2026",
       "url": "https://www.ghanabusinessnews.com/2026/11/16/ghana-offers-carbon-market-roadmap-to-african-countries/"
+    },
+    {
+      "id": "climatefocus-benefitsharing-household-2025-02",
+      "date": "2025-02",
+      "added": "2026-12-27",
+      "part": "Benefit sharing",
+      "title": "Climate Focus / FMO: benefit-sharing guidance for household energy carbon projects",
+      "summary": "A practical guide (Pradines, Conway, Kovács, Galt; funded by FMO for the Dutch Government) on who should benefit from cookstove-type carbon projects, in what form, how much and how it is delivered. Its minimum rule is that everyone who contributes gets direct, tangible benefits in proportion to their role and risk, and that users who hand over carbon rights should get something real back. It notes cash payments to users are still rare, and that payments for use are most workable where users can reach mobile payments. As a floor, projects should consult users, be open about how revenue is split, and run a grievance mechanism, and should add more benefits when finances allow.",
+      "use": "Cite it in Part 4 as the outside benchmark that SafeSmoke's 60% mobile-money share goes beyond the norm, and use its three minimums (consult, disclose the split, grievance) as the checklist for the challenge's 'fair access' area.",
+      "source": "Climate Focus, Benefit-Sharing Guidance for Household Energy Carbon Projects, February 2025",
+      "url": "https://climatefocus.com/wp-content/uploads/2025/02/2025benefit-sharingguidanceforhouseholdenergycarbonprojectsoutput2.pdf"
     },
     {
       "id": "gs-dsmart-tool7-2026-05",
@@ -427,28 +449,6 @@
       "use": "Inclusion/transparency: cite as the reason SafeSmoke publishes its fNRB, baseline (kg wood per kg fish), credit price and payout ledger openly, and measures real kiln use rather than kilns sold.",
       "source": "MyJoyOnline / Ghana Business News / Beobachter (Dogbevi, Berg, Ariëns)",
       "url": "https://www.myjoyonline.com/the-swiss-financed-carbon-credit-project-in-ghana-partners-dont-want-to-talk-about"
-    },
-    {
-      "id": "gsma-atec-carbon-2025-09",
-      "date": "2025-09-09",
-      "added": "2026-12-13",
-      "part": "Benefit sharing",
-      "title": "ATEC's carbon market story",
-      "summary": "GSMA case study of ATEC, whose IoT induction stoves and biodigesters carry SIM cards for usage tracking and pay-as-you-go payments, with daily data fed into SustainCERT dMRV under Gold Standard's metered-and-measured method. A revenue-sharing pilot with FairClimateFund sends 70% of the credit purchase price to households as mobile payments, based on verified usage data. 34% of 4,464 new users named PAYG affordability as their main reason to switch; a KliK-backed Malawi project is preparing fully data-auditable ITMOs under Article 6.2.",
-      "use": "Benefit sharing: a working precedent for paying carbon income straight to mobile money by metered use; benchmark SafeSmoke's 60%-of-net share against this 70%-of-gross-price model.",
-      "source": "GSMA Mobile for Development (Gouri Ramkumar)",
-      "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/atecs-carbon-market-story/"
-    },
-    {
-      "id": "unhcr-wfp-aims-cop31-2026-11",
-      "date": "2026-11-17",
-      "added": "2026-12-12",
-      "part": "Displacement",
-      "title": "UNHCR REP Fund and WFP AIMS partner at COP31 on climate-finance evidence in displacement settings",
-      "summary": "A five-year UNHCR–WFP partnership links the REP Fund, billed as the first large carbon-finance facility for refugee and host communities, with WFP's satellite monitoring to verify land and water outcomes. The first phase in Uganda and Rwanda expects clean cooking for more than 50,000 households and about 7,000 hectares restored. The page promises participation for refugees and hosts but names no sharing formula, women's role or grievance route.",
-      "use": "In the umbrella-programme and MRV pitch, note that the biggest displacement carbon fund is investing in independent verification but publishes no benefit split, so SafeSmoke's 60/15/15/10 rule plus sensor logs offers what it lacks.",
-      "source": "UNHCR Blog (17 Nov 2026)",
-      "url": "https://www.unhcr.org/blogs/unhcr-rep-fund-and-wfp-aims-partner-at-cop31-to-strengthen-evidence-for-climate-finance-in-displacement-settings/"
     }
   ]
 }
